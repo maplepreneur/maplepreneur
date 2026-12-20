@@ -1,0 +1,26 @@
+[Icon Theme]
+Name=Maplepreneur
+Comment=Maplepreneur pixel art for apps, places and files
+Inherits=Adwaita,hicolor
+Directories=scalable/apps,scalable/places,scalable/mimetypes
+
+[scalable/apps]
+Size=32
+Type=Scalable
+MinSize=8
+MaxSize=512
+Context=Applications
+
+[scalable/places]
+Size=32
+Type=Scalable
+MinSize=8
+MaxSize=512
+Context=Places
+
+[scalable/mimetypes]
+Size=32
+Type=Scalable
+MinSize=8
+MaxSize=512
+Context=MimeTypes

@@ -1,0 +1,144 @@
+#!/usr/bin/env bash
+# Follow the active theme. Do not let a delayed hook from an older theme win.
+set -euo pipefail
+state="$HOME/.local/state/omarchy/maplepreneur-icons"
+mkdir -p "$state"
+exec 6>"$state/lock"
+flock 6
+current="$HOME/.local/state/omarchy/current"
+old="$state/prior"
+bar="$HOME/.config/omarchy/themes/maplepreneur/bin/bar-icons"
+schema=org.gnome.desktop.interface
+mode=${1:-sync}
+leaving=0
+if [[ $mode == sync ]]; then
+  [[ -r $current/theme.name ]] || exit 0
+  if [[ $(<"$current/theme.name") == maplepreneur ]]; then mode=apply; else mode=restore; leaving=1; fi
+fi
+qt_theme() {
+  # Keep the exact JSON layout, other settings, and any later user selection.
+  python3 - "$state" "$1" "$leaving" <<'PY'
+from pathlib import Path
+import json,os,re,sys,tempfile
+root,action=Path(sys.argv[1]),sys.argv[2]
+p=Path.home()/'.config/qtengine/config.json'
+stored=root/'qt-original.json'
+if not p.is_file() or p.is_symlink():sys.exit()
+text=p.read_text()
+data=json.loads(text)
+current=data.get('theme',{}).get('iconTheme')
+if not isinstance(current,str):sys.exit()
+if action in ('apply','snapshot'):
+ if not stored.exists():
+  previous=current if current!='Maplepreneur' else 'Adwaita'
+  stored.write_text(json.dumps(previous))
+ if action=='snapshot':sys.exit()
+ target='Maplepreneur'
+else:
+ if not stored.exists():sys.exit()
+ automatic_reset=sys.argv[3]=='1' and current=='Adwaita'
+ target=json.loads(stored.read_text()) if current=='Maplepreneur' or automatic_reset else current
+if target!=current:
+ pattern=r'("iconTheme"\s*:\s*)'+re.escape(json.dumps(current,ensure_ascii=False))
+ revised,count=re.subn(pattern,lambda m:m[1]+json.dumps(target,ensure_ascii=False),text)
+ data['theme']['iconTheme']=target
+ if count!=1 or json.loads(revised)!=data:sys.exit("Unexpected Qt icon setting format")
+ with tempfile.NamedTemporaryFile(mode='w',dir=p.parent,delete=False) as f:
+  f.write(revised)
+ temp=Path(f.name);temp.chmod(p.stat().st_mode&0o777);os.replace(temp,p)
+if action=='restore':stored.unlink(missing_ok=True)
+PY
+}
+
+# The dock indexes ~/.icons before the Toolbox SVG in hicolor. Only link
+# RubyMine entries that use a desktop icon name. Preserve user-provided files.
+rubymine_icons() {
+  local dir="$HOME/.icons/maplepreneur-omarchy/apps"
+  local target="$HOME/.config/omarchy/icons/maplepreneur/jetbrains-rubymine.svg"
+  local data="${XDG_DATA_HOME:-$HOME/.local/share}" changed=0 file name link rev
+  [[ ! -L $HOME/.icons && ! -L $HOME/.icons/maplepreneur-omarchy && ! -L $dir ]] || return 0
+  if [[ $1 == apply && -s $target ]]; then
+    for file in "$data"/applications/jetbrains-rubymine*.desktop; do
+      [[ -f $file ]] || continue
+      name=$(awk -F= '/^Icon=/{print $2; exit}' "$file")
+      [[ $name =~ ^jetbrains-rubymine(-[[:xdigit:]-]+)?$ ]] || continue
+      link="$dir/$name.svg"
+      [[ ! -e $link && ! -L $link ]] || continue
+      mkdir -p "$dir"
+      ln -sT -- "$target" "$link"
+      changed=1
+    done
+  elif [[ $1 == restore ]]; then
+    for link in "$dir"/jetbrains-rubymine*.svg; do
+      [[ -L $link && $(readlink "$link") == "$target" ]] || continue
+      unlink "$link"
+      changed=1
+    done
+  fi
+  if (( changed )); then
+    (
+      flock 7
+      rev=${EPOCHREALTIME//[!0-9]/}
+      printf '%s\t%s\n' "$rev" "$rev" > "$current/icons.revision"
+    ) 7>"$current/.icons.lock"
+  fi
+}
+
+
+restore() {
+  rubymine_icons restore
+  "$bar" restore
+  [[ -s $old ]] || return 0
+  mapfile -t saved < "$old"
+  [[ ${#saved[@]} == 3 && -n ${saved[0]} ]] || return 1
+  if [[ $(omarchy icons current --id) == maplepreneur ]]; then
+    omarchy icons set "${saved[0]}"
+    if [[ ${saved[2]} == implicit && $(<"$current/icons.name") == papercraft ]]; then
+      rm -f "$current/icons.name"
+    fi
+  fi
+  local value
+  value=$(gsettings get "$schema" icon-theme)
+  if [[ $value == "'Maplepreneur'" || ( $leaving == 1 && $value == "'Adwaita'" ) ]]; then
+    if [[ -n ${saved[1]} ]]; then
+      gsettings set "$schema" icon-theme "${saved[1]}"
+    else
+      gsettings reset "$schema" icon-theme
+    fi
+  fi
+  qt_theme restore
+  rm -f "$old"
+}
+case "$mode" in
+ apply|snapshot)
+   test -s "$HOME/.config/omarchy/icons/maplepreneur/folio.svg"
+   test -s "${XDG_DATA_HOME:-$HOME/.local/share}/icons/Maplepreneur/index.theme"
+   if [[ ! -s $old ]]; then
+     prior=$(omarchy icons current --id)
+     gtk=$(dconf read /org/gnome/desktop/interface/icon-theme)
+     [[ $prior != maplepreneur ]] || prior=papercraft
+     [[ $gtk != "'Maplepreneur'" ]] || gtk="'Adwaita'"
+     how=implicit
+     [[ ! -f $current/icons.name ]] || how=explicit
+     printf '%s\n%s\n%s\n' "$prior" "$gtk" "$how" > "$state/prior.tmp"
+     mv "$state/prior.tmp" "$old"
+   fi
+   if [[ $mode == snapshot ]]; then
+     qt_theme snapshot
+     exit 0
+   fi
+   trap 'restore' ERR
+   if [[ $(omarchy icons current --id) != maplepreneur ]]; then
+     omarchy icons set maplepreneur
+   fi
+   if [[ $(gsettings get "$schema" icon-theme) != "'Maplepreneur'" ]]; then
+     gsettings set "$schema" icon-theme Maplepreneur
+   fi
+   qt_theme apply
+   rubymine_icons apply
+   "$bar" apply
+   trap - ERR
+   ;;
+ restore) restore ;;
+ *) echo 'Usage: switch-icons [apply|restore|sync|snapshot]' >&2;exit 2 ;;
+esac

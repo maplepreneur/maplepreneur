@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "maplepreneur.logo",
+  "name": "Maplepreneur",
+  "version": "1.0.0",
+  "author": "Maplepreneur",
+  "description": "Maplepreneur’s pixel maple leaf. Click for the Omarchy menu or right-click for a terminal.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Maplepreneur menu",
+    "description": "Open the Omarchy menu from the maple leaf.",
+    "category": "Compositor",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  }
+}

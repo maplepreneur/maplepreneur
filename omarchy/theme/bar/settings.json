@@ -1,0 +1,22 @@
+{
+  "source": {
+    "omarchy.audio": "~/.config/omarchy/themes/maplepreneur/bar/modules/audio/Panel.qml",
+    "omarchy.bluetooth": "~/.config/omarchy/themes/maplepreneur/bar/modules/bluetooth/Panel.qml",
+    "omarchy.mv7plus": "~/.config/omarchy/themes/maplepreneur/bar/modules/mv7plus/Panel.qml",
+    "omarchy.power": "~/.config/omarchy/themes/maplepreneur/bar/modules/power/Panel.qml",
+    "omarchy.weather": "~/.config/omarchy/themes/maplepreneur/bar/modules/weather/BarWidget.qml",
+    "omarchy.elsewhen": "~/.config/omarchy/themes/maplepreneur/bar/modules/elsewhen/Panel.qml",
+    "omarchy.system-update": "~/.config/omarchy/themes/maplepreneur/bar/modules/system-update/SystemUpdate.qml",
+    "omarchy.indicators": "~/.config/omarchy/themes/maplepreneur/bar/modules/indicators/Indicators.qml",
+    "omarchy.keyboard-layout": "~/.config/omarchy/themes/maplepreneur/bar/modules/keyboard-layout/KeyboardLayout.qml",
+    "omarchy.tray": "~/.config/omarchy/themes/maplepreneur/bar/modules/tray/Tray.qml",
+    "io.github.maplepreneur.omarchy-windscribe": "~/.config/omarchy/themes/maplepreneur/bar/Windscribe.qml"
+  },
+  "plugins": {
+    "omarchy.workspaces": "maplepreneur.workspaces",
+    "omarchy.network": "maplepreneur.network",
+    "omarchy.monitor": "maplepreneur.monitor",
+    "omarchy.agents": "maplepreneur.agents",
+    "omarchy.menu": "maplepreneur.logo"
+  }
+}

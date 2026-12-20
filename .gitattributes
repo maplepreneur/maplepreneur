@@ -1,0 +1,21 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.qml text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.css text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.svg text eol=lf
+*.png binary
+*.jpg binary
+*.gif binary
+*.mp4 binary
+*.mov binary
+*.webm binary
+*.webp binary
+*.avif binary
+*.pdf binary
+omarchy/theme/bin/* text eol=lf
+omarchy/20-maplepreneur-icons text eol=lf

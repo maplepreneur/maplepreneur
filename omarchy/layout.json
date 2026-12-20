@@ -1,0 +1,98 @@
+{
+  "background": "none",
+  "layout": {
+    "center": [
+      {
+        "format": "ddd, MMM d | HH:mm",
+        "formatAlt": "d MMMM 'W'ww yyyy",
+        "id": "omarchy.clock",
+        "verticalFormat": "HH\n—\nmm"
+      }
+    ],
+    "centerBegin": [
+      {
+        "id": "omarchy.indicators"
+      }
+    ],
+    "centerEnd": [
+      {
+        "cities": [
+          {
+            "name": "Toronto",
+            "zone": "America/Toronto"
+          },
+          {
+            "name": "Vancouver",
+            "zone": "America/Vancouver"
+          },
+          {
+            "name": "London",
+            "zone": "Europe/London"
+          },
+          {
+            "name": "Los Angeles",
+            "zone": "America/Los_Angeles"
+          },
+          {
+            "name": "Beijing",
+            "zone": "Asia/Shanghai"
+          },
+          {
+            "name": "Tokyo",
+            "zone": "Asia/Tokyo"
+          }
+        ],
+        "id": "omarchy.elsewhen"
+      },
+      {
+        "id": "omarchy.weather"
+      },
+      {
+        "id": "omarchy.monitor"
+      },
+      {
+        "id": "omarchy.system-update"
+      }
+    ],
+    "left": [
+      {
+        "id": "omarchy.menu"
+      },
+      {
+        "id": "omarchy.workspaces"
+      }
+    ],
+    "right": [
+      {
+        "id": "omarchy.tray"
+      },
+      {
+        "id": "io.github.maplepreneur.omarchy-windscribe",
+        "notifications": "off"
+      },
+      {
+        "id": "omarchy.keyboard-layout"
+      },
+      {
+        "id": "omarchy.agents"
+      },
+      {
+        "id": "omarchy.bluetooth"
+      },
+      {
+        "id": "omarchy.network"
+      },
+      {
+        "id": "omarchy.mv7plus"
+      },
+      {
+        "id": "omarchy.audio"
+      },
+      {
+        "id": "omarchy.power"
+      }
+    ],
+    "tray": []
+  },
+  "position": "top"
+}

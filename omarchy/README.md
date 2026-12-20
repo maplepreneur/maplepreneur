@@ -1,0 +1,103 @@
+# <img src="../icons/PNG/Maple-Omarchy.png" width="36" alt=""> Maplepreneur for Omarchy
+
+![The lake, the cabin and the canoe at sunset](../brand/lakeside/maplepreneur-dusk.webp)
+
+[Watch the loop](../brand/lakeside/animation/Lakeside-Preview.gif) · [Desktop movie](../brand/lakeside/animation/Lakeside-Loop-3840x2160.mp4) · [Portrait movie](../brand/lakeside/animation/Lakeside-Loop-2160x3840.mp4) · [Icon gallery](../icons/) · [Restore](#restore)
+
+A Monokai desktop with a maple leaf menu, pixel art in the launcher and top bar, and two silent 4K backgrounds. The landscape loop follows the Omarchy wallpaper engine. Portrait screens use a separate cabin crop. Both views follow the same pause state.
+
+## Install on a fresh desktop
+
+Run these commands in an **Omarchy desktop terminal as your normal user**. This package targets the Quickshell layout in Omarchy 4.6.1. Older Waybar desktops use a different bar system.
+
+```bash
+mkdir -p ~/Work
+git clone --depth 1 https://github.com/maplepreneur/maplepreneur.git ~/Work/maplepreneur
+cd ~/Work/maplepreneur
+./omarchy/install.sh
+```
+
+The installer uses local files and Omarchy’s theme commands. It needs Python 3.11+, Bash, flock, gsettings and dconf. No font package or credentials are included. To check the machine first, run `./omarchy/install.sh --check`. If you already have this checkout, just run the installer from its root.
+
+The two 4K movie files and the icon masters live in [brand/lakeside](../brand/lakeside/) and [icons/SVG](../icons/SVG/). Keep those directories with the installer. For a smaller recovery checkout without the social and video production files, use this **alternative** on a fresh machine.
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/maplepreneur/maplepreneur.git ~/Work/maplepreneur
+cd ~/Work/maplepreneur
+git sparse-checkout set omarchy icons/SVG brand/lakeside
+./omarchy/install.sh
+```
+
+| Option | Effect |
+| --- | --- |
+| `--check` | Check prerequisites, file conflicts, icon masters and plugin manifests without installing. |
+| `--no-activate` | Install the files and theme hook. Choose `omarchy theme set maplepreneur` when ready. |
+| `--layout` | Use the saved [bar layout](layout.json) even if your existing layout is customized. Stock desktops get it automatically. |
+| `--font` | Select an installed, licensed copy of Dank Mono through Omarchy. This changes the global monospace font and terminal settings. Without this option your font stays as it is. |
+| `--uninstall` | Restore the previous theme if Maplepreneur is active, then remove the installer’s files. |
+
+### What gets installed
+
+- `~/.config/omarchy/themes/maplepreneur/` contains the palette, Neovim and VS Code theme selections, wallpaper files, pixel sources and switching scripts.
+- `~/.config/omarchy/plugins/maplepreneur.*` contains the leaf menu, workspace, network, agent, monitor and background plugins. The leaf opens the menu on a left click and a terminal on a right click.
+- The [icon map](icon-map.json) expands to 566 launcher aliases in `~/.config/omarchy/icons/maplepreneur/` and 1,397 desktop aliases in `~/.local/share/icons/Maplepreneur/` or the equivalent XDG data directory. This keeps the SVG artwork in one place in Git. RubyMine’s local Toolbox name is discovered at runtime.
+- `~/.config/omarchy/hooks/theme-set.d/20-maplepreneur-icons` applies or restores the bar, wallpaper service and icon selections as the theme changes. A pre-existing custom wallpaper service is left in place.
+- The pre-install shell configuration, optional font backups and file inventory are stored per user under `~/.local/state/omarchy/maplepreneur-install/`. The current bar and icon choices are kept separately in `~/.local/state/omarchy/maplepreneur-icons/` while active. Neither folder belongs in Git.
+
+## The bar
+
+![Selected Wi-Fi, power, volume, Bluetooth, microphone and weather states](top-bar.png)
+
+The bar uses 122 small [status sprites](../icons/gallery/omarchy-status-icons.md) and 55 app images. Ten built-in widget sources retain their service IDs. Dedicated plugins handle the menu, workspace, monitor, network and agent views. The agents panel uses Omarchy’s installed usage updater. The tray distinguishes a ChatGPT item from a normal Chrome item.
+
+If the [Windscribe plugin](https://github.com/maplepreneur/omarchy-windscribe) is installed and enabled, the Maplepreneur layout includes its status button. Its bar artwork loads from the theme. The VPN service, accounts and configuration are separate.
+
+## Wallpaper checks
+
+The first still is `1-lakeside-4k.png`. OWE finds its companion `loops/1-lakeside-4k.mp4`. An upright screen is detected by its dimensions, so no connector names need to be set. A missing video backend leaves the still available. The recorded setup used OWE 0.2.20 and Qt 6 Multimedia with FFmpeg.
+
+```bash
+systemctl --user status owed.service
+owe render-status
+omarchy-shell background portraitStatus
+```
+
+If you have OWE installed but stopped, start it with `systemctl --user start owed.service`. If a different wallpaper is selected, run the following while Maplepreneur is active.
+
+```bash
+omarchy theme bg set "$HOME/.local/state/omarchy/current/theme/backgrounds/1-lakeside-4k.png"
+owe refresh
+```
+
+Use `owe pause` or `owe resume` for manual playback. A paused video can also be intentional during fullscreen playback or idle time. A portrait status of `{}` is expected without a portrait screen. For the animation source see [Rebuild the loops](../brand/lakeside/README.md#rebuild-the-loops).
+
+## Restore
+
+Choose another theme normally to restore the bar and icon settings. To keep the colours while reverting the icons and custom background service, run the first command below. The second command reapplies them when Maplepreneur is active.
+
+```bash
+~/.config/omarchy/themes/maplepreneur/bin/restore-default-icons
+~/.config/omarchy/themes/maplepreneur/bin/switch-icons sync
+```
+
+To remove this installation, run `./omarchy/install.sh --uninstall` from the checkout. The optional global font change is reversed during uninstall if the affected settings still match the installer’s copies. Review local changes separately if you have edited them. Backups stay in the state directory.
+
+Rerunning the installer updates its own unmodified files. If an existing manual installation, modified file or symlink conflicts, the installer stops before replacing it. Keep the original files safe and compare the reported path with the checkout. Avoid copying an old shell configuration over an active session.
+
+## Verification and maintenance
+
+From the repository root, run the installer smoke tests with Python and the status checks with Node. The installer tests use an isolated home and simulated desktop commands. Actual plugin manifests are checked by Omarchy during installation.
+
+```bash
+python3 omarchy/tests/smoke.py
+node omarchy/tests/test-states.cjs omarchy/theme/bar
+(cd omarchy && sha256sum -c --quiet SHA256SUMS)
+```
+
+[Artwork sources](artwork/) rebuild the small sprites with Python and Pillow. Run `radio/radio.py`, `sky/sky.py` and `status/status.py`, then `extras.py` from that directory. Compare the generated `art/` with `theme/bar/art/` before replacing any originals. A full checkout is needed for the app thumbnails. When Omarchy changes its plugin API, check the widget sources against the new stock widgets before upgrading the recovery copy.
+
+## Credits
+
+The [Omarchy](https://github.com/omacom/omarchy) shell and its widget sources are covered by the [Omarchy MIT licence](LICENSE-Omarchy). The monitor panel includes [coricogit’s licence](plugins/maplepreneur.monitor/LICENSE). The optional Windscribe bar adaptation includes its [upstream MIT licence](LICENSE-Windscribe). The desktop also references the Monokai Pro editor themes and Dank Mono, which are supplied separately by their authors.
+
+© 2026 Maplepreneur™. Please [ask before reusing the original artwork](https://x.com/Maplepreneur). Third-party names and marks belong to their respective owners.

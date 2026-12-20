@@ -1,0 +1,170 @@
+#!/usr/bin/env python3
+"""Swap bar artwork and the wallpaper service together. switch-icons owns the lock."""
+import copy
+import fcntl
+import json
+import os
+from pathlib import Path
+import sys
+import tempfile
+
+home = Path.home()
+cfg = home / ".config/omarchy"
+theme = cfg / "themes/maplepreneur"
+shell = cfg / "shell.json"
+state = home / ".local/state/omarchy/maplepreneur-icons"
+snapshot = state / "bar.json"
+settings = json.loads((theme / "bar/settings.json").read_text())
+sources = settings["source"]
+clones = settings["plugins"]
+originals = {v: k for k, v in clones.items()}
+wind = "io.github.maplepreneur.omarchy-windscribe"
+service = "maplepreneur.background"
+
+
+def save(path, text):
+    if path.is_symlink():
+        raise RuntimeError(f"Cannot replace a symbolic link at {path}")
+    with tempfile.NamedTemporaryFile(dir=path.parent, mode="w", delete=False) as tmp:
+        tmp.write(text)
+    if path.exists():
+        os.chmod(tmp.name, path.stat().st_mode & 0o777)
+    os.replace(tmp.name, path)
+
+
+def widgets(bar, mode):
+    for group in bar.get("layout", {}).values():
+        if not isinstance(group, list):
+            continue
+        for i, entry in enumerate(group):
+            if not isinstance(entry, (dict, str)):
+                continue
+            obj = {"id": entry} if isinstance(entry, str) else entry
+            name = obj.get("id")
+            if mode == "ready":
+                if name in sources and obj.get("source") == sources[name]:
+                    obj["mapleSession"] = sys.argv[2]
+                continue
+            if mode == "apply":
+                if any(k in obj for k in ("source", "type", "exec")):
+                    continue
+                if name in sources:
+                    if not Path(sources[name]).expanduser().is_file():
+                        raise FileNotFoundError(sources[name])
+                    obj["source"] = sources[name]
+                elif name in clones:
+                    if not (cfg / "plugins" / clones[name] / "manifest.json").is_file():
+                        raise FileNotFoundError(clones[name])
+                    obj["id"] = clones[name]
+            elif name in sources and obj.get("source") == sources[name]:
+                del obj["source"]
+                obj.pop("mapleSession", None)
+            elif name in originals:
+                obj["id"] = originals[name]
+            group[i] = obj if isinstance(entry, dict) or len(obj) > 1 else obj["id"]
+
+
+def activate(config):
+    # The saved layout lives only on the computer, never in the checkout.
+    saved = {"bar": config.get("bar"), "created": [], "background": False}
+    bar = copy.deepcopy(config.get("bar", {}))
+    default = Path(os.environ.get("OMARCHY_PATH", "/usr/share/omarchy")) / "config/omarchy/shell.json"
+    stock = json.loads(default.read_text())["bar"] if default.is_file() else {}
+    if not bar or bar == stock or (theme / "use-layout").exists():
+        bar = json.loads((theme / "layout.json").read_text())
+        if wind in config.get("disabledPlugins", []) or not (cfg / "plugins" / wind / "manifest.json").is_file():
+            bar["layout"]["right"] = [w for w in bar["layout"]["right"] if w["id"] != wind]
+    widgets(bar, "apply")
+    config["bar"] = bar
+    saved["applied"] = bar
+
+    # Leave an existing replacement wallpaper service alone.
+    if ("omarchy.background" not in config.get("disabledPlugins", [])
+            and service not in config.get("disabledPlugins", [])
+            and not any(item_id(p) == service for p in config.get("plugins", []))):
+        for key, item in (("plugins", {"id": service}), ("disabledPlugins", "omarchy.background"),
+                          ("cloneSourceRestores", service)):
+            if key not in config:
+                saved["created"].append(key)
+            if item not in config.setdefault(key, []):
+                config[key].append(item)
+        saved["background"] = True
+    return saved
+
+
+def item_id(entry):
+    return entry.get("id") if isinstance(entry, dict) else entry
+
+
+def restore(config, saved):
+    # If someone changed the bar while this theme was active, retain the
+    # edits and remove only this theme's widget references.
+    bar = config.get("bar", {})
+    clean = copy.deepcopy(bar)
+    for section in clean.get("layout", {}).values():
+        if isinstance(section, list):
+            for entry in section:
+                if isinstance(entry, dict):
+                    entry.pop("mapleSession", None)
+    if clean.get("layout") != saved["applied"].get("layout"):
+        widgets(bar, "restore")
+    # Revert each unchanged field separately. For example, moving the bar to
+    # the bottom should not turn the temporary clock and cities into defaults.
+    previous = saved["bar"] or {}
+    for key in saved["applied"].keys() | previous.keys():
+        if clean.get(key) != saved["applied"].get(key):
+            continue
+        if key in previous:
+            bar[key] = previous[key]
+        else:
+            bar.pop(key, None)
+    if not bar and saved["bar"] is None:
+        config.pop("bar", None)
+    if saved["background"]:
+        for key, item in (("plugins", service), ("disabledPlugins", "omarchy.background"),
+                          ("cloneSourceRestores", service)):
+            if key in config:
+                config[key] = [x for x in config[key] if item_id(x) != item]
+                if not config[key] and key in saved["created"]:
+                    del config[key]
+
+
+def update(mode):
+    if not shell.is_file():
+        raise RuntimeError("Missing Omarchy shell.json")
+    raw = shell.read_text()
+    config = json.loads(raw)
+    if mode == "apply":
+        if snapshot.exists():
+            widgets(config.get("bar", {}), mode)
+        else:
+            saved = activate(config)
+            save(snapshot, json.dumps(saved))
+    elif mode == "restore":
+        if not snapshot.exists():
+            return
+        restore(config, json.loads(snapshot.read_text()))
+    elif mode == "ready":
+        if not snapshot.exists():
+            return
+        widgets(config.get("bar", {}), mode)
+    if shell.read_text() != raw:
+        raise RuntimeError("Omarchy settings changed. Retry switch-icons sync.")
+    if config != json.loads(raw):
+        save(shell, json.dumps(config, indent=2, ensure_ascii=False) + "\n")
+    if mode == "restore":
+        snapshot.unlink()
+
+
+if __name__ == "__main__":
+    mode = sys.argv[1]
+    if mode == "ready":
+        if len(sys.argv) != 3 or not 0 < len(sys.argv[2]) <= 128:
+            sys.exit(2)
+        lock = (state / "lock").open("a")
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        if (state.parent / "current/theme.name").read_text().strip() != "maplepreneur":
+            sys.exit(0)
+    elif mode not in ("apply", "restore"):
+        sys.exit("Expected apply or restore")
+    update(mode)

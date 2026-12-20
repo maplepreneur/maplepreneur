@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# Restore the top bar, Omarchy launcher icons, GTK and Qt together.
+exec "$HOME/.config/omarchy/themes/maplepreneur/bin/switch-icons" restore

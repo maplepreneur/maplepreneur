@@ -1,98 +1,66 @@
-<div align="center">
-
-<!-- Clean Tech Header -->
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FF7139&text=Maplepreneur&height=120&section=header&fontSize=80&fontAlignY=60" alt="Maplepreneur" />
-<br/>
-<a href="https://github.com/maplepreneur">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&height=50&lines=Canadian+Entrepreneur+%F0%9F%8D%81;Passionate+Builder+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;Tech+Creator+%F0%9F%9A%80" alt="Typing SVG" />
+<a href="https://publish.obsidian.md/maplepreneur">
+  <img src="brand/profile.png" width="100%" alt="Maplepreneur — Building small, useful businesses from Canada">
 </a>
 
-</div>
+<p align="center">
+  <a href="https://publish.obsidian.md/maplepreneur"><strong>Field notes</strong></a> &nbsp; · &nbsp;
+  <a href="https://x.com/Maplepreneur">X</a> &nbsp; · &nbsp;
+  <a href="https://www.youtube.com/@Maplepreneur">YouTube</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/maplepreneur/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:chris@maplepreneur.com">Email</a>
+</p>
 
-<div align="center">
+I run [Voxel North](https://github.com/maplepreneur/voxelnorth.com), a small Canadian web studio. I build web apps and Shopify stores, mostly with Ruby on Rails and Vue. I write about finding problems worth solving, deciding what belongs in a first release and running a small company in Canada.
 
-[![Website](https://img.shields.io/badge/Maplepreneur.com-FF7139?style=for-the-badge&logo=brave&logoColor=white)](https://www.maplepreneur.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maplepreneur)
-[![X (Twitter)](https://img.shields.io/badge/folllow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/maplepreneur)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@maplepreneur)
+## <img src="icons/PNG/Maple-Toolbox.png" width="32" alt=""> On my workbench
 
-</div>
+| | Project | What it does |
+|:---:|:---|:---|
+| <img src="icons/PNG/Maple-Membase.png" width="40" alt=""> | [**Membase**](https://www.membase.ca/) | Gives chambers of commerce, clubs and associations a home for memberships and renewals. |
+| <img src="icons/PNG/Maple-Terminal.png" width="40" alt=""> | [**Arbora**](https://github.com/maplepreneur/arbora) | Runs coding agents in separate Git worktrees so each one has room to work. |
+| <img src="icons/PNG/Maple-Windscribe.png" width="40" alt=""> | [**Windscribe for Omarchy**](https://github.com/maplepreneur/omarchy-windscribe) | Puts VPN locations and connection controls in the desktop bar. |
+| <img src="icons/PNG/Maple-Hourglass.png" width="40" alt=""> | **Thymer** | Tracks time and AI usage for developers and teams. |
 
-## 🍁 About Me
+## <img src="icons/PNG/Maple-Notebook.png" width="32" alt=""> Field notes
 
-I'm a passionate **Canadian entrepreneur** and **builder**. I love creating innovative solutions and sharing my journey with the world on X and YouTube.
-I run a small web development agency called [Voxel North](https://www.voxelnorth.com) where I help small to medium sized businesses build and scale their online presence. We specialize in building custom web applications, e-commerce stores, and marketing websites using the latest technologies. 
+**[What happened when I gave my coding agents access to RubyMine?](https://publish.obsidian.md/maplepreneur/blog/rubymine-mcp-token-savings)**<br>
+I logged 30,446 tool calls over a week and estimated a 9.3% drop in token use. I walk through the setup, the comparison and what actually changed on my bill.
 
-- 🏗️ Current Projects:
-    1. [Membase](https://www.membase.ca): A membership management platform for chamer of commerce and associations
-    2. [Thymer](https://www.thymer.io): A time and AI tracking for develoepers and teams. 
-    3. [Arbora](https://www.arbora.sh): A CLI tool to manage and automate working with multiple AI agents at once.
-- 🤖 Always learning and experimenting with AI + Automation
-- ♟️ Big fan of chess, hockey and tottenham hotspurs
-- ☕ Fueled by coffee, curiosity, and a love of creating things that make a difference.
+## <img src="icons/PNG/Maple-Omarchy.png" width="32" alt=""> The cabin on my desktop
 
+The sunset above follows me from my notes to my Linux desktop. Smoke drifts from the chimney, the canoe rocks on the water, and the maple leaf opens the Omarchy menu.
 
-<br clear="both" />
+<p>
+  <a href="https://github.com/maplepreneur/maplepreneur/tree/main/omarchy"><img src="icons/PNG/Maple-Cabin.png" alt="Cabin" width="56"></a>
+  &nbsp;<img src="icons/PNG/Maple-BarWifi4.png" alt="Wi-Fi" width="48">
+  &nbsp;<img src="icons/PNG/Maple-BarCharge7.png" alt="Battery charging" width="48">
+  &nbsp;<img src="icons/PNG/Maple-BarVolume2.png" alt="Volume" width="48">
+  &nbsp;<img src="icons/PNG/Maple-BarPartly.png" alt="Weather" width="48">
+  &nbsp;<img src="icons/PNG/Maple-RubyMine.png" alt="RubyMine" width="48">
+  &nbsp;<img src="icons/PNG/Maple-Obsidian.png" alt="Obsidian" width="48">
+  &nbsp;<img src="icons/PNG/Maple-Coffee.png" alt="Coffee" width="48">
+</p>
 
----
+[**Install the theme**](https://github.com/maplepreneur/maplepreneur/tree/main/omarchy) · [See the lake in motion](https://github.com/maplepreneur/maplepreneur/blob/main/brand/lakeside/animation/Lakeside-Preview.gif) · [Browse 593 icons](https://github.com/maplepreneur/maplepreneur/tree/main/icons) · [Read the brand guide](https://github.com/maplepreneur/maplepreneur/tree/main/brand/guide)
 
-## 🛠️ Tech Stack & Skills
+<details>
+<summary><strong>Tools and desk setup</strong></summary>
 
-<div align="center">
+- **Development** · Ruby, Rails, Vue, Nuxt, Vite, Vitest, Tailwind CSS, PostgreSQL, Supabase, Resend and Stripe
+- **Shipping** · Shopify, Webflow and DigitalOcean
+- **Workspace** · Framework 13, Ryzen AI 9 HX 370, Omarchy, Hyprland, Dank Mono and an Acer 31.5″ WQHD display
+- **Desk** · Logitech MX Master 3, MelGeek Mojo68 with Holy Pandas and MT3 Godspeed caps, AirPods Max, a Secretlab Titan and a standing desk from Costco
+- **[Creator kit](https://github.com/maplepreneur/maplepreneur/tree/main/brand/creator)** · Name cards, stream overlays, YouTube outros and social posts
 
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite+-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-95BF47?style=for-the-badge&logo=shopify&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
-![Webflow](https://img.shields.io/badge/Webflow-000000?style=for-the-badge&logo=webflow&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-
-</div>
-
----
-
-## ⌨️ Uses
-
-- 💻 Laptop: Framework 13 with Ryzen AI 9 HX 370
-- 🧠 OS: Omarchy (Hyprland + Arch Linux)
-- 🤖 AI: Copilot CLI, Gemini CLI, SuperGrok
-- 🖥️ Monitor: Acer ED323QUR Abidpx 31.5 Inches WQHD Curved
-- 🖱️ Mouse: Logitech MX Master 3
-- ⌨️ Keyboard: Melgeek Mojo68 Monster 
-- 🐼 Switches: Holy Pandas
-- 🎩 Key Caps: Drop + MiTo MT3 Godspeed
-- 📱 Phone: iPhone 16
-- 🎧 Headphones: AirPods Max
-- 🪑 Chair: SecretLab Titan
-- 🛋️ Desk: Some random standing desk from Costco
+</details>
 
 ---
 
-## 📊 GitHub Stats
+<p align="center">
+  <img src="icons/PNG/Maple-ChessKnight.png" width="36" alt="Chess">
+  &nbsp; <img src="icons/PNG/Maple-Hockey.png" width="36" alt="Hockey">
+  &nbsp; <img src="icons/PNG/Maple-Spurs.png" width="36" alt="Tottenham Hotspur">
+</p>
+<p align="center">Away from the keyboard, it’s chess, hockey and Tottenham Hotspur.</p>
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=maplepreneur&theme=tokyonight&hide_border=true&background=0d1117&ring=00d9ff&fire=00ff88&currStreakLabel=00d9ff&sideLabels=c9d1d9&dates=555555" />
-
-</div>
-
----
-
-<div align="center">
-
-### 💬 Let's Connect & Build Together!
-
-*"The best way to predict the future is to build it."*
-
-[![Email](https://img.shields.io/badge/Say%20Hello-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:chris@maplepreneur.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maplepreneur)
-
-</div>
+<sub>© 2026 Maplepreneur™ · Please <a href="https://x.com/Maplepreneur">ask before reusing the artwork</a>. <a href="https://github.com/maplepreneur/maplepreneur/blob/main/omarchy/README.md#credits">Desktop credits and licences</a></sub>

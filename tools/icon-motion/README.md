@@ -1,0 +1,45 @@
+# Maplepreneur motion exports
+
+Rebuild the [458 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
+
+## Export a loop
+
+Run these commands from the repository root with [uv](https://docs.astral.sh/uv/) installed. The first run sets up Python, Pillow and NumPy. Video exports also need FFmpeg on your path with the `libvpx-vp9` and `prores_ks` encoders.
+
+```sh
+uv run tools/icon-motion/motion.py --list
+uv run tools/icon-motion/motion.py Leaf Evie --output "$HOME/Maplepreneur-Samples"
+```
+
+Choose a fresh folder outside the repository for each run. The exporter refuses to replace an existing folder. Use names exactly as printed by `--list`. For example, `Maple-Cabin-Motion.gif` uses `Cabin`.
+
+| Format | Output folder | Size | Timing | Use |
+| --- | --- | ---: | ---: | --- |
+| `site` | `Website/` | 256 px | 25 fps | GIF for a note or article |
+| `social` | `Social/` | 1024 px | 25 fps | GIF for a social post |
+| `webm` | `WebM/` | 1024 px | 30 fps | VP9 overlay for OBS |
+| `mov` | `ProRes/` | 1024 px | 30 fps | ProRes 4444 for editing |
+
+The default exports all four formats. Select only GIFs to run without FFmpeg.
+
+```sh
+uv run tools/icon-motion/motion.py Cabin --formats site,social --output "$HOME/Maplepreneur-Cabin"
+```
+
+To rebuild the full library, allow about 5 GB of free space. The exporter processes one icon at a time by default. Add `--jobs 2` to work on two at once.
+
+```sh
+uv run tools/icon-motion/motion.py --all --output "$HOME/Maplepreneur-Loops"
+```
+
+## How the files match
+
+The [icon inventory](../../icons/SHA256SUMS) defines which designs have a published `-Motion.gif`. Static designs are excluded. The exporter recovers the 32 × 32 grid from each [256 px PNG](../../icons/PNG/) and checks that every pixel survives a round trip. The original letter tiles for Duolingo, GitHub, Poké Ball and Eggy are preserved in [effects.py](effects.py), [social_monogram.py](social_monogram.py) and [VarsityR.png](VarsityR.png). No fonts are needed.
+
+Exports follow the production naming convention. For example, `Website/Maple-Cabin-Loop.gif` corresponds to [Maple-Cabin-Motion.gif](../../icons/Motion/Maple-Cabin-Motion.gif) in the gallery. The twelve larger GIFs stored alongside those gallery files are earlier social exports.
+
+To check a sample after running the cabin command, compare the two website files. A successful comparison prints nothing.
+
+```sh
+cmp "$HOME/Maplepreneur-Cabin/Website/Maple-Cabin-Loop.gif" icons/Motion/Maple-Cabin-Motion.gif
+```

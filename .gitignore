@@ -1,0 +1,21 @@
+# Keep personal settings, font packages and exports out of this public archive.
+.env
+.env.*
+*.ttf
+*.woff
+*.woff2
+*.otf
+*.eot
+*.zip
+.obsidian/
+.idea/
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.bak
+*.tmp
+omarchy/artwork/**/*.png
+omarchy/artwork/art/
+brand/lakeside/animation/Rebuilt/
+brand/lakeside/animation/*-rebuilt.avif

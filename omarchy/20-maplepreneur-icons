@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+"$HOME/.config/omarchy/themes/maplepreneur/bin/switch-icons" sync
+if command -v owe >/dev/null; then
+  owe refresh >/dev/null 2>&1 || true
+fi

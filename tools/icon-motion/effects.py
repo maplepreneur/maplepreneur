@@ -1,0 +1,423 @@
+"""Pixel movement and light cues from the Maplepreneur motion masters."""
+
+import math
+
+import numpy as np
+
+seconds = 4
+tau = math.tau
+Y, X = np.mgrid[:32, :32]
+
+
+def monogram(n):
+    """Alternate letter tiles for the two app animations."""
+    green = n == "Duolingo"
+    colors = (
+        ["1B1524", "175939", "298940", "4AB532", "58C700", "88E529", "B0F34D", "D7FF8B"]
+        if green
+        else ["1B1524", "272339", "36324E", "434168", "554C79", "706599", "9B91CA", "C4C4E5"]
+    )
+    cols = [list(bytes.fromhex(c)) + [255] for c in colors]
+    tile = np.zeros((32, 32, 4), dtype=np.uint8)
+    for y in range(1, 31):
+        start = [8, 5, 4, 3, 2, 2, 2, 1][min(7, y - 1, 30 - y)]
+        for x in range(start, 32 - start):
+            d = min(x - start, 31 - start - x, y - 1, 30 - y)
+            shade = 0 if not d else (4 if y < 20 else 3)
+            if 0 < d < 3:
+                shade = (7 if d == 1 else 6) if x + y < 28 else (1 if d == 1 else 2)
+            elif d and x + y < 21:
+                shade = 5
+            tile[y, x] = cols[shade]
+    glyph = [
+        "        ",
+        "     ###",
+        "     ###",
+        "     ###",
+        "  ######",
+        " #######",
+        "###  ###",
+        "###  ###",
+        "###  ###",
+        "###  ###",
+        "###  ###",
+        " #######",
+        "  ##### ",
+    ]
+    if not green:
+        glyph = [
+            " ###  #  #",
+            "#   # #  #",
+            "#     #  #",
+            "#  ## ####",
+            "#   # #  #",
+            "#   # #  #",
+            " ###  #  #",
+        ]
+    z = 2
+    pos = (16 - len(glyph[0]), 14 - len(glyph) if green else 15 - len(glyph))
+    for ox, oy, fill in [
+        (0, 2, cols[1]),
+        (0, 1, [191, 203, 233, 255]),
+        (0, 0, [255, 252, 242, 255]),
+    ]:
+        for j, line in enumerate(glyph):
+            for i, c in enumerate(line):
+                if c == "#":
+                    x, y = pos[0] + ox + i * z, pos[1] + oy + j * z
+                    tile[y : y + z, x : x + z] = fill
+    return tile
+
+
+def field_motion(n, art, a, t):
+    if n in ("Duolingo", "GitHub"):
+        a[:] = monogram(n)
+    if n in ("Moose", "Beaver", "Dog") and abs(t - 2.68) < 0.095:
+        eyes = {
+            "Moose": [(11, 17, 2, 3, "B86146"), (20, 17, 2, 3, "B86146")],
+            "Beaver": [(6, 11, 2, 3, "B86146"), (14, 11, 2, 3, "B86146")],
+            "Dog": [(10, 12, 3, 4, "FFD866"), (20, 12, 3, 4, "FFBC64")],
+        }
+        for x, y, wd, ht, color in eyes[n]:
+            a[y : y + ht, x : x + wd] = list(bytes.fromhex(color)) + [255]
+            a[y + ht // 2, x : x + wd] = [27, 21, 36, 255]
+    if n == "Bug" and abs(t - 2.65) < 0.09:
+        for x in (12, 18):
+            a[9, x : x + 2] = art[8, 15]
+            a[10, x : x + 2] = [27, 21, 36, 255]
+    if n == "Kali" and abs(t - 2.7) < 0.19:
+        a[12, 25:27] = [255, 247, 217, 255]
+    if n == "AmorFati":
+        for y in range(10):
+            a[y, 8:24] = np.roll(
+                art[y, 8:24], round((10 - y) * 0.13 * math.sin(t * tau * 1.5 + 0.64 * y)), axis=0
+            )
+    if n == "ChefsKiss":
+        a[8:20, 23:] = np.roll(art[8:20, 23:], -round(3 * math.sin(0.5 * math.pi * t) ** 4), axis=0)
+    if n in ("Bread", "Skillet"):
+        left, right = (5, 23) if n == "Bread" else (9, 21)
+        for y in range(8):
+            a[y, left:right] = np.roll(
+                art[y, left:right], round((8 - y) * 0.22 * math.sin(math.pi * t - 0.58 * y)), axis=0
+            )
+    if n in ("Canada", "Quebec", "England", "Ottawa", "TorontoFlag"):
+        # A crease travels through the fly of the flag. Keep the leaf intact.
+        for x in range(2, 31):
+            height = (x / 30) ** 1.1 * 1.45
+            a[:, x] = np.roll(art[:, x], round(height * math.sin(t * math.pi - 0.21 * x)), axis=0)
+    if n in (
+        "CanadaGoose",
+        "Loon",
+        "Otter",
+        "HighlandCastle",
+        "IslandFerry",
+        "TorontoSkyline",
+        "TorontoSign",
+    ):
+        for y in range(
+            {
+                "CanadaGoose": 26,
+                "Loon": 25,
+                "Otter": 26,
+                "HighlandCastle": 27,
+                "IslandFerry": 27,
+                "TorontoSkyline": 26,
+                "TorontoSign": 24,
+            }[n],
+            30,
+        ):
+            line = art[y]
+            cols = np.where(line[:, 3] > 0)[0]
+            if len(cols) and cols.min() >= 2 and cols.max() <= 29:
+                a[y] = np.roll(line, round(math.sin(t * math.pi - 0.46 * y)), axis=0)
+    if n == "SnowyOwl" and abs(t - 2.8) < 0.14:
+        for x in (7, 18):
+            a[8:15, x : x + 7] = [255, 247, 217, 255]
+            a[11, x + 1 : x + 6] = [27, 21, 36, 255]
+            a[10, x] = a[10, x + 6] = [67, 65, 104, 255]
+    if n == "Meditation":
+        a[:9, 12:20] = np.roll(art[:9, 12:20], round(math.sin(t * math.pi)), axis=0)
+    if n == "Evie" and abs(t - 2.68) < 0.095:
+        for x, y in ((8, 13), (18, 11)):
+            a[y : y + 5, x : x + 5] = [243, 173, 92, 255]
+            a[y + 2, x : x + 5] = [69, 34, 57, 255]
+            a[y + 2, x] = a[y + 2, x + 4] = [220, 142, 77, 255]
+            a[y + 1, x] = a[y + 1, x + 4] = [69, 34, 57, 255]
+    if n == "Kimi" and abs(t - 2.54) < 0.29:
+        dot = (X >= 21) & (X <= 25) & (Y >= 5) & (Y <= 9) & (art[:, :, 2] > 200)
+        a[dot] = [23, 23, 37, 255]
+        a[np.roll(dot, -1, axis=0)] = art[dot]
+    if n == "Cider":
+        for y in range(1, 8):
+            a[y, :17] = np.roll(art[y, :17], round(math.sin(math.pi * t - 0.58 * y)), axis=0)
+    if n in ("Santa", "Elf", "ElfMaker", "Reindeer") and abs(t - 2.68) < 0.09:
+        eyes = {
+            "Santa": (9, 17, 16, "FFCB8C"),
+            "Elf": (9, 18, 19, "FFCB8C"),
+            "ElfMaker": (9, 18, 18, "B86146"),
+            "Reindeer": (9, 17, 17, "ED9A57"),
+        }
+        left, right, y, tone = eyes[n]
+        for x in (left, right):
+            a[y : y + 3, x : x + 3] = list(bytes.fromhex(tone)) + [255]
+            a[y + 1, x : x + 3] = [44, 26, 42, 255]
+    if n in ("CNTower", "TorontoSkyline") and abs((t % 2) - 0.42) < 0.15:
+        x = 16 if n == "CNTower" else 13
+        a[2, x] = [255, 247, 217, 255]
+    if n == "Nativity" and abs(t - 2.4) < 0.54:
+        a[3:6, 15] = [255, 253, 248, 255]
+        a[4, 14:17] = [255, 253, 248, 255]
+        if abs(t - 2.4) < 0.24:
+            a[4, 13:18] = [255, 247, 217, 255]
+    if n == "Church" and 2 < t < 3.3:
+        light = (X < 9) | (X > 22)
+        light = light & (Y >= 22) & (Y < 26) & (art[:, :, 0] > 235) & (art[:, :, 2] < 175)
+        a[light] = [255, 247, 217, 255]
+    if n == "ChristmasTree":
+        for j, (x, y) in enumerate(
+            ((13, 8), (18, 12), (10, 16), (20, 18), (13, 21), (23, 21), (8, 23))
+        ):
+            shine = round(3 * max(0, math.cos(t * math.pi - j * 2.35)) ** 3) / 3
+            a[y : y + 2, x : x + 2] = np.rint(
+                art[y : y + 2, x : x + 2] * (1 - shine) + np.array([255, 243, 141, 255]) * shine
+            )
+    if n == "Florida":
+        a[22:28, 2:17] = np.roll(art[22:28, 2:17], round(math.sin(math.pi * t)), axis=1)
+
+
+def frame(n, art, t):
+    t = t % seconds
+    a = art.copy()
+    field_motion(n, art, a, t)
+    if n in ("Mug", "Coffee"):
+        for y in range(7):
+            a[y, :22] = np.roll(
+                a[y, :22], round((7 - y) * 0.21 * math.sin(math.pi * t - 0.58 * y)), axis=0
+            )
+    if n == "Terminal" and t % 1 > 0.68:
+        a[12:14, 14:18] = art[12, 18]
+    if n == "Dots" and abs(t - 2.8) < 0.12:
+        for x in (14, 20):
+            a[15:20, x : x + 2] = art[16, 17]
+            a[18, x - 1 : x + 2] = art[17, 14]
+            if abs(t - 2.8) > 0.06:
+                a[17, x : x + 2] = art[17, 14]
+    if n == "McLaren":
+        for sl, dt in [((slice(8, 13), slice(0, 14)), 0), ((slice(6, 11), slice(20, 32)), 0.16)]:
+            a[sl] = np.roll(art[sl], int((t + dt) * 8) % 4 - 1, axis=1)
+        for x in (9, 25):
+            for i in range(4):
+                r = i * tau / 4 - 4 * tau * t
+                a[21 + round(math.sin(r) * 2), x + round(math.cos(r) * 2)] = art[7, 23]
+    if n == "Campfire":
+        for y in range(9):
+            a[y] = np.roll(
+                art[y], round((9 - y) * 0.16 * math.sin(t * tau * 1.5 + 0.51 * y)), axis=0
+            )
+    rgb = a[:, :, :3]
+    active = (a[:, :, 3] > 0) & (rgb.max(axis=2) > 92)
+    # A warm reflection moves through lit planes. Leave the outline intact.
+    phase = (t - 0.62) / 1.18
+    distance = abs(X + 0.49 * Y - (62 * phase - 8))
+    shine = 0.46 * np.maximum(0, 1 - distance / 6.4) ** 1.45 + 0.09 * np.maximum(
+        0, 1 - distance / 12
+    )
+    if n in (
+        "Ruby",
+        "Ethereum",
+        "Bitcoin",
+        "BitcoinStack",
+        "BitcoinMark",
+        "Sunglasses",
+        "MapleSyrup",
+        "ChefKnife",
+        "Capsule",
+        "SC2",
+        "Crypto",
+        "Obsidian",
+        "Elixir",
+        "Gemini",
+        "Solana",
+        "IcedCoffee",
+    ):
+        shine = np.maximum(
+            shine,
+            0.78
+            * np.maximum(0, 1 - abs(X + 0.45 * Y - 21) / 3.2)
+            * max(0, 1 - abs(t - 2.61) / 0.32),
+        )
+    if n in ("Campfire", "Rocket", "MTG"):
+        region = {"Rocket": (X < 13) & (Y > 20), "Campfire": Y < 21, "MTG": Y < 25}[n]
+        glow = (rgb[:, :, 0] > 185) & (rgb[:, :, 1] < 210) & region
+        shine = np.maximum(shine, glow * (0.14 + 0.14 * np.sin(tau * t * 2 + 0.62 * Y + 0.3 * X)))
+    if n in ("Radio", "Broadcast", "Headphones", "Cassette", "Microphone", "Mixer", "Vinyl"):
+        bright = (rgb[:, :, 1] > 146) & (rgb[:, :, 0] < 183)
+        shine = np.maximum(shine, bright * (0.12 + 0.12 * np.sin(tau * 2 * t + X * 0.62)))
+    if n in ("BrainFM", "YouTubeMusic", "JetBrainsAir"):
+        shine = np.maximum(
+            shine, 0.28 * np.maximum(0, 1 - abs(X + 0.25 * Y - (t - 2.1) * 26) / 5.5)
+        )
+    if n in ("JetBrains", "RubyMine", "IntelliJ") and 2.15 < t < 3.45:
+        # Sweep a caret along the underline, leaving the initials legible.
+        y = 21 if n == "JetBrains" else 20
+        x = (8 if n == "JetBrains" else 9) + round(6 * (t - 2.15) / 1.3)
+        a[y : y + 2, x : x + 2] = [120, 220, 232, 255]
+    if n in ("Idea", "WarningSign", "AmorFati", "StoicBust", "StoicScales", "Firefox", "OCSP"):
+        gold = (rgb[:, :, 0] > 188) & (rgb[:, :, 1] > 108) & (rgb[:, :, 2] < 160)
+        if n == "OCSP":
+            gold = (rgb[:, :, 1] > 175) & (X >= 17) & (Y >= 17)
+        shine = np.maximum(shine, 0.46 * max(0, 1 - abs(t - 2.65) / 0.53) * gold)
+    if n in (
+        "PremierLeague",
+        "BibleLight",
+        "OpenBible",
+        "WoodenCross",
+        "CelticCross",
+        "Calvary",
+        "PocketBible",
+        "StudyBible",
+        "FloralCross",
+    ):
+        gold = (rgb[:, :, 0] > 181) & (rgb[:, :, 1] > 114) & (rgb[:, :, 2] < 190)
+        if n == "WoodenCross":
+            gold = (Y >= 10) & (Y <= 11) & (((X >= 7) & (X <= 8)) | ((X >= 21) & (X <= 22)))
+        if n == "PremierLeague":
+            gold = gold & (Y < 8)
+        if n == "Calvary":
+            gold = (Y <= 18) & (rgb[:, :, 1] > 129)
+        shine = np.maximum(shine, 0.52 * max(0, 1 - abs(t - 2.65) / 0.65) * gold)
+    if n == "BubbleTea" and 1.9 < t < 3.7:
+        for j, x in enumerate((10, 16, 13)):
+            y = 21 - round(((t - 1.9 + j * 0.45) % 1.8) * 4.4)
+            if art[y, x, 0] > 155:
+                a[y, x] = [255, 248, 250, 255]
+    if n in (
+        "FolderDownloads",
+        "GoogleTasks",
+        "TaskList",
+        "Cycle",
+        "Bases",
+        "Desktop",
+        "FlashDrive",
+        "Printer",
+        "KeeperSave",
+        "GoalieMask",
+    ):
+        bright = (rgb[:, :, 1] > 144) & (rgb[:, :, 0] < 190)
+        shine = np.maximum(shine, bright * (0.16 + 0.16 * np.sin(tau * t + X * 0.41)))
+    power = (np.rint(shine * 10.0) / 10.0) * active
+    rgb[:] = np.rint(rgb + (np.array([255, 251, 224]) - rgb) * power[:, :, None]).clip(0, 255)
+    # Small accents are timed after the main reflection.
+    if n == "GrokBot":
+        # The two slanted white capsules tuck in briefly.
+        for xlo, xhi, ylo, yhi in [(13, 19, 9, 17), (20, 25, 6, 13)]:
+            mask = (X >= xlo) & (X < xhi) & (Y >= ylo) & (Y < yhi) & (a[:, :, 0] > 175)
+            if abs(t - 2.68) < 0.14:
+                a[mask] = art[13, 12]
+                bend = 1 if abs(t - 2.68) < 0.07 else 2
+                a[mask & (abs(Y - ((ylo + yhi - 1) * 0.5)) <= bend - 0.4)] = art[10, 15]
+    if n == "Shakepay" and min(abs(t - 2.45), abs(t - 2.73)) < 0.065:
+        a[19:23, 13:19] = art[20:24, 13:19]
+        a[22, 14:18] = art[19, 15]
+    stars = {
+        "Ruby": [(4, 4, 3)],
+        "IcedCoffee": [(3, 14, 2), (28, 21, 2)],
+        "Ethereum": [(5, 8, 2), (26, 24, 2)],
+        "Peloton": [(5, 5, 3)],
+        "MTG": [(27, 5, 3)],
+    }
+    stars.update(
+        BitcoinMark=[(3, 4, 2), (27, 27, 3)],
+        BitcoinStack=[(25, 5, 3)],
+        MapleSyrup=[(5, 6, 2)],
+        HearthstoneH=[(4, 3, 2)],
+        StandMixer=[(28, 4, 2)],
+        Bread=[(26, 6, 2)],
+        Pie=[(3, 3, 2), (28, 3, 2)],
+        ChefKnife=[(7, 10, 2), (23, 24, 2)],
+        Skillet=[(5, 6, 2)],
+        ChessCom=[(6, 8, 2)],
+        League=[(27, 5, 2)],
+        PalmTree=[(3, 18, 2)],
+        Blizzard=[(11, 4, 2), (18, 27, 2)],
+        Capsule=[(5, 6, 2)],
+    )
+    stars.update(
+        SpursShield=[(27, 27, 2)],
+        Football=[(6, 6, 2)],
+        Flex=[(24, 5, 2)],
+        Kettlebell=[(27, 7, 2)],
+        Sceptres=[(7, 5, 2), (27, 27, 2)],
+        CanadaGoose=[(21, 9, 2)],
+        Loon=[(9, 9, 2)],
+        Cardinal=[(24, 9, 2)],
+    )
+    stars.update(
+        Stocking=[(5, 12, 2)],
+        CandyCane=[(26, 7, 2)],
+        Pumpkin=[(5, 5, 2)],
+        FallLeaf=[(7, 5, 2)],
+        Cider=[(27, 8, 2)],
+        Scarf=[(28, 4, 2)],
+        Tulip=[(26, 10, 2)],
+        RainBoots=[(7, 4, 2)],
+        Butterfly=[(26, 25, 2)],
+        Watermelon=[(6, 9, 2)],
+        IceCream=[(5, 6, 2), (25, 21, 2)],
+        Sandcastle=[(6, 7, 2), (26, 7, 2)],
+        Lemonade=[(27, 21, 2)],
+    )
+    stars.update(
+        Avocado=[(6, 6, 2)],
+        Taco=[(26, 6, 2)],
+        Pizza=[(6, 23, 2)],
+        Sushi=[(6, 5, 2)],
+        Pancakes=[(26, 5, 2)],
+        Strawberry=[(28, 3, 2)],
+        Ramen=[(6, 5, 2)],
+    )
+    stars.update(
+        Hatchbox=[(10, 4, 2)],
+        Moonshot=[(26, 5, 2)],
+        Frontenac=[(26, 8, 2)],
+        OlympicStadium=[(6, 6, 2)],
+    )
+    stars.update(
+        BigBen=[(5, 9, 2), (26, 13, 2)],
+        Storytime=[(5, 8, 2), (21, 4, 2)],
+        Blocks=[(5, 6, 2), (26, 10, 2)],
+    )
+    stars.update(Married=[(23, 5, 3), (6, 25, 2)], BullMarket=[(7, 8, 3)], BearMarket=[(22, 7, 3)])
+    stars.update(
+        Sleigh=[(23, 6, 2)],
+        CNTower=[(6, 8, 2), (24, 21, 2)],
+        TorontoSign=[(5, 7, 2), (24, 6, 2)],
+        BethlehemStar=[(4, 3, 2), (27, 26, 2)],
+        Cross=[(5, 5, 2), (26, 21, 2)],
+        Prayer=[(5, 9, 2), (26, 9, 2)],
+        Ichthys=[(23, 6, 2), (7, 26, 2)],
+    )
+    stars.update(AmorFati=[(3, 6, 2), (27, 8, 2)], Figma=[(22, 25, 2)], GreenCheck=[(8, 6, 2)])
+    for j, (cx, cy, radius) in enumerate(stars.get(n, [])):
+        size = max(0, 1 - abs(t - 2.68 - j * 0.51) / 0.46)
+        if size:
+            d = abs(X - cx) + abs(Y - cy)
+            # Scale the glint in steps while retaining the dark rim.
+            ring = radius - round(size * (radius - 1))
+            a[(d > ring) & (d <= radius)] = 0
+            if ring < radius:
+                a[d == ring] = [27, 21, 36, 255]
+    if n == "Crypto":
+        for k, (x, y) in enumerate([(7, 12), (7, 14), (15, 22), (16, 22), (24, 14), (24, 12)]):
+            if abs(t - 2.05 - k * 0.2) < 0.17:
+                a[y - 1 : y + 2, x] = [255, 255, 233, 255]
+    if n in ("Bitkey", "GrokBot", "WPT"):
+        dark = (rgb[:, :, 0] < 86) & (rgb[:, :, 2] > 25) & (a[:, :, 3] != 0) & (rgb[:, :, 0] != 27)
+        shimmer = np.maximum(0, 1 - distance / 6.5) * dark
+        rgb[:] = np.rint(rgb + shimmer[:, :, None].round(1) * [23, 22, 37]).clip(0, 255)
+
+    return a
+
+
+def offset(n, t, s):
+    return round(s * 0.029 * math.sin(math.pi * t)) + (-s // 32 if n == "Mug" else 0)

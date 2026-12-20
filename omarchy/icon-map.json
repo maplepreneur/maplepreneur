@@ -1,0 +1,2611 @@
+{
+  "launcher": {
+    "Maple-1Password": [
+      "1Password.svg",
+      "1password-linux.svg",
+      "1password.svg",
+      "com.onepassword.OnePassword.svg"
+    ],
+    "Maple-AI": [
+      "amp-desktop.svg",
+      "hermes-desktop.svg",
+      "lmstudio-bin.svg",
+      "omarchy-agent-crush-logo.svg",
+      "omarchy-agent-crush.svg",
+      "omarchy-agent-dsh-logo.svg",
+      "omarchy-agent-dsh.svg",
+      "omarchy-agent-freebuff-logo.svg",
+      "omarchy-agent-freebuff.svg",
+      "omarchy-agent-logo.svg",
+      "omarchy-agent-mcode-logo.svg",
+      "omarchy-agent-mcode.svg",
+      "omarchy-agent-ori-logo.svg",
+      "omarchy-agent-ori.svg",
+      "omarchy-agent.svg",
+      "omarchy-models-deepseek-logo.svg",
+      "omarchy-models-deepseek.svg",
+      "omarchy-models-zai-logo.svg",
+      "omarchy-models-zai.svg",
+      "openclaw.svg"
+    ],
+    "Maple-Anthropic": [
+      "Claude.svg",
+      "anthropic.svg",
+      "claude-desktop.svg",
+      "claude.svg",
+      "omarchy-agent-claude-logo.svg",
+      "omarchy-agent-claude.svg"
+    ],
+    "Maple-Antigravity": [
+      "Antigravity.svg",
+      "antigravity.svg",
+      "google-antigravity.svg",
+      "omarchy-agent-agy-logo.svg",
+      "omarchy-agent-agy.svg"
+    ],
+    "Maple-Backup": [
+      "LimineSnapperSync.svg",
+      "snapper.svg",
+      "timeshift.svg"
+    ],
+    "Maple-BattleNet": [
+      "Battle.net.svg",
+      "battle-net.svg",
+      "battlenet.svg"
+    ],
+    "Maple-Bitcoin": [
+      "bitcoin-qt.svg",
+      "bitcoin.svg",
+      "org.bitcoincore.bitcoin-qt.svg"
+    ],
+    "Maple-Blocks": [
+      "minecraft-launcher.svg",
+      "minecraft.svg"
+    ],
+    "Maple-Brain": [
+      "omarchy-models-thinkingmachines-logo.svg",
+      "omarchy-models-thinkingmachines.svg"
+    ],
+    "Maple-BrainFM": [
+      "Brain.fm.svg",
+      "brain-fm.svg",
+      "brain.fm.svg",
+      "brainfm.svg"
+    ],
+    "Maple-Broadcast": [
+      "com.moonlight_stream.Moonlight.svg",
+      "moonlight.svg"
+    ],
+    "Maple-Bug": [
+      "org.ladybird.Ladybird.svg"
+    ],
+    "Maple-Calculator": [
+      "accessories-calculator.svg",
+      "gnome-calculator.svg",
+      "kcalc.svg",
+      "omacalc.svg",
+      "org.gnome.Calculator.svg",
+      "org.kde.kcalc.svg"
+    ],
+    "Maple-Calendar": [
+      "calendar.svg",
+      "gnome-calendar.svg",
+      "org.gnome.Calendar.svg"
+    ],
+    "Maple-Camera": [
+      "cheese.svg",
+      "monologue.svg",
+      "org.gnome.Snapshot.svg",
+      "qv4l2.svg"
+    ],
+    "Maple-Canva": [
+      "canva.svg"
+    ],
+    "Maple-Chat": [
+      "Telegram.svg",
+      "dingtalk.svg",
+      "microsoft-teams.svg",
+      "org.telegram.desktop.svg",
+      "teams-for-linux.svg",
+      "telegram.svg",
+      "wechat.svg",
+      "weibo.svg"
+    ],
+    "Maple-ChatGPT": [
+      "ChatGPT.svg",
+      "chat-gpt.svg",
+      "chatgpt.svg"
+    ],
+    "Maple-ChessCom": [
+      "Chess.com.svg",
+      "chess-com.svg",
+      "chess.com.svg"
+    ],
+    "Maple-ChessKnight": [
+      "checkmate.svg"
+    ],
+    "Maple-Chrome": [
+      "Google-chrome.svg",
+      "chrome.svg",
+      "com.google.Chrome.svg",
+      "google-chrome-stable.svg",
+      "google-chrome.svg"
+    ],
+    "Maple-Chromium": [
+      "Chromium.svg",
+      "chromium-browser.svg",
+      "chromium.svg",
+      "org.chromium.Chromium.svg"
+    ],
+    "Maple-Clapperboard": [
+      "kdenlive.svg",
+      "omacut.svg",
+      "org.kde.kdenlive.svg"
+    ],
+    "Maple-Cloud": [
+      "dropbox.svg",
+      "microsoft-onedrive.svg",
+      "nextcloud.svg",
+      "omarchy-models-tencent-logo.svg",
+      "omarchy-models-tencent.svg"
+    ],
+    "Maple-Codex": [
+      "Codex.svg",
+      "codex-cli.svg",
+      "codex.svg",
+      "omarchy-agent-codex-logo.svg",
+      "omarchy-agent-codex.svg",
+      "openai-codex.svg"
+    ],
+    "Maple-Compass": [
+      "amap.svg"
+    ],
+    "Maple-Copilot": [
+      "copilot.svg",
+      "github-copilot.svg",
+      "omarchy-agent-copilot-logo.svg",
+      "omarchy-agent-copilot.svg"
+    ],
+    "Maple-Crunchyroll": [
+      "crunchyroll.svg"
+    ],
+    "Maple-Cursor": [
+      "Cursor.svg",
+      "co.anysphere.cursor.svg",
+      "cursor-agent.svg",
+      "cursor.svg",
+      "omarchy-agent-cursor-agent-logo.svg",
+      "omarchy-agent-cursor-agent.svg"
+    ],
+    "Maple-Desktop": [
+      "windows.svg"
+    ],
+    "Maple-Developer": [
+      "applications-development.svg",
+      "emacs.svg",
+      "helix.svg",
+      "herdr-app.svg",
+      "herdr.svg",
+      "omarchy-agent-devin-logo.svg",
+      "omarchy-agent-devin.svg",
+      "omarchy-agent-kilo-logo.svg",
+      "omarchy-agent-kilo.svg",
+      "omarchy-agent-kiro-cli-logo.svg",
+      "omarchy-agent-kiro-cli.svg"
+    ],
+    "Maple-Discord": [
+      "Discord.svg",
+      "com.discordapp.Discord.svg",
+      "dev.vencord.Vesktop.svg",
+      "discord-canary.svg",
+      "discord.svg",
+      "omarchy-discord.svg",
+      "vesktop.svg"
+    ],
+    "Maple-Docker": [
+      "Docker.svg",
+      "DockerDesktop.svg",
+      "com.docker.docker.svg",
+      "docker-desktop.svg",
+      "docker.svg"
+    ],
+    "Maple-Dota": [
+      "dota-2.svg",
+      "dota.svg",
+      "dota2.svg",
+      "steam_icon_570.svg"
+    ],
+    "Maple-Drive": [
+      "gnome-disks.svg",
+      "org.gnome.DiskUtility.svg"
+    ],
+    "Maple-Duolingo": [
+      "duolingo.svg"
+    ],
+    "Maple-Figma": [
+      "figma-linux.svg",
+      "figma.svg"
+    ],
+    "Maple-FileArchive": [
+      "ark.svg",
+      "file-roller.svg",
+      "org.gnome.FileRoller.svg",
+      "org.kde.ark.svg"
+    ],
+    "Maple-FileCode": [
+      "application-x-executable.svg"
+    ],
+    "Maple-FileDatabase": [
+      "libreoffice-base.svg"
+    ],
+    "Maple-FileDraw": [
+      "libreoffice-draw.svg"
+    ],
+    "Maple-FileImage": [
+      "eog.svg",
+      "fantasi.svg",
+      "gwenview.svg",
+      "imv.svg",
+      "loupe.svg",
+      "org.gnome.Loupe.svg",
+      "org.kde.gwenview.svg"
+    ],
+    "Maple-FileManager": [
+      "Thunar.svg",
+      "caja.svg",
+      "dolphin.svg",
+      "file-manager.svg",
+      "folio.svg",
+      "nautilus.svg",
+      "nemo.svg",
+      "org.gnome.Nautilus.svg",
+      "org.kde.dolphin.svg",
+      "org.xfce.Thunar.svg",
+      "pcmanfm-qt.svg",
+      "pcmanfm.svg",
+      "system-file-manager.svg",
+      "thunar.svg"
+    ],
+    "Maple-FileMath": [
+      "libreoffice-math.svg"
+    ],
+    "Maple-FilePDF": [
+      "evince.svg",
+      "okular.svg",
+      "org.gnome.Evince.svg",
+      "org.gnome.Papers.svg",
+      "org.kde.okular.svg",
+      "papers.svg",
+      "zathura.svg"
+    ],
+    "Maple-FileSettings": [
+      "preferences-other.svg"
+    ],
+    "Maple-FileSheet": [
+      "libreoffice-calc.svg",
+      "microsoft-excel.svg"
+    ],
+    "Maple-FileSigned": [
+      "signed.svg"
+    ],
+    "Maple-FileSlides": [
+      "hype.svg",
+      "libreoffice-impress.svg",
+      "microsoft-powerpoint.svg"
+    ],
+    "Maple-FileText": [
+      "libreoffice-writer.svg",
+      "microsoft-word.svg"
+    ],
+    "Maple-FileVideo": [
+      "qvidcap.svg"
+    ],
+    "Maple-Firefox": [
+      "Firefox.svg",
+      "firefox-developer-edition.svg",
+      "firefox-esr.svg",
+      "firefox.svg",
+      "org.mozilla.firefox.svg"
+    ],
+    "Maple-FolderDocuments": [
+      "applications-office.svg",
+      "libreoffice-startcenter.svg",
+      "libreoffice.svg",
+      "org.libreoffice.LibreOffice.svg"
+    ],
+    "Maple-FolderRemote": [
+      "gliff.svg",
+      "org.remmina.Remmina.svg",
+      "remmina.svg"
+    ],
+    "Maple-Gamepad": [
+      "applications-games.svg",
+      "com.heroicgameslauncher.hgl.svg",
+      "com.libretro.RetroArch.svg",
+      "com.nvidia.geforcenow.svg",
+      "heroic.svg",
+      "lutris.svg",
+      "net.lutris.Lutris.svg",
+      "omarchy-game-vibes.svg",
+      "retroarch.svg"
+    ],
+    "Maple-Gemini": [
+      "Gemini.svg",
+      "gemini.svg",
+      "google-gemini.svg"
+    ],
+    "Maple-GitHub": [
+      "GitHubDesktop.svg",
+      "github-desktop.svg",
+      "github.svg",
+      "io.github.shiftey.Desktop.svg"
+    ],
+    "Maple-Gmail": [
+      "gmail.svg",
+      "google-mail.svg"
+    ],
+    "Maple-Google": [
+      "google.svg"
+    ],
+    "Maple-GoogleCalendar": [
+      "google-calendar.svg",
+      "googlecalendar.svg"
+    ],
+    "Maple-GoogleContacts": [
+      "GoogleContacts.svg",
+      "google-contacts.svg",
+      "googlecontacts.svg"
+    ],
+    "Maple-GoogleDocs": [
+      "google-docs.svg",
+      "googledocs.svg"
+    ],
+    "Maple-GoogleDrive": [
+      "google-drive.svg",
+      "googledrive.svg"
+    ],
+    "Maple-GoogleForms": [
+      "google-forms.svg",
+      "googleforms.svg"
+    ],
+    "Maple-GoogleKeep": [
+      "google-keep.svg",
+      "googlekeep.svg"
+    ],
+    "Maple-GoogleMaps": [
+      "GoogleMaps.svg",
+      "google-maps.svg",
+      "googlemaps.svg"
+    ],
+    "Maple-GoogleMeet": [
+      "google-meet.svg",
+      "meet.svg"
+    ],
+    "Maple-GoogleMessages": [
+      "GoogleMessages.svg",
+      "google-messages.svg"
+    ],
+    "Maple-GooglePhotos": [
+      "GooglePhotos.svg",
+      "google-photos.svg",
+      "googlephotos.svg"
+    ],
+    "Maple-GooglePlay": [
+      "google-play-store.svg",
+      "google-play.svg"
+    ],
+    "Maple-GoogleSheets": [
+      "google-sheets.svg",
+      "googlesheets.svg"
+    ],
+    "Maple-GoogleSlides": [
+      "google-slides.svg",
+      "googleslides.svg"
+    ],
+    "Maple-GoogleTasks": [
+      "google-tasks.svg",
+      "googletasks.svg"
+    ],
+    "Maple-GoogleTranslate": [
+      "google-translate.svg",
+      "googletranslate.svg"
+    ],
+    "Maple-Graph": [
+      "baobab.svg",
+      "disktree.svg",
+      "filelight.svg",
+      "org.gnome.baobab.svg"
+    ],
+    "Maple-Grok": [
+      "Grok.svg",
+      "grok-desktop.svg",
+      "grok.svg"
+    ],
+    "Maple-GrokBot": [
+      "grok-bot.svg",
+      "omarchy-agent-grok-logo.svg",
+      "omarchy-agent-grok.svg"
+    ],
+    "Maple-Headphones": [
+      "flowtunes.svg"
+    ],
+    "Maple-Idea": [
+      "omarchy-agent-amp-logo.svg",
+      "omarchy-agent-amp.svg"
+    ],
+    "Maple-IntelliJ": [
+      "com.jetbrains.IntelliJ-IDEA-Ultimate.svg",
+      "idea-generic.svg",
+      "idea.svg",
+      "idea64.svg",
+      "intellij-idea-ultimate-edition.svg",
+      "jetbrains-idea-ce.svg",
+      "jetbrains-idea.svg"
+    ],
+    "Maple-JetBrains": [
+      "Junie-CLI.svg",
+      "jetbrains-junie.svg",
+      "jetbrains.svg",
+      "junie-cli.svg",
+      "junie.svg"
+    ],
+    "Maple-JetBrainsAir": [
+      "air.svg",
+      "com.jetbrains.Air.svg",
+      "jetbrains-air.svg"
+    ],
+    "Maple-JetBrainsToolbox": [
+      "com.jetbrains.Toolbox.svg",
+      "jetbrains-toolbox-app.svg",
+      "jetbrains-toolbox.svg"
+    ],
+    "Maple-Kanban": [
+      "kanban.svg"
+    ],
+    "Maple-Keyboard": [
+      "fcitx.svg",
+      "fcitx5-configtool.svg",
+      "fcitx5.svg",
+      "org.fcitx.Fcitx5.svg"
+    ],
+    "Maple-Kimi": [
+      "Kimi.svg",
+      "kimi-ai.svg",
+      "kimi-code.svg",
+      "kimi.svg",
+      "omarchy-agent-kimi-logo.svg",
+      "omarchy-agent-kimi.svg"
+    ],
+    "Maple-Ledger": [
+      "ledger-live-desktop.svg",
+      "ledger-live.svg"
+    ],
+    "Maple-LinkedIn": [
+      "linkedin.svg"
+    ],
+    "Maple-LocalSend": [
+      "localsend.svg",
+      "localsend_app.svg",
+      "org.localsend.localsend_app.svg"
+    ],
+    "Maple-Lock": [
+      "bitwarden.svg",
+      "com.bitwarden.desktop.svg",
+      "keepassxc.svg",
+      "org.keepassxc.KeePassXC.svg"
+    ],
+    "Maple-MTG": [
+      "MTGA.svg",
+      "magic-the-gathering-arena.svg",
+      "mtga.svg",
+      "steam_icon_2141910.svg"
+    ],
+    "Maple-Mail": [
+      "hey.svg",
+      "internet-mail.svg",
+      "mail-client.svg",
+      "microsoft-outlook.svg"
+    ],
+    "Maple-Microphone": [
+      "superwhisper.svg",
+      "voxtype.svg"
+    ],
+    "Maple-Mixer": [
+      "cliamp.svg",
+      "multimedia-volume-control.svg",
+      "org.pulseaudio.pavucontrol.svg",
+      "pavucontrol.svg"
+    ],
+    "Maple-Monitoring": [
+      "btop-logo.svg",
+      "btop.svg",
+      "gnome-system-monitor.svg",
+      "htop.svg",
+      "org.gnome.SystemMonitor.svg",
+      "plasma-systemmonitor.svg",
+      "utilities-system-monitor.svg"
+    ],
+    "Maple-MuseCode": [
+      "muse-code.svg",
+      "muse.svg",
+      "omarchy-agent-muse-logo.svg",
+      "omarchy-agent-muse.svg"
+    ],
+    "Maple-Neovim": [
+      "gvim.svg",
+      "io.neovim.nvim.svg",
+      "neovim.svg",
+      "nvim-qt.svg",
+      "nvim.svg",
+      "vim.svg"
+    ],
+    "Maple-NetworkPlaces": [
+      "tailscale.svg"
+    ],
+    "Maple-Notebook": [
+      "com.github.xournalpp.xournalpp.svg",
+      "xournalpp.svg"
+    ],
+    "Maple-Notes": [
+      "notes.svg",
+      "org.gnome.Notes.svg"
+    ],
+    "Maple-Notion": [
+      "Notion.svg",
+      "com.notion.app.desktop.notion.svg",
+      "notion-app.svg",
+      "notion.svg"
+    ],
+    "Maple-OBSStudio": [
+      "com.obsproject.Studio.svg",
+      "obs-studio.svg",
+      "obs.svg",
+      "obsstudio.svg"
+    ],
+    "Maple-Obsidian": [
+      "Obsidian.svg",
+      "md.obsidian.Obsidian.svg",
+      "obsidian.svg"
+    ],
+    "Maple-Omarchy": [
+      "omarchy.svg"
+    ],
+    "Maple-OpenCode": [
+      "OpenCode.svg",
+      "ai.opencode.svg",
+      "omarchy-agent-opencode-logo.svg",
+      "omarchy-agent-opencode.svg",
+      "opencode-desktop.svg",
+      "opencode.svg"
+    ],
+    "Maple-Palette": [
+      "aether.svg",
+      "applications-graphics.svg",
+      "com.github.PintaProject.Pinta.svg",
+      "gimp.svg",
+      "inkscape.svg",
+      "krita.svg",
+      "org.gimp.GIMP.svg",
+      "org.inkscape.Inkscape.svg",
+      "org.kde.krita.svg",
+      "pinta.svg"
+    ],
+    "Maple-PiCode": [
+      "omarchy-agent-omp-logo.svg",
+      "omarchy-agent-omp.svg",
+      "omarchy-agent-pi-logo.svg",
+      "omarchy-agent-pi.svg",
+      "omp.svg",
+      "pi-code.svg",
+      "pi-coding-agent.svg",
+      "pi.svg"
+    ],
+    "Maple-Play": [
+      "bilibili.svg",
+      "io.mpv.Mpv.svg",
+      "mpv.svg",
+      "org.videolan.VLC.svg",
+      "vlc.svg"
+    ],
+    "Maple-Poker": [
+      "cards.svg",
+      "gambit.svg"
+    ],
+    "Maple-PostgreSQL": [
+      "pgadmin.svg",
+      "pgadmin4.svg",
+      "postgresql.svg"
+    ],
+    "Maple-Printer": [
+      "cups.svg",
+      "printer.svg",
+      "system-config-printer.svg"
+    ],
+    "Maple-Project": [
+      "arbora.svg",
+      "basecamp.svg"
+    ],
+    "Maple-Quill": [
+      "omawrite.svg"
+    ],
+    "Maple-Qwen": [
+      "omarchy-agent-qwen-logo.svg",
+      "omarchy-agent-qwen.svg",
+      "omarchy-models-qwen-logo.svg",
+      "omarchy-models-qwen.svg",
+      "qwen-code.svg",
+      "qwen.svg"
+    ],
+    "Maple-Router": [
+      "network-manager.svg",
+      "nm-applet.svg",
+      "nm-connection-editor.svg"
+    ],
+    "Maple-RubyMine": [
+      "com.jetbrains.RubyMine.svg",
+      "jetbrains-rubymine.svg",
+      "rubymine.svg",
+      "rubymine64.svg"
+    ],
+    "Maple-Screenshot": [
+      "accessories-screenshot.svg",
+      "flameshot.svg",
+      "gnome-screenshot.svg",
+      "omasnap.svg",
+      "org.flameshot.Flameshot.svg",
+      "org.kde.spectacle.svg",
+      "spectacle.svg"
+    ],
+    "Maple-Server": [
+      "hwloc.svg",
+      "lstopo.svg",
+      "omarchy-models-local-logo.svg",
+      "omarchy-models-local.svg"
+    ],
+    "Maple-Settings": [
+      "applications-system.svg",
+      "gnome-control-center.svg",
+      "preferences-system.svg",
+      "systemsettings.svg",
+      "systemsettings5.svg",
+      "systemsettings6.svg",
+      "utilities-tweak-tool.svg",
+      "xfce4-settings-manager.svg"
+    ],
+    "Maple-Signal": [
+      "Signal.svg",
+      "org.signal.Signal.svg",
+      "signal-desktop.svg",
+      "signal.svg"
+    ],
+    "Maple-Slack": [
+      "Slack.svg",
+      "com.slack.Slack.svg",
+      "slack.svg"
+    ],
+    "Maple-Spotify": [
+      "Spotify.svg",
+      "com.spotify.Client.svg",
+      "omarchy-spotify.svg",
+      "spotify-client.svg",
+      "spotify.svg"
+    ],
+    "Maple-Steam": [
+      "Steam.svg",
+      "com.valvesoftware.Steam.svg",
+      "steam-native.svg",
+      "steam-runtime.svg",
+      "steam.svg"
+    ],
+    "Maple-SublimeText": [
+      "com.sublimetext.four.svg",
+      "com.sublimetext.three.svg",
+      "subl.svg",
+      "sublime-text.svg",
+      "sublime_text.svg"
+    ],
+    "Maple-Sushi": [
+      "rawmakase.svg"
+    ],
+    "Maple-T3CodeBadge": [
+      "T3Code.svg",
+      "com.t3tools.T3Code.desktop.svg",
+      "com.t3tools.T3Code.svg",
+      "t3-code.svg",
+      "t3code.svg"
+    ],
+    "Maple-TaskList": [
+      "task-list.svg",
+      "tasks.svg"
+    ],
+    "Maple-Telescope": [
+      "perplexity.svg"
+    ],
+    "Maple-Television": [
+      "netflix.svg",
+      "omaview.svg"
+    ],
+    "Maple-Terminal": [
+      "Alacritty.svg",
+      "alacritty.svg",
+      "com.github.wez.wezterm.svg",
+      "com.mitchellh.ghostty.svg",
+      "foot-server.svg",
+      "foot.svg",
+      "footclient.svg",
+      "ghostty.svg",
+      "gnome-terminal.svg",
+      "kitty.svg",
+      "konsole.svg",
+      "omarchy-agent-commandcode-logo.svg",
+      "omarchy-agent-commandcode.svg",
+      "omarchy-terminal-logo.svg",
+      "omarchy-terminal.svg",
+      "org.gnome.Console.svg",
+      "org.gnome.Terminal.svg",
+      "org.kde.konsole.svg",
+      "utilities-terminal.svg",
+      "uxterm.svg",
+      "wezterm.svg",
+      "xfce4-terminal.svg",
+      "xterm-color_48x48.svg",
+      "xterm.svg"
+    ],
+    "Maple-Thunderbird": [
+      "Thunderbird.svg",
+      "org.mozilla.Thunderbird.svg",
+      "thunderbird-esr.svg",
+      "thunderbird.svg"
+    ],
+    "Maple-Todoist": [
+      "Todoist.svg",
+      "com.todoist.Todoist.svg",
+      "todoist.svg"
+    ],
+    "Maple-Toolbox": [
+      "CMakeSetup.svg",
+      "applications-utilities.svg",
+      "cmake-gui.svg",
+      "cmake.svg"
+    ],
+    "Maple-Twitch": [
+      "twitch.svg"
+    ],
+    "Maple-Typewriter": [
+      "accessories-text-editor.svg",
+      "gedit.svg",
+      "kate.svg",
+      "mousepad.svg",
+      "org.gnome.TextEditor.svg",
+      "org.kde.kate.svg",
+      "org.xfce.mousepad.svg",
+      "plain.svg"
+    ],
+    "Maple-Underlords": [
+      "dota-underlords.svg",
+      "steam_icon_1046930.svg",
+      "underlords.svg"
+    ],
+    "Maple-VSCode": [
+      "code-insiders.svg",
+      "code-oss.svg",
+      "code.svg",
+      "codium.svg",
+      "com.visualstudio.code.svg",
+      "com.vscodium.codium.svg",
+      "visual-studio-code.svg",
+      "vscode.svg",
+      "vscodium.svg"
+    ],
+    "Maple-WPT": [
+      "clubwpt-gold.svg",
+      "clubwpt.svg",
+      "wpt.svg"
+    ],
+    "Maple-WebBrowser": [
+      "app.zen_browser.zen.svg",
+      "brave-browser.svg",
+      "brave-desktop.svg",
+      "brave-origin.svg",
+      "brave.svg",
+      "com.brave.Browser.svg",
+      "internet-web-browser.svg",
+      "microsoft-edge.svg",
+      "omarchy-browser.svg",
+      "web-browser.svg",
+      "zen-browser.svg"
+    ],
+    "Maple-WhatsApp": [
+      "WhatsApp.svg",
+      "whatsapp-desktop.svg",
+      "whatsapp-web.svg",
+      "whatsapp.svg"
+    ],
+    "Maple-Windscribe": [
+      "com.windscribe.Windscribe.svg",
+      "windscribe-cli.svg",
+      "windscribe.svg"
+    ],
+    "Maple-Worker": [
+      "omarchy-models-nvidia-logo.svg",
+      "omarchy-models-nvidia.svg"
+    ],
+    "Maple-X": [
+      "X.svg",
+      "twitter.svg",
+      "x.com.svg",
+      "x.svg"
+    ],
+    "Maple-Xbox": [
+      "xbox-cloud-gaming.svg",
+      "xbox.svg"
+    ],
+    "Maple-YouTube": [
+      "YouTube.svg",
+      "youtube.svg"
+    ],
+    "Maple-YouTubeMusic": [
+      "YouTubeMusic.svg",
+      "com.github.th_ch.youtube_music.svg",
+      "youtube-music.svg",
+      "youtube_music.svg"
+    ],
+    "Maple-Zed": [
+      "dev.zed.Zed-Preview.svg",
+      "dev.zed.Zed.svg",
+      "zed-editor.svg",
+      "zed.svg"
+    ],
+    "Maple-Zoom": [
+      "Zoom.svg",
+      "ZoomLauncher.svg",
+      "us.zoom.Zoom.svg",
+      "zoom.svg"
+    ]
+  },
+  "desktop": {
+    "Maple-1Password": [
+      "scalable/apps/1Password.svg",
+      "scalable/apps/1password-linux.svg",
+      "scalable/apps/1password.svg",
+      "scalable/apps/com.onepassword.OnePassword.svg"
+    ],
+    "Maple-AI": [
+      "scalable/apps/amp-desktop.svg",
+      "scalable/apps/hermes-desktop.svg",
+      "scalable/apps/lmstudio-bin.svg",
+      "scalable/apps/omarchy-agent-crush-logo.svg",
+      "scalable/apps/omarchy-agent-crush.svg",
+      "scalable/apps/omarchy-agent-dsh-logo.svg",
+      "scalable/apps/omarchy-agent-dsh.svg",
+      "scalable/apps/omarchy-agent-freebuff-logo.svg",
+      "scalable/apps/omarchy-agent-freebuff.svg",
+      "scalable/apps/omarchy-agent-logo.svg",
+      "scalable/apps/omarchy-agent-mcode-logo.svg",
+      "scalable/apps/omarchy-agent-mcode.svg",
+      "scalable/apps/omarchy-agent-ori-logo.svg",
+      "scalable/apps/omarchy-agent-ori.svg",
+      "scalable/apps/omarchy-agent.svg",
+      "scalable/apps/omarchy-models-deepseek-logo.svg",
+      "scalable/apps/omarchy-models-deepseek.svg",
+      "scalable/apps/omarchy-models-zai-logo.svg",
+      "scalable/apps/omarchy-models-zai.svg",
+      "scalable/apps/openclaw.svg"
+    ],
+    "Maple-Anthropic": [
+      "scalable/apps/Claude.svg",
+      "scalable/apps/anthropic.svg",
+      "scalable/apps/claude-desktop.svg",
+      "scalable/apps/claude.svg",
+      "scalable/apps/omarchy-agent-claude-logo.svg",
+      "scalable/apps/omarchy-agent-claude.svg"
+    ],
+    "Maple-Antigravity": [
+      "scalable/apps/Antigravity.svg",
+      "scalable/apps/antigravity.svg",
+      "scalable/apps/google-antigravity.svg",
+      "scalable/apps/omarchy-agent-agy-logo.svg",
+      "scalable/apps/omarchy-agent-agy.svg"
+    ],
+    "Maple-Backup": [
+      "scalable/apps/LimineSnapperSync.svg",
+      "scalable/apps/snapper.svg",
+      "scalable/apps/timeshift.svg"
+    ],
+    "Maple-BattleNet": [
+      "scalable/apps/Battle.net.svg",
+      "scalable/apps/battle-net.svg",
+      "scalable/apps/battlenet.svg"
+    ],
+    "Maple-Bitcoin": [
+      "scalable/apps/bitcoin-qt.svg",
+      "scalable/apps/bitcoin.svg",
+      "scalable/apps/org.bitcoincore.bitcoin-qt.svg"
+    ],
+    "Maple-Blocks": [
+      "scalable/apps/minecraft-launcher.svg",
+      "scalable/apps/minecraft.svg"
+    ],
+    "Maple-Books": [
+      "scalable/mimetypes/application-epub+zip.svg",
+      "scalable/mimetypes/application-vnd.amazon.ebook.svg",
+      "scalable/mimetypes/application-x-fictionbook+xml.svg",
+      "scalable/mimetypes/application-x-mobipocket-ebook.svg"
+    ],
+    "Maple-Brain": [
+      "scalable/apps/omarchy-models-thinkingmachines-logo.svg",
+      "scalable/apps/omarchy-models-thinkingmachines.svg"
+    ],
+    "Maple-BrainFM": [
+      "scalable/apps/Brain.fm.svg",
+      "scalable/apps/brain-fm.svg",
+      "scalable/apps/brain.fm.svg",
+      "scalable/apps/brainfm.svg"
+    ],
+    "Maple-Broadcast": [
+      "scalable/apps/com.moonlight_stream.Moonlight.svg",
+      "scalable/apps/moonlight.svg"
+    ],
+    "Maple-Bug": [
+      "scalable/apps/org.ladybird.Ladybird.svg"
+    ],
+    "Maple-Calculator": [
+      "scalable/apps/accessories-calculator.svg",
+      "scalable/apps/gnome-calculator.svg",
+      "scalable/apps/kcalc.svg",
+      "scalable/apps/omacalc.svg",
+      "scalable/apps/org.gnome.Calculator.svg",
+      "scalable/apps/org.kde.kcalc.svg"
+    ],
+    "Maple-Calendar": [
+      "scalable/apps/calendar.svg",
+      "scalable/apps/gnome-calendar.svg",
+      "scalable/apps/org.gnome.Calendar.svg",
+      "scalable/mimetypes/text-calendar.svg",
+      "scalable/mimetypes/text-vcalendar.svg",
+      "scalable/mimetypes/x-office-calendar.svg"
+    ],
+    "Maple-Camera": [
+      "scalable/apps/cheese.svg",
+      "scalable/apps/monologue.svg",
+      "scalable/apps/org.gnome.Snapshot.svg",
+      "scalable/apps/qv4l2.svg",
+      "scalable/places/camera-photo-symbolic.svg",
+      "scalable/places/camera-photo.svg",
+      "scalable/places/camera-video-symbolic.svg",
+      "scalable/places/camera-video.svg",
+      "scalable/places/camera-web-symbolic.svg",
+      "scalable/places/camera-web.svg",
+      "scalable/places/camera.svg",
+      "scalable/places/scanner.svg"
+    ],
+    "Maple-Canva": [
+      "scalable/apps/canva.svg"
+    ],
+    "Maple-Certificate": [
+      "scalable/places/certificate-server.svg"
+    ],
+    "Maple-Chat": [
+      "scalable/apps/Telegram.svg",
+      "scalable/apps/dingtalk.svg",
+      "scalable/apps/microsoft-teams.svg",
+      "scalable/apps/org.telegram.desktop.svg",
+      "scalable/apps/teams-for-linux.svg",
+      "scalable/apps/telegram.svg",
+      "scalable/apps/wechat.svg",
+      "scalable/apps/weibo.svg"
+    ],
+    "Maple-ChatGPT": [
+      "scalable/apps/ChatGPT.svg",
+      "scalable/apps/chat-gpt.svg",
+      "scalable/apps/chatgpt.svg"
+    ],
+    "Maple-ChessCom": [
+      "scalable/apps/Chess.com.svg",
+      "scalable/apps/chess-com.svg",
+      "scalable/apps/chess.com.svg"
+    ],
+    "Maple-ChessKnight": [
+      "scalable/apps/checkmate.svg"
+    ],
+    "Maple-Chrome": [
+      "scalable/apps/Google-chrome.svg",
+      "scalable/apps/chrome.svg",
+      "scalable/apps/com.google.Chrome.svg",
+      "scalable/apps/google-chrome-stable.svg",
+      "scalable/apps/google-chrome.svg"
+    ],
+    "Maple-Chromium": [
+      "scalable/apps/Chromium.svg",
+      "scalable/apps/chromium-browser.svg",
+      "scalable/apps/chromium.svg",
+      "scalable/apps/org.chromium.Chromium.svg"
+    ],
+    "Maple-Clapperboard": [
+      "scalable/apps/kdenlive.svg",
+      "scalable/apps/omacut.svg",
+      "scalable/apps/org.kde.kdenlive.svg"
+    ],
+    "Maple-Cloud": [
+      "scalable/apps/dropbox.svg",
+      "scalable/apps/microsoft-onedrive.svg",
+      "scalable/apps/nextcloud.svg",
+      "scalable/apps/omarchy-models-tencent-logo.svg",
+      "scalable/apps/omarchy-models-tencent.svg"
+    ],
+    "Maple-Codex": [
+      "scalable/apps/Codex.svg",
+      "scalable/apps/codex-cli.svg",
+      "scalable/apps/codex.svg",
+      "scalable/apps/omarchy-agent-codex-logo.svg",
+      "scalable/apps/omarchy-agent-codex.svg",
+      "scalable/apps/openai-codex.svg"
+    ],
+    "Maple-Compass": [
+      "scalable/apps/amap.svg"
+    ],
+    "Maple-Copilot": [
+      "scalable/apps/copilot.svg",
+      "scalable/apps/github-copilot.svg",
+      "scalable/apps/omarchy-agent-copilot-logo.svg",
+      "scalable/apps/omarchy-agent-copilot.svg"
+    ],
+    "Maple-Crunchyroll": [
+      "scalable/apps/crunchyroll.svg"
+    ],
+    "Maple-Cursor": [
+      "scalable/apps/Cursor.svg",
+      "scalable/apps/co.anysphere.cursor.svg",
+      "scalable/apps/cursor-agent.svg",
+      "scalable/apps/cursor.svg",
+      "scalable/apps/omarchy-agent-cursor-agent-logo.svg",
+      "scalable/apps/omarchy-agent-cursor-agent.svg"
+    ],
+    "Maple-DJI": [
+      "scalable/places/uav-quadcopter.svg"
+    ],
+    "Maple-DeskFolder": [
+      "scalable/mimetypes/inode-directory-opened-closed.svg",
+      "scalable/mimetypes/inode-directory-symbolic.svg",
+      "scalable/mimetypes/inode-directory.svg",
+      "scalable/places/folder-activities.svg",
+      "scalable/places/folder-android.svg",
+      "scalable/places/folder-appimage.svg",
+      "scalable/places/folder-black.svg",
+      "scalable/places/folder-blue.svg",
+      "scalable/places/folder-bookmark.svg",
+      "scalable/places/folder-brown.svg",
+      "scalable/places/folder-closed.svg",
+      "scalable/places/folder-cyan.svg",
+      "scalable/places/folder-deb.svg",
+      "scalable/places/folder-decrypted.svg",
+      "scalable/places/folder-drag-accept.svg",
+      "scalable/places/folder-encrypted.svg",
+      "scalable/places/folder-extension.svg",
+      "scalable/places/folder-favorites.svg",
+      "scalable/places/folder-flatpak.svg",
+      "scalable/places/folder-games.svg",
+      "scalable/places/folder-gray.svg",
+      "scalable/places/folder-green.svg",
+      "scalable/places/folder-grey.svg",
+      "scalable/places/folder-important.svg",
+      "scalable/places/folder-locked.svg",
+      "scalable/places/folder-mac.svg",
+      "scalable/places/folder-magenta.svg",
+      "scalable/places/folder-new.svg",
+      "scalable/places/folder-orange.svg",
+      "scalable/places/folder-purple.svg",
+      "scalable/places/folder-recent.svg",
+      "scalable/places/folder-red.svg",
+      "scalable/places/folder-root.svg",
+      "scalable/places/folder-rpm.svg",
+      "scalable/places/folder-snap.svg",
+      "scalable/places/folder-symbolic.svg",
+      "scalable/places/folder-tar.svg",
+      "scalable/places/folder-temp.svg",
+      "scalable/places/folder-unlocked.svg",
+      "scalable/places/folder-violet.svg",
+      "scalable/places/folder-visiting.svg",
+      "scalable/places/folder-windows.svg",
+      "scalable/places/folder-yellow.svg",
+      "scalable/places/folder.svg",
+      "scalable/places/stock_folder.svg"
+    ],
+    "Maple-DeskHome": [
+      "scalable/places/folder-home.svg",
+      "scalable/places/gnome-home.svg",
+      "scalable/places/go-home.svg",
+      "scalable/places/home.svg",
+      "scalable/places/start-here-kde.svg",
+      "scalable/places/start-here.svg",
+      "scalable/places/user-home-symbolic.svg",
+      "scalable/places/user-home.svg"
+    ],
+    "Maple-Desktop": [
+      "scalable/apps/windows.svg",
+      "scalable/places/computer-desktop.svg",
+      "scalable/places/desktop.svg",
+      "scalable/places/folder-desktop.svg",
+      "scalable/places/user-desktop-symbolic.svg",
+      "scalable/places/user-desktop.svg"
+    ],
+    "Maple-Developer": [
+      "scalable/apps/applications-development.svg",
+      "scalable/apps/emacs.svg",
+      "scalable/apps/helix.svg",
+      "scalable/apps/herdr-app.svg",
+      "scalable/apps/herdr.svg",
+      "scalable/apps/omarchy-agent-devin-logo.svg",
+      "scalable/apps/omarchy-agent-devin.svg",
+      "scalable/apps/omarchy-agent-kilo-logo.svg",
+      "scalable/apps/omarchy-agent-kilo.svg",
+      "scalable/apps/omarchy-agent-kiro-cli-logo.svg",
+      "scalable/apps/omarchy-agent-kiro-cli.svg"
+    ],
+    "Maple-Discord": [
+      "scalable/apps/Discord.svg",
+      "scalable/apps/com.discordapp.Discord.svg",
+      "scalable/apps/dev.vencord.Vesktop.svg",
+      "scalable/apps/discord-canary.svg",
+      "scalable/apps/discord.svg",
+      "scalable/apps/omarchy-discord.svg",
+      "scalable/apps/vesktop.svg"
+    ],
+    "Maple-Docker": [
+      "scalable/apps/Docker.svg",
+      "scalable/apps/DockerDesktop.svg",
+      "scalable/apps/com.docker.docker.svg",
+      "scalable/apps/docker-desktop.svg",
+      "scalable/apps/docker.svg"
+    ],
+    "Maple-Dota": [
+      "scalable/apps/dota-2.svg",
+      "scalable/apps/dota.svg",
+      "scalable/apps/dota2.svg",
+      "scalable/apps/steam_icon_570.svg"
+    ],
+    "Maple-Drive": [
+      "scalable/apps/gnome-disks.svg",
+      "scalable/apps/org.gnome.DiskUtility.svg",
+      "scalable/places/drive-harddisk-ata.svg",
+      "scalable/places/drive-harddisk-encrypted.svg",
+      "scalable/places/drive-harddisk-ieee1394.svg",
+      "scalable/places/drive-harddisk-nvme.svg",
+      "scalable/places/drive-harddisk-root.svg",
+      "scalable/places/drive-harddisk-sata.svg",
+      "scalable/places/drive-harddisk-scsi.svg",
+      "scalable/places/drive-harddisk-solidstate.svg",
+      "scalable/places/drive-harddisk-ssd.svg",
+      "scalable/places/drive-harddisk-symbolic.svg",
+      "scalable/places/drive-harddisk-system.svg",
+      "scalable/places/drive-harddisk-usb.svg",
+      "scalable/places/drive-harddisk.svg",
+      "scalable/places/drive-multidisk.svg",
+      "scalable/places/drive-multipartition.svg",
+      "scalable/places/drive-partition.svg"
+    ],
+    "Maple-Duolingo": [
+      "scalable/apps/duolingo.svg"
+    ],
+    "Maple-Figma": [
+      "scalable/apps/figma-linux.svg",
+      "scalable/apps/figma.svg"
+    ],
+    "Maple-FileArchive": [
+      "scalable/apps/ark.svg",
+      "scalable/apps/file-roller.svg",
+      "scalable/apps/org.gnome.FileRoller.svg",
+      "scalable/apps/org.kde.ark.svg",
+      "scalable/mimetypes/application-gzip.svg",
+      "scalable/mimetypes/application-java-archive.svg",
+      "scalable/mimetypes/application-rar.svg",
+      "scalable/mimetypes/application-vnd.android.package-archive.svg",
+      "scalable/mimetypes/application-vnd.appimage.svg",
+      "scalable/mimetypes/application-vnd.debian.binary-package.svg",
+      "scalable/mimetypes/application-vnd.flatpak.svg",
+      "scalable/mimetypes/application-vnd.rar.svg",
+      "scalable/mimetypes/application-vnd.snap.svg",
+      "scalable/mimetypes/application-x-7z-compressed.svg",
+      "scalable/mimetypes/application-x-apk.svg",
+      "scalable/mimetypes/application-x-appimage.svg",
+      "scalable/mimetypes/application-x-apple-diskimage.svg",
+      "scalable/mimetypes/application-x-archive.svg",
+      "scalable/mimetypes/application-x-bittorrent.svg",
+      "scalable/mimetypes/application-x-bzip-compressed-tar.svg",
+      "scalable/mimetypes/application-x-bzip.svg",
+      "scalable/mimetypes/application-x-bzip2-compressed-tar.svg",
+      "scalable/mimetypes/application-x-bzip2.svg",
+      "scalable/mimetypes/application-x-cd-image.svg",
+      "scalable/mimetypes/application-x-compress.svg",
+      "scalable/mimetypes/application-x-compressed-tar-zstd.svg",
+      "scalable/mimetypes/application-x-compressed-tar.svg",
+      "scalable/mimetypes/application-x-compressed.svg",
+      "scalable/mimetypes/application-x-cpio.svg",
+      "scalable/mimetypes/application-x-deb.svg",
+      "scalable/mimetypes/application-x-gzip.svg",
+      "scalable/mimetypes/application-x-iso9660-image.svg",
+      "scalable/mimetypes/application-x-jar.svg",
+      "scalable/mimetypes/application-x-java-archive.svg",
+      "scalable/mimetypes/application-x-lz4.svg",
+      "scalable/mimetypes/application-x-lzip.svg",
+      "scalable/mimetypes/application-x-lzma-compressed-tar.svg",
+      "scalable/mimetypes/application-x-lzma.svg",
+      "scalable/mimetypes/application-x-lzop.svg",
+      "scalable/mimetypes/application-x-rar-compressed.svg",
+      "scalable/mimetypes/application-x-rar.svg",
+      "scalable/mimetypes/application-x-raw-disk-image-xz-compressed.svg",
+      "scalable/mimetypes/application-x-raw-disk-image.svg",
+      "scalable/mimetypes/application-x-rpm.svg",
+      "scalable/mimetypes/application-x-tar.svg",
+      "scalable/mimetypes/application-x-xz-compressed-tar.svg",
+      "scalable/mimetypes/application-x-xz.svg",
+      "scalable/mimetypes/application-x-zip-compressed.svg",
+      "scalable/mimetypes/application-x-zip.svg",
+      "scalable/mimetypes/application-x-zstd-compressed-tar.svg",
+      "scalable/mimetypes/application-x-zstd.svg",
+      "scalable/mimetypes/application-zip.svg",
+      "scalable/mimetypes/application-zstd.svg",
+      "scalable/mimetypes/archive.svg",
+      "scalable/mimetypes/package-x-generic-symbolic.svg",
+      "scalable/mimetypes/package-x-generic.svg",
+      "scalable/mimetypes/package.svg"
+    ],
+    "Maple-FileBlank": [
+      "scalable/mimetypes/application-octet-stream.svg",
+      "scalable/mimetypes/application-x-empty.svg",
+      "scalable/mimetypes/application-x-generic.svg",
+      "scalable/mimetypes/application-x-zerosize.svg",
+      "scalable/mimetypes/empty-file.svg",
+      "scalable/mimetypes/empty.svg",
+      "scalable/mimetypes/inode-x-empty.svg",
+      "scalable/mimetypes/text-x-generic-template-blank.svg",
+      "scalable/mimetypes/unknown-file.svg",
+      "scalable/mimetypes/unknown.svg"
+    ],
+    "Maple-FileCode": [
+      "scalable/apps/application-x-executable.svg",
+      "scalable/mimetypes/application-atom+xml.svg",
+      "scalable/mimetypes/application-graphql.svg",
+      "scalable/mimetypes/application-java-vm.svg",
+      "scalable/mimetypes/application-javascript.svg",
+      "scalable/mimetypes/application-json-patch+json.svg",
+      "scalable/mimetypes/application-json.svg",
+      "scalable/mimetypes/application-json5.svg",
+      "scalable/mimetypes/application-ld+json.svg",
+      "scalable/mimetypes/application-rss+xml.svg",
+      "scalable/mimetypes/application-typescript.svg",
+      "scalable/mimetypes/application-wasm.svg",
+      "scalable/mimetypes/application-x-addon.svg",
+      "scalable/mimetypes/application-x-awk.svg",
+      "scalable/mimetypes/application-x-bat.svg",
+      "scalable/mimetypes/application-x-csh.svg",
+      "scalable/mimetypes/application-x-desktop-executable.svg",
+      "scalable/mimetypes/application-x-dosexec.svg",
+      "scalable/mimetypes/application-x-elf.svg",
+      "scalable/mimetypes/application-x-executable.svg",
+      "scalable/mimetypes/application-x-httpd-php.svg",
+      "scalable/mimetypes/application-x-java-class.svg",
+      "scalable/mimetypes/application-x-java.svg",
+      "scalable/mimetypes/application-x-javascript.svg",
+      "scalable/mimetypes/application-x-json.svg",
+      "scalable/mimetypes/application-x-ms-dos-executable.svg",
+      "scalable/mimetypes/application-x-object.svg",
+      "scalable/mimetypes/application-x-perl.svg",
+      "scalable/mimetypes/application-x-php.svg",
+      "scalable/mimetypes/application-x-pie-executable.svg",
+      "scalable/mimetypes/application-x-python.svg",
+      "scalable/mimetypes/application-x-qml.svg",
+      "scalable/mimetypes/application-x-ruby.svg",
+      "scalable/mimetypes/application-x-sh.svg",
+      "scalable/mimetypes/application-x-sharedlib.svg",
+      "scalable/mimetypes/application-x-shellscript.svg",
+      "scalable/mimetypes/application-x-tcl.svg",
+      "scalable/mimetypes/application-xhtml+xml.svg",
+      "scalable/mimetypes/application-xml.svg",
+      "scalable/mimetypes/inode-fifo.svg",
+      "scalable/mimetypes/inode-socket.svg",
+      "scalable/mimetypes/text-css.svg",
+      "scalable/mimetypes/text-dockerfile.svg",
+      "scalable/mimetypes/text-fortran.svg",
+      "scalable/mimetypes/text-html.svg",
+      "scalable/mimetypes/text-javascript.svg",
+      "scalable/mimetypes/text-rdf+xml.svg",
+      "scalable/mimetypes/text-rust.svg",
+      "scalable/mimetypes/text-sgml.svg",
+      "scalable/mimetypes/text-typescript.svg",
+      "scalable/mimetypes/text-x-adasrc.svg",
+      "scalable/mimetypes/text-x-asm.svg",
+      "scalable/mimetypes/text-x-bash.svg",
+      "scalable/mimetypes/text-x-basic.svg",
+      "scalable/mimetypes/text-x-c++.svg",
+      "scalable/mimetypes/text-x-c++hdr.svg",
+      "scalable/mimetypes/text-x-c++src.svg",
+      "scalable/mimetypes/text-x-c.svg",
+      "scalable/mimetypes/text-x-chdr.svg",
+      "scalable/mimetypes/text-x-cmake-script.svg",
+      "scalable/mimetypes/text-x-component.svg",
+      "scalable/mimetypes/text-x-csharp-source.svg",
+      "scalable/mimetypes/text-x-csharp.svg",
+      "scalable/mimetypes/text-x-csrc.svg",
+      "scalable/mimetypes/text-x-dart.svg",
+      "scalable/mimetypes/text-x-diff.svg",
+      "scalable/mimetypes/text-x-dockerfile.svg",
+      "scalable/mimetypes/text-x-dsrc.svg",
+      "scalable/mimetypes/text-x-elixir.svg",
+      "scalable/mimetypes/text-x-erlang.svg",
+      "scalable/mimetypes/text-x-fish.svg",
+      "scalable/mimetypes/text-x-fortran.svg",
+      "scalable/mimetypes/text-x-go.svg",
+      "scalable/mimetypes/text-x-groovy.svg",
+      "scalable/mimetypes/text-x-handlebars.svg",
+      "scalable/mimetypes/text-x-haskell.svg",
+      "scalable/mimetypes/text-x-java-source.svg",
+      "scalable/mimetypes/text-x-java.svg",
+      "scalable/mimetypes/text-x-javascript.svg",
+      "scalable/mimetypes/text-x-jsx.svg",
+      "scalable/mimetypes/text-x-kotlin.svg",
+      "scalable/mimetypes/text-x-less.svg",
+      "scalable/mimetypes/text-x-lua.svg",
+      "scalable/mimetypes/text-x-matlab.svg",
+      "scalable/mimetypes/text-x-nim.svg",
+      "scalable/mimetypes/text-x-objc++hdr.svg",
+      "scalable/mimetypes/text-x-objc++src.svg",
+      "scalable/mimetypes/text-x-objchdr.svg",
+      "scalable/mimetypes/text-x-objcsrc.svg",
+      "scalable/mimetypes/text-x-pascal.svg",
+      "scalable/mimetypes/text-x-patch.svg",
+      "scalable/mimetypes/text-x-perl.svg",
+      "scalable/mimetypes/text-x-php.svg",
+      "scalable/mimetypes/text-x-python.svg",
+      "scalable/mimetypes/text-x-python2.svg",
+      "scalable/mimetypes/text-x-python3.svg",
+      "scalable/mimetypes/text-x-qml.svg",
+      "scalable/mimetypes/text-x-r.svg",
+      "scalable/mimetypes/text-x-rb.svg",
+      "scalable/mimetypes/text-x-rpmspec.svg",
+      "scalable/mimetypes/text-x-ruby-script.svg",
+      "scalable/mimetypes/text-x-ruby.svg",
+      "scalable/mimetypes/text-x-rust.svg",
+      "scalable/mimetypes/text-x-rustsrc.svg",
+      "scalable/mimetypes/text-x-sass.svg",
+      "scalable/mimetypes/text-x-scala.svg",
+      "scalable/mimetypes/text-x-script.svg",
+      "scalable/mimetypes/text-x-scss.svg",
+      "scalable/mimetypes/text-x-sh.svg",
+      "scalable/mimetypes/text-x-shellscript.svg",
+      "scalable/mimetypes/text-x-source.svg",
+      "scalable/mimetypes/text-x-spec.svg",
+      "scalable/mimetypes/text-x-sql-script.svg",
+      "scalable/mimetypes/text-x-swift.svg",
+      "scalable/mimetypes/text-x-tcl.svg",
+      "scalable/mimetypes/text-x-tsx.svg",
+      "scalable/mimetypes/text-x-typescript.svg",
+      "scalable/mimetypes/text-x-vue.svg",
+      "scalable/mimetypes/text-x-zsh.svg",
+      "scalable/mimetypes/text-xml.svg"
+    ],
+    "Maple-FileDatabase": [
+      "scalable/apps/libreoffice-base.svg",
+      "scalable/mimetypes/application-sql.svg",
+      "scalable/mimetypes/application-vnd.ms-access.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.base.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.database.svg",
+      "scalable/mimetypes/application-vnd.sqlite3.svg",
+      "scalable/mimetypes/application-x-dbase.svg",
+      "scalable/mimetypes/application-x-sql.svg",
+      "scalable/mimetypes/application-x-sqlite.svg",
+      "scalable/mimetypes/application-x-sqlite2.svg",
+      "scalable/mimetypes/application-x-sqlite3.svg",
+      "scalable/mimetypes/text-x-sql.svg",
+      "scalable/mimetypes/text-x-sqlite.svg",
+      "scalable/mimetypes/x-office-database.svg"
+    ],
+    "Maple-FileDraw": [
+      "scalable/apps/libreoffice-draw.svg",
+      "scalable/mimetypes/application-illustrator.svg",
+      "scalable/mimetypes/application-vnd.ms-publisher.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.draw.template.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.drawing.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.graphics-flat-xml.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.graphics-template.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.graphics.svg",
+      "scalable/mimetypes/application-vnd.scribus.svg",
+      "scalable/mimetypes/application-vnd.stardivision.draw.svg",
+      "scalable/mimetypes/application-vnd.sun.xml.draw.svg",
+      "scalable/mimetypes/application-vnd.sun.xml.draw.template.svg",
+      "scalable/mimetypes/application-x-blender.svg",
+      "scalable/mimetypes/application-x-dia-diagram.svg",
+      "scalable/mimetypes/application-x-illustrator.svg",
+      "scalable/mimetypes/application-x-karbon.svg",
+      "scalable/mimetypes/x-office-drawing-template.svg",
+      "scalable/mimetypes/x-office-drawing.svg"
+    ],
+    "Maple-FileFont": [
+      "scalable/mimetypes/application-font-sfnt.svg",
+      "scalable/mimetypes/application-font-woff.svg",
+      "scalable/mimetypes/application-vnd.ms-fontobject.svg",
+      "scalable/mimetypes/application-x-font-afm.svg",
+      "scalable/mimetypes/application-x-font-bdf.svg",
+      "scalable/mimetypes/application-x-font-linux-psf.svg",
+      "scalable/mimetypes/application-x-font-opentype.svg",
+      "scalable/mimetypes/application-x-font-otf.svg",
+      "scalable/mimetypes/application-x-font-pcf.svg",
+      "scalable/mimetypes/application-x-font-pfr.svg",
+      "scalable/mimetypes/application-x-font-snf.svg",
+      "scalable/mimetypes/application-x-font-speedo.svg",
+      "scalable/mimetypes/application-x-font-truetype.svg",
+      "scalable/mimetypes/application-x-font-ttc.svg",
+      "scalable/mimetypes/application-x-font-ttf.svg",
+      "scalable/mimetypes/application-x-font-type1.svg",
+      "scalable/mimetypes/application-x-font-woff.svg",
+      "scalable/mimetypes/application-x-font-woff2.svg",
+      "scalable/mimetypes/application-x-font.svg",
+      "scalable/mimetypes/font-collection.svg",
+      "scalable/mimetypes/font-otf.svg",
+      "scalable/mimetypes/font-sfnt.svg",
+      "scalable/mimetypes/font-ttf.svg",
+      "scalable/mimetypes/font-woff.svg",
+      "scalable/mimetypes/font-woff2.svg",
+      "scalable/mimetypes/font-x-generic.svg"
+    ],
+    "Maple-FileImage": [
+      "scalable/apps/eog.svg",
+      "scalable/apps/fantasi.svg",
+      "scalable/apps/gwenview.svg",
+      "scalable/apps/imv.svg",
+      "scalable/apps/loupe.svg",
+      "scalable/apps/org.gnome.Loupe.svg",
+      "scalable/apps/org.kde.gwenview.svg",
+      "scalable/mimetypes/application-dicom.svg",
+      "scalable/mimetypes/application-vnd.adobe.photoshop.svg",
+      "scalable/mimetypes/application-x-gimp-image.svg",
+      "scalable/mimetypes/application-x-gimp.svg",
+      "scalable/mimetypes/application-x-krita.svg",
+      "scalable/mimetypes/application-x-photoshop.svg",
+      "scalable/mimetypes/application-x-raw-image.svg",
+      "scalable/mimetypes/image-apng.svg",
+      "scalable/mimetypes/image-avif.svg",
+      "scalable/mimetypes/image-bmp.svg",
+      "scalable/mimetypes/image-generic.svg",
+      "scalable/mimetypes/image-gif.svg",
+      "scalable/mimetypes/image-heic.svg",
+      "scalable/mimetypes/image-heif.svg",
+      "scalable/mimetypes/image-jp2.svg",
+      "scalable/mimetypes/image-jpeg.svg",
+      "scalable/mimetypes/image-jpeg2000.svg",
+      "scalable/mimetypes/image-jpg.svg",
+      "scalable/mimetypes/image-jpx.svg",
+      "scalable/mimetypes/image-jxl.svg",
+      "scalable/mimetypes/image-png.svg",
+      "scalable/mimetypes/image-svg+xml-compressed.svg",
+      "scalable/mimetypes/image-svg+xml.svg",
+      "scalable/mimetypes/image-svg.svg",
+      "scalable/mimetypes/image-tiff.svg",
+      "scalable/mimetypes/image-vnd.adobe.photoshop.svg",
+      "scalable/mimetypes/image-vnd.microsoft.icon.svg",
+      "scalable/mimetypes/image-vnd.wap.wbmp.svg",
+      "scalable/mimetypes/image-webp.svg",
+      "scalable/mimetypes/image-x-adobe-dng.svg",
+      "scalable/mimetypes/image-x-canon-cr2.svg",
+      "scalable/mimetypes/image-x-canon-cr3.svg",
+      "scalable/mimetypes/image-x-compressed-xcf.svg",
+      "scalable/mimetypes/image-x-dds.svg",
+      "scalable/mimetypes/image-x-eps.svg",
+      "scalable/mimetypes/image-x-exr.svg",
+      "scalable/mimetypes/image-x-generic.svg",
+      "scalable/mimetypes/image-x-gimp-gbr.svg",
+      "scalable/mimetypes/image-x-icb.svg",
+      "scalable/mimetypes/image-x-icns.svg",
+      "scalable/mimetypes/image-x-ico.svg",
+      "scalable/mimetypes/image-x-icon.svg",
+      "scalable/mimetypes/image-x-ms-bmp.svg",
+      "scalable/mimetypes/image-x-nikon-nef.svg",
+      "scalable/mimetypes/image-x-pcx.svg",
+      "scalable/mimetypes/image-x-photoshop.svg",
+      "scalable/mimetypes/image-x-portable-anymap.svg",
+      "scalable/mimetypes/image-x-portable-bitmap.svg",
+      "scalable/mimetypes/image-x-portable-graymap.svg",
+      "scalable/mimetypes/image-x-portable-pixmap.svg",
+      "scalable/mimetypes/image-x-raw.svg",
+      "scalable/mimetypes/image-x-sony-arw.svg",
+      "scalable/mimetypes/image-x-tga.svg",
+      "scalable/mimetypes/image-x-xbitmap.svg",
+      "scalable/mimetypes/image-x-xcf.svg",
+      "scalable/mimetypes/image-x-xpixmap.svg",
+      "scalable/mimetypes/image-x-xwindowdump.svg"
+    ],
+    "Maple-FileManager": [
+      "scalable/apps/Thunar.svg",
+      "scalable/apps/caja.svg",
+      "scalable/apps/dolphin.svg",
+      "scalable/apps/file-manager.svg",
+      "scalable/apps/folio.svg",
+      "scalable/apps/nautilus.svg",
+      "scalable/apps/nemo.svg",
+      "scalable/apps/org.gnome.Nautilus.svg",
+      "scalable/apps/org.kde.dolphin.svg",
+      "scalable/apps/org.xfce.Thunar.svg",
+      "scalable/apps/pcmanfm-qt.svg",
+      "scalable/apps/pcmanfm.svg",
+      "scalable/apps/system-file-manager.svg",
+      "scalable/apps/thunar.svg"
+    ],
+    "Maple-FileMath": [
+      "scalable/apps/libreoffice-math.svg",
+      "scalable/mimetypes/application-mathml+xml.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.formula-template.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.formula.svg",
+      "scalable/mimetypes/application-vnd.stardivision.math.svg",
+      "scalable/mimetypes/application-vnd.sun.xml.math.svg",
+      "scalable/mimetypes/application-vnd.sun.xml.math.template.svg",
+      "scalable/mimetypes/x-office-formula.svg"
+    ],
+    "Maple-FileMusic": [
+      "scalable/mimetypes/application-mxf-audio.svg",
+      "scalable/mimetypes/application-ogg.svg",
+      "scalable/mimetypes/application-vnd.apple.mpegurl.svg",
+      "scalable/mimetypes/application-vnd.ms-wpl.svg",
+      "scalable/mimetypes/application-x-ogg.svg",
+      "scalable/mimetypes/application-xspf+xml.svg",
+      "scalable/mimetypes/audio-aac.svg",
+      "scalable/mimetypes/audio-ac3.svg",
+      "scalable/mimetypes/audio-aiff.svg",
+      "scalable/mimetypes/audio-flac.svg",
+      "scalable/mimetypes/audio-generic.svg",
+      "scalable/mimetypes/audio-m4a.svg",
+      "scalable/mimetypes/audio-midi.svg",
+      "scalable/mimetypes/audio-mp3.svg",
+      "scalable/mimetypes/audio-mp4.svg",
+      "scalable/mimetypes/audio-mpeg.svg",
+      "scalable/mimetypes/audio-mpegurl.svg",
+      "scalable/mimetypes/audio-ogg.svg",
+      "scalable/mimetypes/audio-opus.svg",
+      "scalable/mimetypes/audio-wav.svg",
+      "scalable/mimetypes/audio-wave.svg",
+      "scalable/mimetypes/audio-webm.svg",
+      "scalable/mimetypes/audio-x-aac.svg",
+      "scalable/mimetypes/audio-x-aiff.svg",
+      "scalable/mimetypes/audio-x-ape.svg",
+      "scalable/mimetypes/audio-x-flac.svg",
+      "scalable/mimetypes/audio-x-generic.svg",
+      "scalable/mimetypes/audio-x-it.svg",
+      "scalable/mimetypes/audio-x-m4a.svg",
+      "scalable/mimetypes/audio-x-matroska.svg",
+      "scalable/mimetypes/audio-x-midi.svg",
+      "scalable/mimetypes/audio-x-mod.svg",
+      "scalable/mimetypes/audio-x-mp3.svg",
+      "scalable/mimetypes/audio-x-mpeg-3.svg",
+      "scalable/mimetypes/audio-x-mpeg.svg",
+      "scalable/mimetypes/audio-x-mpegurl.svg",
+      "scalable/mimetypes/audio-x-ms-wma.svg",
+      "scalable/mimetypes/audio-x-musepack.svg",
+      "scalable/mimetypes/audio-x-opus+ogg.svg",
+      "scalable/mimetypes/audio-x-pn-realaudio.svg",
+      "scalable/mimetypes/audio-x-scpls.svg",
+      "scalable/mimetypes/audio-x-speex+ogg.svg",
+      "scalable/mimetypes/audio-x-vorbis+ogg.svg",
+      "scalable/mimetypes/audio-x-vorbis.svg",
+      "scalable/mimetypes/audio-x-wav.svg",
+      "scalable/mimetypes/audio-x-wavpack.svg",
+      "scalable/mimetypes/x-media-podcast.svg",
+      "scalable/places/multimedia-player-ipod-mini-blue.svg",
+      "scalable/places/multimedia-player.svg"
+    ],
+    "Maple-FilePDF": [
+      "scalable/apps/evince.svg",
+      "scalable/apps/okular.svg",
+      "scalable/apps/org.gnome.Evince.svg",
+      "scalable/apps/org.gnome.Papers.svg",
+      "scalable/apps/org.kde.okular.svg",
+      "scalable/apps/papers.svg",
+      "scalable/apps/zathura.svg",
+      "scalable/mimetypes/application-oxps.svg",
+      "scalable/mimetypes/application-pdf.svg",
+      "scalable/mimetypes/application-postscript.svg",
+      "scalable/mimetypes/application-vnd.ms-xpsdocument.svg",
+      "scalable/mimetypes/application-x-bzpdf.svg",
+      "scalable/mimetypes/application-x-dvi.svg",
+      "scalable/mimetypes/application-x-gzpdf.svg",
+      "scalable/mimetypes/application-x-pdf.svg",
+      "scalable/mimetypes/application-x-postscript.svg",
+      "scalable/mimetypes/application-x-xzpdf.svg",
+      "scalable/mimetypes/image-vnd.djvu+multipage.svg",
+      "scalable/mimetypes/image-vnd.djvu.svg",
+      "scalable/mimetypes/viewdvi.svg",
+      "scalable/mimetypes/viewpdf.svg",
+      "scalable/mimetypes/viewps.svg"
+    ],
+    "Maple-FileSettings": [
+      "scalable/apps/preferences-other.svg",
+      "scalable/mimetypes/application-toml.svg",
+      "scalable/mimetypes/application-x-apple-systemprofiler+xml.svg",
+      "scalable/mimetypes/application-x-config.svg",
+      "scalable/mimetypes/application-x-desktop.svg",
+      "scalable/mimetypes/application-x-gnome-app-info.svg",
+      "scalable/mimetypes/application-x-ini.svg",
+      "scalable/mimetypes/application-x-kde-app-info.svg",
+      "scalable/mimetypes/application-x-kde-settings.svg",
+      "scalable/mimetypes/application-x-service.svg",
+      "scalable/mimetypes/application-x-theme.svg",
+      "scalable/mimetypes/application-x-toml.svg",
+      "scalable/mimetypes/application-x-yaml.svg",
+      "scalable/mimetypes/application-yaml.svg",
+      "scalable/mimetypes/text-x-cmake.svg",
+      "scalable/mimetypes/text-x-config.svg",
+      "scalable/mimetypes/text-x-ini.svg",
+      "scalable/mimetypes/text-x-makefile.svg",
+      "scalable/mimetypes/text-x-properties.svg",
+      "scalable/mimetypes/text-x-systemd-unit.svg",
+      "scalable/mimetypes/text-x-toml.svg",
+      "scalable/mimetypes/text-x-yaml.svg",
+      "scalable/mimetypes/text-yaml.svg"
+    ],
+    "Maple-FileSheet": [
+      "scalable/apps/libreoffice-calc.svg",
+      "scalable/apps/microsoft-excel.svg",
+      "scalable/mimetypes/application-vnd.google-apps.spreadsheet.svg",
+      "scalable/mimetypes/application-vnd.ms-excel.addin.macroEnabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-excel.addin.macroenabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-excel.sheet.binary.macroEnabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-excel.sheet.binary.macroenabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-excel.sheet.macroEnabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-excel.sheet.macroenabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-excel.svg",
+      "scalable/mimetypes/application-vnd.ms-excel.template.macroEnabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-excel.template.macroenabled.12.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.chart-template.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.chart.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.spreadsheet-flat-xml.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.spreadsheet-template.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.spreadsheet.svg",
+      "scalable/mimetypes/application-vnd.openxmlformats-officedocument.spreadsheetml.sheet.svg",
+      "scalable/mimetypes/application-vnd.openxmlformats-officedocument.spreadsheetml.template.svg",
+      "scalable/mimetypes/application-vnd.stardivision.calc.svg",
+      "scalable/mimetypes/application-vnd.sun.xml.calc.svg",
+      "scalable/mimetypes/application-vnd.sun.xml.calc.template.svg",
+      "scalable/mimetypes/application-x-applix-spreadsheet.svg",
+      "scalable/mimetypes/application-x-kspread.svg",
+      "scalable/mimetypes/text-csv.svg",
+      "scalable/mimetypes/text-tab-separated-values.svg",
+      "scalable/mimetypes/text-x-csv.svg",
+      "scalable/mimetypes/x-office-spreadsheet-template.svg",
+      "scalable/mimetypes/x-office-spreadsheet.svg"
+    ],
+    "Maple-FileSigned": [
+      "scalable/apps/signed.svg",
+      "scalable/mimetypes/application-certificate.svg",
+      "scalable/mimetypes/application-pgp-signature.svg",
+      "scalable/mimetypes/application-pkcs12.svg",
+      "scalable/mimetypes/application-pkcs7-mime.svg",
+      "scalable/mimetypes/application-pkcs7-signature.svg",
+      "scalable/mimetypes/application-pkix-cert.svg",
+      "scalable/mimetypes/application-x-pem-file.svg",
+      "scalable/mimetypes/application-x-pkcs12.svg",
+      "scalable/mimetypes/application-x-pkcs7-certificates.svg",
+      "scalable/mimetypes/application-x-x509-ca-cert.svg"
+    ],
+    "Maple-FileSlides": [
+      "scalable/apps/hype.svg",
+      "scalable/apps/libreoffice-impress.svg",
+      "scalable/apps/microsoft-powerpoint.svg",
+      "scalable/mimetypes/application-vnd.google-apps.presentation.svg",
+      "scalable/mimetypes/application-vnd.ms-powerpoint.addin.macroEnabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-powerpoint.addin.macroenabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-powerpoint.presentation.macroEnabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-powerpoint.presentation.macroenabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-powerpoint.slide.macroEnabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-powerpoint.slide.macroenabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-powerpoint.slideshow.macroEnabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-powerpoint.slideshow.macroenabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-powerpoint.svg",
+      "scalable/mimetypes/application-vnd.ms-powerpoint.template.macroEnabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-powerpoint.template.macroenabled.12.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.presentation-flat-xml.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.presentation-template.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.presentation.svg",
+      "scalable/mimetypes/application-vnd.openxmlformats-officedocument.presentationml.presentation.svg",
+      "scalable/mimetypes/application-vnd.openxmlformats-officedocument.presentationml.slide.svg",
+      "scalable/mimetypes/application-vnd.openxmlformats-officedocument.presentationml.slideshow.svg",
+      "scalable/mimetypes/application-vnd.openxmlformats-officedocument.presentationml.template.svg",
+      "scalable/mimetypes/application-vnd.stardivision.impress.svg",
+      "scalable/mimetypes/application-vnd.sun.xml.impress.svg",
+      "scalable/mimetypes/application-vnd.sun.xml.impress.template.svg",
+      "scalable/mimetypes/application-x-kpresenter.svg",
+      "scalable/mimetypes/x-office-presentation-template.svg",
+      "scalable/mimetypes/x-office-presentation.svg"
+    ],
+    "Maple-FileText": [
+      "scalable/apps/libreoffice-writer.svg",
+      "scalable/apps/microsoft-word.svg",
+      "scalable/mimetypes/application-msword-template.svg",
+      "scalable/mimetypes/application-msword.svg",
+      "scalable/mimetypes/application-rtf.svg",
+      "scalable/mimetypes/application-sxw.svg",
+      "scalable/mimetypes/application-vnd.ms-word.document.macroEnabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-word.document.macroenabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-word.svg",
+      "scalable/mimetypes/application-vnd.ms-word.template.macroEnabled.12.svg",
+      "scalable/mimetypes/application-vnd.ms-word.template.macroenabled.12.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.text-flat-xml.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.text-master-template.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.text-master.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.text-template.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.text-web.svg",
+      "scalable/mimetypes/application-vnd.oasis.opendocument.text.svg",
+      "scalable/mimetypes/application-vnd.openxmlformats-officedocument.wordprocessingml.document.svg",
+      "scalable/mimetypes/application-vnd.openxmlformats-officedocument.wordprocessingml.template.svg",
+      "scalable/mimetypes/application-vnd.stardivision.writer.svg",
+      "scalable/mimetypes/application-vnd.sun.xml.writer.svg",
+      "scalable/mimetypes/application-vnd.sun.xml.writer.template.svg",
+      "scalable/mimetypes/application-x-abiword.svg",
+      "scalable/mimetypes/application-x-applix-word.svg",
+      "scalable/mimetypes/application-x-kword.svg",
+      "scalable/mimetypes/application-x-latex.svg",
+      "scalable/mimetypes/application-x-lyx.svg",
+      "scalable/mimetypes/application-x-srt.svg",
+      "scalable/mimetypes/application-x-subrip.svg",
+      "scalable/mimetypes/application-x-tex.svg",
+      "scalable/mimetypes/text-enriched.svg",
+      "scalable/mimetypes/text-generic.svg",
+      "scalable/mimetypes/text-markdown.svg",
+      "scalable/mimetypes/text-plain.svg",
+      "scalable/mimetypes/text-rtf.svg",
+      "scalable/mimetypes/text-troff.svg",
+      "scalable/mimetypes/text-vtt.svg",
+      "scalable/mimetypes/text-wiki.svg",
+      "scalable/mimetypes/text-x-authors.svg",
+      "scalable/mimetypes/text-x-bibtex.svg",
+      "scalable/mimetypes/text-x-changelog.svg",
+      "scalable/mimetypes/text-x-copying.svg",
+      "scalable/mimetypes/text-x-credits.svg",
+      "scalable/mimetypes/text-x-generic-template.svg",
+      "scalable/mimetypes/text-x-generic.svg",
+      "scalable/mimetypes/text-x-install.svg",
+      "scalable/mimetypes/text-x-latex.svg",
+      "scalable/mimetypes/text-x-log.svg",
+      "scalable/mimetypes/text-x-markdown.svg",
+      "scalable/mimetypes/text-x-nfo.svg",
+      "scalable/mimetypes/text-x-plain.svg",
+      "scalable/mimetypes/text-x-po.svg",
+      "scalable/mimetypes/text-x-readme.svg",
+      "scalable/mimetypes/text-x-tex.svg",
+      "scalable/mimetypes/text-x-texinfo.svg",
+      "scalable/mimetypes/x-office-document-template.svg",
+      "scalable/mimetypes/x-office-document.svg"
+    ],
+    "Maple-FileVideo": [
+      "scalable/apps/qvidcap.svg",
+      "scalable/mimetypes/application-mxf.svg",
+      "scalable/mimetypes/application-vnd.ms-asf.svg",
+      "scalable/mimetypes/application-vnd.rn-realmedia.svg",
+      "scalable/mimetypes/application-x-matroska.svg",
+      "scalable/mimetypes/video-3gpp.svg",
+      "scalable/mimetypes/video-3gpp2.svg",
+      "scalable/mimetypes/video-avi.svg",
+      "scalable/mimetypes/video-dv.svg",
+      "scalable/mimetypes/video-generic.svg",
+      "scalable/mimetypes/video-mjpeg.svg",
+      "scalable/mimetypes/video-mp2p.svg",
+      "scalable/mimetypes/video-mp2t.svg",
+      "scalable/mimetypes/video-mp4.svg",
+      "scalable/mimetypes/video-mpeg.svg",
+      "scalable/mimetypes/video-ogg.svg",
+      "scalable/mimetypes/video-quicktime.svg",
+      "scalable/mimetypes/video-vnd.rn-realvideo.svg",
+      "scalable/mimetypes/video-webm.svg",
+      "scalable/mimetypes/video-x-anim.svg",
+      "scalable/mimetypes/video-x-avi.svg",
+      "scalable/mimetypes/video-x-flic.svg",
+      "scalable/mimetypes/video-x-flv.svg",
+      "scalable/mimetypes/video-x-generic.svg",
+      "scalable/mimetypes/video-x-m4v.svg",
+      "scalable/mimetypes/video-x-matroska-3d.svg",
+      "scalable/mimetypes/video-x-matroska.svg",
+      "scalable/mimetypes/video-x-mng.svg",
+      "scalable/mimetypes/video-x-mpeg.svg",
+      "scalable/mimetypes/video-x-ms-asf.svg",
+      "scalable/mimetypes/video-x-ms-wm.svg",
+      "scalable/mimetypes/video-x-ms-wmp.svg",
+      "scalable/mimetypes/video-x-ms-wmv.svg",
+      "scalable/mimetypes/video-x-ms-wmx.svg",
+      "scalable/mimetypes/video-x-msvideo.svg",
+      "scalable/mimetypes/video-x-ogm+ogg.svg",
+      "scalable/mimetypes/video-x-theora+ogg.svg",
+      "scalable/mimetypes/video-x-wmv.svg"
+    ],
+    "Maple-Firefox": [
+      "scalable/apps/Firefox.svg",
+      "scalable/apps/firefox-developer-edition.svg",
+      "scalable/apps/firefox-esr.svg",
+      "scalable/apps/firefox.svg",
+      "scalable/apps/org.mozilla.firefox.svg"
+    ],
+    "Maple-FlashDrive": [
+      "scalable/places/drive-removable-media-flash.svg",
+      "scalable/places/drive-removable-media-symbolic.svg",
+      "scalable/places/drive-removable-media-usb-pendrive.svg",
+      "scalable/places/drive-removable-media-usb-stick.svg",
+      "scalable/places/drive-removable-media-usb-symbolic.svg",
+      "scalable/places/drive-removable-media-usb.svg",
+      "scalable/places/drive-removable-media.svg",
+      "scalable/places/media-flash-compact-flash.svg",
+      "scalable/places/media-flash-memory-stick.svg",
+      "scalable/places/media-flash-sd-mmc.svg",
+      "scalable/places/media-flash-sd.svg",
+      "scalable/places/media-flash-usb.svg",
+      "scalable/places/media-flash.svg",
+      "scalable/places/media-removable.svg",
+      "scalable/places/media-usb.svg",
+      "scalable/places/usb-stick.svg"
+    ],
+    "Maple-Floppy": [
+      "scalable/mimetypes/application-x-raw-floppy-disk-image.svg",
+      "scalable/places/drive-floppy.svg",
+      "scalable/places/media-floppy-symbolic.svg",
+      "scalable/places/media-floppy.svg"
+    ],
+    "Maple-FolderCode": [
+      "scalable/places/folder-build.svg",
+      "scalable/places/folder-code.svg",
+      "scalable/places/folder-database.svg",
+      "scalable/places/folder-developer.svg",
+      "scalable/places/folder-development.svg",
+      "scalable/places/folder-docker.svg",
+      "scalable/places/folder-git.svg",
+      "scalable/places/folder-godot.svg",
+      "scalable/places/folder-html.svg",
+      "scalable/places/folder-java.svg",
+      "scalable/places/folder-language.svg",
+      "scalable/places/folder-projects.svg",
+      "scalable/places/folder-script.svg",
+      "scalable/places/folder-source.svg",
+      "scalable/places/folder-src.svg",
+      "scalable/places/folder_html.svg"
+    ],
+    "Maple-FolderDocuments": [
+      "scalable/apps/applications-office.svg",
+      "scalable/apps/libreoffice-startcenter.svg",
+      "scalable/apps/libreoffice.svg",
+      "scalable/apps/org.libreoffice.LibreOffice.svg",
+      "scalable/places/folder-book.svg",
+      "scalable/places/folder-calculation.svg",
+      "scalable/places/folder-chart.svg",
+      "scalable/places/folder-document.svg",
+      "scalable/places/folder-documents-symbolic.svg",
+      "scalable/places/folder-documents.svg",
+      "scalable/places/folder-library.svg",
+      "scalable/places/folder-log.svg",
+      "scalable/places/folder-mail.svg",
+      "scalable/places/folder-notes.svg",
+      "scalable/places/folder-presentation.svg",
+      "scalable/places/folder-print.svg",
+      "scalable/places/folder-sign.svg",
+      "scalable/places/folder-table.svg",
+      "scalable/places/folder-templates-symbolic.svg",
+      "scalable/places/folder-templates.svg",
+      "scalable/places/folder-text.svg",
+      "scalable/places/folder-txt.svg"
+    ],
+    "Maple-FolderDownloads": [
+      "scalable/places/folder-download-symbolic.svg",
+      "scalable/places/folder-download.svg",
+      "scalable/places/folder-downloads-symbolic.svg",
+      "scalable/places/folder-downloads.svg"
+    ],
+    "Maple-FolderMusic": [
+      "scalable/places/folder-audio.svg",
+      "scalable/places/folder-music-symbolic.svg",
+      "scalable/places/folder-music.svg",
+      "scalable/places/folder-podcast.svg",
+      "scalable/places/folder-sound.svg",
+      "scalable/places/library-music.svg"
+    ],
+    "Maple-FolderOpen": [
+      "scalable/mimetypes/inode-directory-open.svg",
+      "scalable/mimetypes/inode-directory-opened.svg",
+      "scalable/places/folder-open-recent.svg",
+      "scalable/places/folder-open-symbolic.svg",
+      "scalable/places/folder-open.svg",
+      "scalable/places/folder-visiting-symbolic.svg"
+    ],
+    "Maple-FolderPictures": [
+      "scalable/places/folder-blender.svg",
+      "scalable/places/folder-comic.svg",
+      "scalable/places/folder-design.svg",
+      "scalable/places/folder-drawing.svg",
+      "scalable/places/folder-image-people.svg",
+      "scalable/places/folder-image.svg",
+      "scalable/places/folder-images.svg",
+      "scalable/places/folder-paint.svg",
+      "scalable/places/folder-picture.svg",
+      "scalable/places/folder-pictures-symbolic.svg",
+      "scalable/places/folder-pictures.svg"
+    ],
+    "Maple-FolderPublic": [
+      "scalable/places/folder-public.svg",
+      "scalable/places/folder-publicshare-symbolic.svg",
+      "scalable/places/folder-publicshare.svg",
+      "scalable/places/folder-share.svg",
+      "scalable/places/folder-shared.svg"
+    ],
+    "Maple-FolderRemote": [
+      "scalable/apps/gliff.svg",
+      "scalable/apps/org.remmina.Remmina.svg",
+      "scalable/apps/remmina.svg",
+      "scalable/mimetypes/inode-directory-remote.svg",
+      "scalable/places/folder-cloud.svg",
+      "scalable/places/folder-dropbox.svg",
+      "scalable/places/folder-gdrive.svg",
+      "scalable/places/folder-network-symbolic.svg",
+      "scalable/places/folder-network.svg",
+      "scalable/places/folder-onedrive.svg",
+      "scalable/places/folder-owncloud.svg",
+      "scalable/places/folder-remote-symbolic.svg",
+      "scalable/places/folder-remote.svg"
+    ],
+    "Maple-FolderVideos": [
+      "scalable/places/folder-movies.svg",
+      "scalable/places/folder-video-symbolic.svg",
+      "scalable/places/folder-video.svg",
+      "scalable/places/folder-videos-symbolic.svg",
+      "scalable/places/folder-videos.svg"
+    ],
+    "Maple-Gamepad": [
+      "scalable/apps/applications-games.svg",
+      "scalable/apps/com.heroicgameslauncher.hgl.svg",
+      "scalable/apps/com.libretro.RetroArch.svg",
+      "scalable/apps/com.nvidia.geforcenow.svg",
+      "scalable/apps/heroic.svg",
+      "scalable/apps/lutris.svg",
+      "scalable/apps/net.lutris.Lutris.svg",
+      "scalable/apps/omarchy-game-vibes.svg",
+      "scalable/apps/retroarch.svg",
+      "scalable/places/input-gaming-symbolic.svg",
+      "scalable/places/input-gaming.svg"
+    ],
+    "Maple-Gemini": [
+      "scalable/apps/Gemini.svg",
+      "scalable/apps/gemini.svg",
+      "scalable/apps/google-gemini.svg"
+    ],
+    "Maple-GitHub": [
+      "scalable/apps/GitHubDesktop.svg",
+      "scalable/apps/github-desktop.svg",
+      "scalable/apps/github.svg",
+      "scalable/apps/io.github.shiftey.Desktop.svg"
+    ],
+    "Maple-Gmail": [
+      "scalable/apps/gmail.svg",
+      "scalable/apps/google-mail.svg"
+    ],
+    "Maple-Google": [
+      "scalable/apps/google.svg"
+    ],
+    "Maple-GoogleCalendar": [
+      "scalable/apps/google-calendar.svg",
+      "scalable/apps/googlecalendar.svg"
+    ],
+    "Maple-GoogleContacts": [
+      "scalable/apps/GoogleContacts.svg",
+      "scalable/apps/google-contacts.svg",
+      "scalable/apps/googlecontacts.svg",
+      "scalable/mimetypes/text-vcard.svg",
+      "scalable/mimetypes/text-x-vcard.svg",
+      "scalable/mimetypes/x-office-address-book.svg",
+      "scalable/mimetypes/x-office-contact.svg"
+    ],
+    "Maple-GoogleDocs": [
+      "scalable/apps/google-docs.svg",
+      "scalable/apps/googledocs.svg"
+    ],
+    "Maple-GoogleDrive": [
+      "scalable/apps/google-drive.svg",
+      "scalable/apps/googledrive.svg"
+    ],
+    "Maple-GoogleForms": [
+      "scalable/apps/google-forms.svg",
+      "scalable/apps/googleforms.svg"
+    ],
+    "Maple-GoogleKeep": [
+      "scalable/apps/google-keep.svg",
+      "scalable/apps/googlekeep.svg"
+    ],
+    "Maple-GoogleMaps": [
+      "scalable/apps/GoogleMaps.svg",
+      "scalable/apps/google-maps.svg",
+      "scalable/apps/googlemaps.svg"
+    ],
+    "Maple-GoogleMeet": [
+      "scalable/apps/google-meet.svg",
+      "scalable/apps/meet.svg"
+    ],
+    "Maple-GoogleMessages": [
+      "scalable/apps/GoogleMessages.svg",
+      "scalable/apps/google-messages.svg"
+    ],
+    "Maple-GooglePhotos": [
+      "scalable/apps/GooglePhotos.svg",
+      "scalable/apps/google-photos.svg",
+      "scalable/apps/googlephotos.svg"
+    ],
+    "Maple-GooglePlay": [
+      "scalable/apps/google-play-store.svg",
+      "scalable/apps/google-play.svg"
+    ],
+    "Maple-GoogleSheets": [
+      "scalable/apps/google-sheets.svg",
+      "scalable/apps/googlesheets.svg"
+    ],
+    "Maple-GoogleSlides": [
+      "scalable/apps/google-slides.svg",
+      "scalable/apps/googleslides.svg"
+    ],
+    "Maple-GoogleTasks": [
+      "scalable/apps/google-tasks.svg",
+      "scalable/apps/googletasks.svg"
+    ],
+    "Maple-GoogleTranslate": [
+      "scalable/apps/google-translate.svg",
+      "scalable/apps/googletranslate.svg"
+    ],
+    "Maple-Graph": [
+      "scalable/apps/baobab.svg",
+      "scalable/apps/disktree.svg",
+      "scalable/apps/filelight.svg",
+      "scalable/apps/org.gnome.baobab.svg"
+    ],
+    "Maple-Grok": [
+      "scalable/apps/Grok.svg",
+      "scalable/apps/grok-desktop.svg",
+      "scalable/apps/grok.svg"
+    ],
+    "Maple-GrokBot": [
+      "scalable/apps/grok-bot.svg",
+      "scalable/apps/omarchy-agent-grok-logo.svg",
+      "scalable/apps/omarchy-agent-grok.svg"
+    ],
+    "Maple-Headphones": [
+      "scalable/apps/flowtunes.svg",
+      "scalable/places/audio-headphones-symbolic.svg",
+      "scalable/places/audio-headphones.svg",
+      "scalable/places/audio-headset-symbolic.svg",
+      "scalable/places/audio-headset.svg"
+    ],
+    "Maple-Heart": [
+      "scalable/places/favorites.svg",
+      "scalable/places/user-bookmarks.svg"
+    ],
+    "Maple-Idea": [
+      "scalable/apps/omarchy-agent-amp-logo.svg",
+      "scalable/apps/omarchy-agent-amp.svg"
+    ],
+    "Maple-IntelliJ": [
+      "scalable/apps/com.jetbrains.IntelliJ-IDEA-Ultimate.svg",
+      "scalable/apps/idea-generic.svg",
+      "scalable/apps/idea.svg",
+      "scalable/apps/idea64.svg",
+      "scalable/apps/intellij-idea-ultimate-edition.svg",
+      "scalable/apps/jetbrains-idea-ce.svg",
+      "scalable/apps/jetbrains-idea.svg"
+    ],
+    "Maple-JetBrains": [
+      "scalable/apps/Junie-CLI.svg",
+      "scalable/apps/jetbrains-junie.svg",
+      "scalable/apps/jetbrains.svg",
+      "scalable/apps/junie-cli.svg",
+      "scalable/apps/junie.svg"
+    ],
+    "Maple-JetBrainsAir": [
+      "scalable/apps/air.svg",
+      "scalable/apps/com.jetbrains.Air.svg",
+      "scalable/apps/jetbrains-air.svg"
+    ],
+    "Maple-JetBrainsToolbox": [
+      "scalable/apps/com.jetbrains.Toolbox.svg",
+      "scalable/apps/jetbrains-toolbox-app.svg",
+      "scalable/apps/jetbrains-toolbox.svg"
+    ],
+    "Maple-Kanban": [
+      "scalable/apps/kanban.svg"
+    ],
+    "Maple-Keyboard": [
+      "scalable/apps/fcitx.svg",
+      "scalable/apps/fcitx5-configtool.svg",
+      "scalable/apps/fcitx5.svg",
+      "scalable/apps/org.fcitx.Fcitx5.svg",
+      "scalable/places/input-dialpad.svg",
+      "scalable/places/input-keyboard-symbolic.svg",
+      "scalable/places/input-keyboard-virtual.svg",
+      "scalable/places/input-keyboard.svg"
+    ],
+    "Maple-Keys": [
+      "scalable/mimetypes/application-pgp-keys.svg",
+      "scalable/mimetypes/application-ssh-key.svg",
+      "scalable/mimetypes/application-x-pem-key.svg",
+      "scalable/mimetypes/application-x-pkcs7-certreqresp.svg"
+    ],
+    "Maple-Kimi": [
+      "scalable/apps/Kimi.svg",
+      "scalable/apps/kimi-ai.svg",
+      "scalable/apps/kimi-code.svg",
+      "scalable/apps/kimi.svg",
+      "scalable/apps/omarchy-agent-kimi-logo.svg",
+      "scalable/apps/omarchy-agent-kimi.svg"
+    ],
+    "Maple-Laptop": [
+      "scalable/places/computer-apple-ipad.svg",
+      "scalable/places/computer-laptop.svg",
+      "scalable/places/computer-symbolic.svg",
+      "scalable/places/computer.svg",
+      "scalable/places/input-tablet.svg",
+      "scalable/places/laptop.svg",
+      "scalable/places/tablet.svg"
+    ],
+    "Maple-Ledger": [
+      "scalable/apps/ledger-live-desktop.svg",
+      "scalable/apps/ledger-live.svg"
+    ],
+    "Maple-LinkedIn": [
+      "scalable/apps/linkedin.svg"
+    ],
+    "Maple-LocalSend": [
+      "scalable/apps/localsend.svg",
+      "scalable/apps/localsend_app.svg",
+      "scalable/apps/org.localsend.localsend_app.svg"
+    ],
+    "Maple-Lock": [
+      "scalable/apps/bitwarden.svg",
+      "scalable/apps/com.bitwarden.desktop.svg",
+      "scalable/apps/keepassxc.svg",
+      "scalable/apps/org.keepassxc.KeePassXC.svg",
+      "scalable/mimetypes/application-pgp-encrypted.svg",
+      "scalable/mimetypes/application-pgp.svg",
+      "scalable/mimetypes/application-x-keepass.svg",
+      "scalable/mimetypes/application-x-keepass2.svg"
+    ],
+    "Maple-MTG": [
+      "scalable/apps/MTGA.svg",
+      "scalable/apps/magic-the-gathering-arena.svg",
+      "scalable/apps/mtga.svg",
+      "scalable/apps/steam_icon_2141910.svg"
+    ],
+    "Maple-Mail": [
+      "scalable/apps/hey.svg",
+      "scalable/apps/internet-mail.svg",
+      "scalable/apps/mail-client.svg",
+      "scalable/apps/microsoft-outlook.svg",
+      "scalable/mimetypes/application-mbox.svg",
+      "scalable/mimetypes/application-msoutlook.svg",
+      "scalable/mimetypes/application-x-mbox.svg",
+      "scalable/mimetypes/message-news.svg",
+      "scalable/mimetypes/message-rfc822.svg"
+    ],
+    "Maple-Microphone": [
+      "scalable/apps/superwhisper.svg",
+      "scalable/apps/voxtype.svg",
+      "scalable/places/audio-input-microphone-symbolic.svg",
+      "scalable/places/audio-input-microphone.svg"
+    ],
+    "Maple-Mixer": [
+      "scalable/apps/cliamp.svg",
+      "scalable/apps/multimedia-volume-control.svg",
+      "scalable/apps/org.pulseaudio.pavucontrol.svg",
+      "scalable/apps/pavucontrol.svg"
+    ],
+    "Maple-Monitoring": [
+      "scalable/apps/btop-logo.svg",
+      "scalable/apps/btop.svg",
+      "scalable/apps/gnome-system-monitor.svg",
+      "scalable/apps/htop.svg",
+      "scalable/apps/org.gnome.SystemMonitor.svg",
+      "scalable/apps/plasma-systemmonitor.svg",
+      "scalable/apps/utilities-system-monitor.svg"
+    ],
+    "Maple-Mouse": [
+      "scalable/places/input-mouse-battery-symbolic.svg",
+      "scalable/places/input-mouse-battery.svg",
+      "scalable/places/input-mouse-symbolic.svg",
+      "scalable/places/input-mouse.svg",
+      "scalable/places/input-touchpad.svg"
+    ],
+    "Maple-MuseCode": [
+      "scalable/apps/muse-code.svg",
+      "scalable/apps/muse.svg",
+      "scalable/apps/omarchy-agent-muse-logo.svg",
+      "scalable/apps/omarchy-agent-muse.svg"
+    ],
+    "Maple-Neovim": [
+      "scalable/apps/gvim.svg",
+      "scalable/apps/io.neovim.nvim.svg",
+      "scalable/apps/neovim.svg",
+      "scalable/apps/nvim-qt.svg",
+      "scalable/apps/nvim.svg",
+      "scalable/apps/vim.svg"
+    ],
+    "Maple-NetworkPlaces": [
+      "scalable/apps/tailscale.svg",
+      "scalable/places/network-bluetooth.svg",
+      "scalable/places/network-neighborhood.svg",
+      "scalable/places/network-remote.svg",
+      "scalable/places/network-server-symbolic.svg",
+      "scalable/places/network-server.svg",
+      "scalable/places/network-vpn.svg",
+      "scalable/places/network-wired.svg",
+      "scalable/places/network-wireless-hotspot.svg",
+      "scalable/places/network-wireless.svg",
+      "scalable/places/network-workgroup-symbolic.svg",
+      "scalable/places/network-workgroup.svg",
+      "scalable/places/network.svg"
+    ],
+    "Maple-Notebook": [
+      "scalable/apps/com.github.xournalpp.xournalpp.svg",
+      "scalable/apps/xournalpp.svg"
+    ],
+    "Maple-Notes": [
+      "scalable/apps/notes.svg",
+      "scalable/apps/org.gnome.Notes.svg"
+    ],
+    "Maple-Notion": [
+      "scalable/apps/Notion.svg",
+      "scalable/apps/com.notion.app.desktop.notion.svg",
+      "scalable/apps/notion-app.svg",
+      "scalable/apps/notion.svg"
+    ],
+    "Maple-OBSStudio": [
+      "scalable/apps/com.obsproject.Studio.svg",
+      "scalable/apps/obs-studio.svg",
+      "scalable/apps/obs.svg",
+      "scalable/apps/obsstudio.svg"
+    ],
+    "Maple-Obsidian": [
+      "scalable/apps/Obsidian.svg",
+      "scalable/apps/md.obsidian.Obsidian.svg",
+      "scalable/apps/obsidian.svg"
+    ],
+    "Maple-Omarchy": [
+      "scalable/apps/omarchy.svg"
+    ],
+    "Maple-OpenCode": [
+      "scalable/apps/OpenCode.svg",
+      "scalable/apps/ai.opencode.svg",
+      "scalable/apps/omarchy-agent-opencode-logo.svg",
+      "scalable/apps/omarchy-agent-opencode.svg",
+      "scalable/apps/opencode-desktop.svg",
+      "scalable/apps/opencode.svg"
+    ],
+    "Maple-Palette": [
+      "scalable/apps/aether.svg",
+      "scalable/apps/applications-graphics.svg",
+      "scalable/apps/com.github.PintaProject.Pinta.svg",
+      "scalable/apps/gimp.svg",
+      "scalable/apps/inkscape.svg",
+      "scalable/apps/krita.svg",
+      "scalable/apps/org.gimp.GIMP.svg",
+      "scalable/apps/org.inkscape.Inkscape.svg",
+      "scalable/apps/org.kde.krita.svg",
+      "scalable/apps/pinta.svg"
+    ],
+    "Maple-PiCode": [
+      "scalable/apps/omarchy-agent-omp-logo.svg",
+      "scalable/apps/omarchy-agent-omp.svg",
+      "scalable/apps/omarchy-agent-pi-logo.svg",
+      "scalable/apps/omarchy-agent-pi.svg",
+      "scalable/apps/omp.svg",
+      "scalable/apps/pi-code.svg",
+      "scalable/apps/pi-coding-agent.svg",
+      "scalable/apps/pi.svg"
+    ],
+    "Maple-Play": [
+      "scalable/apps/bilibili.svg",
+      "scalable/apps/io.mpv.Mpv.svg",
+      "scalable/apps/mpv.svg",
+      "scalable/apps/org.videolan.VLC.svg",
+      "scalable/apps/vlc.svg"
+    ],
+    "Maple-Poker": [
+      "scalable/apps/cards.svg",
+      "scalable/apps/gambit.svg"
+    ],
+    "Maple-PostgreSQL": [
+      "scalable/apps/pgadmin.svg",
+      "scalable/apps/pgadmin4.svg",
+      "scalable/apps/postgresql.svg"
+    ],
+    "Maple-Printer": [
+      "scalable/apps/cups.svg",
+      "scalable/apps/printer.svg",
+      "scalable/apps/system-config-printer.svg",
+      "scalable/places/printer-laser.svg",
+      "scalable/places/printer-network-symbolic.svg",
+      "scalable/places/printer-network.svg",
+      "scalable/places/printer-symbolic.svg",
+      "scalable/places/printer.svg"
+    ],
+    "Maple-Project": [
+      "scalable/apps/arbora.svg",
+      "scalable/apps/basecamp.svg"
+    ],
+    "Maple-Quill": [
+      "scalable/apps/omawrite.svg"
+    ],
+    "Maple-Qwen": [
+      "scalable/apps/omarchy-agent-qwen-logo.svg",
+      "scalable/apps/omarchy-agent-qwen.svg",
+      "scalable/apps/omarchy-models-qwen-logo.svg",
+      "scalable/apps/omarchy-models-qwen.svg",
+      "scalable/apps/qwen-code.svg",
+      "scalable/apps/qwen.svg"
+    ],
+    "Maple-Radio": [
+      "scalable/places/audio-card.svg",
+      "scalable/places/audio-radio.svg",
+      "scalable/places/audio-speakers.svg"
+    ],
+    "Maple-Router": [
+      "scalable/apps/network-manager.svg",
+      "scalable/apps/nm-applet.svg",
+      "scalable/apps/nm-connection-editor.svg",
+      "scalable/places/modem.svg",
+      "scalable/places/network-card.svg",
+      "scalable/places/network-modem.svg",
+      "scalable/places/network-router.svg",
+      "scalable/places/network-wireless-router.svg"
+    ],
+    "Maple-RubyMine": [
+      "scalable/apps/com.jetbrains.RubyMine.svg",
+      "scalable/apps/jetbrains-rubymine.svg",
+      "scalable/apps/rubymine.svg",
+      "scalable/apps/rubymine64.svg"
+    ],
+    "Maple-Screenshot": [
+      "scalable/apps/accessories-screenshot.svg",
+      "scalable/apps/flameshot.svg",
+      "scalable/apps/gnome-screenshot.svg",
+      "scalable/apps/omasnap.svg",
+      "scalable/apps/org.flameshot.Flameshot.svg",
+      "scalable/apps/org.kde.spectacle.svg",
+      "scalable/apps/spectacle.svg"
+    ],
+    "Maple-Server": [
+      "scalable/apps/hwloc.svg",
+      "scalable/apps/lstopo.svg",
+      "scalable/apps/omarchy-models-local-logo.svg",
+      "scalable/apps/omarchy-models-local.svg",
+      "scalable/places/computer-server.svg",
+      "scalable/places/server.svg"
+    ],
+    "Maple-Settings": [
+      "scalable/apps/applications-system.svg",
+      "scalable/apps/gnome-control-center.svg",
+      "scalable/apps/preferences-system.svg",
+      "scalable/apps/systemsettings.svg",
+      "scalable/apps/systemsettings5.svg",
+      "scalable/apps/systemsettings6.svg",
+      "scalable/apps/utilities-tweak-tool.svg",
+      "scalable/apps/xfce4-settings-manager.svg"
+    ],
+    "Maple-Signal": [
+      "scalable/apps/Signal.svg",
+      "scalable/apps/org.signal.Signal.svg",
+      "scalable/apps/signal-desktop.svg",
+      "scalable/apps/signal.svg"
+    ],
+    "Maple-Slack": [
+      "scalable/apps/Slack.svg",
+      "scalable/apps/com.slack.Slack.svg",
+      "scalable/apps/slack.svg"
+    ],
+    "Maple-Spotify": [
+      "scalable/apps/Spotify.svg",
+      "scalable/apps/com.spotify.Client.svg",
+      "scalable/apps/omarchy-spotify.svg",
+      "scalable/apps/spotify-client.svg",
+      "scalable/apps/spotify.svg"
+    ],
+    "Maple-Steam": [
+      "scalable/apps/Steam.svg",
+      "scalable/apps/com.valvesoftware.Steam.svg",
+      "scalable/apps/steam-native.svg",
+      "scalable/apps/steam-runtime.svg",
+      "scalable/apps/steam.svg"
+    ],
+    "Maple-SublimeText": [
+      "scalable/apps/com.sublimetext.four.svg",
+      "scalable/apps/com.sublimetext.three.svg",
+      "scalable/apps/subl.svg",
+      "scalable/apps/sublime-text.svg",
+      "scalable/apps/sublime_text.svg"
+    ],
+    "Maple-Sushi": [
+      "scalable/apps/rawmakase.svg"
+    ],
+    "Maple-T3CodeBadge": [
+      "scalable/apps/T3Code.svg",
+      "scalable/apps/com.t3tools.T3Code.desktop.svg",
+      "scalable/apps/com.t3tools.T3Code.svg",
+      "scalable/apps/t3-code.svg",
+      "scalable/apps/t3code.svg"
+    ],
+    "Maple-TaskList": [
+      "scalable/apps/task-list.svg",
+      "scalable/apps/tasks.svg"
+    ],
+    "Maple-Telescope": [
+      "scalable/apps/perplexity.svg"
+    ],
+    "Maple-Television": [
+      "scalable/apps/netflix.svg",
+      "scalable/apps/omaview.svg",
+      "scalable/places/display.svg",
+      "scalable/places/video-display-symbolic.svg",
+      "scalable/places/video-display.svg",
+      "scalable/places/video-television.svg"
+    ],
+    "Maple-Terminal": [
+      "scalable/apps/Alacritty.svg",
+      "scalable/apps/alacritty.svg",
+      "scalable/apps/com.github.wez.wezterm.svg",
+      "scalable/apps/com.mitchellh.ghostty.svg",
+      "scalable/apps/foot-server.svg",
+      "scalable/apps/foot.svg",
+      "scalable/apps/footclient.svg",
+      "scalable/apps/ghostty.svg",
+      "scalable/apps/gnome-terminal.svg",
+      "scalable/apps/kitty.svg",
+      "scalable/apps/konsole.svg",
+      "scalable/apps/omarchy-agent-commandcode-logo.svg",
+      "scalable/apps/omarchy-agent-commandcode.svg",
+      "scalable/apps/omarchy-terminal-logo.svg",
+      "scalable/apps/omarchy-terminal.svg",
+      "scalable/apps/org.gnome.Console.svg",
+      "scalable/apps/org.gnome.Terminal.svg",
+      "scalable/apps/org.kde.konsole.svg",
+      "scalable/apps/utilities-terminal.svg",
+      "scalable/apps/uxterm.svg",
+      "scalable/apps/wezterm.svg",
+      "scalable/apps/xfce4-terminal.svg",
+      "scalable/apps/xterm-color_48x48.svg",
+      "scalable/apps/xterm.svg"
+    ],
+    "Maple-Thunderbird": [
+      "scalable/apps/Thunderbird.svg",
+      "scalable/apps/org.mozilla.Thunderbird.svg",
+      "scalable/apps/thunderbird-esr.svg",
+      "scalable/apps/thunderbird.svg"
+    ],
+    "Maple-Todoist": [
+      "scalable/apps/Todoist.svg",
+      "scalable/apps/com.todoist.Todoist.svg",
+      "scalable/apps/todoist.svg"
+    ],
+    "Maple-Toolbox": [
+      "scalable/apps/CMakeSetup.svg",
+      "scalable/apps/applications-utilities.svg",
+      "scalable/apps/cmake-gui.svg",
+      "scalable/apps/cmake.svg"
+    ],
+    "Maple-Trash": [
+      "scalable/places/emptytrash.svg",
+      "scalable/places/folder-trash.svg",
+      "scalable/places/trash.svg",
+      "scalable/places/user-trash-empty.svg",
+      "scalable/places/user-trash-symbolic.svg",
+      "scalable/places/user-trash.svg"
+    ],
+    "Maple-TrashFull": [
+      "scalable/places/folder-trash-full.svg",
+      "scalable/places/trash-full.svg",
+      "scalable/places/user-trash-full-symbolic.svg",
+      "scalable/places/user-trash-full.svg"
+    ],
+    "Maple-Twitch": [
+      "scalable/apps/twitch.svg"
+    ],
+    "Maple-Typewriter": [
+      "scalable/apps/accessories-text-editor.svg",
+      "scalable/apps/gedit.svg",
+      "scalable/apps/kate.svg",
+      "scalable/apps/mousepad.svg",
+      "scalable/apps/org.gnome.TextEditor.svg",
+      "scalable/apps/org.kde.kate.svg",
+      "scalable/apps/org.xfce.mousepad.svg",
+      "scalable/apps/plain.svg"
+    ],
+    "Maple-Underlords": [
+      "scalable/apps/dota-underlords.svg",
+      "scalable/apps/steam_icon_1046930.svg",
+      "scalable/apps/underlords.svg"
+    ],
+    "Maple-VSCode": [
+      "scalable/apps/code-insiders.svg",
+      "scalable/apps/code-oss.svg",
+      "scalable/apps/code.svg",
+      "scalable/apps/codium.svg",
+      "scalable/apps/com.visualstudio.code.svg",
+      "scalable/apps/com.vscodium.codium.svg",
+      "scalable/apps/visual-studio-code.svg",
+      "scalable/apps/vscode.svg",
+      "scalable/apps/vscodium.svg"
+    ],
+    "Maple-Vinyl": [
+      "scalable/places/drive-optical-symbolic.svg",
+      "scalable/places/drive-optical.svg",
+      "scalable/places/media-optical-audio.svg",
+      "scalable/places/media-optical-blu-ray.svg",
+      "scalable/places/media-optical-cd-audio.svg",
+      "scalable/places/media-optical-cd-rom.svg",
+      "scalable/places/media-optical-cd.svg",
+      "scalable/places/media-optical-data.svg",
+      "scalable/places/media-optical-dvd.svg",
+      "scalable/places/media-optical-mixed-cd.svg",
+      "scalable/places/media-optical-recordable.svg",
+      "scalable/places/media-optical-video.svg",
+      "scalable/places/media-optical.svg"
+    ],
+    "Maple-WPT": [
+      "scalable/apps/clubwpt-gold.svg",
+      "scalable/apps/clubwpt.svg",
+      "scalable/apps/wpt.svg"
+    ],
+    "Maple-WebBrowser": [
+      "scalable/apps/app.zen_browser.zen.svg",
+      "scalable/apps/brave-browser.svg",
+      "scalable/apps/brave-desktop.svg",
+      "scalable/apps/brave-origin.svg",
+      "scalable/apps/brave.svg",
+      "scalable/apps/com.brave.Browser.svg",
+      "scalable/apps/internet-web-browser.svg",
+      "scalable/apps/microsoft-edge.svg",
+      "scalable/apps/omarchy-browser.svg",
+      "scalable/apps/web-browser.svg",
+      "scalable/apps/zen-browser.svg"
+    ],
+    "Maple-WhatsApp": [
+      "scalable/apps/WhatsApp.svg",
+      "scalable/apps/whatsapp-desktop.svg",
+      "scalable/apps/whatsapp-web.svg",
+      "scalable/apps/whatsapp.svg"
+    ],
+    "Maple-Windscribe": [
+      "scalable/apps/com.windscribe.Windscribe.svg",
+      "scalable/apps/windscribe-cli.svg",
+      "scalable/apps/windscribe.svg"
+    ],
+    "Maple-Worker": [
+      "scalable/apps/omarchy-models-nvidia-logo.svg",
+      "scalable/apps/omarchy-models-nvidia.svg"
+    ],
+    "Maple-X": [
+      "scalable/apps/X.svg",
+      "scalable/apps/twitter.svg",
+      "scalable/apps/x.com.svg",
+      "scalable/apps/x.svg"
+    ],
+    "Maple-Xbox": [
+      "scalable/apps/xbox-cloud-gaming.svg",
+      "scalable/apps/xbox.svg"
+    ],
+    "Maple-YouTube": [
+      "scalable/apps/YouTube.svg",
+      "scalable/apps/youtube.svg"
+    ],
+    "Maple-YouTubeMusic": [
+      "scalable/apps/YouTubeMusic.svg",
+      "scalable/apps/com.github.th_ch.youtube_music.svg",
+      "scalable/apps/youtube-music.svg",
+      "scalable/apps/youtube_music.svg"
+    ],
+    "Maple-Zed": [
+      "scalable/apps/dev.zed.Zed-Preview.svg",
+      "scalable/apps/dev.zed.Zed.svg",
+      "scalable/apps/zed-editor.svg",
+      "scalable/apps/zed.svg"
+    ],
+    "Maple-Zoom": [
+      "scalable/apps/Zoom.svg",
+      "scalable/apps/ZoomLauncher.svg",
+      "scalable/apps/us.zoom.Zoom.svg",
+      "scalable/apps/zoom.svg"
+    ]
+  }
+}

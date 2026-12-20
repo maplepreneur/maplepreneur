@@ -1,0 +1,63 @@
+<p align="center">
+  <img src="PNG/Maple-Cabin.png" alt="" width="64" height="64">
+  <img src="PNG/Maple-Campfire.png" alt="" width="64" height="64">
+  <img src="PNG/Maple-Leaf.png" alt="" width="64" height="64">
+  <img src="PNG/Maple-Terminal.png" alt="" width="64" height="64">
+  <img src="PNG/Maple-Books.png" alt="" width="64" height="64">
+</p>
+
+# Maplepreneur icons
+
+**593 pixel illustrations** in 19 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
+
+[Live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library) · [Watch the motion sampler](Motion/Maplepreneur-Icons-in-Motion.mp4) · [Preview sheets](#preview-sheets) · [File formats](#file-formats)
+
+## Browse
+
+| Preview | Collection | Icons | Loops |
+| :--- | :--- | ---: | ---: |
+| <img src="PNG/Maple-Leaf.png" alt="" width="32" height="32"> <img src="PNG/Maple-Notebook.png" alt="" width="32" height="32"> <img src="PNG/Maple-Headphones.png" alt="" width="32" height="32"> | **[Brand and creative work](gallery/brand-and-creative-work.md)** | 38 | 38 |
+| <img src="PNG/Maple-Ruby.png" alt="" width="32" height="32"> <img src="PNG/Maple-Codex.png" alt="" width="32" height="32"> <img src="PNG/Maple-Linux.png" alt="" width="32" height="32"> | **[Code and AI](gallery/code-and-ai.md)** | 32 | 32 |
+| <img src="PNG/Maple-Server.png" alt="" width="32" height="32"> <img src="PNG/Maple-PostgreSQL.png" alt="" width="32" height="32"> <img src="PNG/Maple-Bug.png" alt="" width="32" height="32"> | **[Infrastructure and security](gallery/infrastructure-and-security.md)** | 34 | 34 |
+| <img src="PNG/Maple-Membase.png" alt="" width="32" height="32"> <img src="PNG/Maple-StockChart.png" alt="" width="32" height="32"> <img src="PNG/Maple-Bitcoin.png" alt="" width="32" height="32"> | **[Business and money](gallery/business-and-money.md)** | 31 | 31 |
+| <img src="PNG/Maple-Discord.png" alt="" width="32" height="32"> <img src="PNG/Maple-YouTube.png" alt="" width="32" height="32"> <img src="PNG/Maple-ChessKnight.png" alt="" width="32" height="32"> | **[Social media and games](gallery/social-media-and-games.md)** | 37 | 37 |
+| <img src="PNG/Maple-JaysCap.png" alt="" width="32" height="32"> <img src="PNG/Maple-Hockey.png" alt="" width="32" height="32"> <img src="PNG/Maple-Spurs.png" alt="" width="32" height="32"> | **[Sports and fitness](gallery/sports-and-fitness.md)** | 34 | 34 |
+| <img src="PNG/Maple-Married.png" alt="" width="32" height="32"> <img src="PNG/Maple-TeddyBear.png" alt="" width="32" height="32"> <img src="PNG/Maple-Evie.png" alt="" width="32" height="32"> | **[Family and celebrations](gallery/family-and-celebrations.md)** | 14 | 14 |
+| <img src="PNG/Maple-TimsCup.png" alt="" width="32" height="32"> <img src="PNG/Maple-Taco.png" alt="" width="32" height="32"> <img src="PNG/Maple-MapleSyrup.png" alt="" width="32" height="32"> | **[Food and drink](gallery/food-and-drink.md)** | 26 | 26 |
+| <img src="PNG/Maple-CNTower.png" alt="" width="32" height="32"> <img src="PNG/Maple-Frontenac.png" alt="" width="32" height="32"> <img src="PNG/Maple-HighlandCastle.png" alt="" width="32" height="32"> | **[Places and travel](gallery/places-and-travel.md)** | 26 | 26 |
+| <img src="PNG/Maple-Canoe.png" alt="" width="32" height="32"> <img src="PNG/Maple-Moose.png" alt="" width="32" height="32"> <img src="PNG/Maple-Loon.png" alt="" width="32" height="32"> | **[Nature and the outdoors](gallery/nature-and-the-outdoors.md)** | 32 | 32 |
+| <img src="PNG/Maple-ChristmasTree.png" alt="" width="32" height="32"> <img src="PNG/Maple-Tulip.png" alt="" width="32" height="32"> <img src="PNG/Maple-Pumpkin.png" alt="" width="32" height="32"> | **[Seasons and holidays](gallery/seasons-and-holidays.md)** | 28 | 27 |
+| <img src="PNG/Maple-Cross.png" alt="" width="32" height="32"> <img src="PNG/Maple-OpenBible.png" alt="" width="32" height="32"> <img src="PNG/Maple-Dove.png" alt="" width="32" height="32"> | **[Christianity](gallery/christianity.md)** | 17 | 17 |
+| <img src="PNG/Maple-StoicBust.png" alt="" width="32" height="32"> <img src="PNG/Maple-StoicScales.png" alt="" width="32" height="32"> <img src="PNG/Maple-AmorFati.png" alt="" width="32" height="32"> | **[Stoicism](gallery/stoicism.md)** | 6 | 6 |
+| <img src="PNG/Maple-FloorballStick.png" alt="" width="32" height="32"> <img src="PNG/Maple-GoalieMask.png" alt="" width="32" height="32"> <img src="PNG/Maple-KeeperGloves.png" alt="" width="32" height="32"> | **[Floorball and goalkeeping](gallery/floorball-and-goalkeeping.md)** | 18 | 18 |
+| <img src="PNG/Maple-FolderOpen.png" alt="" width="32" height="32"> <img src="PNG/Maple-FileCode.png" alt="" width="32" height="32"> <img src="PNG/Maple-FlashDrive.png" alt="" width="32" height="32"> | **[Files and folders](gallery/files-and-folders.md)** | 36 | 36 |
+| <img src="PNG/Maple-Signal.png" alt="" width="32" height="32"> <img src="PNG/Maple-Neovim.png" alt="" width="32" height="32"> <img src="PNG/Maple-OBSStudio.png" alt="" width="32" height="32"> | **[Desktop apps](gallery/desktop-apps.md)** | 28 | 28 |
+| <img src="PNG/Maple-GoogleMaps.png" alt="" width="32" height="32"> <img src="PNG/Maple-TaskList.png" alt="" width="32" height="32"> <img src="PNG/Maple-Kanban.png" alt="" width="32" height="32"> | **[Google and vault tools](gallery/google-and-vault-tools.md)** | 22 | 22 |
+| <img src="PNG/Maple-BrushTeeth.png" alt="" width="32" height="32"> <img src="PNG/Maple-DrinkWater.png" alt="" width="32" height="32"> <img src="PNG/Maple-RevealFile.png" alt="" width="32" height="32"> | **[Habits and file controls](gallery/habits-and-file-controls.md)** | 12 | — |
+| <img src="PNG/Maple-BarWifi4.png" alt="" width="32" height="32"> <img src="PNG/Maple-BarVolume3.png" alt="" width="32" height="32"> <img src="PNG/Maple-BarCharge6.png" alt="" width="32" height="32"> | **[Omarchy status icons](gallery/omarchy-status-icons.md)** | 122 | — |
+
+## File formats
+
+- [PNG](PNG/) gives you a transparent 256 × 256 px still. Try 32 or 64 px in a note and 16 or 32 px for the desktop controls.
+- [SVG](SVG/) keeps the original pixel grid and solid colours editable. Use whole multiples of the grid size when exporting.
+- [Motion](Motion/) has 458 four-second GIFs at 256 px. Twelve also come in 1024 px for larger layouts. The gallery uses still previews so you can choose which loops to play.
+
+[Rebuild an animation](../tools/icon-motion/README.md) as a website GIF, social GIF, WebM overlay or ProRes 4444 video.
+
+For an Obsidian embed, copy the image into your vault and use `![[Maple-Cabin.png|64]]`. To animate the cabin, use `![[Maple-Cabin-Motion.gif|64]]` with its matching GIF.
+
+## Preview sheets
+
+The original sheets group designs by the sets in which they first appeared. The [category pages](#browse) include the newer additions.
+
+[Originals](Sheets/Maplepreneur-Icon-Sheet.png) · [Desk and trail](Sheets/Maplepreneur-Icon-Sheet-2.png) · [Interests](Sheets/Maplepreneur-Icon-Sheet-3.png) · [Field notes](Sheets/Maplepreneur-Icon-Sheet-4.png) · [Seasons](Sheets/Maplepreneur-Icon-Sheet-5.png) · [Food](Sheets/Maplepreneur-Icon-Sheet-6.png)
+
+[Family and interests](Sheets/Maplepreneur-Icon-Sheet-7.png) · [Places](Sheets/Maplepreneur-Icon-Sheet-8.png) · [Infrastructure and extras](Sheets/Maplepreneur-Icon-Sheet-9.png) · [Schools, weddings and markets](Sheets/Maplepreneur-Icon-Sheet-10.png) · [Christmas, Toronto and Christianity](Sheets/Maplepreneur-Icon-Sheet-11.png) · [Tools, security and Stoicism](Sheets/Maplepreneur-Icon-Sheet-12.png)
+
+[Faith and favourites](Sheets/Maplepreneur-Icon-Sheet-13.png) · [Goalkeepers and floorball](Sheets/Maplepreneur-Icon-Sheet-14.png) · [Files and folders](Sheets/Maplepreneur-Icon-Sheet-15.png) · [Desktop apps](Sheets/Maplepreneur-Icon-Sheet-16.png) · [Google apps](Sheets/Maplepreneur-Icon-Sheet-17.png) · [Vault tools](Sheets/Maplepreneur-Icon-Sheet-18.png)
+
+## Artwork and permissions
+
+© 2026 Maplepreneur™. Please [ask before reusing the artwork](https://x.com/Maplepreneur). Third-party names and marks belong to their respective owners.
+
+[File checksums](SHA256SUMS) · Run `sha256sum -c SHA256SUMS` from this directory to verify the collection.

@@ -1,0 +1,105 @@
+{
+  "dark": {
+    "ink": "#FCFCFA",
+    "paper": "#221F22",
+    "panel": "#2D2A2E",
+    "recess": "#19181A",
+    "rule": "#454146",
+    "muted": "#C1C0C0",
+    "dim": "#A9A5AC",
+    "red": "#FF6188",
+    "orange": "#FC9867",
+    "yellow": "#FFD866",
+    "green": "#A9DC76",
+    "cyan": "#78DCE8",
+    "purple": "#AB9DF2"
+  },
+  "light": {
+    "ink": "#302B30",
+    "paper": "#FCFAF6",
+    "panel": "#F5F1EE",
+    "recess": "#F0EBEA",
+    "rule": "#D9D2D6",
+    "muted": "#554F58",
+    "dim": "#706773",
+    "red": "#B22653",
+    "orange": "#A24718",
+    "yellow": "#855A00",
+    "green": "#48711B",
+    "cyan": "#086B79",
+    "purple": "#6445B4"
+  },
+  "illustrations": {
+    "Maple-Leaf": [
+      "#FF6188",
+      "#ED416C",
+      "#FF9C84"
+    ],
+    "Blog-Books": [
+      "#1B1524",
+      "#FFAF94",
+      "#FF6188",
+      "#FFF7D9",
+      "#DC436D",
+      "#682650",
+      "#AD6F68",
+      "#D9987A",
+      "#99345E",
+      "#FFDFAD",
+      "#FFD866",
+      "#FC9867",
+      "#B86146",
+      "#AB9DF2",
+      "#DBC3FF",
+      "#8164C4",
+      "#3D2A5D",
+      "#5C417E"
+    ],
+    "Notes-Notebook": [
+      "#1B1524",
+      "#FFF7D9",
+      "#C4C4E5",
+      "#C7FFEF",
+      "#807D9F",
+      "#78DCE8",
+      "#34A4B8",
+      "#246078",
+      "#FFAF94",
+      "#FF6188",
+      "#DC436D",
+      "#434168",
+      "#FFD866",
+      "#FC9867",
+      "#B86146",
+      "#FFDFAD",
+      "#1B3D54",
+      "#D9987A"
+    ]
+  },
+  "nightPosts": {
+    "Nightfall": {
+      "background": "#221B3A",
+      "accent": "#AB9DF2"
+    },
+    "Pine": {
+      "background": "#112D25",
+      "accent": "#A9DC76"
+    },
+    "Mulberry": {
+      "background": "#36182A",
+      "accent": "#FF6188"
+    },
+    "Deep Lake": {
+      "background": "#102839",
+      "accent": "#78DCE8"
+    },
+    "Lamplight": {
+      "background": "#2E241B",
+      "accent": "#FFD866"
+    },
+    "Embers": {
+      "background": "#361D1C",
+      "accent": "#FC9867"
+    }
+  }
+}
