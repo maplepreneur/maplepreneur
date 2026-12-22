@@ -184,7 +184,6 @@
       "applications-development.svg",
       "emacs.svg",
       "helix.svg",
-      "herdr-app.svg",
       "herdr.svg",
       "omarchy-agent-devin-logo.svg",
       "omarchy-agent-devin.svg",
@@ -428,6 +427,9 @@
     ],
     "Maple-Headphones": [
       "flowtunes.svg"
+    ],
+    "Maple-Herdr": [
+      "herdr-app.svg"
     ],
     "Maple-Idea": [
       "omarchy-agent-amp-logo.svg",
@@ -1133,7 +1135,6 @@
       "scalable/apps/applications-development.svg",
       "scalable/apps/emacs.svg",
       "scalable/apps/helix.svg",
-      "scalable/apps/herdr-app.svg",
       "scalable/apps/herdr.svg",
       "scalable/apps/omarchy-agent-devin-logo.svg",
       "scalable/apps/omarchy-agent-devin.svg",
@@ -2074,6 +2075,9 @@
     "Maple-Heart": [
       "scalable/places/favorites.svg",
       "scalable/places/user-bookmarks.svg"
+    ],
+    "Maple-Herdr": [
+      "scalable/apps/herdr-app.svg"
     ],
     "Maple-Idea": [
       "scalable/apps/omarchy-agent-amp-logo.svg",
