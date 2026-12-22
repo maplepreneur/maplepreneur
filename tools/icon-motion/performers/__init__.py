@@ -1,23 +1,25 @@
-"""Four-second loops. Each renderer controls its own timing and registration."""
+"""Each four-second animation owns the timing of its individual parts."""
 import numpy as np
-from . import reactions
+from . import business, dots, drinks, fun, pastimes, reactions
 
-REACTIONS = {name for name, _ in reactions.items}
-FUN = {bot+prop for bot in ('Kimi', 'GrokBot') for prop in (
-    'Poker', 'Chess', 'MagicCards', 'Hearthstone', 'Beer', 'Wine',
-    'Sceptres', 'BlueJays', 'Spurs', 'Raptors', 'TorontoFC')}
-PASTIMES = {'KimiCoffee', 'GrokBotMorning', 'KimiTims', 'GrokBotTims',
-            'KimiHockey', 'GrokBotHockey', 'KimiSkates', 'GrokBotGoalie'}
-NAMES = REACTIONS | FUN | PASTIMES
+# Use the artists' catalogues directly so adding a new drawing does not
+# require another list of names in the GIF and video exporters.
+_RENDER = {name: pastimes.draw for name in pastimes.ROWS}
+for module, items in (
+    (reactions, reactions.items),
+    (fun, fun.ITEMS),
+    (dots, dots.ITEMS),
+    (drinks, drinks.ITEMS),
+    (business, business.items),
+):
+    for name, _ in items:
+        if name in _RENDER:
+            raise ValueError(f"Duplicate animation for {name}")
+        _RENDER[name] = module.draw
+NAMES = frozenset(_RENDER)
 
 
 def frame(name, seconds):
-    if name in REACTIONS:
-        renderer = reactions
-    elif name in FUN:
-        from . import fun as renderer
-    else:
-        from . import pastimes as renderer
-    art = np.array(renderer.draw(name, seconds % 4))
+    art = np.array(_RENDER[name](name, seconds % 4))
     art[art[:, :, 3] == 0] = 0
     return art

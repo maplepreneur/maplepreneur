@@ -75,6 +75,17 @@ class WebKitTest(unittest.TestCase):
         self.assertEqual(self.by_name['TorontoFC']['group'], 'Toronto FC')
         self.assertEqual(self.by_name['CanadaSoccer']['group'], 'Canada Soccer')
 
+    def test_assistants_and_projects(self):
+        for prefix in ('Dot', 'Kimi', 'GrokBot'):
+            for suffix in ('LaughCry', 'Baking', 'Poker', 'CoffeeSip', 'Starbucks', 'BubbleTea'):
+                self.assertTrue(self.by_name[prefix + suffix]['motion'])
+        for project in ('Membase', 'Voxel North'):
+            original = self.by_name[project.replace(' ', '')]
+            self.assertEqual(original['group'], 'Business and commerce')
+            scenes = [entry for entry in self.icons if entry['group'] == project]
+            self.assertGreaterEqual(len(scenes), 8)
+            self.assertTrue(all(entry['motion'] for entry in scenes))
+
     def test_rebuild_and_packages(self):
         with TemporaryDirectory() as temp:
             out = Path(temp)

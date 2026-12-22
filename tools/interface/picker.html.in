@@ -295,6 +295,13 @@ for (const item of icons) {
   const keys = [item.slug, ...item.aliases];
   const tags = [];
   if (item.group.endsWith(' in Canada')) tags.push('canadian hockey winter');
+  if (item.group.startsWith('Dot ')) tags.push('chatgpt crowned assistant');
+  if (item.group.endsWith(' drinks')) tags.push('sip drinking cafe');
+  if (item.name.endsWith('CoffeeSip')) tags.push('latte mug');
+  if (item.name.endsWith('BubbleTea')) tags.push('boba pearls');
+  if (item.name.endsWith('Starbucks')) tags.push('coffee takeaway');
+  if (item.group === 'Membase') tags.push('community membership');
+  if (item.group === 'Voxel North') tags.push('studio business');
   if (item.group.endsWith(' reactions')) tags.push('emoji emote face');
   if (item.group.endsWith(' team gear')) tags.push('jersey sports');
   if (item.group === 'Toronto FC' || item.group === 'Canada Soccer') tags.push('football soccer');
@@ -322,13 +329,16 @@ function inSet(item, key) {
     case 'Canada': return group.endsWith(' in Canada');
     case 'Reactions': return group.endsWith(' reactions');
     case 'Hobbies': return group.endsWith(' hobbies');
+    case 'Drinks': return group.endsWith(' drinks');
+    case 'Membase':
+    case 'Voxel North': return item.name === key.replace(' ', '') || group === key;
     case 'Team gear': return group.endsWith(' team gear');
     case 'Soccer': return group === 'Toronto FC' || group === 'Canada Soccer';
     default: return group === key || group.startsWith(key + ' ');
   }
 }
-const families = ['', 'Kimi', 'Grok Bot', 'Reactions', 'Hobbies', 'Team gear',
-                  'Soccer', 'Canada', 'Dot', 'Herdr', 'Tailscale'];
+const families = ['', 'Kimi', 'Grok Bot', 'Dot', 'Reactions', 'Hobbies', 'Drinks',
+                  'Membase', 'Voxel North', 'Team gear', 'Soccer', 'Canada', 'Herdr', 'Tailscale'];
 if (embedded) {
   document.documentElement.classList.add('embed');
   el('format').value = 'obsidian';

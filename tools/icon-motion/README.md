@@ -1,6 +1,6 @@
 # Maplepreneur motion exports
 
-Rebuild the [618 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
+Rebuild the [661 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
 
 ## Export a loop
 
@@ -34,7 +34,15 @@ uv run tools/icon-motion/motion.py --all --output "$HOME/Maplepreneur-Loops"
 
 ## Reactions and action poses
 
-Try `uv run tools/icon-motion/motion.py KimiLaughCry GrokBotGoalie --formats site --output ./match-day` in a fresh location. [Reactions](performers/reactions.py) redraw faces, tears and props on the native grid. [Game night and team gear](performers/fun.py) time each bounce, toss and wave separately. The [coffee and ice routines](performers/pastimes.py) use layers from the [original pixel drawings](performers/pastimes.png). These 54 clips control their own movement in every output format. The hawk, fan eagle and World Cup moose stay still.
+Try `uv run tools/icon-motion/motion.py KimiLaughCry GrokBotGoalie --formats site --output ./match-day` in a fresh location. [Reactions](performers/reactions.py) redraw faces, tears and props on the native grid. [Game night and team gear](performers/fun.py) time each bounce, toss and wave separately. The [coffee and ice routines](performers/pastimes.py) use layers from the [original pixel drawings](performers/pastimes.png). These 97 clips control their own movement in every output format. The hawk, fan eagle and World Cup moose stay still.
+
+[Crowned Dot](performers/dots.py) shares the reaction and game night sets. In [Coffee and bubble tea](performers/drinks.py), each character lifts a drink and takes a sip. The [Membase and Voxel North](performers/business.py) clips include a ticket scanner, a ballot, a compass and a rocket.
+
+For a video timeline, export a small selection with transparency. Place the MOV track above your footage or use WebM as a looping source in OBS.
+
+```sh
+uv run tools/icon-motion/motion.py DotHeartEyes KimiCoffeeSip GrokBotBubbleTea MembaseEvent VoxelNorthLaunch --formats mov,webm --output ./article-overlays
+```
 
 ## How the files match
 

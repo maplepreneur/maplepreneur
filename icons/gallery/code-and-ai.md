@@ -2,9 +2,9 @@
 
 # Code and AI
 
-**180 icons** · **178 loops**
+**207 icons** · **205 loops**
 
-[AI assistants](#ai-assistants) · [Grok Bot automation](#grok-bot-automation) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools)
+[AI assistants](#ai-assistants) · [Grok Bot automation](#grok-bot-automation) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools)
 
 ## AI assistants
 
@@ -234,6 +234,58 @@
 | [<img src="../PNG/Maple-GrokBotSpurs.png" alt="Grok Bot · Tottenham Hotspur" width="64" height="64">](../PNG/Maple-GrokBotSpurs.png) | Grok Bot · Tottenham Hotspur | [PNG](../PNG/Maple-GrokBotSpurs.png) · [SVG](../SVG/Maple-GrokBotSpurs.svg) | [GIF](../Motion/Maple-GrokBotSpurs-Motion.gif) |
 | [<img src="../PNG/Maple-GrokBotRaptors.png" alt="Grok Bot · Toronto Raptors" width="64" height="64">](../PNG/Maple-GrokBotRaptors.png) | Grok Bot · Toronto Raptors | [PNG](../PNG/Maple-GrokBotRaptors.png) · [SVG](../SVG/Maple-GrokBotRaptors.svg) | [GIF](../Motion/Maple-GrokBotRaptors-Motion.gif) |
 | [<img src="../PNG/Maple-GrokBotTorontoFC.png" alt="Grok Bot · Toronto FC" width="64" height="64">](../PNG/Maple-GrokBotTorontoFC.png) | Grok Bot · Toronto FC | [PNG](../PNG/Maple-GrokBotTorontoFC.png) · [SVG](../SVG/Maple-GrokBotTorontoFC.svg) | [GIF](../Motion/Maple-GrokBotTorontoFC-Motion.gif) |
+
+## Dot reactions
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-DotBaking.png" alt="Dot baking" width="64" height="64">](../PNG/Maple-DotBaking.png) | Dot baking | [PNG](../PNG/Maple-DotBaking.png) · [SVG](../SVG/Maple-DotBaking.svg) | [GIF](../Motion/Maple-DotBaking-Motion.gif) |
+| [<img src="../PNG/Maple-DotHeartEyes.png" alt="Dot heart eyes" width="64" height="64">](../PNG/Maple-DotHeartEyes.png) | Dot heart eyes | [PNG](../PNG/Maple-DotHeartEyes.png) · [SVG](../SVG/Maple-DotHeartEyes.svg) | [GIF](../Motion/Maple-DotHeartEyes-Motion.gif) |
+| [<img src="../PNG/Maple-DotAngry.png" alt="Dot angry" width="64" height="64">](../PNG/Maple-DotAngry.png) | Dot angry | [PNG](../PNG/Maple-DotAngry.png) · [SVG](../SVG/Maple-DotAngry.svg) | [GIF](../Motion/Maple-DotAngry-Motion.gif) |
+| [<img src="../PNG/Maple-DotJoy.png" alt="Dot joy" width="64" height="64">](../PNG/Maple-DotJoy.png) | Dot joy | [PNG](../PNG/Maple-DotJoy.png) · [SVG](../SVG/Maple-DotJoy.svg) | [GIF](../Motion/Maple-DotJoy-Motion.gif) |
+| [<img src="../PNG/Maple-DotLaugh.png" alt="Dot laughing" width="64" height="64">](../PNG/Maple-DotLaugh.png) | Dot laughing | [PNG](../PNG/Maple-DotLaugh.png) · [SVG](../SVG/Maple-DotLaugh.svg) | [GIF](../Motion/Maple-DotLaugh-Motion.gif) |
+| [<img src="../PNG/Maple-DotSick.png" alt="Dot sick" width="64" height="64">](../PNG/Maple-DotSick.png) | Dot sick | [PNG](../PNG/Maple-DotSick.png) · [SVG](../SVG/Maple-DotSick.svg) | [GIF](../Motion/Maple-DotSick-Motion.gif) |
+| [<img src="../PNG/Maple-DotSad.png" alt="Dot sad" width="64" height="64">](../PNG/Maple-DotSad.png) | Dot sad | [PNG](../PNG/Maple-DotSad.png) · [SVG](../SVG/Maple-DotSad.svg) | [GIF](../Motion/Maple-DotSad-Motion.gif) |
+| [<img src="../PNG/Maple-DotSweat.png" alt="Dot nervous smile" width="64" height="64">](../PNG/Maple-DotSweat.png) | Dot nervous smile | [PNG](../PNG/Maple-DotSweat.png) · [SVG](../SVG/Maple-DotSweat.svg) | [GIF](../Motion/Maple-DotSweat-Motion.gif) |
+| [<img src="../PNG/Maple-DotLaughCry.png" alt="Dot laughing to tears" width="64" height="64">](../PNG/Maple-DotLaughCry.png) | Dot laughing to tears | [PNG](../PNG/Maple-DotLaughCry.png) · [SVG](../SVG/Maple-DotLaughCry.svg) | [GIF](../Motion/Maple-DotLaughCry-Motion.gif) |
+| [<img src="../PNG/Maple-DotShock.png" alt="Dot shocked" width="64" height="64">](../PNG/Maple-DotShock.png) | Dot shocked | [PNG](../PNG/Maple-DotShock.png) · [SVG](../SVG/Maple-DotShock.svg) | [GIF](../Motion/Maple-DotShock-Motion.gif) |
+| [<img src="../PNG/Maple-DotWink.png" alt="Dot wink" width="64" height="64">](../PNG/Maple-DotWink.png) | Dot wink | [PNG](../PNG/Maple-DotWink.png) · [SVG](../SVG/Maple-DotWink.svg) | [GIF](../Motion/Maple-DotWink-Motion.gif) |
+| [<img src="../PNG/Maple-DotMischief.png" alt="Dot mischief" width="64" height="64">](../PNG/Maple-DotMischief.png) | Dot mischief | [PNG](../PNG/Maple-DotMischief.png) · [SVG](../SVG/Maple-DotMischief.svg) | [GIF](../Motion/Maple-DotMischief-Motion.gif) |
+
+## Dot hobbies
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-DotPoker.png" alt="Dot · Poker" width="64" height="64">](../PNG/Maple-DotPoker.png) | Dot · Poker | [PNG](../PNG/Maple-DotPoker.png) · [SVG](../SVG/Maple-DotPoker.svg) | [GIF](../Motion/Maple-DotPoker-Motion.gif) |
+| [<img src="../PNG/Maple-DotChess.png" alt="Dot · Chess" width="64" height="64">](../PNG/Maple-DotChess.png) | Dot · Chess | [PNG](../PNG/Maple-DotChess.png) · [SVG](../SVG/Maple-DotChess.svg) | [GIF](../Motion/Maple-DotChess-Motion.gif) |
+| [<img src="../PNG/Maple-DotMagicCards.png" alt="Dot · Magic the Gathering" width="64" height="64">](../PNG/Maple-DotMagicCards.png) | Dot · Magic the Gathering | [PNG](../PNG/Maple-DotMagicCards.png) · [SVG](../SVG/Maple-DotMagicCards.svg) | [GIF](../Motion/Maple-DotMagicCards-Motion.gif) |
+| [<img src="../PNG/Maple-DotHearthstone.png" alt="Dot · Hearthstone" width="64" height="64">](../PNG/Maple-DotHearthstone.png) | Dot · Hearthstone | [PNG](../PNG/Maple-DotHearthstone.png) · [SVG](../SVG/Maple-DotHearthstone.svg) | [GIF](../Motion/Maple-DotHearthstone-Motion.gif) |
+| [<img src="../PNG/Maple-DotBeer.png" alt="Dot · Beer" width="64" height="64">](../PNG/Maple-DotBeer.png) | Dot · Beer | [PNG](../PNG/Maple-DotBeer.png) · [SVG](../SVG/Maple-DotBeer.svg) | [GIF](../Motion/Maple-DotBeer-Motion.gif) |
+| [<img src="../PNG/Maple-DotWine.png" alt="Dot · Wine" width="64" height="64">](../PNG/Maple-DotWine.png) | Dot · Wine | [PNG](../PNG/Maple-DotWine.png) · [SVG](../SVG/Maple-DotWine.svg) | [GIF](../Motion/Maple-DotWine-Motion.gif) |
+
+## Kimi drinks
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-KimiCoffeeSip.png" alt="Kimi · Coffee sip" width="64" height="64">](../PNG/Maple-KimiCoffeeSip.png) | Kimi · Coffee sip | [PNG](../PNG/Maple-KimiCoffeeSip.png) · [SVG](../SVG/Maple-KimiCoffeeSip.svg) | [GIF](../Motion/Maple-KimiCoffeeSip-Motion.gif) |
+| [<img src="../PNG/Maple-KimiStarbucks.png" alt="Kimi · Starbucks" width="64" height="64">](../PNG/Maple-KimiStarbucks.png) | Kimi · Starbucks | [PNG](../PNG/Maple-KimiStarbucks.png) · [SVG](../SVG/Maple-KimiStarbucks.svg) | [GIF](../Motion/Maple-KimiStarbucks-Motion.gif) |
+| [<img src="../PNG/Maple-KimiBubbleTea.png" alt="Kimi · Bubble tea" width="64" height="64">](../PNG/Maple-KimiBubbleTea.png) | Kimi · Bubble tea | [PNG](../PNG/Maple-KimiBubbleTea.png) · [SVG](../SVG/Maple-KimiBubbleTea.svg) | [GIF](../Motion/Maple-KimiBubbleTea-Motion.gif) |
+
+## Grok Bot drinks
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-GrokBotCoffeeSip.png" alt="Grok Bot · Coffee sip" width="64" height="64">](../PNG/Maple-GrokBotCoffeeSip.png) | Grok Bot · Coffee sip | [PNG](../PNG/Maple-GrokBotCoffeeSip.png) · [SVG](../SVG/Maple-GrokBotCoffeeSip.svg) | [GIF](../Motion/Maple-GrokBotCoffeeSip-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotStarbucks.png" alt="Grok Bot · Starbucks" width="64" height="64">](../PNG/Maple-GrokBotStarbucks.png) | Grok Bot · Starbucks | [PNG](../PNG/Maple-GrokBotStarbucks.png) · [SVG](../SVG/Maple-GrokBotStarbucks.svg) | [GIF](../Motion/Maple-GrokBotStarbucks-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotBubbleTea.png" alt="Grok Bot · Bubble tea" width="64" height="64">](../PNG/Maple-GrokBotBubbleTea.png) | Grok Bot · Bubble tea | [PNG](../PNG/Maple-GrokBotBubbleTea.png) · [SVG](../SVG/Maple-GrokBotBubbleTea.svg) | [GIF](../Motion/Maple-GrokBotBubbleTea-Motion.gif) |
+
+## Dot drinks
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-DotCoffeeSip.png" alt="Dot · Coffee sip" width="64" height="64">](../PNG/Maple-DotCoffeeSip.png) | Dot · Coffee sip | [PNG](../PNG/Maple-DotCoffeeSip.png) · [SVG](../SVG/Maple-DotCoffeeSip.svg) | [GIF](../Motion/Maple-DotCoffeeSip-Motion.gif) |
+| [<img src="../PNG/Maple-DotStarbucks.png" alt="Dot · Starbucks" width="64" height="64">](../PNG/Maple-DotStarbucks.png) | Dot · Starbucks | [PNG](../PNG/Maple-DotStarbucks.png) · [SVG](../SVG/Maple-DotStarbucks.svg) | [GIF](../Motion/Maple-DotStarbucks-Motion.gif) |
+| [<img src="../PNG/Maple-DotBubbleTea.png" alt="Dot · Bubble tea" width="64" height="64">](../PNG/Maple-DotBubbleTea.png) | Dot · Bubble tea | [PNG](../PNG/Maple-DotBubbleTea.png) · [SVG](../SVG/Maple-DotBubbleTea.svg) | [GIF](../Motion/Maple-DotBubbleTea-Motion.gif) |
 
 ## Herdr
 
