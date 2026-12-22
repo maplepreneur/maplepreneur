@@ -38,6 +38,7 @@ async function check(browser) {
     '.tsx':'file-tsx', 'Gemfile':'file-gemfile', 'src/App.vue':'file-vue',
     'Dockerfile':'file-docker', 'foo.test.tsx':'file-test', '.gitignore':'file-git-ignore',
     'C:\\app\\index.html.erb':'file-erb', 'One Sec':'one-sec', 'mp-file-ruby':'file-ruby',
+    'raised finger':'one-sec', 'hold on':'one-sec',
     'README.md':'file-readme', '.env':'file-env', 'tsconfig.json':'file-ts-config',
     'git cherry-pick':'git-cherry-pick', 'PR':'art-git-pull-request', 'CI/CD':'github-actions',
     'git checkout':'art-git-branch', 'mp-git-branch':'code-branch', 'mp-art-git-branch':'art-git-branch',

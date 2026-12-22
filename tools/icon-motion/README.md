@@ -4,7 +4,7 @@ Rebuild the [1,173 published loops](../../icons/README.md) for a website, a soci
 
 The 60 Git and coding loops include [Git operations](performers/git_ops.py), [reviews and Actions](performers/git_actions.py) and [the coding workbench](performers/git_work.py). Run `uv run tools/icon-motion/motion.py GitCherryPick GitJobPassed CodeDebug --formats site` to render three examples.
 
-[Coding files and one sec](performers/code_files.py) add 217 four-second loops. Try `uv run tools/icon-motion/motion.py FileRuby FileTSX OneSec --formats site`. Keep sidebar file icons still.
+[Coding files and one sec](performers/code_files.py) add 217 four-second loops. In `OneSec`, a person holds up one finger to ask for a moment. Try `uv run tools/icon-motion/motion.py FileRuby FileTSX OneSec --formats site --output "$HOME/Maplepreneur-Website"`. Keep sidebar file icons still.
 
 The three [support and planning icons](../../icons/gallery/desktop-apps.md#support-and-planning) use the standard loop. Rebuild them with `uv run tools/icon-motion/motion.py Jira Zendesk Atlassian --formats site --output "$HOME/Maplepreneur-Support"`.
 

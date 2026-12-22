@@ -483,8 +483,158 @@ MARKS = {
 }
 
 
+def _one_sec(t):
+    """A little interruption. Each layer is drawn on the same 32-cell grid."""
+    from PIL import ImageColor
+    paint = {
+        'k': INK, 'w': CREAM, 'y': '#FFD866',
+        'd': '#452336', 'b': '#783742', 'c': '#AE5138', 'h': '#F28A4A',
+        's': '#A44945', 't': '#E8845B', 'a': '#FFB97E', 'l': '#FFDA9E',
+        'r': '#842647', 'p': '#D33760', 'm': '#FF6188', 'e': '#FFADB0',
+        'v': '#53416E', 'z': '#FF9075'
+    }
+    paint = {k:ImageColor.getrgb(v)+(255,) for k,v in paint.items()}
+    art = Image.new('RGBA', (32, 32))
+
+    def stamp(x, y, *lines):
+        for j, row in enumerate(lines, y):
+            for i, c in enumerate(row, x):
+                if c != '.':
+                    art.putpixel((i, j), paint[c])
+
+    # A coral hoodie with a ribbed collar and two drawstrings.
+    stamp(1, 20,
+        '.....kkkkkkkkk......',
+        '...kkmmkssssskpkkk..',
+        '..kmeepkatttakpmmpk.',
+        '..kempprkllakrpmmrk.',
+        '.kmeemmprkkkrpmmprpk',
+        'kweempkmprvrpmkmpprk',
+        'kemmmrkpmprpmrkpmprk',
+        'kmmmpwkprmrprkwrpmrk',
+        'kmpppwkprprprkwrpmrk',
+        'kppprpppprrrppprprkk',
+        '.kkkkkkkkkkkkkkkkk..')
+
+    # Forelock, cheek, then eyes and mouth, on independent beats.
+    nod = int(.36 <= t < .58 or 1.23 <= t < 1.48 or 3.19 <= t < 3.51)
+    relaxed = int(2.13 <= t < 3.55)
+    x, y = 1, 2+nod
+    stamp(x,y,
+        '........kkkkkkk......',
+        '.....kkkhhcccbbkk....',
+        '...kkhyhcccbbbcbbk...',
+        '..kcwyycccbbbbbbddk..',
+        '.khyyhcbccyhhhccbddk.',
+        '.khhccbbchhcccbbbddk.',
+        '..kbbbbcbbddccbcbddk.',
+        '.kcbdbbdlllabdcbbddk.',
+        '.kdbkwlllalllllatddk.',
+        '.kdbkwalllllllllatdk.',
+        '.kdkwlllllllllllaadk.',
+        '.kdkllllllllllllaatk.',
+        '.kkallllllllllllaatk.',
+        'kalkllllllllllllaatk.',
+        'kastllllllllllllaask.',
+        '.kstazzzllllllzztatk.',
+        '..kkallllllllllaatk..',
+        '....kallllllllaatk...',
+        '.....kaalllllaatk....',
+        '......ktaaaaatak.....',
+        '.......kksstskk......',
+        '.........kkkk........')
+    # One brow leads the little nod. The glance to the side is brief:
+    # the important beat is holding eye contact when the finger comes up.
+    stamp(6, 11+nod+relaxed, '.ddd', 'd...')
+    stamp(13, 12+nod, '...dd' if not relaxed else '.ddd.', 'ddd..' if not relaxed else '....d')
+    for eye in (6, 14):
+        if 1.26 <= t < 1.40 or 3.34 <= t < 3.46:
+            stamp(eye, 16+nod, 'kkkk')
+        elif 1.2 <= t < 1.46 or 3.28 <= t < 3.52:
+            stamp(eye, 16+nod, 'kkkk','wkkw')
+        elif 2.36 <= t < 3.34:
+            stamp(eye, 15+nod, 'wwwk','wwkk','wwkk')
+        else:
+            stamp(eye, 15+nod, 'wwkw','wkkw','wkkw')
+    stamp(11, 17+nod, '.a','tt')
+    if .14 <= t < .36:
+        stamp(10, 19+nod, '.kk.', 'kppk', '.kk.')
+    elif .36 <= t < .52 or .76 <= t < .88:
+        stamp(9, 19+nod, 'kkkkkk','skwwks')
+    elif .52 <= t < .76:
+        stamp(9, 19+nod, 'kkkkkk', 'kwwwk.', '.kpmk.')
+    elif relaxed:
+        stamp(10, 20+nod, 'kkkk')
+    else:
+        stamp(9, 19+nod, '....kk','kkkk..')
+
+    # The elbow stays planted. Let the wrist ease down and the fingertip
+    # lean out a little, then bring the finger up with a quick overshoot.
+    def pose(*keys):
+        for (a, v), (b, u) in zip(keys, keys[1:]):
+            if t < b:
+                q = (t-a)/(b-a)
+                return round(v + (u-v) * q*q*(3-2*q))
+        return keys[-1][1]
+
+    drop = pose((0,0), (.51,0), (.70,1), (.98,0), (1.85,0), (2.43,2),
+                (3.18,2), (3.35,3), (3.73,-1), (3.95,0))
+    lean = pose((0,0), (.48,0), (.68,1), (.93,0), (1.88,0), (2.45,2),
+                (3.30,2), (3.70,0), (4,0))
+    # Sleeve and cuff, clipped to the silhouette's bottom row.
+    stamp(20, 25, '.kkkkkkkk.', 'kweemmmmmrk', 'kmmmpmpprrk',
+          'kppprpprrrk', 'krpprprrrk.', '.kkkkkkkk..')
+    # Curled fingers. The thumb folds across in front of them.
+    stamp(18, 15+drop,
+        '....klakk....',
+        '....klklakk..',
+        '....klklaklkk',
+        '...kkaklakalk',
+        '..kwlkkatkatk',
+        '.kwlllakksktk',
+        '.klaatakkktsk',
+        '.klakkktattk.',
+        '..kallllaatk.',
+        '..kalaaattsk.',
+        '...ktttttsk..',
+        '..kmkkkkkkmk.')
+    stamp(19, 26+drop, 'kk')
+    if drop > 0:
+        stamp(19, 27+drop, 'kkmmmmmpprk' if drop < 3 else 'kkkkkkkkkkk')
+    stamp(19, 30, 'kkkkkkkkkkk')
+    # Shade the stepped contour at every change of angle.
+    pos = [round(lean*(8-i)/8) for i in range(9)]
+    for i, dx in enumerate(pos[:-1]):
+        row = 7 + drop + i
+        stamp(22+dx, row, ('.kk.', 'kwwk')[i] if i < 2 else 'klak')
+        if pos[i+1] != dx:
+            stamp(21+dx, row, 'k')
+            stamp(25+dx, row+1, 'k')
+
+    # Three little beats of sunlight radiate out from the fingertip.
+    flash = min(t, 4-t)
+    if flash <= .26:
+        stamp(21,1,
+            '...kk.....',
+            '..kwyk....',
+            'k.kyyk..kk',
+            'yk.kk..kyk',
+            'kyk...kywk',
+            '.k....kyk.',
+            '.......k..')
+        stamp(20, 4, 'k')
+    elif flash <= .36:
+        stamp(23, 2, '.kk.','kyyk','.kk.')
+        stamp(28, 4, '.k.', 'kyk', '.k.')
+    elif flash <= .45:
+        stamp(24, 2, '.k.', 'kyk', '.k.')
+    return art
+
+
 def draw(name, seconds):
     t = seconds % 4
+    if name == 'OneSec':
+        return _one_sec(t)
     art = Image.new('RGBA', (32, 32))
     pen = ImageDraw.Draw(art)
     def box(x,y,u,v,c):
@@ -509,25 +659,6 @@ def draw(name, seconds):
         out = Image.new('RGBA',art.size)
         out.paste(base,(0,-round(.91*sin(pi*t))))
         return out
-    if name=='OneSec':
-        # A breath expands the negative space inside the open ring.
-        rect(3,3,28,28,EDGE,6)
-        rect(3,3,27,27,'#26273A',6)
-        line([6,4,8,3,19,3],STEEL)
-        ring=['#674CAF','#7969D3','#948AFF','#AB9DF2','#D3D3FF',
-              '#D3FFFF','#9AF6FC','#78DCE8','#49AEC2','#347790']
-        r = 4 + round(1-cos(t*pi/2))
-        for y in range(5,27):
-            for x in range(5,27):
-                dx,dy=x-15.5,y-15.5
-                dist=(dx*dx+dy*dy)**.5
-                if r<=dist<=10.7 and not (dy<0 and -.55<=dx<.4-.32*dy):
-                    i=round(4.5+dx*.39)
-                    c=ring[max(0,min(9,i))]
-                    if dy>5:c=('#434477' if x<=16 else '#3C6186') if dist>9.5 else ring[i]
-                    if dist>=9.4 and dy< -4:c=CREAM if dx<0 else WHITE
-                    dot(x,y,c)
-        return finish()
     pal, mark = MARKS[name]
     low,mid,bright,high = PALETTES[pal]
     gold = '#FFD866' if pal!='y' else '#FF6188'

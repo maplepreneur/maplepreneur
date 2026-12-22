@@ -469,6 +469,7 @@ const emojiIndex = new Map(icons.filter(item => item.emoji).map(item => [emojiKe
 const normalize = str => str.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const gitTopics = new Set(['Git essentials','Git history and remotes','Code collaboration','GitHub Actions','Coding workbench']);
 const synonyms = {
+  OneSec:'hold on wait a second raised finger interruption pause',
   Git:'source control vcs version control',
   GitRepository:'repo origin remote source control',
   GitInit:'initialize initialise new repo',
