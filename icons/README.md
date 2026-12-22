@@ -18,7 +18,7 @@ Open the included `index.html` to search by filename, label or class. The offlin
 
 [Git](https://maplepreneur.github.io/maplepreneur/?set=git) · [GitHub Actions](https://maplepreneur.github.io/maplepreneur/?set=github-actions) · [Coding workbench](https://maplepreneur.github.io/maplepreneur/?set=coding-workbench)
 
-[Code files](https://maplepreneur.github.io/maplepreneur/?set=code-files) · [VS Code icon theme and file associations](editor/) · [one sec](https://maplepreneur.github.io/maplepreneur/?q=one%20sec)
+[Code files](https://maplepreneur.github.io/maplepreneur/?set=code-files) · [Sublime Text and VS Code themes](editor/) · [one sec](https://maplepreneur.github.io/maplepreneur/?q=one%20sec)
 
 [Web controls](https://maplepreneur.github.io/maplepreneur/?set=web-controls) · [New York](https://maplepreneur.github.io/maplepreneur/?set=new-york) · [Character portraits](https://maplepreneur.github.io/maplepreneur/?set=character-portraits)
 

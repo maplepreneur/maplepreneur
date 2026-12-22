@@ -43,7 +43,7 @@ The sunset above follows me from my notes to my Linux desktop. Smoke drifts from
 
 [**Install the theme**](https://github.com/maplepreneur/maplepreneur/tree/main/omarchy) · [See the lake in motion](https://github.com/maplepreneur/maplepreneur/blob/main/brand/lakeside/animation/Lakeside-Preview.gif) · [Browse 1,531 icons](https://github.com/maplepreneur/maplepreneur/tree/main/icons) · [Read the brand guide](https://github.com/maplepreneur/maplepreneur/tree/main/brand/guide)
 
-I drew 1,531 pixel icons for my notes and apps. [Browse coding files](https://maplepreneur.github.io/maplepreneur/?set=code-files) · [VS Code icon theme](icons/editor/) · [Try the icon picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) to find a drawing, copy its Obsidian embed or grab the SVG. My favourite is [Kimi on a coffee break](https://maplepreneur.github.io/maplepreneur/?q=mp-kimi-coffee).
+I drew 1,531 pixel icons for my notes and apps. [Browse coding files](https://maplepreneur.github.io/maplepreneur/?set=code-files) · [Sublime Text and VS Code icon themes](icons/editor/) · [Try the icon picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) to find a drawing, copy its Obsidian embed or grab the SVG. My favourite is [Kimi on a coffee break](https://maplepreneur.github.io/maplepreneur/?q=mp-kimi-coffee).
 
 [Download the offline kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [192 controls only](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS and SVG examples](https://github.com/maplepreneur/maplepreneur/tree/main/icons/web)
 

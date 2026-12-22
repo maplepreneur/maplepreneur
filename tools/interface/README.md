@@ -14,7 +14,7 @@ Choose a fresh output directory. The build redraws the controls, copies the rema
 2. [library.py](library.py) reads the label and group from that row. It converts the stem into a class, reserves the existing controls and prefixes a conflicting illustration with `art-`. Use `SPECIAL` to preserve a spelling or add migration aliases. Keep existing names stable.
 3. Check the build against the published name index and review the native sprite grid. Confirm both the CSS and sprite render like the PNG. Check the still version with reduced motion enabled.
 
-Update the [filename map](../../icons/editor/files.json) when adding a file type. Run the picker tests and rebuild the [VS Code package](../../icons/editor/) together so both use the same associations.
+Update the [filename map](../../icons/editor/files.json) when adding a file type. Run the picker tests and rebuild the [editor packages](../../icons/editor/) together so both use the same associations.
 
 ## Draw a control
 

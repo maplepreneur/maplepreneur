@@ -16,7 +16,8 @@ PACKAGE = HERE / "Maplepreneur-Files.vsix"
 
 def build():
     mapping = HERE / "files.json"
-    verify(mapping, artwork=HERE.parent / "PNG")
+    assets = HERE.parent if (HERE.parent / "PNG").is_dir() else HERE.parent / "Publish"
+    verify(mapping, artwork=assets / "PNG")
     data = json.loads(mapping.read_text())
     folders = data.pop("folders")
     # VS Code exposes root and expanded folders, but no selected-folder keys.
@@ -50,11 +51,11 @@ def build():
         (dest / "README.md").write_text(
             "# Maplepreneur Files\n\nRun **Preferences: File Icon Theme** "
             "and choose **Maplepreneur Files**. Select the previous theme to switch back.\n")
-        shutil.copyfile(HERE.parent / "PNG/Maple-FileRuby.png", dest / "icon.png")
+        shutil.copyfile(assets / "PNG/Maple-FileRuby.png", dest / "icon.png")
         (dest / "icons").mkdir()
         for spec in data["iconDefinitions"].values():
             path = dest / spec["iconPath"]
-            shutil.copyfile(HERE.parent / "SVG" / path.name, path)
+            shutil.copyfile(assets / "SVG" / path.name, path)
         output = dest / "out.vsix"
         subprocess.run(["vsce", "package", "--no-dependencies", "--out", str(output)],
                        cwd=dest, check=True)
@@ -66,7 +67,7 @@ def build():
             expected = {f"extension/icons/Maple-{name}.svg" for name in icons}
             assert files == expected
             for file in files:
-                assert z.read(file) == (HERE.parent / "SVG" / Path(file).name).read_bytes()
+                assert z.read(file) == (assets / "SVG" / Path(file).name).read_bytes()
         shutil.copyfile(output, PACKAGE)
 
 
