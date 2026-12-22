@@ -250,6 +250,18 @@
   .mp.mp-intellij.mp-animate, .mp.fa-intellij.mp-animate, .mp.mp-intellij-idea.mp-animate, .mp.fa-intellij-idea.mp-animate, .mp.mp-intelli-j.mp-animate, .mp.fa-intelli-j.mp-animate { background-image: url("../Motion/Maple-IntelliJ-Motion.gif"); }
   .mp.mp-jetbrains-air.mp-animate, .mp.fa-jetbrains-air.mp-animate, .mp.mp-jet-brains-air.mp-animate, .mp.fa-jet-brains-air.mp-animate { background-image: url("../Motion/Maple-JetBrainsAir-Motion.gif"); }
   .mp.mp-opencode.mp-animate, .mp.fa-opencode.mp-animate, .mp.mp-open-code.mp-animate, .mp.fa-open-code.mp-animate { background-image: url("../Motion/Maple-OpenCode-Motion.gif"); }
+  .mp.mp-tracecat.mp-animate, .mp.fa-tracecat.mp-animate { background-image: url("../Motion/Maple-Tracecat-Motion.gif"); }
+  .mp.mp-okta.mp-animate, .mp.fa-okta.mp-animate { background-image: url("../Motion/Maple-Okta-Motion.gif"); }
+  .mp.mp-google-search.mp-animate, .mp.fa-google-search.mp-animate { background-image: url("../Motion/Maple-GoogleSearch-Motion.gif"); }
+  .mp.mp-palo-alto-networks.mp-animate, .mp.fa-palo-alto-networks.mp-animate { background-image: url("../Motion/Maple-PaloAltoNetworks-Motion.gif"); }
+  .mp.mp-sentinel-one.mp-animate, .mp.fa-sentinel-one.mp-animate { background-image: url("../Motion/Maple-SentinelOne-Motion.gif"); }
+  .mp.mp-pi-agent.mp-animate, .mp.fa-pi-agent.mp-animate { background-image: url("../Motion/Maple-PiAgent-Motion.gif"); }
+  .mp.mp-open-code-terminal.mp-animate, .mp.fa-open-code-terminal.mp-animate { background-image: url("../Motion/Maple-OpenCodeTerminal-Motion.gif"); }
+  .mp.mp-kimi-code-badge.mp-animate, .mp.fa-kimi-code-badge.mp-animate { background-image: url("../Motion/Maple-KimiCodeBadge-Motion.gif"); }
+  .mp.mp-stripe-payments.mp-animate, .mp.fa-stripe-payments.mp-animate { background-image: url("../Motion/Maple-StripePayments-Motion.gif"); }
+  .mp.mp-claude.mp-animate, .mp.fa-claude.mp-animate { background-image: url("../Motion/Maple-Claude-Motion.gif"); }
+  .mp.mp-post-hog.mp-animate, .mp.fa-post-hog.mp-animate { background-image: url("../Motion/Maple-PostHog-Motion.gif"); }
+  .mp.mp-datadog.mp-animate, .mp.fa-datadog.mp-animate { background-image: url("../Motion/Maple-Datadog-Motion.gif"); }
   .mp.mp-digitalocean.mp-animate, .mp.fa-digitalocean.mp-animate, .mp.mp-digital-ocean.mp-animate, .mp.fa-digital-ocean.mp-animate { background-image: url("../Motion/Maple-DigitalOcean-Motion.gif"); }
   .mp.mp-hatchbox.mp-animate, .mp.fa-hatchbox.mp-animate { background-image: url("../Motion/Maple-Hatchbox-Motion.gif"); }
   .mp.mp-aws.mp-animate, .mp.fa-aws.mp-animate, .mp.mp-amazon-web-services.mp-animate, .mp.fa-amazon-web-services.mp-animate { background-image: url("../Motion/Maple-AWS-Motion.gif"); }
@@ -372,6 +384,23 @@
   .mp.mp-chess-bishop.mp-animate, .mp.fa-chess-bishop.mp-animate { background-image: url("../Motion/Maple-ChessBishop-Motion.gif"); }
   .mp.mp-chess-knight.mp-animate, .mp.fa-chess-knight.mp-animate { background-image: url("../Motion/Maple-ChessKnight-Motion.gif"); }
   .mp.mp-chess-pawn.mp-animate, .mp.fa-chess-pawn.mp-animate { background-image: url("../Motion/Maple-ChessPawn-Motion.gif"); }
+  .mp.mp-crocs.mp-animate, .mp.fa-crocs.mp-animate { background-image: url("../Motion/Maple-Crocs-Motion.gif"); }
+  .mp.mp-kirkland-signature.mp-animate, .mp.fa-kirkland-signature.mp-animate { background-image: url("../Motion/Maple-KirklandSignature-Motion.gif"); }
+  .mp.mp-bitcoin-magazine.mp-animate, .mp.fa-bitcoin-magazine.mp-animate { background-image: url("../Motion/Maple-BitcoinMagazine-Motion.gif"); }
+  .mp.mp-mc-donalds.mp-animate, .mp.fa-mc-donalds.mp-animate { background-image: url("../Motion/Maple-McDonalds-Motion.gif"); }
+  .mp.mp-wendys.mp-animate, .mp.fa-wendys.mp-animate { background-image: url("../Motion/Maple-Wendys-Motion.gif"); }
+  .mp.mp-burger-king.mp-animate, .mp.fa-burger-king.mp-animate { background-image: url("../Motion/Maple-BurgerKing-Motion.gif"); }
+  .mp.mp-popeyes.mp-animate, .mp.fa-popeyes.mp-animate { background-image: url("../Motion/Maple-Popeyes-Motion.gif"); }
+  .mp.mp-kfc.mp-animate, .mp.fa-kfc.mp-animate { background-image: url("../Motion/Maple-KFC-Motion.gif"); }
+  .mp.mp-south-korea.mp-animate, .mp.fa-south-korea.mp-animate { background-image: url("../Motion/Maple-SouthKorea-Motion.gif"); }
+  .mp.mp-lck.mp-animate, .mp.fa-lck.mp-animate { background-image: url("../Motion/Maple-LCK-Motion.gif"); }
+  .mp.mp-fnatic.mp-animate, .mp.fa-fnatic.mp-animate { background-image: url("../Motion/Maple-Fnatic-Motion.gif"); }
+  .mp.mp-lec.mp-animate, .mp.fa-lec.mp-animate { background-image: url("../Motion/Maple-LEC-Motion.gif"); }
+  .mp.mp-valorant.mp-animate, .mp.fa-valorant.mp-animate { background-image: url("../Motion/Maple-Valorant-Motion.gif"); }
+  .mp.mp-riftbound.mp-animate, .mp.fa-riftbound.mp-animate { background-image: url("../Motion/Maple-Riftbound-Motion.gif"); }
+  .mp.mp-block-inc.mp-animate, .mp.fa-block-inc.mp-animate { background-image: url("../Motion/Maple-BlockInc-Motion.gif"); }
+  .mp.mp-square-payments.mp-animate, .mp.fa-square-payments.mp-animate { background-image: url("../Motion/Maple-SquarePayments-Motion.gif"); }
+  .mp.mp-coinbase.mp-animate, .mp.fa-coinbase.mp-animate { background-image: url("../Motion/Maple-Coinbase-Motion.gif"); }
   .mp.mp-blue-jays.mp-animate, .mp.fa-blue-jays.mp-animate, .mp.mp-toronto-blue-jays.mp-animate, .mp.fa-toronto-blue-jays.mp-animate { background-image: url("../Motion/Maple-BlueJays-Motion.gif"); }
   .mp.mp-jays-cap.mp-animate, .mp.fa-jays-cap.mp-animate { background-image: url("../Motion/Maple-JaysCap-Motion.gif"); }
   .mp.mp-raptors.mp-animate, .mp.fa-raptors.mp-animate, .mp.mp-toronto-raptors.mp-animate, .mp.fa-toronto-raptors.mp-animate { background-image: url("../Motion/Maple-Raptors-Motion.gif"); }
@@ -430,6 +459,30 @@
   .mp.mp-evie.mp-animate, .mp.fa-evie.mp-animate, .mp.mp-dog-evie.mp-animate, .mp.fa-dog-evie.mp-animate { background-image: url("../Motion/Maple-Evie-Motion.gif"); }
   .mp.mp-dog.mp-animate, .mp.fa-dog.mp-animate { background-image: url("../Motion/Maple-Dog-Motion.gif"); }
   .mp.mp-sunglasses.mp-animate, .mp.fa-sunglasses.mp-animate { background-image: url("../Motion/Maple-Sunglasses-Motion.gif"); }
+  .mp.mp-evie-side-eye.mp-animate, .mp.fa-evie-side-eye.mp-animate { background-image: url("../Motion/Maple-EvieSideEye-Motion.gif"); }
+  .mp.mp-evie-head-tilt.mp-animate, .mp.fa-evie-head-tilt.mp-animate { background-image: url("../Motion/Maple-EvieHeadTilt-Motion.gif"); }
+  .mp.mp-evie-heart-eyes.mp-animate, .mp.fa-evie-heart-eyes.mp-animate { background-image: url("../Motion/Maple-EvieHeartEyes-Motion.gif"); }
+  .mp.mp-evie-laugh-cry.mp-animate, .mp.fa-evie-laugh-cry.mp-animate { background-image: url("../Motion/Maple-EvieLaughCry-Motion.gif"); }
+  .mp.mp-evie-puppy-eyes.mp-animate, .mp.fa-evie-puppy-eyes.mp-animate { background-image: url("../Motion/Maple-EviePuppyEyes-Motion.gif"); }
+  .mp.mp-evie-grumpy.mp-animate, .mp.fa-evie-grumpy.mp-animate { background-image: url("../Motion/Maple-EvieGrumpy-Motion.gif"); }
+  .mp.mp-evie-shock.mp-animate, .mp.fa-evie-shock.mp-animate { background-image: url("../Motion/Maple-EvieShock-Motion.gif"); }
+  .mp.mp-evie-sweat.mp-animate, .mp.fa-evie-sweat.mp-animate { background-image: url("../Motion/Maple-EvieSweat-Motion.gif"); }
+  .mp.mp-evie-shades.mp-animate, .mp.fa-evie-shades.mp-animate { background-image: url("../Motion/Maple-EvieShades-Motion.gif"); }
+  .mp.mp-evie-wink.mp-animate, .mp.fa-evie-wink.mp-animate { background-image: url("../Motion/Maple-EvieWink-Motion.gif"); }
+  .mp.mp-evie-blep.mp-animate, .mp.fa-evie-blep.mp-animate { background-image: url("../Motion/Maple-EvieBlep-Motion.gif"); }
+  .mp.mp-evie-yawn.mp-animate, .mp.fa-evie-yawn.mp-animate { background-image: url("../Motion/Maple-EvieYawn-Motion.gif"); }
+  .mp.mp-evie-nap.mp-animate, .mp.fa-evie-nap.mp-animate { background-image: url("../Motion/Maple-EvieNap-Motion.gif"); }
+  .mp.mp-evie-bath.mp-animate, .mp.fa-evie-bath.mp-animate { background-image: url("../Motion/Maple-EvieBath-Motion.gif"); }
+  .mp.mp-evie-book.mp-animate, .mp.fa-evie-book.mp-animate { background-image: url("../Motion/Maple-EvieBook-Motion.gif"); }
+  .mp.mp-evie-chef.mp-animate, .mp.fa-evie-chef.mp-animate { background-image: url("../Motion/Maple-EvieChef-Motion.gif"); }
+  .mp.mp-evie-headphones.mp-animate, .mp.fa-evie-headphones.mp-animate { background-image: url("../Motion/Maple-EvieHeadphones-Motion.gif"); }
+  .mp.mp-evie-birthday.mp-animate, .mp.fa-evie-birthday.mp-animate { background-image: url("../Motion/Maple-EvieBirthday-Motion.gif"); }
+  .mp.mp-evie-fetch.mp-animate, .mp.fa-evie-fetch.mp-animate { background-image: url("../Motion/Maple-EvieFetch-Motion.gif"); }
+  .mp.mp-evie-zoomies.mp-animate, .mp.fa-evie-zoomies.mp-animate { background-image: url("../Motion/Maple-EvieZoomies-Motion.gif"); }
+  .mp.mp-evie-canoe.mp-animate, .mp.fa-evie-canoe.mp-animate { background-image: url("../Motion/Maple-EvieCanoe-Motion.gif"); }
+  .mp.mp-evie-snow.mp-animate, .mp.fa-evie-snow.mp-animate { background-image: url("../Motion/Maple-EvieSnow-Motion.gif"); }
+  .mp.mp-evie-hockey.mp-animate, .mp.fa-evie-hockey.mp-animate { background-image: url("../Motion/Maple-EvieHockey-Motion.gif"); }
+  .mp.mp-evie-butterfly.mp-animate, .mp.fa-evie-butterfly.mp-animate { background-image: url("../Motion/Maple-EvieButterfly-Motion.gif"); }
   .mp.mp-mug.mp-animate, .mp.fa-mug.mp-animate { background-image: url("../Motion/Maple-Mug-Motion.gif"); }
   .mp.mp-coffee.mp-animate, .mp.fa-coffee.mp-animate, .mp.mp-mug-hot.mp-animate, .mp.fa-mug-hot.mp-animate { background-image: url("../Motion/Maple-Coffee-Motion.gif"); }
   .mp.mp-iced-coffee.mp-animate, .mp.fa-iced-coffee.mp-animate, .mp.mp-cold-brew.mp-animate, .mp.fa-cold-brew.mp-animate { background-image: url("../Motion/Maple-IcedCoffee-Motion.gif"); }
@@ -456,6 +509,137 @@
   .mp.mp-poutine.mp-animate, .mp.fa-poutine.mp-animate { background-image: url("../Motion/Maple-Poutine-Motion.gif"); }
   .mp.mp-strawberry.mp-animate, .mp.fa-strawberry.mp-animate { background-image: url("../Motion/Maple-Strawberry-Motion.gif"); }
   .mp.mp-pretzel.mp-animate, .mp.fa-pretzel.mp-animate { background-image: url("../Motion/Maple-Pretzel-Motion.gif"); }
+  .mp.mp-coffee-bag.mp-animate, .mp.fa-coffee-bag.mp-animate { background-image: url("../Motion/Maple-CoffeeBag-Motion.gif"); }
+  .mp.mp-coffee-beans.mp-animate, .mp.fa-coffee-beans.mp-animate { background-image: url("../Motion/Maple-CoffeeBeans-Motion.gif"); }
+  .mp.mp-coffee-grinder.mp-animate, .mp.fa-coffee-grinder.mp-animate { background-image: url("../Motion/Maple-CoffeeGrinder-Motion.gif"); }
+  .mp.mp-espresso-machine.mp-animate, .mp.fa-espresso-machine.mp-animate { background-image: url("../Motion/Maple-EspressoMachine-Motion.gif"); }
+  .mp.mp-moka-pot.mp-animate, .mp.fa-moka-pot.mp-animate { background-image: url("../Motion/Maple-MokaPot-Motion.gif"); }
+  .mp.mp-pour-over.mp-animate, .mp.fa-pour-over.mp-animate { background-image: url("../Motion/Maple-PourOver-Motion.gif"); }
+  .mp.mp-french-press.mp-animate, .mp.fa-french-press.mp-animate { background-image: url("../Motion/Maple-FrenchPress-Motion.gif"); }
+  .mp.mp-latte-art.mp-animate, .mp.fa-latte-art.mp-animate { background-image: url("../Motion/Maple-LatteArt-Motion.gif"); }
+  .mp.mp-espresso.mp-animate, .mp.fa-espresso.mp-animate { background-image: url("../Motion/Maple-Espresso-Motion.gif"); }
+  .mp.mp-cafe-kray.mp-animate, .mp.fa-cafe-kray.mp-animate { background-image: url("../Motion/Maple-CafeKray-Motion.gif"); }
+  .mp.mp-dark-horse-espresso.mp-animate, .mp.fa-dark-horse-espresso.mp-animate { background-image: url("../Motion/Maple-DarkHorseEspresso-Motion.gif"); }
+  .mp.mp-starbucks.mp-animate, .mp.fa-starbucks.mp-animate { background-image: url("../Motion/Maple-Starbucks-Motion.gif"); }
+  .mp.mp-grapes.mp-animate, .mp.fa-grapes.mp-animate { background-image: url("../Motion/Maple-Grapes-Motion.gif"); }
+  .mp.mp-melon.mp-animate, .mp.fa-melon.mp-animate { background-image: url("../Motion/Maple-Melon-Motion.gif"); }
+  .mp.mp-tangerine.mp-animate, .mp.fa-tangerine.mp-animate { background-image: url("../Motion/Maple-Tangerine-Motion.gif"); }
+  .mp.mp-lemon.mp-animate, .mp.fa-lemon.mp-animate { background-image: url("../Motion/Maple-Lemon-Motion.gif"); }
+  .mp.mp-lime.mp-animate, .mp.fa-lime.mp-animate { background-image: url("../Motion/Maple-Lime-Motion.gif"); }
+  .mp.mp-banana.mp-animate, .mp.fa-banana.mp-animate { background-image: url("../Motion/Maple-Banana-Motion.gif"); }
+  .mp.mp-pineapple.mp-animate, .mp.fa-pineapple.mp-animate { background-image: url("../Motion/Maple-Pineapple-Motion.gif"); }
+  .mp.mp-mango.mp-animate, .mp.fa-mango.mp-animate { background-image: url("../Motion/Maple-Mango-Motion.gif"); }
+  .mp.mp-red-apple.mp-animate, .mp.fa-red-apple.mp-animate { background-image: url("../Motion/Maple-RedApple-Motion.gif"); }
+  .mp.mp-green-apple.mp-animate, .mp.fa-green-apple.mp-animate { background-image: url("../Motion/Maple-GreenApple-Motion.gif"); }
+  .mp.mp-pear.mp-animate, .mp.fa-pear.mp-animate { background-image: url("../Motion/Maple-Pear-Motion.gif"); }
+  .mp.mp-peach.mp-animate, .mp.fa-peach.mp-animate { background-image: url("../Motion/Maple-Peach-Motion.gif"); }
+  .mp.mp-cherries.mp-animate, .mp.fa-cherries.mp-animate { background-image: url("../Motion/Maple-Cherries-Motion.gif"); }
+  .mp.mp-blueberries.mp-animate, .mp.fa-blueberries.mp-animate { background-image: url("../Motion/Maple-Blueberries-Motion.gif"); }
+  .mp.mp-kiwi-fruit.mp-animate, .mp.fa-kiwi-fruit.mp-animate { background-image: url("../Motion/Maple-KiwiFruit-Motion.gif"); }
+  .mp.mp-tomato.mp-animate, .mp.fa-tomato.mp-animate { background-image: url("../Motion/Maple-Tomato-Motion.gif"); }
+  .mp.mp-olive.mp-animate, .mp.fa-olive.mp-animate { background-image: url("../Motion/Maple-Olive-Motion.gif"); }
+  .mp.mp-coconut.mp-animate, .mp.fa-coconut.mp-animate { background-image: url("../Motion/Maple-Coconut-Motion.gif"); }
+  .mp.mp-eggplant.mp-animate, .mp.fa-eggplant.mp-animate { background-image: url("../Motion/Maple-Eggplant-Motion.gif"); }
+  .mp.mp-potato.mp-animate, .mp.fa-potato.mp-animate { background-image: url("../Motion/Maple-Potato-Motion.gif"); }
+  .mp.mp-carrot.mp-animate, .mp.fa-carrot.mp-animate { background-image: url("../Motion/Maple-Carrot-Motion.gif"); }
+  .mp.mp-ear-of-corn.mp-animate, .mp.fa-ear-of-corn.mp-animate { background-image: url("../Motion/Maple-EarOfCorn-Motion.gif"); }
+  .mp.mp-hot-pepper.mp-animate, .mp.fa-hot-pepper.mp-animate { background-image: url("../Motion/Maple-HotPepper-Motion.gif"); }
+  .mp.mp-bell-pepper.mp-animate, .mp.fa-bell-pepper.mp-animate { background-image: url("../Motion/Maple-BellPepper-Motion.gif"); }
+  .mp.mp-cucumber.mp-animate, .mp.fa-cucumber.mp-animate { background-image: url("../Motion/Maple-Cucumber-Motion.gif"); }
+  .mp.mp-pickle.mp-animate, .mp.fa-pickle.mp-animate { background-image: url("../Motion/Maple-Pickle-Motion.gif"); }
+  .mp.mp-leafy-green.mp-animate, .mp.fa-leafy-green.mp-animate { background-image: url("../Motion/Maple-LeafyGreen-Motion.gif"); }
+  .mp.mp-broccoli.mp-animate, .mp.fa-broccoli.mp-animate { background-image: url("../Motion/Maple-Broccoli-Motion.gif"); }
+  .mp.mp-garlic.mp-animate, .mp.fa-garlic.mp-animate { background-image: url("../Motion/Maple-Garlic-Motion.gif"); }
+  .mp.mp-onion.mp-animate, .mp.fa-onion.mp-animate { background-image: url("../Motion/Maple-Onion-Motion.gif"); }
+  .mp.mp-peanuts.mp-animate, .mp.fa-peanuts.mp-animate { background-image: url("../Motion/Maple-Peanuts-Motion.gif"); }
+  .mp.mp-beans.mp-animate, .mp.fa-beans.mp-animate { background-image: url("../Motion/Maple-Beans-Motion.gif"); }
+  .mp.mp-chestnut.mp-animate, .mp.fa-chestnut.mp-animate { background-image: url("../Motion/Maple-Chestnut-Motion.gif"); }
+  .mp.mp-ginger-root.mp-animate, .mp.fa-ginger-root.mp-animate { background-image: url("../Motion/Maple-GingerRoot-Motion.gif"); }
+  .mp.mp-pea-pod.mp-animate, .mp.fa-pea-pod.mp-animate { background-image: url("../Motion/Maple-PeaPod-Motion.gif"); }
+  .mp.mp-brown-mushroom.mp-animate, .mp.fa-brown-mushroom.mp-animate { background-image: url("../Motion/Maple-BrownMushroom-Motion.gif"); }
+  .mp.mp-root-vegetable.mp-animate, .mp.fa-root-vegetable.mp-animate { background-image: url("../Motion/Maple-RootVegetable-Motion.gif"); }
+  .mp.mp-croissant.mp-animate, .mp.fa-croissant.mp-animate { background-image: url("../Motion/Maple-Croissant-Motion.gif"); }
+  .mp.mp-baguette.mp-animate, .mp.fa-baguette.mp-animate { background-image: url("../Motion/Maple-Baguette-Motion.gif"); }
+  .mp.mp-flatbread.mp-animate, .mp.fa-flatbread.mp-animate { background-image: url("../Motion/Maple-Flatbread-Motion.gif"); }
+  .mp.mp-bagel.mp-animate, .mp.fa-bagel.mp-animate { background-image: url("../Motion/Maple-Bagel-Motion.gif"); }
+  .mp.mp-waffle.mp-animate, .mp.fa-waffle.mp-animate { background-image: url("../Motion/Maple-Waffle-Motion.gif"); }
+  .mp.mp-cheese-wedge.mp-animate, .mp.fa-cheese-wedge.mp-animate { background-image: url("../Motion/Maple-CheeseWedge-Motion.gif"); }
+  .mp.mp-meat-on-bone.mp-animate, .mp.fa-meat-on-bone.mp-animate { background-image: url("../Motion/Maple-MeatOnBone-Motion.gif"); }
+  .mp.mp-chicken-leg.mp-animate, .mp.fa-chicken-leg.mp-animate { background-image: url("../Motion/Maple-ChickenLeg-Motion.gif"); }
+  .mp.mp-steak.mp-animate, .mp.fa-steak.mp-animate { background-image: url("../Motion/Maple-Steak-Motion.gif"); }
+  .mp.mp-bacon.mp-animate, .mp.fa-bacon.mp-animate { background-image: url("../Motion/Maple-Bacon-Motion.gif"); }
+  .mp.mp-fries.mp-animate, .mp.fa-fries.mp-animate { background-image: url("../Motion/Maple-Fries-Motion.gif"); }
+  .mp.mp-hot-dog.mp-animate, .mp.fa-hot-dog.mp-animate { background-image: url("../Motion/Maple-HotDog-Motion.gif"); }
+  .mp.mp-sandwich.mp-animate, .mp.fa-sandwich.mp-animate { background-image: url("../Motion/Maple-Sandwich-Motion.gif"); }
+  .mp.mp-burrito.mp-animate, .mp.fa-burrito.mp-animate { background-image: url("../Motion/Maple-Burrito-Motion.gif"); }
+  .mp.mp-tamale.mp-animate, .mp.fa-tamale.mp-animate { background-image: url("../Motion/Maple-Tamale-Motion.gif"); }
+  .mp.mp-stuffed-flatbread.mp-animate, .mp.fa-stuffed-flatbread.mp-animate { background-image: url("../Motion/Maple-StuffedFlatbread-Motion.gif"); }
+  .mp.mp-falafel.mp-animate, .mp.fa-falafel.mp-animate { background-image: url("../Motion/Maple-Falafel-Motion.gif"); }
+  .mp.mp-egg.mp-animate, .mp.fa-egg.mp-animate { background-image: url("../Motion/Maple-Egg-Motion.gif"); }
+  .mp.mp-paella.mp-animate, .mp.fa-paella.mp-animate { background-image: url("../Motion/Maple-Paella-Motion.gif"); }
+  .mp.mp-stew-pot.mp-animate, .mp.fa-stew-pot.mp-animate { background-image: url("../Motion/Maple-StewPot-Motion.gif"); }
+  .mp.mp-fondue.mp-animate, .mp.fa-fondue.mp-animate { background-image: url("../Motion/Maple-Fondue-Motion.gif"); }
+  .mp.mp-bowl-spoon.mp-animate, .mp.fa-bowl-spoon.mp-animate { background-image: url("../Motion/Maple-BowlSpoon-Motion.gif"); }
+  .mp.mp-green-salad.mp-animate, .mp.fa-green-salad.mp-animate { background-image: url("../Motion/Maple-GreenSalad-Motion.gif"); }
+  .mp.mp-popcorn.mp-animate, .mp.fa-popcorn.mp-animate { background-image: url("../Motion/Maple-Popcorn-Motion.gif"); }
+  .mp.mp-butter.mp-animate, .mp.fa-butter.mp-animate { background-image: url("../Motion/Maple-Butter-Motion.gif"); }
+  .mp.mp-salt-shaker.mp-animate, .mp.fa-salt-shaker.mp-animate { background-image: url("../Motion/Maple-SaltShaker-Motion.gif"); }
+  .mp.mp-canned-food.mp-animate, .mp.fa-canned-food.mp-animate { background-image: url("../Motion/Maple-CannedFood-Motion.gif"); }
+  .mp.mp-bento-box.mp-animate, .mp.fa-bento-box.mp-animate { background-image: url("../Motion/Maple-BentoBox-Motion.gif"); }
+  .mp.mp-rice-cracker.mp-animate, .mp.fa-rice-cracker.mp-animate { background-image: url("../Motion/Maple-RiceCracker-Motion.gif"); }
+  .mp.mp-rice-ball.mp-animate, .mp.fa-rice-ball.mp-animate { background-image: url("../Motion/Maple-RiceBall-Motion.gif"); }
+  .mp.mp-cooked-rice.mp-animate, .mp.fa-cooked-rice.mp-animate { background-image: url("../Motion/Maple-CookedRice-Motion.gif"); }
+  .mp.mp-curry-rice.mp-animate, .mp.fa-curry-rice.mp-animate { background-image: url("../Motion/Maple-CurryRice-Motion.gif"); }
+  .mp.mp-spaghetti.mp-animate, .mp.fa-spaghetti.mp-animate { background-image: url("../Motion/Maple-Spaghetti-Motion.gif"); }
+  .mp.mp-roasted-sweet-potato.mp-animate, .mp.fa-roasted-sweet-potato.mp-animate { background-image: url("../Motion/Maple-RoastedSweetPotato-Motion.gif"); }
+  .mp.mp-oden.mp-animate, .mp.fa-oden.mp-animate { background-image: url("../Motion/Maple-Oden-Motion.gif"); }
+  .mp.mp-fried-shrimp.mp-animate, .mp.fa-fried-shrimp.mp-animate { background-image: url("../Motion/Maple-FriedShrimp-Motion.gif"); }
+  .mp.mp-fish-cake.mp-animate, .mp.fa-fish-cake.mp-animate { background-image: url("../Motion/Maple-FishCake-Motion.gif"); }
+  .mp.mp-mooncake.mp-animate, .mp.fa-mooncake.mp-animate { background-image: url("../Motion/Maple-Mooncake-Motion.gif"); }
+  .mp.mp-dango.mp-animate, .mp.fa-dango.mp-animate { background-image: url("../Motion/Maple-Dango-Motion.gif"); }
+  .mp.mp-dumpling.mp-animate, .mp.fa-dumpling.mp-animate { background-image: url("../Motion/Maple-Dumpling-Motion.gif"); }
+  .mp.mp-fortune-cookie.mp-animate, .mp.fa-fortune-cookie.mp-animate { background-image: url("../Motion/Maple-FortuneCookie-Motion.gif"); }
+  .mp.mp-takeout-box.mp-animate, .mp.fa-takeout-box.mp-animate { background-image: url("../Motion/Maple-TakeoutBox-Motion.gif"); }
+  .mp.mp-shaved-ice.mp-animate, .mp.fa-shaved-ice.mp-animate { background-image: url("../Motion/Maple-ShavedIce-Motion.gif"); }
+  .mp.mp-ice-cream-sundae.mp-animate, .mp.fa-ice-cream-sundae.mp-animate { background-image: url("../Motion/Maple-IceCreamSundae-Motion.gif"); }
+  .mp.mp-doughnut.mp-animate, .mp.fa-doughnut.mp-animate { background-image: url("../Motion/Maple-Doughnut-Motion.gif"); }
+  .mp.mp-cookie.mp-animate, .mp.fa-cookie.mp-animate { background-image: url("../Motion/Maple-Cookie-Motion.gif"); }
+  .mp.mp-birthday-cake.mp-animate, .mp.fa-birthday-cake.mp-animate { background-image: url("../Motion/Maple-BirthdayCake-Motion.gif"); }
+  .mp.mp-shortcake.mp-animate, .mp.fa-shortcake.mp-animate { background-image: url("../Motion/Maple-Shortcake-Motion.gif"); }
+  .mp.mp-cupcake.mp-animate, .mp.fa-cupcake.mp-animate { background-image: url("../Motion/Maple-Cupcake-Motion.gif"); }
+  .mp.mp-chocolate-bar.mp-animate, .mp.fa-chocolate-bar.mp-animate { background-image: url("../Motion/Maple-ChocolateBar-Motion.gif"); }
+  .mp.mp-candy.mp-animate, .mp.fa-candy.mp-animate { background-image: url("../Motion/Maple-Candy-Motion.gif"); }
+  .mp.mp-lollipop.mp-animate, .mp.fa-lollipop.mp-animate { background-image: url("../Motion/Maple-Lollipop-Motion.gif"); }
+  .mp.mp-custard.mp-animate, .mp.fa-custard.mp-animate { background-image: url("../Motion/Maple-Custard-Motion.gif"); }
+  .mp.mp-honey-pot.mp-animate, .mp.fa-honey-pot.mp-animate { background-image: url("../Motion/Maple-HoneyPot-Motion.gif"); }
+  .mp.mp-milk.mp-animate, .mp.fa-milk.mp-animate { background-image: url("../Motion/Maple-Milk-Motion.gif"); }
+  .mp.mp-teapot.mp-animate, .mp.fa-teapot.mp-animate { background-image: url("../Motion/Maple-Teapot-Motion.gif"); }
+  .mp.mp-tea-bowl.mp-animate, .mp.fa-tea-bowl.mp-animate { background-image: url("../Motion/Maple-TeaBowl-Motion.gif"); }
+  .mp.mp-sake.mp-animate, .mp.fa-sake.mp-animate { background-image: url("../Motion/Maple-Sake-Motion.gif"); }
+  .mp.mp-champagne.mp-animate, .mp.fa-champagne.mp-animate { background-image: url("../Motion/Maple-Champagne-Motion.gif"); }
+  .mp.mp-wine-glass.mp-animate, .mp.fa-wine-glass.mp-animate { background-image: url("../Motion/Maple-WineGlass-Motion.gif"); }
+  .mp.mp-cocktail.mp-animate, .mp.fa-cocktail.mp-animate { background-image: url("../Motion/Maple-Cocktail-Motion.gif"); }
+  .mp.mp-tropical-drink.mp-animate, .mp.fa-tropical-drink.mp-animate { background-image: url("../Motion/Maple-TropicalDrink-Motion.gif"); }
+  .mp.mp-beer-mug.mp-animate, .mp.fa-beer-mug.mp-animate { background-image: url("../Motion/Maple-BeerMug-Motion.gif"); }
+  .mp.mp-cheers.mp-animate, .mp.fa-cheers.mp-animate { background-image: url("../Motion/Maple-Cheers-Motion.gif"); }
+  .mp.mp-toast-glasses.mp-animate, .mp.fa-toast-glasses.mp-animate { background-image: url("../Motion/Maple-ToastGlasses-Motion.gif"); }
+  .mp.mp-whisky.mp-animate, .mp.fa-whisky.mp-animate { background-image: url("../Motion/Maple-Whisky-Motion.gif"); }
+  .mp.mp-pouring-liquid.mp-animate, .mp.fa-pouring-liquid.mp-animate { background-image: url("../Motion/Maple-PouringLiquid-Motion.gif"); }
+  .mp.mp-cup-with-straw.mp-animate, .mp.fa-cup-with-straw.mp-animate { background-image: url("../Motion/Maple-CupWithStraw-Motion.gif"); }
+  .mp.mp-juice-box.mp-animate, .mp.fa-juice-box.mp-animate { background-image: url("../Motion/Maple-JuiceBox-Motion.gif"); }
+  .mp.mp-mate.mp-animate, .mp.fa-mate.mp-animate { background-image: url("../Motion/Maple-Mate-Motion.gif"); }
+  .mp.mp-ice-cube.mp-animate, .mp.fa-ice-cube.mp-animate { background-image: url("../Motion/Maple-IceCube-Motion.gif"); }
+  .mp.mp-chopsticks.mp-animate, .mp.fa-chopsticks.mp-animate { background-image: url("../Motion/Maple-Chopsticks-Motion.gif"); }
+  .mp.mp-place-setting.mp-animate, .mp.fa-place-setting.mp-animate { background-image: url("../Motion/Maple-PlaceSetting-Motion.gif"); }
+  .mp.mp-fork-and-knife.mp-animate, .mp.fa-fork-and-knife.mp-animate { background-image: url("../Motion/Maple-ForkAndKnife-Motion.gif"); }
+  .mp.mp-spoon.mp-animate, .mp.fa-spoon.mp-animate { background-image: url("../Motion/Maple-Spoon-Motion.gif"); }
+  .mp.mp-jar.mp-animate, .mp.fa-jar.mp-animate { background-image: url("../Motion/Maple-Jar-Motion.gif"); }
+  .mp.mp-amphora.mp-animate, .mp.fa-amphora.mp-animate { background-image: url("../Motion/Maple-Amphora-Motion.gif"); }
+  .mp.mp-crab.mp-animate, .mp.fa-crab.mp-animate { background-image: url("../Motion/Maple-Crab-Motion.gif"); }
+  .mp.mp-lobster.mp-animate, .mp.fa-lobster.mp-animate { background-image: url("../Motion/Maple-Lobster-Motion.gif"); }
+  .mp.mp-shrimp.mp-animate, .mp.fa-shrimp.mp-animate { background-image: url("../Motion/Maple-Shrimp-Motion.gif"); }
+  .mp.mp-squid.mp-animate, .mp.fa-squid.mp-animate { background-image: url("../Motion/Maple-Squid-Motion.gif"); }
+  .mp.mp-oyster.mp-animate, .mp.fa-oyster.mp-animate { background-image: url("../Motion/Maple-Oyster-Motion.gif"); }
   .mp.mp-toronto-skyline.mp-animate, .mp.fa-toronto-skyline.mp-animate { background-image: url("../Motion/Maple-TorontoSkyline-Motion.gif"); }
   .mp.mp-cn-tower.mp-animate, .mp.fa-cn-tower.mp-animate { background-image: url("../Motion/Maple-CNTower-Motion.gif"); }
   .mp.mp-toronto-city-hall.mp-animate, .mp.fa-toronto-city-hall.mp-animate { background-image: url("../Motion/Maple-TorontoCityHall-Motion.gif"); }
@@ -514,6 +698,19 @@
   .mp.mp-loon.mp-animate, .mp.fa-loon.mp-animate { background-image: url("../Motion/Maple-Loon-Motion.gif"); }
   .mp.mp-snowy-owl.mp-animate, .mp.fa-snowy-owl.mp-animate { background-image: url("../Motion/Maple-SnowyOwl-Motion.gif"); }
   .mp.mp-cardinal.mp-animate, .mp.fa-cardinal.mp-animate { background-image: url("../Motion/Maple-Cardinal-Motion.gif"); }
+  .mp.mp-castle.mp-animate, .mp.fa-castle.mp-animate { background-image: url("../Motion/Maple-Castle-Motion.gif"); }
+  .mp.mp-iceberg.mp-animate, .mp.fa-iceberg.mp-animate { background-image: url("../Motion/Maple-Iceberg-Motion.gif"); }
+  .mp.mp-iceberg-below.mp-animate, .mp.fa-iceberg-below.mp-animate { background-image: url("../Motion/Maple-IcebergBelow-Motion.gif"); }
+  .mp.mp-sea-otter.mp-animate, .mp.fa-sea-otter.mp-animate { background-image: url("../Motion/Maple-SeaOtter-Motion.gif"); }
+  .mp.mp-otter-pups.mp-animate, .mp.fa-otter-pups.mp-animate { background-image: url("../Motion/Maple-OtterPups-Motion.gif"); }
+  .mp.mp-otter-shell.mp-animate, .mp.fa-otter-shell.mp-animate { background-image: url("../Motion/Maple-OtterShell-Motion.gif"); }
+  .mp.mp-brass-compass.mp-animate, .mp.fa-brass-compass.mp-animate { background-image: url("../Motion/Maple-BrassCompass-Motion.gif"); }
+  .mp.mp-compass-rose.mp-animate, .mp.fa-compass-rose.mp-animate { background-image: url("../Motion/Maple-CompassRose-Motion.gif"); }
+  .mp.mp-pocket-compass.mp-animate, .mp.fa-pocket-compass.mp-animate { background-image: url("../Motion/Maple-PocketCompass-Motion.gif"); }
+  .mp.mp-knight-helm.mp-animate, .mp.fa-knight-helm.mp-animate { background-image: url("../Motion/Maple-KnightHelm-Motion.gif"); }
+  .mp.mp-medieval-knight.mp-animate, .mp.fa-medieval-knight.mp-animate { background-image: url("../Motion/Maple-MedievalKnight-Motion.gif"); }
+  .mp.mp-joust.mp-animate, .mp.fa-joust.mp-animate { background-image: url("../Motion/Maple-Joust-Motion.gif"); }
+  .mp.mp-knight-sword.mp-animate, .mp.fa-knight-sword.mp-animate { background-image: url("../Motion/Maple-KnightSword-Motion.gif"); }
   .mp.mp-christmas-tree.mp-animate, .mp.fa-christmas-tree.mp-animate, .mp.mp-tree-christmas.mp-animate, .mp.fa-tree-christmas.mp-animate { background-image: url("../Motion/Maple-ChristmasTree-Motion.gif"); }
   .mp.mp-stocking.mp-animate, .mp.fa-stocking.mp-animate { background-image: url("../Motion/Maple-Stocking-Motion.gif"); }
   .mp.mp-gingerbread.mp-animate, .mp.fa-gingerbread.mp-animate { background-image: url("../Motion/Maple-Gingerbread-Motion.gif"); }
@@ -646,6 +843,18 @@
   .mp.mp-qwen.mp-animate, .mp.fa-qwen.mp-animate { background-image: url("../Motion/Maple-Qwen-Motion.gif"); }
   .mp.mp-pi-code.mp-animate, .mp.fa-pi-code.mp-animate { background-image: url("../Motion/Maple-PiCode-Motion.gif"); }
   .mp.mp-muse-code.mp-animate, .mp.fa-muse-code.mp-animate { background-image: url("../Motion/Maple-MuseCode-Motion.gif"); }
+  .mp.mp-proton.mp-animate, .mp.fa-proton.mp-animate { background-image: url("../Motion/Maple-Proton-Motion.gif"); }
+  .mp.mp-proton-mail.mp-animate, .mp.fa-proton-mail.mp-animate { background-image: url("../Motion/Maple-ProtonMail-Motion.gif"); }
+  .mp.mp-proton-calendar.mp-animate, .mp.fa-proton-calendar.mp-animate { background-image: url("../Motion/Maple-ProtonCalendar-Motion.gif"); }
+  .mp.mp-proton-drive.mp-animate, .mp.fa-proton-drive.mp-animate { background-image: url("../Motion/Maple-ProtonDrive-Motion.gif"); }
+  .mp.mp-proton-vpn.mp-animate, .mp.fa-proton-vpn.mp-animate { background-image: url("../Motion/Maple-ProtonVPN-Motion.gif"); }
+  .mp.mp-proton-pass.mp-animate, .mp.fa-proton-pass.mp-animate { background-image: url("../Motion/Maple-ProtonPass-Motion.gif"); }
+  .mp.mp-proton-meet.mp-animate, .mp.fa-proton-meet.mp-animate { background-image: url("../Motion/Maple-ProtonMeet-Motion.gif"); }
+  .mp.mp-proton-wallet.mp-animate, .mp.fa-proton-wallet.mp-animate { background-image: url("../Motion/Maple-ProtonWallet-Motion.gif"); }
+  .mp.mp-proton-docs.mp-animate, .mp.fa-proton-docs.mp-animate { background-image: url("../Motion/Maple-ProtonDocs-Motion.gif"); }
+  .mp.mp-proton-sheets.mp-animate, .mp.fa-proton-sheets.mp-animate { background-image: url("../Motion/Maple-ProtonSheets-Motion.gif"); }
+  .mp.mp-proton-authenticator.mp-animate, .mp.fa-proton-authenticator.mp-animate { background-image: url("../Motion/Maple-ProtonAuthenticator-Motion.gif"); }
+  .mp.mp-proton-lumo.mp-animate, .mp.fa-proton-lumo.mp-animate { background-image: url("../Motion/Maple-ProtonLumo-Motion.gif"); }
   .mp.mp-google-docs.mp-animate, .mp.fa-google-docs.mp-animate { background-image: url("../Motion/Maple-GoogleDocs-Motion.gif"); }
   .mp.mp-google-sheets.mp-animate, .mp.fa-google-sheets.mp-animate { background-image: url("../Motion/Maple-GoogleSheets-Motion.gif"); }
   .mp.mp-google-slides.mp-animate, .mp.fa-google-slides.mp-animate { background-image: url("../Motion/Maple-GoogleSlides-Motion.gif"); }

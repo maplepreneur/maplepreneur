@@ -2,9 +2,9 @@
 
 # Code and AI
 
-**207 icons** · **205 loops**
+**245 icons** · **217 loops**
 
-[AI assistants](#ai-assistants) · [Grok Bot automation](#grok-bot-automation) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools)
+[AI assistants](#ai-assistants) · [Grok Bot automation](#grok-bot-automation) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools) · [Developer tools](#developer-tools) · [Claude Code reactions](#claude-code-reactions) · [Claude Code at work](#claude-code-at-work)
 
 ## AI assistants
 
@@ -332,6 +332,59 @@
 | [<img src="../PNG/Maple-IntelliJ.png" alt="IntelliJ IDEA" width="64" height="64">](../PNG/Maple-IntelliJ.png) | IntelliJ IDEA | [PNG](../PNG/Maple-IntelliJ.png) · [SVG](../SVG/Maple-IntelliJ.svg) | [GIF](../Motion/Maple-IntelliJ-Motion.gif) |
 | [<img src="../PNG/Maple-JetBrainsAir.png" alt="JetBrains Air" width="64" height="64">](../PNG/Maple-JetBrainsAir.png) | JetBrains Air | [PNG](../PNG/Maple-JetBrainsAir.png) · [SVG](../SVG/Maple-JetBrainsAir.svg) | [GIF](../Motion/Maple-JetBrainsAir-Motion.gif) |
 | [<img src="../PNG/Maple-OpenCode.png" alt="OpenCode" width="64" height="64">](../PNG/Maple-OpenCode.png) | OpenCode | [PNG](../PNG/Maple-OpenCode.png) · [SVG](../SVG/Maple-OpenCode.svg) | [GIF](../Motion/Maple-OpenCode-Motion.gif) |
+
+## Developer tools
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-Tracecat.png" alt="Tracecat SOAR" width="64" height="64">](../PNG/Maple-Tracecat.png) | Tracecat SOAR | [PNG](../PNG/Maple-Tracecat.png) · [SVG](../SVG/Maple-Tracecat.svg) | [GIF](../Motion/Maple-Tracecat-Motion.gif) |
+| [<img src="../PNG/Maple-Okta.png" alt="Okta" width="64" height="64">](../PNG/Maple-Okta.png) | Okta | [PNG](../PNG/Maple-Okta.png) · [SVG](../SVG/Maple-Okta.svg) | [GIF](../Motion/Maple-Okta-Motion.gif) |
+| [<img src="../PNG/Maple-GoogleSearch.png" alt="Google Search" width="64" height="64">](../PNG/Maple-GoogleSearch.png) | Google Search | [PNG](../PNG/Maple-GoogleSearch.png) · [SVG](../SVG/Maple-GoogleSearch.svg) | [GIF](../Motion/Maple-GoogleSearch-Motion.gif) |
+| [<img src="../PNG/Maple-PaloAltoNetworks.png" alt="Palo Alto Networks" width="64" height="64">](../PNG/Maple-PaloAltoNetworks.png) | Palo Alto Networks | [PNG](../PNG/Maple-PaloAltoNetworks.png) · [SVG](../SVG/Maple-PaloAltoNetworks.svg) | [GIF](../Motion/Maple-PaloAltoNetworks-Motion.gif) |
+| [<img src="../PNG/Maple-SentinelOne.png" alt="SentinelOne" width="64" height="64">](../PNG/Maple-SentinelOne.png) | SentinelOne | [PNG](../PNG/Maple-SentinelOne.png) · [SVG](../SVG/Maple-SentinelOne.svg) | [GIF](../Motion/Maple-SentinelOne-Motion.gif) |
+| [<img src="../PNG/Maple-PiAgent.png" alt="Pi coding agent" width="64" height="64">](../PNG/Maple-PiAgent.png) | Pi coding agent | [PNG](../PNG/Maple-PiAgent.png) · [SVG](../SVG/Maple-PiAgent.svg) | [GIF](../Motion/Maple-PiAgent-Motion.gif) |
+| [<img src="../PNG/Maple-OpenCodeTerminal.png" alt="OpenCode terminal" width="64" height="64">](../PNG/Maple-OpenCodeTerminal.png) | OpenCode terminal | [PNG](../PNG/Maple-OpenCodeTerminal.png) · [SVG](../SVG/Maple-OpenCodeTerminal.svg) | [GIF](../Motion/Maple-OpenCodeTerminal-Motion.gif) |
+| [<img src="../PNG/Maple-OpenCodeHex.png" alt="Hex · OpenCode mascot" width="64" height="64">](../PNG/Maple-OpenCodeHex.png) | Hex · OpenCode mascot | [PNG](../PNG/Maple-OpenCodeHex.png) · [SVG](../SVG/Maple-OpenCodeHex.svg) | Still |
+| [<img src="../PNG/Maple-KimiCodeBadge.png" alt="Kimi Code badge" width="64" height="64">](../PNG/Maple-KimiCodeBadge.png) | Kimi Code badge | [PNG](../PNG/Maple-KimiCodeBadge.png) · [SVG](../SVG/Maple-KimiCodeBadge.svg) | [GIF](../Motion/Maple-KimiCodeBadge-Motion.gif) |
+| [<img src="../PNG/Maple-StripePayments.png" alt="Stripe payments" width="64" height="64">](../PNG/Maple-StripePayments.png) | Stripe payments | [PNG](../PNG/Maple-StripePayments.png) · [SVG](../SVG/Maple-StripePayments.svg) | [GIF](../Motion/Maple-StripePayments-Motion.gif) |
+| [<img src="../PNG/Maple-Claude.png" alt="Claude" width="64" height="64">](../PNG/Maple-Claude.png) | Claude | [PNG](../PNG/Maple-Claude.png) · [SVG](../SVG/Maple-Claude.svg) | [GIF](../Motion/Maple-Claude-Motion.gif) |
+| [<img src="../PNG/Maple-ClaudeCode.png" alt="Claude Code" width="64" height="64">](../PNG/Maple-ClaudeCode.png) | Claude Code | [PNG](../PNG/Maple-ClaudeCode.png) · [SVG](../SVG/Maple-ClaudeCode.svg) | Still |
+| [<img src="../PNG/Maple-PostHog.png" alt="PostHog" width="64" height="64">](../PNG/Maple-PostHog.png) | PostHog | [PNG](../PNG/Maple-PostHog.png) · [SVG](../SVG/Maple-PostHog.svg) | [GIF](../Motion/Maple-PostHog-Motion.gif) |
+| [<img src="../PNG/Maple-Datadog.png" alt="Datadog" width="64" height="64">](../PNG/Maple-Datadog.png) | Datadog | [PNG](../PNG/Maple-Datadog.png) · [SVG](../SVG/Maple-Datadog.svg) | [GIF](../Motion/Maple-Datadog-Motion.gif) |
+
+## Claude Code reactions
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-ClaudeCodeHello.png" alt="Claude Code · Hello" width="64" height="64">](../PNG/Maple-ClaudeCodeHello.png) | Claude Code · Hello | [PNG](../PNG/Maple-ClaudeCodeHello.png) · [SVG](../SVG/Maple-ClaudeCodeHello.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeLove.png" alt="Claude Code · Heart eyes" width="64" height="64">](../PNG/Maple-ClaudeCodeLove.png) | Claude Code · Heart eyes | [PNG](../PNG/Maple-ClaudeCodeLove.png) · [SVG](../SVG/Maple-ClaudeCodeLove.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeLaugh.png" alt="Claude Code · Laughing" width="64" height="64">](../PNG/Maple-ClaudeCodeLaugh.png) | Claude Code · Laughing | [PNG](../PNG/Maple-ClaudeCodeLaugh.png) · [SVG](../SVG/Maple-ClaudeCodeLaugh.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeSweat.png" alt="Claude Code · Nervous grin" width="64" height="64">](../PNG/Maple-ClaudeCodeSweat.png) | Claude Code · Nervous grin | [PNG](../PNG/Maple-ClaudeCodeSweat.png) · [SVG](../SVG/Maple-ClaudeCodeSweat.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeAngry.png" alt="Claude Code · Build failed" width="64" height="64">](../PNG/Maple-ClaudeCodeAngry.png) | Claude Code · Build failed | [PNG](../PNG/Maple-ClaudeCodeAngry.png) · [SVG](../SVG/Maple-ClaudeCodeAngry.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeCry.png" alt="Claude Code · Tears" width="64" height="64">](../PNG/Maple-ClaudeCodeCry.png) | Claude Code · Tears | [PNG](../PNG/Maple-ClaudeCodeCry.png) · [SVG](../SVG/Maple-ClaudeCodeCry.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeSleep.png" alt="Claude Code · Power nap" width="64" height="64">](../PNG/Maple-ClaudeCodeSleep.png) | Claude Code · Power nap | [PNG](../PNG/Maple-ClaudeCodeSleep.png) · [SVG](../SVG/Maple-ClaudeCodeSleep.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeShades.png" alt="Claude Code · Cool" width="64" height="64">](../PNG/Maple-ClaudeCodeShades.png) | Claude Code · Cool | [PNG](../PNG/Maple-ClaudeCodeShades.png) · [SVG](../SVG/Maple-ClaudeCodeShades.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeSurprise.png" alt="Claude Code · Surprise" width="64" height="64">](../PNG/Maple-ClaudeCodeSurprise.png) | Claude Code · Surprise | [PNG](../PNG/Maple-ClaudeCodeSurprise.png) · [SVG](../SVG/Maple-ClaudeCodeSurprise.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeIdea.png" alt="Claude Code · Bright idea" width="64" height="64">](../PNG/Maple-ClaudeCodeIdea.png) | Claude Code · Bright idea | [PNG](../PNG/Maple-ClaudeCodeIdea.png) · [SVG](../SVG/Maple-ClaudeCodeIdea.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeWink.png" alt="Claude Code · Wink" width="64" height="64">](../PNG/Maple-ClaudeCodeWink.png) | Claude Code · Wink | [PNG](../PNG/Maple-ClaudeCodeWink.png) · [SVG](../SVG/Maple-ClaudeCodeWink.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeThinking.png" alt="Claude Code · Thinking" width="64" height="64">](../PNG/Maple-ClaudeCodeThinking.png) | Claude Code · Thinking | [PNG](../PNG/Maple-ClaudeCodeThinking.png) · [SVG](../SVG/Maple-ClaudeCodeThinking.svg) | Still |
+
+## Claude Code at work
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-ClaudeCodeTyping.png" alt="Claude Code · Pair programming" width="64" height="64">](../PNG/Maple-ClaudeCodeTyping.png) | Claude Code · Pair programming | [PNG](../PNG/Maple-ClaudeCodeTyping.png) · [SVG](../SVG/Maple-ClaudeCodeTyping.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeCoffee.png" alt="Claude Code · Coffee break" width="64" height="64">](../PNG/Maple-ClaudeCodeCoffee.png) | Claude Code · Coffee break | [PNG](../PNG/Maple-ClaudeCodeCoffee.png) · [SVG](../SVG/Maple-ClaudeCodeCoffee.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeDebug.png" alt="Claude Code · Bug hunt" width="64" height="64">](../PNG/Maple-ClaudeCodeDebug.png) | Claude Code · Bug hunt | [PNG](../PNG/Maple-ClaudeCodeDebug.png) · [SVG](../SVG/Maple-ClaudeCodeDebug.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeTests.png" alt="Claude Code · Tests passed" width="64" height="64">](../PNG/Maple-ClaudeCodeTests.png) | Claude Code · Tests passed | [PNG](../PNG/Maple-ClaudeCodeTests.png) · [SVG](../SVG/Maple-ClaudeCodeTests.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeReview.png" alt="Claude Code · Code review" width="64" height="64">](../PNG/Maple-ClaudeCodeReview.png) | Claude Code · Code review | [PNG](../PNG/Maple-ClaudeCodeReview.png) · [SVG](../SVG/Maple-ClaudeCodeReview.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeShip.png" alt="Claude Code · Launch day" width="64" height="64">](../PNG/Maple-ClaudeCodeShip.png) | Claude Code · Launch day | [PNG](../PNG/Maple-ClaudeCodeShip.png) · [SVG](../SVG/Maple-ClaudeCodeShip.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeGit.png" alt="Claude Code · Branch and merge" width="64" height="64">](../PNG/Maple-ClaudeCodeGit.png) | Claude Code · Branch and merge | [PNG](../PNG/Maple-ClaudeCodeGit.png) · [SVG](../SVG/Maple-ClaudeCodeGit.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeRead.png" alt="Claude Code · Read the docs" width="64" height="64">](../PNG/Maple-ClaudeCodeRead.png) | Claude Code · Read the docs | [PNG](../PNG/Maple-ClaudeCodeRead.png) · [SVG](../SVG/Maple-ClaudeCodeRead.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeBoba.png" alt="Claude Code · Bubble tea" width="64" height="64">](../PNG/Maple-ClaudeCodeBoba.png) | Claude Code · Bubble tea | [PNG](../PNG/Maple-ClaudeCodeBoba.png) · [SVG](../SVG/Maple-ClaudeCodeBoba.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeGame.png" alt="Claude Code · Game night" width="64" height="64">](../PNG/Maple-ClaudeCodeGame.png) | Claude Code · Game night | [PNG](../PNG/Maple-ClaudeCodeGame.png) · [SVG](../SVG/Maple-ClaudeCodeGame.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeHockey.png" alt="Claude Code · Hockey" width="64" height="64">](../PNG/Maple-ClaudeCodeHockey.png) | Claude Code · Hockey | [PNG](../PNG/Maple-ClaudeCodeHockey.png) · [SVG](../SVG/Maple-ClaudeCodeHockey.svg) | Still |
+| [<img src="../PNG/Maple-ClaudeCodeMaple.png" alt="Claude Code · Snow day" width="64" height="64">](../PNG/Maple-ClaudeCodeMaple.png) | Claude Code · Snow day | [PNG](../PNG/Maple-ClaudeCodeMaple.png) · [SVG](../SVG/Maple-ClaudeCodeMaple.svg) | Still |
 
 ---
 

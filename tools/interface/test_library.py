@@ -86,6 +86,27 @@ class WebKitTest(unittest.TestCase):
             self.assertGreaterEqual(len(scenes), 8)
             self.assertTrue(all(entry['motion'] for entry in scenes))
 
+    def test_food_emoji_and_public_sets(self):
+        shortcuts = [e['emoji'].replace('\ufe0f','') for e in self.icons if 'emoji' in e]
+        self.assertEqual(len(set(shortcuts)), 138)
+        self.assertEqual(len(shortcuts), len(set(shortcuts)))
+        self.assertEqual(self.by_name['Coffee']['emoji'], '☕')
+        self.assertEqual(self.by_name['Avocado']['emoji'], '🥑')
+        self.assertEqual(self.by_name['ProtonMeet']['group'], 'Proton apps')
+        for name in ('WallE', 'OpenCodeHex', 'ClaudeCodeCoffee'):
+            self.assertFalse(self.by_name[name]['motion'])
+
+    def test_evie_collection(self):
+        self.assertIn('Evie', self.by_name)
+        self.assertIn('EvieDeploy', self.by_name)
+        for group, count in [('Evie reactions', 12), ('Evie at home', 6), ('Evie outdoors', 6)]:
+            scenes = [e for e in self.icons if e['group'] == group]
+            self.assertEqual(len(scenes), count)
+            for scene in scenes:
+                self.assertTrue(scene['name'].startswith('Evie'))
+                self.assertTrue(scene['motion'])
+                self.assertEqual(scene['size'], 32)
+
     def test_lakeside_arcade(self):
         arcade = [e for e in self.icons if e['group'] == 'Lakeside arcade']
         self.assertEqual([e['name'] for e in arcade], [

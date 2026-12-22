@@ -2,9 +2,9 @@
 
 # Social media and games
 
-**37 icons** · **37 loops**
+**54 icons** · **54 loops**
 
-[Apps and communities](#apps-and-communities) · [Streaming and desktop apps](#streaming-and-desktop-apps) · [Social and technology](#social-and-technology) · [Games and leagues](#games-and-leagues) · [Cards and boards](#cards-and-boards) · [Chess pieces](#chess-pieces)
+[Apps and communities](#apps-and-communities) · [Streaming and desktop apps](#streaming-and-desktop-apps) · [Social and technology](#social-and-technology) · [Games and leagues](#games-and-leagues) · [Cards and boards](#cards-and-boards) · [Chess pieces](#chess-pieces) · [Brands and gaming](#brands-and-gaming)
 
 ## Apps and communities
 
@@ -72,6 +72,28 @@
 | [<img src="../PNG/Maple-ChessBishop.png" alt="Bishop" width="64" height="64">](../PNG/Maple-ChessBishop.png) | Bishop | [PNG](../PNG/Maple-ChessBishop.png) · [SVG](../SVG/Maple-ChessBishop.svg) | [GIF](../Motion/Maple-ChessBishop-Motion.gif) |
 | [<img src="../PNG/Maple-ChessKnight.png" alt="Knight" width="64" height="64">](../PNG/Maple-ChessKnight.png) | Knight | [PNG](../PNG/Maple-ChessKnight.png) · [SVG](../SVG/Maple-ChessKnight.svg) | [GIF](../Motion/Maple-ChessKnight-Motion.gif) |
 | [<img src="../PNG/Maple-ChessPawn.png" alt="Pawn" width="64" height="64">](../PNG/Maple-ChessPawn.png) | Pawn | [PNG](../PNG/Maple-ChessPawn.png) · [SVG](../SVG/Maple-ChessPawn.svg) | [GIF](../Motion/Maple-ChessPawn-Motion.gif) |
+
+## Brands and gaming
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-Crocs.png" alt="Crocs" width="64" height="64">](../PNG/Maple-Crocs.png) | Crocs | [PNG](../PNG/Maple-Crocs.png) · [SVG](../SVG/Maple-Crocs.svg) | [GIF](../Motion/Maple-Crocs-Motion.gif) |
+| [<img src="../PNG/Maple-KirklandSignature.png" alt="Kirkland Signature" width="64" height="64">](../PNG/Maple-KirklandSignature.png) | Kirkland Signature | [PNG](../PNG/Maple-KirklandSignature.png) · [SVG](../SVG/Maple-KirklandSignature.svg) | [GIF](../Motion/Maple-KirklandSignature-Motion.gif) |
+| [<img src="../PNG/Maple-BitcoinMagazine.png" alt="Bitcoin Magazine" width="64" height="64">](../PNG/Maple-BitcoinMagazine.png) | Bitcoin Magazine | [PNG](../PNG/Maple-BitcoinMagazine.png) · [SVG](../SVG/Maple-BitcoinMagazine.svg) | [GIF](../Motion/Maple-BitcoinMagazine-Motion.gif) |
+| [<img src="../PNG/Maple-McDonalds.png" alt="McDonald’s" width="64" height="64">](../PNG/Maple-McDonalds.png) | McDonald’s | [PNG](../PNG/Maple-McDonalds.png) · [SVG](../SVG/Maple-McDonalds.svg) | [GIF](../Motion/Maple-McDonalds-Motion.gif) |
+| [<img src="../PNG/Maple-Wendys.png" alt="Wendy’s" width="64" height="64">](../PNG/Maple-Wendys.png) | Wendy’s | [PNG](../PNG/Maple-Wendys.png) · [SVG](../SVG/Maple-Wendys.svg) | [GIF](../Motion/Maple-Wendys-Motion.gif) |
+| [<img src="../PNG/Maple-BurgerKing.png" alt="Burger King" width="64" height="64">](../PNG/Maple-BurgerKing.png) | Burger King | [PNG](../PNG/Maple-BurgerKing.png) · [SVG](../SVG/Maple-BurgerKing.svg) | [GIF](../Motion/Maple-BurgerKing-Motion.gif) |
+| [<img src="../PNG/Maple-Popeyes.png" alt="Popeyes" width="64" height="64">](../PNG/Maple-Popeyes.png) | Popeyes | [PNG](../PNG/Maple-Popeyes.png) · [SVG](../SVG/Maple-Popeyes.svg) | [GIF](../Motion/Maple-Popeyes-Motion.gif) |
+| [<img src="../PNG/Maple-KFC.png" alt="KFC" width="64" height="64">](../PNG/Maple-KFC.png) | KFC | [PNG](../PNG/Maple-KFC.png) · [SVG](../SVG/Maple-KFC.svg) | [GIF](../Motion/Maple-KFC-Motion.gif) |
+| [<img src="../PNG/Maple-SouthKorea.png" alt="South Korea" width="64" height="64">](../PNG/Maple-SouthKorea.png) | South Korea | [PNG](../PNG/Maple-SouthKorea.png) · [SVG](../SVG/Maple-SouthKorea.svg) | [GIF](../Motion/Maple-SouthKorea-Motion.gif) |
+| [<img src="../PNG/Maple-LCK.png" alt="LCK" width="64" height="64">](../PNG/Maple-LCK.png) | LCK | [PNG](../PNG/Maple-LCK.png) · [SVG](../SVG/Maple-LCK.svg) | [GIF](../Motion/Maple-LCK-Motion.gif) |
+| [<img src="../PNG/Maple-Fnatic.png" alt="Fnatic" width="64" height="64">](../PNG/Maple-Fnatic.png) | Fnatic | [PNG](../PNG/Maple-Fnatic.png) · [SVG](../SVG/Maple-Fnatic.svg) | [GIF](../Motion/Maple-Fnatic-Motion.gif) |
+| [<img src="../PNG/Maple-LEC.png" alt="LEC" width="64" height="64">](../PNG/Maple-LEC.png) | LEC | [PNG](../PNG/Maple-LEC.png) · [SVG](../SVG/Maple-LEC.svg) | [GIF](../Motion/Maple-LEC-Motion.gif) |
+| [<img src="../PNG/Maple-Valorant.png" alt="Valorant" width="64" height="64">](../PNG/Maple-Valorant.png) | Valorant | [PNG](../PNG/Maple-Valorant.png) · [SVG](../SVG/Maple-Valorant.svg) | [GIF](../Motion/Maple-Valorant-Motion.gif) |
+| [<img src="../PNG/Maple-Riftbound.png" alt="Riftbound" width="64" height="64">](../PNG/Maple-Riftbound.png) | Riftbound | [PNG](../PNG/Maple-Riftbound.png) · [SVG](../SVG/Maple-Riftbound.svg) | [GIF](../Motion/Maple-Riftbound-Motion.gif) |
+| [<img src="../PNG/Maple-BlockInc.png" alt="Block Inc." width="64" height="64">](../PNG/Maple-BlockInc.png) | Block Inc. | [PNG](../PNG/Maple-BlockInc.png) · [SVG](../SVG/Maple-BlockInc.svg) | [GIF](../Motion/Maple-BlockInc-Motion.gif) |
+| [<img src="../PNG/Maple-SquarePayments.png" alt="Square" width="64" height="64">](../PNG/Maple-SquarePayments.png) | Square | [PNG](../PNG/Maple-SquarePayments.png) · [SVG](../SVG/Maple-SquarePayments.svg) | [GIF](../Motion/Maple-SquarePayments-Motion.gif) |
+| [<img src="../PNG/Maple-Coinbase.png" alt="Coinbase" width="64" height="64">](../PNG/Maple-Coinbase.png) | Coinbase | [PNG](../PNG/Maple-Coinbase.png) · [SVG](../SVG/Maple-Coinbase.svg) | [GIF](../Motion/Maple-Coinbase-Motion.gif) |
 
 ---
 

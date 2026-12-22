@@ -2,9 +2,9 @@
 
 # Nature and the outdoors
 
-**32 icons** · **32 loops**
+**46 icons** · **45 loops**
 
-[By the lake](#by-the-lake) · [On the trail](#on-the-trail) · [Canadian trees](#canadian-trees) · [Wildlife and birds](#wildlife-and-birds)
+[By the lake](#by-the-lake) · [On the trail](#on-the-trail) · [Canadian trees](#canadian-trees) · [Wildlife and birds](#wildlife-and-birds) · [Adventure](#adventure)
 
 ## By the lake
 
@@ -57,6 +57,25 @@
 | [<img src="../PNG/Maple-Loon.png" alt="Common loon" width="64" height="64">](../PNG/Maple-Loon.png) | Common loon | [PNG](../PNG/Maple-Loon.png) · [SVG](../SVG/Maple-Loon.svg) | [GIF](../Motion/Maple-Loon-Motion.gif) |
 | [<img src="../PNG/Maple-SnowyOwl.png" alt="Snowy owl" width="64" height="64">](../PNG/Maple-SnowyOwl.png) | Snowy owl | [PNG](../PNG/Maple-SnowyOwl.png) · [SVG](../SVG/Maple-SnowyOwl.svg) | [GIF](../Motion/Maple-SnowyOwl-Motion.gif) |
 | [<img src="../PNG/Maple-Cardinal.png" alt="Cardinal" width="64" height="64">](../PNG/Maple-Cardinal.png) | Cardinal | [PNG](../PNG/Maple-Cardinal.png) · [SVG](../SVG/Maple-Cardinal.svg) | [GIF](../Motion/Maple-Cardinal-Motion.gif) |
+
+## Adventure
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-Castle.png" alt="Castle" width="64" height="64">](../PNG/Maple-Castle.png) | Castle | [PNG](../PNG/Maple-Castle.png) · [SVG](../SVG/Maple-Castle.svg) | [GIF](../Motion/Maple-Castle-Motion.gif) |
+| [<img src="../PNG/Maple-Iceberg.png" alt="Iceberg" width="64" height="64">](../PNG/Maple-Iceberg.png) | Iceberg | [PNG](../PNG/Maple-Iceberg.png) · [SVG](../SVG/Maple-Iceberg.svg) | [GIF](../Motion/Maple-Iceberg-Motion.gif) |
+| [<img src="../PNG/Maple-IcebergBelow.png" alt="Below the surface" width="64" height="64">](../PNG/Maple-IcebergBelow.png) | Below the surface | [PNG](../PNG/Maple-IcebergBelow.png) · [SVG](../SVG/Maple-IcebergBelow.svg) | [GIF](../Motion/Maple-IcebergBelow-Motion.gif) |
+| [<img src="../PNG/Maple-SeaOtter.png" alt="Floating otter" width="64" height="64">](../PNG/Maple-SeaOtter.png) | Floating otter | [PNG](../PNG/Maple-SeaOtter.png) · [SVG](../SVG/Maple-SeaOtter.svg) | [GIF](../Motion/Maple-SeaOtter-Motion.gif) |
+| [<img src="../PNG/Maple-OtterPups.png" alt="Otter friends" width="64" height="64">](../PNG/Maple-OtterPups.png) | Otter friends | [PNG](../PNG/Maple-OtterPups.png) · [SVG](../SVG/Maple-OtterPups.svg) | [GIF](../Motion/Maple-OtterPups-Motion.gif) |
+| [<img src="../PNG/Maple-OtterShell.png" alt="Otter with a shell" width="64" height="64">](../PNG/Maple-OtterShell.png) | Otter with a shell | [PNG](../PNG/Maple-OtterShell.png) · [SVG](../SVG/Maple-OtterShell.svg) | [GIF](../Motion/Maple-OtterShell-Motion.gif) |
+| [<img src="../PNG/Maple-BrassCompass.png" alt="Brass compass" width="64" height="64">](../PNG/Maple-BrassCompass.png) | Brass compass | [PNG](../PNG/Maple-BrassCompass.png) · [SVG](../SVG/Maple-BrassCompass.svg) | [GIF](../Motion/Maple-BrassCompass-Motion.gif) |
+| [<img src="../PNG/Maple-CompassRose.png" alt="Compass rose" width="64" height="64">](../PNG/Maple-CompassRose.png) | Compass rose | [PNG](../PNG/Maple-CompassRose.png) · [SVG](../SVG/Maple-CompassRose.svg) | [GIF](../Motion/Maple-CompassRose-Motion.gif) |
+| [<img src="../PNG/Maple-PocketCompass.png" alt="Pocket compass" width="64" height="64">](../PNG/Maple-PocketCompass.png) | Pocket compass | [PNG](../PNG/Maple-PocketCompass.png) · [SVG](../SVG/Maple-PocketCompass.svg) | [GIF](../Motion/Maple-PocketCompass-Motion.gif) |
+| [<img src="../PNG/Maple-KnightHelm.png" alt="Knight’s helm" width="64" height="64">](../PNG/Maple-KnightHelm.png) | Knight’s helm | [PNG](../PNG/Maple-KnightHelm.png) · [SVG](../SVG/Maple-KnightHelm.svg) | [GIF](../Motion/Maple-KnightHelm-Motion.gif) |
+| [<img src="../PNG/Maple-MedievalKnight.png" alt="Knight and shield" width="64" height="64">](../PNG/Maple-MedievalKnight.png) | Knight and shield | [PNG](../PNG/Maple-MedievalKnight.png) · [SVG](../SVG/Maple-MedievalKnight.svg) | [GIF](../Motion/Maple-MedievalKnight-Motion.gif) |
+| [<img src="../PNG/Maple-Joust.png" alt="Jousting knight" width="64" height="64">](../PNG/Maple-Joust.png) | Jousting knight | [PNG](../PNG/Maple-Joust.png) · [SVG](../SVG/Maple-Joust.svg) | [GIF](../Motion/Maple-Joust-Motion.gif) |
+| [<img src="../PNG/Maple-KnightSword.png" alt="Sword in the stone" width="64" height="64">](../PNG/Maple-KnightSword.png) | Sword in the stone | [PNG](../PNG/Maple-KnightSword.png) · [SVG](../SVG/Maple-KnightSword.svg) | [GIF](../Motion/Maple-KnightSword-Motion.gif) |
+| [<img src="../PNG/Maple-WallE.png" alt="WALL·E" width="64" height="64">](../PNG/Maple-WallE.png) | WALL·E | [PNG](../PNG/Maple-WallE.png) · [SVG](../SVG/Maple-WallE.svg) | Still |
 
 ---
 

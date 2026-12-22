@@ -2,9 +2,9 @@
 
 # Desktop apps
 
-**28 icons** · **28 loops**
+**40 icons** · **40 loops**
 
-[Browsers and communication](#browsers-and-communication) · [Developer apps](#developer-apps) · [Studio and games](#studio-and-games) · [Productivity and AI](#productivity-and-ai)
+[Browsers and communication](#browsers-and-communication) · [Developer apps](#developer-apps) · [Studio and games](#studio-and-games) · [Productivity and AI](#productivity-and-ai) · [Proton apps](#proton-apps)
 
 ## Browsers and communication
 
@@ -53,6 +53,23 @@
 | [<img src="../PNG/Maple-Qwen.png" alt="Qwen" width="64" height="64">](../PNG/Maple-Qwen.png) | Qwen | [PNG](../PNG/Maple-Qwen.png) · [SVG](../SVG/Maple-Qwen.svg) | [GIF](../Motion/Maple-Qwen-Motion.gif) |
 | [<img src="../PNG/Maple-PiCode.png" alt="Pi" width="64" height="64">](../PNG/Maple-PiCode.png) | Pi | [PNG](../PNG/Maple-PiCode.png) · [SVG](../SVG/Maple-PiCode.svg) | [GIF](../Motion/Maple-PiCode-Motion.gif) |
 | [<img src="../PNG/Maple-MuseCode.png" alt="Muse" width="64" height="64">](../PNG/Maple-MuseCode.png) | Muse | [PNG](../PNG/Maple-MuseCode.png) · [SVG](../SVG/Maple-MuseCode.svg) | [GIF](../Motion/Maple-MuseCode-Motion.gif) |
+
+## Proton apps
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-Proton.png" alt="Proton" width="64" height="64">](../PNG/Maple-Proton.png) | Proton | [PNG](../PNG/Maple-Proton.png) · [SVG](../SVG/Maple-Proton.svg) | [GIF](../Motion/Maple-Proton-Motion.gif) |
+| [<img src="../PNG/Maple-ProtonMail.png" alt="Proton Mail" width="64" height="64">](../PNG/Maple-ProtonMail.png) | Proton Mail | [PNG](../PNG/Maple-ProtonMail.png) · [SVG](../SVG/Maple-ProtonMail.svg) | [GIF](../Motion/Maple-ProtonMail-Motion.gif) |
+| [<img src="../PNG/Maple-ProtonCalendar.png" alt="Proton Calendar" width="64" height="64">](../PNG/Maple-ProtonCalendar.png) | Proton Calendar | [PNG](../PNG/Maple-ProtonCalendar.png) · [SVG](../SVG/Maple-ProtonCalendar.svg) | [GIF](../Motion/Maple-ProtonCalendar-Motion.gif) |
+| [<img src="../PNG/Maple-ProtonDrive.png" alt="Proton Drive" width="64" height="64">](../PNG/Maple-ProtonDrive.png) | Proton Drive | [PNG](../PNG/Maple-ProtonDrive.png) · [SVG](../SVG/Maple-ProtonDrive.svg) | [GIF](../Motion/Maple-ProtonDrive-Motion.gif) |
+| [<img src="../PNG/Maple-ProtonVPN.png" alt="Proton VPN" width="64" height="64">](../PNG/Maple-ProtonVPN.png) | Proton VPN | [PNG](../PNG/Maple-ProtonVPN.png) · [SVG](../SVG/Maple-ProtonVPN.svg) | [GIF](../Motion/Maple-ProtonVPN-Motion.gif) |
+| [<img src="../PNG/Maple-ProtonPass.png" alt="Proton Pass" width="64" height="64">](../PNG/Maple-ProtonPass.png) | Proton Pass | [PNG](../PNG/Maple-ProtonPass.png) · [SVG](../SVG/Maple-ProtonPass.svg) | [GIF](../Motion/Maple-ProtonPass-Motion.gif) |
+| [<img src="../PNG/Maple-ProtonMeet.png" alt="Proton Meet" width="64" height="64">](../PNG/Maple-ProtonMeet.png) | Proton Meet | [PNG](../PNG/Maple-ProtonMeet.png) · [SVG](../SVG/Maple-ProtonMeet.svg) | [GIF](../Motion/Maple-ProtonMeet-Motion.gif) |
+| [<img src="../PNG/Maple-ProtonWallet.png" alt="Proton Wallet" width="64" height="64">](../PNG/Maple-ProtonWallet.png) | Proton Wallet | [PNG](../PNG/Maple-ProtonWallet.png) · [SVG](../SVG/Maple-ProtonWallet.svg) | [GIF](../Motion/Maple-ProtonWallet-Motion.gif) |
+| [<img src="../PNG/Maple-ProtonDocs.png" alt="Proton Docs" width="64" height="64">](../PNG/Maple-ProtonDocs.png) | Proton Docs | [PNG](../PNG/Maple-ProtonDocs.png) · [SVG](../SVG/Maple-ProtonDocs.svg) | [GIF](../Motion/Maple-ProtonDocs-Motion.gif) |
+| [<img src="../PNG/Maple-ProtonSheets.png" alt="Proton Sheets" width="64" height="64">](../PNG/Maple-ProtonSheets.png) | Proton Sheets | [PNG](../PNG/Maple-ProtonSheets.png) · [SVG](../SVG/Maple-ProtonSheets.svg) | [GIF](../Motion/Maple-ProtonSheets-Motion.gif) |
+| [<img src="../PNG/Maple-ProtonAuthenticator.png" alt="Proton Authenticator" width="64" height="64">](../PNG/Maple-ProtonAuthenticator.png) | Proton Authenticator | [PNG](../PNG/Maple-ProtonAuthenticator.png) · [SVG](../SVG/Maple-ProtonAuthenticator.svg) | [GIF](../Motion/Maple-ProtonAuthenticator-Motion.gif) |
+| [<img src="../PNG/Maple-ProtonLumo.png" alt="Lumo by Proton" width="64" height="64">](../PNG/Maple-ProtonLumo.png) | Lumo by Proton | [PNG](../PNG/Maple-ProtonLumo.png) · [SVG](../SVG/Maple-ProtonLumo.svg) | [GIF](../Motion/Maple-ProtonLumo-Motion.gif) |
 
 ---
 

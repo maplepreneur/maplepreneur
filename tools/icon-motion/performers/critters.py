@@ -31,6 +31,12 @@ class Sprite:
             self.px[u, v] = c
 
 
+# Evie faces us. The hair at screen right follows her cheek, with
+# finer, loose sunlit ends. Only her right ear has its own movement.
+CURLS = ('ya','ayf','cafy','caya','dayac','cdayc','dcyac','dcaya',
+         'hcay','dcya','hdcya','cdyac','dacy','..ay','..cay','...c')
+
+
 def _evie(s, t):
     put = s.stamp
     # Two short bursts of typing, then a delighted look up from the screen.
@@ -58,7 +64,7 @@ def _evie(s, t):
         'bhddcayyyyyyyyaadhh',
         '.bhhddaayyyyacdhhb',
         '..bbhhdcaaaacdhhhb', edge=True)
-    # Spaniel ears lag the head and lift slightly during the double perk.
+    # Her right ear trails the head and lifts slightly during the double perk.
     fall = rise if peek else 0
     put(2, 7+fall-wag,
         '.....ya',
@@ -78,28 +84,12 @@ def _evie(s, t):
         'cdacdh',
         'dcdhbh',
         '.dhb.h', edge=True)
-    put(22, 6+fall-wag,
-        'yf',
-        'ayfy',
-        'cayfy',
-        'dcayfy',
-        'dcaayc',
-        'hcaacyc',
-        'hcdacay',
-        'hdcaccd',
-        'hcdacccd',
-        'hdcadccd',
-        'hcdacad',
-        'hddcacd',
-        'hddaccd',
-        'bdcadch',
-        '.hddch',
-        '.hbdhb',
-        '..b.h', edge=True)
+    put(23, 6+rise, *CURLS, edge=True)
+    put(21, 6+rise, "aa","aca","acc","cc","cc","cd","dc","dc","hc","hd","hd","hd")
     put(9,8+fall-wag,"ac","cc","d")
-    put(21,7+fall-wag,"ca","cc","d")
+    put(21,7+rise,"ca","cc","d")
     put(10,14+fall-wag,"cc","ac","cd","da")
-    put(21,14+fall-wag,"cd","ac","da")
+    put(21,14+rise,"cd","ac","da")
     # Cream blaze and liver-coloured nose.
     put(11, 12+rise,
         '....fwf',

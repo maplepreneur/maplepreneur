@@ -145,7 +145,7 @@ footer{margin:16px 0 32px;border-top:1px solid var(--edge);padding-top:12px;font
   <button type="button" id="mode">Light background</button>
 </div>
 <div class="searchline">
-  <input id="search" type="search" autocomplete="off" aria-label="Search by name or class" placeholder="Search icons or classes">
+  <input id="search" type="search" autocomplete="off" aria-label="Search by name, food emoji or class" placeholder="Search icons, food emoji or classes">
   <select id="category" aria-label="Icon group"><option value="">All categories</option></select>
   <select id="kind" aria-label="Filter by type"><option value="">All icons</option><option value="motion">With motion</option><option value="16">16 px originals</option><option value="32">32 px originals</option></select>
   <select id="size" aria-label="Preview size"><option>16 px</option><option selected>32 px</option><option>48 px</option><option>64 px</option></select>
@@ -290,6 +290,8 @@ function show(row) {
   snippet();
   autoplay();
 }
+const emojiKey = value => value.replace(/[\uFE0E\uFE0F]/g, '');
+const emojiIndex = new Map(icons.filter(item => item.emoji).map(item => [emojiKey(item.emoji),item.name]));
 const normalize = str => str.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 for (const item of icons) {
   const sectionName = controlsOnly ? item.group : item.category;
@@ -312,6 +314,17 @@ for (const item of icons) {
   button.append(item.label);
   const keys = [item.slug, ...item.aliases];
   const tags = [];
+  if (item.emoji) tags.push(item.emojiLabel, 'food emoji');
+  if (item.name.startsWith('ClaudeCode')) tags.push('clawd anthropic coding mascot');
+  if (item.group === 'Coffee counter') tags.push('coffee cafe');
+  if (item.name === 'CafeKray') tags.push('kray cafe north york toronto');
+  if (item.name === 'DarkHorseEspresso') tags.push('toronto espresso bar');
+  if (item.name === 'Whisky') tags.push('whiskey');
+  if (item.name === 'WallE') tags.push('wall-e');
+  if (item.name === 'Castle') tags.push('medieval');
+  if (item.name.startsWith('Knight') || item.name === 'Joust') tags.push('medieval knight');
+  if (item.name === 'LCK') tags.push('league of legends champions korea');
+  if (item.name === 'LEC') tags.push('league of legends emea championship');
   if (item.group.endsWith(' in Canada')) tags.push('canadian hockey winter');
   if (item.group.startsWith('Dot ')) tags.push('chatgpt crowned assistant');
   if (item.group.endsWith(' drinks')) tags.push('sip drinking cafe');
@@ -320,7 +333,33 @@ for (const item of icons) {
   if (item.name.endsWith('Starbucks')) tags.push('coffee takeaway');
   if (item.group === 'Membase') tags.push('community membership');
   if (item.group === 'Voxel North') tags.push('studio business');
-  if (item.name === 'EvieDeploy') tags.push('dog spaniel laptop puppy');
+  if (item.name.startsWith('Evie')) {
+    tags.push('dog spaniel');
+    const activity = {
+      Evie: 'puppy portrait',
+      EvieDeploy: 'coding laptop developer puppy',
+      EvieHeadTilt: 'confused curious question',
+      EvieSideEye: 'suspicious skeptical judging cushion',
+      EviePuppyEyes: 'sad begging pleading tears',
+      EvieGrumpy: 'angry annoyed',
+      EvieShock: 'surprised wow',
+      EvieShades: 'sunglasses',
+      EvieBlep: 'happy panting',
+      EvieYawn: 'tired sleepy',
+      EvieNap: 'sleeping dreams',
+      EvieBath: 'rubber duck bubbles',
+      EvieBook: 'reading glasses',
+      EvieChef: 'cooking baking',
+      EvieHeadphones: 'lofi listening music',
+      EvieBirthday: 'cake party candle',
+      EvieFetch: 'tennis ball',
+      EvieZoomies: 'running',
+      EvieCanoe: 'lake boat paddle',
+      EvieSnow: 'winter tuque',
+      EvieHockey: 'ice puck leafs',
+    };
+    if (activity[item.name]) tags.push(activity[item.name]);
+  }
   if (item.name === 'RaccoonSnack') tags.push('doughnut donut trash panda');
   if (item.name === 'MapleHandheld') tags.push('console retro gaming');
   if (item.name === 'ToastySmores') tags.push('marshmallow chocolate campfire');
@@ -350,6 +389,11 @@ let family = '';
 function inSet(item, key) {
   const group = item.group;
   switch (key) {
+    case 'Food emoji': return Boolean(item.emoji);
+    case 'Proton': return group === 'Proton apps';
+    case 'Coffee': return group === 'Coffee counter' || group === 'Home and coffee' && item.name !== 'BubbleTea';
+    case 'Claude Code': return item.name.startsWith('ClaudeCode');
+    case 'Evie': return item.name.startsWith('Evie');
     case 'Canada': return group.endsWith(' in Canada');
     case 'Reactions': return group.endsWith(' reactions');
     case 'Hobbies': return group.endsWith(' hobbies');
@@ -361,7 +405,7 @@ function inSet(item, key) {
     default: return group === key || group.startsWith(key + ' ');
   }
 }
-const families = ['', 'Lakeside arcade', 'Kimi', 'Grok Bot', 'Dot', 'Reactions', 'Hobbies', 'Drinks',
+const families = ['', 'Evie', 'Claude Code', 'Food emoji', 'Coffee', 'Proton', 'Developer tools', 'Brands and gaming', 'Adventure', 'Lakeside arcade', 'Kimi', 'Grok Bot', 'Dot', 'Reactions', 'Hobbies', 'Drinks',
                   'Membase', 'Voxel North', 'Team gear', 'Soccer', 'Canada', 'Herdr', 'Tailscale'];
 if (embedded) {
   document.documentElement.classList.add('embed');
@@ -394,6 +438,7 @@ function filter() {
     chip.setAttribute('aria-pressed', String(chip.dataset.family===family));
   }
   const input = el('search').value.trim();
+  const emojiName = emojiIndex.get(emojiKey(input));
   const text = input.match(/class\s*=\s*["']([^"']+)/i)?.[1] || input;
   const stem = text.match(/(?:^|\/)Maple-([a-z0-9]+)(?:-Motion)?\.(?:png|svg|gif)$/i)?.[1];
   const query = normalize(text.replace(/\b(?:fa-(?:solid|regular|brands|light|thin|duotone)|mp-animate|fa[srbltd]?|mp)(?:\s|$)/gi,' ').replace(/\b(?:fa|mp)-/gi,''));
@@ -406,7 +451,7 @@ function filter() {
     const match = (!family || inSet(item,family)) &&
       (!category || sectionName===category) &&
       (!kind || (kind==='motion' ? item.motion : String(item.size)===kind)) &&
-      (stem ? stem.toLowerCase()===item.name.toLowerCase() : words.every(v=>terms.includes(v)));
+      (emojiName ? item.name === emojiName : stem ? stem.toLowerCase()===item.name.toLowerCase() : words.every(v=>terms.includes(v)));
     button.hidden = !match;
     if (match) {
       n++;
