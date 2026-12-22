@@ -323,6 +323,76 @@
     "size": 32
   },
   {
+    "name": "EvieDeploy",
+    "label": "Evie ships code",
+    "group": "Lakeside arcade",
+    "slug": "evie-deploy",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "RaccoonSnack",
+    "label": "Midnight snack",
+    "group": "Lakeside arcade",
+    "slug": "raccoon-snack",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "MapleHandheld",
+    "label": "Pocket maple",
+    "group": "Lakeside arcade",
+    "slug": "maple-handheld",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ToastySmores",
+    "label": "Toasty s’more",
+    "group": "Lakeside arcade",
+    "slug": "toasty-smores",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FireflyJar",
+    "label": "Firefly lantern",
+    "group": "Lakeside arcade",
+    "slug": "firefly-jar",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CabinGlobe",
+    "label": "Aurora snow globe",
+    "group": "Lakeside arcade",
+    "slug": "cabin-globe",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "MapleThousand",
+    "label": "Maple 1K trophy",
+    "group": "Lakeside arcade",
+    "slug": "maple-thousand",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "Canva",
     "label": "Canva",
     "group": "Design and ideas",

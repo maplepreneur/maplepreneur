@@ -1,6 +1,6 @@
 """Each four-second animation owns the timing of its individual parts."""
 import numpy as np
-from . import business, dots, drinks, fun, pastimes, reactions
+from . import arcade, business, dots, drinks, fun, pastimes, reactions
 
 # Use the artists' catalogues directly so adding a new drawing does not
 # require another list of names in the GIF and video exporters.
@@ -10,6 +10,7 @@ for module, items in (
     (fun, fun.ITEMS),
     (dots, dots.ITEMS),
     (drinks, drinks.ITEMS),
+    (arcade, arcade.ITEMS),
     (business, business.items),
 ):
     for name, _ in items:

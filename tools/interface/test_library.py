@@ -86,6 +86,14 @@ class WebKitTest(unittest.TestCase):
             self.assertGreaterEqual(len(scenes), 8)
             self.assertTrue(all(entry['motion'] for entry in scenes))
 
+    def test_lakeside_arcade(self):
+        arcade = [e for e in self.icons if e['group'] == 'Lakeside arcade']
+        self.assertEqual([e['name'] for e in arcade], [
+            'EvieDeploy', 'RaccoonSnack', 'MapleHandheld', 'ToastySmores',
+            'FireflyJar', 'CabinGlobe', 'MapleThousand',
+        ])
+        self.assertTrue(all(e['motion'] and e['size'] == 32 for e in arcade))
+
     def test_rebuild_and_packages(self):
         with TemporaryDirectory() as temp:
             out = Path(temp)

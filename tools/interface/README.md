@@ -33,4 +33,4 @@ The public downloads contain PNG and SVG pairs and an offline picker. The full k
 
 ## Live picker
 
-GitHub Pages serves only `docs/` on the main branch. The [Obsidian picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) embeds that page and links to its full-screen version. Stage the updated `docs/index.html` with each library release. GIF previews use the public Motion directory on demand. The embedded view starts with the Obsidian snippet. Test copying in a frame and verify that a still-only icon clears the animation controls.
+GitHub Pages serves only `docs/` on the main branch. The [Obsidian picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) embeds that page and links to its full-screen version. Stage the updated `docs/index.html` with each library release. Only the selected preview requests a GIF. Check autoplay on first load and after a selection, **Stop loop** across searches and manual playback when reduced motion is enabled. The embedded view starts with the Obsidian snippet. Test copying in a frame and verify that a still-only icon clears the animation controls.

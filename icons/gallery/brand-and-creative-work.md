@@ -2,9 +2,9 @@
 
 # Brand and creative work
 
-**38 icons** · **38 loops**
+**45 icons** · **45 loops**
 
-[Signature and sections](#signature-and-sections) · [Writing and business](#writing-and-business) · [At the desk](#at-the-desk) · [Video and audio](#video-and-audio) · [Retro studio](#retro-studio) · [Design and ideas](#design-and-ideas) · [Signs and signals](#signs-and-signals)
+[Signature and sections](#signature-and-sections) · [Writing and business](#writing-and-business) · [At the desk](#at-the-desk) · [Video and audio](#video-and-audio) · [Retro studio](#retro-studio) · [Lakeside arcade](#lakeside-arcade) · [Design and ideas](#design-and-ideas) · [Signs and signals](#signs-and-signals)
 
 ## Signature and sections
 
@@ -61,6 +61,18 @@
 | [<img src="../PNG/Maple-Terminal.png" alt="Terminal" width="64" height="64">](../PNG/Maple-Terminal.png) | Terminal | [PNG](../PNG/Maple-Terminal.png) · [SVG](../SVG/Maple-Terminal.svg) | [GIF](../Motion/Maple-Terminal-Motion.gif) · [1024 px](../Motion/Maple-Terminal-Loop.gif) |
 | [<img src="../PNG/Maple-Floppy.png" alt="Floppy disk" width="64" height="64">](../PNG/Maple-Floppy.png) | Floppy disk | [PNG](../PNG/Maple-Floppy.png) · [SVG](../SVG/Maple-Floppy.svg) | [GIF](../Motion/Maple-Floppy-Motion.gif) |
 | [<img src="../PNG/Maple-Gamepad.png" alt="Gamepad" width="64" height="64">](../PNG/Maple-Gamepad.png) | Gamepad | [PNG](../PNG/Maple-Gamepad.png) · [SVG](../SVG/Maple-Gamepad.svg) | [GIF](../Motion/Maple-Gamepad-Motion.gif) |
+
+## Lakeside arcade
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-EvieDeploy.png" alt="Evie ships code" width="64" height="64">](../PNG/Maple-EvieDeploy.png) | Evie ships code | [PNG](../PNG/Maple-EvieDeploy.png) · [SVG](../SVG/Maple-EvieDeploy.svg) | [GIF](../Motion/Maple-EvieDeploy-Motion.gif) |
+| [<img src="../PNG/Maple-RaccoonSnack.png" alt="Midnight snack" width="64" height="64">](../PNG/Maple-RaccoonSnack.png) | Midnight snack | [PNG](../PNG/Maple-RaccoonSnack.png) · [SVG](../SVG/Maple-RaccoonSnack.svg) | [GIF](../Motion/Maple-RaccoonSnack-Motion.gif) |
+| [<img src="../PNG/Maple-MapleHandheld.png" alt="Pocket maple" width="64" height="64">](../PNG/Maple-MapleHandheld.png) | Pocket maple | [PNG](../PNG/Maple-MapleHandheld.png) · [SVG](../SVG/Maple-MapleHandheld.svg) | [GIF](../Motion/Maple-MapleHandheld-Motion.gif) |
+| [<img src="../PNG/Maple-ToastySmores.png" alt="Toasty s’more" width="64" height="64">](../PNG/Maple-ToastySmores.png) | Toasty s’more | [PNG](../PNG/Maple-ToastySmores.png) · [SVG](../SVG/Maple-ToastySmores.svg) | [GIF](../Motion/Maple-ToastySmores-Motion.gif) |
+| [<img src="../PNG/Maple-FireflyJar.png" alt="Firefly lantern" width="64" height="64">](../PNG/Maple-FireflyJar.png) | Firefly lantern | [PNG](../PNG/Maple-FireflyJar.png) · [SVG](../SVG/Maple-FireflyJar.svg) | [GIF](../Motion/Maple-FireflyJar-Motion.gif) |
+| [<img src="../PNG/Maple-CabinGlobe.png" alt="Aurora snow globe" width="64" height="64">](../PNG/Maple-CabinGlobe.png) | Aurora snow globe | [PNG](../PNG/Maple-CabinGlobe.png) · [SVG](../SVG/Maple-CabinGlobe.svg) | [GIF](../Motion/Maple-CabinGlobe-Motion.gif) |
+| [<img src="../PNG/Maple-MapleThousand.png" alt="Maple 1K trophy" width="64" height="64">](../PNG/Maple-MapleThousand.png) | Maple 1K trophy | [PNG](../PNG/Maple-MapleThousand.png) · [SVG](../SVG/Maple-MapleThousand.svg) | [GIF](../Motion/Maple-MapleThousand-Motion.gif) |
 
 ## Design and ideas
 

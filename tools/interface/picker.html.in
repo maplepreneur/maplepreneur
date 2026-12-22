@@ -187,6 +187,8 @@ const categories = new Set(icons.map(i => i.category));
 const controlsOnly = categories.size === 1;
 const groups = new Map();
 const rows = [];
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let stopped = false;
 let active = null;
 let selected = null;
 el('summary').textContent = icons.length + ' icons  /  ' + (controlsOnly ? '16 × 16' : categories.size + ' categories');
@@ -238,16 +240,31 @@ function stopLoop() {
   el('play').textContent = 'Play loop';
 }
 function filename() { return 'Maple-' + active.name + '-Motion.gif'; }
-el('play').onclick = () => {
-  if (!el('gif').hidden) return stopLoop();
+function playLoop() {
+  if (!active?.motion || portable) return;
   el('gif').src = '@@MOTION@@/' + filename();
+  el('play').textContent = 'Stop loop';
+}
+// Keep the SVG visible until the selected GIF is ready.
+el('gif').onload = () => {
+  if (!el('gif').hasAttribute('src')) return;
   el('gif').hidden = false;
   el('preview').parentNode.style.display = 'none';
-  el('play').textContent = 'Stop loop';
 };
+el('play').onclick = () => {
+  stopped = el('gif').hasAttribute('src');
+  if (stopped) stopLoop();
+  else playLoop();
+};
+function autoplay() {
+  if (reducedMotion.matches || stopped) stopLoop();
+  else if (selected) playLoop();
+}
+reducedMotion.addEventListener('change', autoplay);
 el('gif').onerror = () => {
+  if (!el('gif').hasAttribute('src')) return;
   stopLoop();
-  el('feedback').textContent = 'Add this GIF to the Motion folder to preview it.';
+  el('feedback').textContent = 'Loop unavailable. Showing the still instead.';
 };
 function show(row) {
   if (row === selected) return;
@@ -271,6 +288,7 @@ function show(row) {
   }
   if (format.selectedOptions[0]?.disabled) format.value = format.value === 'gif' ? 'obsidian' : 'html';
   snippet();
+  autoplay();
 }
 const normalize = str => str.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 for (const item of icons) {
@@ -302,6 +320,12 @@ for (const item of icons) {
   if (item.name.endsWith('Starbucks')) tags.push('coffee takeaway');
   if (item.group === 'Membase') tags.push('community membership');
   if (item.group === 'Voxel North') tags.push('studio business');
+  if (item.name === 'EvieDeploy') tags.push('dog spaniel laptop puppy');
+  if (item.name === 'RaccoonSnack') tags.push('doughnut donut trash panda');
+  if (item.name === 'MapleHandheld') tags.push('console retro gaming');
+  if (item.name === 'ToastySmores') tags.push('marshmallow chocolate campfire');
+  if (item.name === 'CabinGlobe') tags.push('northern lights snowglobe');
+  if (item.name === 'MapleThousand') tags.push('1000 milestone celebration');
   if (item.group.endsWith(' reactions')) tags.push('emoji emote face');
   if (item.group.endsWith(' team gear')) tags.push('jersey sports');
   if (item.group === 'Toronto FC' || item.group === 'Canada Soccer') tags.push('football soccer');
@@ -337,7 +361,7 @@ function inSet(item, key) {
     default: return group === key || group.startsWith(key + ' ');
   }
 }
-const families = ['', 'Kimi', 'Grok Bot', 'Dot', 'Reactions', 'Hobbies', 'Drinks',
+const families = ['', 'Lakeside arcade', 'Kimi', 'Grok Bot', 'Dot', 'Reactions', 'Hobbies', 'Drinks',
                   'Membase', 'Voxel North', 'Team gear', 'Soccer', 'Canada', 'Herdr', 'Tailscale'];
 if (embedded) {
   document.documentElement.classList.add('embed');
@@ -394,7 +418,11 @@ function filter() {
   for (const {section,grid} of groups.values()) section.hidden=!grid.querySelector('button:not([hidden])');
   el('total').textContent = n ? n + (n===1?' icon':' icons') + ' · Select an icon to copy its code.' : 'No matches. Clear your search or choose another category.';
   document.querySelector('aside').hidden=!n;
-  if (!n) stopLoop();
+  if (!n) {
+    stopLoop();
+    selected?.button.setAttribute('aria-pressed','false');
+    selected = null;
+  }
   if (exact || (first && !stillVisible)) show(exact || first);
 }
 el('search').oninput=filter;
