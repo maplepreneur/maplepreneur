@@ -1,0 +1,1666 @@
+[
+  {
+    "name": "UiHome",
+    "label": "Home",
+    "group": "Navigation",
+    "slug": "house",
+    "aliases": [
+      "home",
+      "house-chimney"
+    ]
+  },
+  {
+    "name": "UiMenu",
+    "label": "Menu",
+    "group": "Navigation",
+    "slug": "bars",
+    "aliases": [
+      "menu",
+      "navicon",
+      "hamburger"
+    ]
+  },
+  {
+    "name": "UiSearch",
+    "label": "Search",
+    "group": "Navigation",
+    "slug": "search",
+    "aliases": [
+      "magnifying-glass"
+    ]
+  },
+  {
+    "name": "UiGrid",
+    "label": "Grid",
+    "group": "Navigation",
+    "slug": "grid",
+    "aliases": [
+      "table-cells-large",
+      "th-large"
+    ]
+  },
+  {
+    "name": "UiArrowLeft",
+    "label": "Arrow left",
+    "group": "Navigation",
+    "slug": "arrow-left",
+    "aliases": []
+  },
+  {
+    "name": "UiArrowRight",
+    "label": "Arrow right",
+    "group": "Navigation",
+    "slug": "arrow-right",
+    "aliases": []
+  },
+  {
+    "name": "UiArrowUp",
+    "label": "Arrow up",
+    "group": "Navigation",
+    "slug": "arrow-up",
+    "aliases": []
+  },
+  {
+    "name": "UiArrowDown",
+    "label": "Arrow down",
+    "group": "Navigation",
+    "slug": "arrow-down",
+    "aliases": []
+  },
+  {
+    "name": "UiChevronLeft",
+    "label": "Chevron left",
+    "group": "Navigation",
+    "slug": "chevron-left",
+    "aliases": []
+  },
+  {
+    "name": "UiChevronRight",
+    "label": "Chevron right",
+    "group": "Navigation",
+    "slug": "chevron-right",
+    "aliases": []
+  },
+  {
+    "name": "UiChevronUp",
+    "label": "Chevron up",
+    "group": "Navigation",
+    "slug": "chevron-up",
+    "aliases": []
+  },
+  {
+    "name": "UiChevronDown",
+    "label": "Chevron down",
+    "group": "Navigation",
+    "slug": "chevron-down",
+    "aliases": []
+  },
+  {
+    "name": "UiExternalLink",
+    "label": "External link",
+    "group": "Navigation",
+    "slug": "external-link",
+    "aliases": [
+      "up-right-from-square",
+      "arrow-up-right-from-square",
+      "external-link-alt"
+    ]
+  },
+  {
+    "name": "UiRefresh",
+    "label": "Refresh",
+    "group": "Navigation",
+    "slug": "refresh",
+    "aliases": [
+      "rotate",
+      "sync",
+      "arrows-rotate",
+      "sync-alt"
+    ]
+  },
+  {
+    "name": "UiMore",
+    "label": "More actions",
+    "group": "Navigation",
+    "slug": "ellipsis",
+    "aliases": [
+      "more",
+      "ellipsis-h"
+    ]
+  },
+  {
+    "name": "UiMoreVertical",
+    "label": "More vertical",
+    "group": "Navigation",
+    "slug": "ellipsis-vertical",
+    "aliases": [
+      "more-vertical",
+      "ellipsis-v"
+    ]
+  },
+  {
+    "name": "UiPlus",
+    "label": "Plus",
+    "group": "Common actions",
+    "slug": "plus",
+    "aliases": [
+      "add"
+    ]
+  },
+  {
+    "name": "UiMinus",
+    "label": "Minus",
+    "group": "Common actions",
+    "slug": "minus",
+    "aliases": [
+      "subtract"
+    ]
+  },
+  {
+    "name": "UiClose",
+    "label": "Close",
+    "group": "Common actions",
+    "slug": "xmark",
+    "aliases": [
+      "close",
+      "times",
+      "remove",
+      "x"
+    ]
+  },
+  {
+    "name": "UiCheck",
+    "label": "Check",
+    "group": "Common actions",
+    "slug": "check",
+    "aliases": [
+      "done"
+    ]
+  },
+  {
+    "name": "UiFilter",
+    "label": "Filter",
+    "group": "Common actions",
+    "slug": "filter",
+    "aliases": []
+  },
+  {
+    "name": "UiSliders",
+    "label": "Sliders",
+    "group": "Common actions",
+    "slug": "sliders",
+    "aliases": [
+      "sliders-h"
+    ]
+  },
+  {
+    "name": "UiGear",
+    "label": "Settings",
+    "group": "Common actions",
+    "slug": "gear",
+    "aliases": [
+      "cog",
+      "settings"
+    ]
+  },
+  {
+    "name": "UiDownload",
+    "label": "Download",
+    "group": "Common actions",
+    "slug": "download",
+    "aliases": []
+  },
+  {
+    "name": "UiUpload",
+    "label": "Upload",
+    "group": "Common actions",
+    "slug": "upload",
+    "aliases": []
+  },
+  {
+    "name": "UiStar",
+    "label": "Star",
+    "group": "Common actions",
+    "slug": "star",
+    "aliases": []
+  },
+  {
+    "name": "UiBookmark",
+    "label": "Bookmark",
+    "group": "Common actions",
+    "slug": "bookmark",
+    "aliases": []
+  },
+  {
+    "name": "UiHeart",
+    "label": "Heart",
+    "group": "Common actions",
+    "slug": "heart",
+    "aliases": []
+  },
+  {
+    "name": "UiClock",
+    "label": "Clock",
+    "group": "Common actions",
+    "slug": "clock",
+    "aliases": [
+      "clock-o"
+    ]
+  },
+  {
+    "name": "UiCalendar",
+    "label": "Calendar",
+    "group": "Common actions",
+    "slug": "calendar",
+    "aliases": [
+      "calendar-days",
+      "calendar-alt"
+    ]
+  },
+  {
+    "name": "UiUndo",
+    "label": "Undo",
+    "group": "Common actions",
+    "slug": "undo",
+    "aliases": [
+      "rotate-left",
+      "undo-alt",
+      "arrow-rotate-left"
+    ]
+  },
+  {
+    "name": "UiRedo",
+    "label": "Redo",
+    "group": "Common actions",
+    "slug": "redo",
+    "aliases": [
+      "rotate-right",
+      "redo-alt",
+      "arrow-rotate-right"
+    ]
+  },
+  {
+    "name": "UiSquare",
+    "label": "Checkbox",
+    "group": "Forms and selection",
+    "slug": "square",
+    "aliases": [
+      "checkbox"
+    ]
+  },
+  {
+    "name": "UiSquareCheck",
+    "label": "Checked",
+    "group": "Forms and selection",
+    "slug": "square-check",
+    "aliases": [
+      "check-square",
+      "checked"
+    ]
+  },
+  {
+    "name": "UiSquareMinus",
+    "label": "Indeterminate",
+    "group": "Forms and selection",
+    "slug": "square-minus",
+    "aliases": [
+      "minus-square",
+      "indeterminate"
+    ]
+  },
+  {
+    "name": "UiCircle",
+    "label": "Radio off",
+    "group": "Forms and selection",
+    "slug": "circle",
+    "aliases": [
+      "radio"
+    ]
+  },
+  {
+    "name": "UiCircleDot",
+    "label": "Radio on",
+    "group": "Forms and selection",
+    "slug": "circle-dot",
+    "aliases": [
+      "dot-circle",
+      "radio-checked"
+    ]
+  },
+  {
+    "name": "UiToggleOff",
+    "label": "Toggle off",
+    "group": "Forms and selection",
+    "slug": "toggle-off",
+    "aliases": []
+  },
+  {
+    "name": "UiToggleOn",
+    "label": "Toggle on",
+    "group": "Forms and selection",
+    "slug": "toggle-on",
+    "aliases": []
+  },
+  {
+    "name": "UiCaretLeft",
+    "label": "Caret left",
+    "group": "Forms and selection",
+    "slug": "caret-left",
+    "aliases": []
+  },
+  {
+    "name": "UiCaretRight",
+    "label": "Caret right",
+    "group": "Forms and selection",
+    "slug": "caret-right",
+    "aliases": []
+  },
+  {
+    "name": "UiCaretUp",
+    "label": "Caret up",
+    "group": "Forms and selection",
+    "slug": "caret-up",
+    "aliases": []
+  },
+  {
+    "name": "UiCaretDown",
+    "label": "Caret down",
+    "group": "Forms and selection",
+    "slug": "caret-down",
+    "aliases": []
+  },
+  {
+    "name": "UiSort",
+    "label": "Sort",
+    "group": "Forms and selection",
+    "slug": "sort",
+    "aliases": [
+      "unsorted"
+    ]
+  },
+  {
+    "name": "UiSortUp",
+    "label": "Sort up",
+    "group": "Forms and selection",
+    "slug": "sort-up",
+    "aliases": [
+      "sort-asc"
+    ]
+  },
+  {
+    "name": "UiSortDown",
+    "label": "Sort down",
+    "group": "Forms and selection",
+    "slug": "sort-down",
+    "aliases": [
+      "sort-desc"
+    ]
+  },
+  {
+    "name": "UiDrag",
+    "label": "Move",
+    "group": "Forms and selection",
+    "slug": "up-down-left-right",
+    "aliases": [
+      "arrows-alt",
+      "move",
+      "drag",
+      "arrows"
+    ]
+  },
+  {
+    "name": "UiGrip",
+    "label": "Drag handle",
+    "group": "Forms and selection",
+    "slug": "grip-vertical",
+    "aliases": [
+      "grip",
+      "grip-dots-vertical"
+    ]
+  },
+  {
+    "name": "UiInfo",
+    "label": "Info",
+    "group": "Status and help",
+    "slug": "circle-info",
+    "aliases": [
+      "info-circle",
+      "info"
+    ]
+  },
+  {
+    "name": "UiQuestion",
+    "label": "Question",
+    "group": "Status and help",
+    "slug": "circle-question",
+    "aliases": [
+      "question-circle",
+      "question",
+      "help"
+    ]
+  },
+  {
+    "name": "UiSuccess",
+    "label": "Success",
+    "group": "Status and help",
+    "slug": "circle-check",
+    "aliases": [
+      "check-circle",
+      "success"
+    ]
+  },
+  {
+    "name": "UiError",
+    "label": "Error",
+    "group": "Status and help",
+    "slug": "circle-xmark",
+    "aliases": [
+      "times-circle",
+      "xmark-circle",
+      "error"
+    ]
+  },
+  {
+    "name": "UiWarning",
+    "label": "Warning",
+    "group": "Status and help",
+    "slug": "triangle-exclamation",
+    "aliases": [
+      "exclamation-triangle",
+      "warning"
+    ]
+  },
+  {
+    "name": "UiBan",
+    "label": "Ban",
+    "group": "Status and help",
+    "slug": "ban",
+    "aliases": [
+      "cancel"
+    ]
+  },
+  {
+    "name": "UiAlert",
+    "label": "Alert",
+    "group": "Status and help",
+    "slug": "circle-exclamation",
+    "aliases": [
+      "exclamation-circle",
+      "alert"
+    ]
+  },
+  {
+    "name": "UiFlag",
+    "label": "Flag",
+    "group": "Status and help",
+    "slug": "flag",
+    "aliases": []
+  },
+  {
+    "name": "UiSpinner",
+    "label": "Spinner",
+    "group": "Status and help",
+    "slug": "spinner",
+    "aliases": [
+      "loading",
+      "circle-notch"
+    ]
+  },
+  {
+    "name": "UiBolt",
+    "label": "Bolt",
+    "group": "Status and help",
+    "slug": "bolt",
+    "aliases": [
+      "flash",
+      "zap"
+    ]
+  },
+  {
+    "name": "UiLightbulb",
+    "label": "Light bulb",
+    "group": "Status and help",
+    "slug": "lightbulb",
+    "aliases": [
+      "bulb"
+    ]
+  },
+  {
+    "name": "UiMoon",
+    "label": "Moon",
+    "group": "Status and help",
+    "slug": "moon",
+    "aliases": []
+  },
+  {
+    "name": "UiSun",
+    "label": "Sun",
+    "group": "Status and help",
+    "slug": "sun",
+    "aliases": []
+  },
+  {
+    "name": "UiLifebuoy",
+    "label": "Life ring",
+    "group": "Status and help",
+    "slug": "life-ring",
+    "aliases": [
+      "lifebuoy",
+      "support"
+    ]
+  },
+  {
+    "name": "UiBug",
+    "label": "Bug",
+    "group": "Status and help",
+    "slug": "bug",
+    "aliases": []
+  },
+  {
+    "name": "UiWand",
+    "label": "Wand",
+    "group": "Status and help",
+    "slug": "wand-magic-sparkles",
+    "aliases": [
+      "wand-magic",
+      "magic",
+      "wand"
+    ]
+  },
+  {
+    "name": "UiPlay",
+    "label": "Play",
+    "group": "Media controls",
+    "slug": "play",
+    "aliases": []
+  },
+  {
+    "name": "UiPause",
+    "label": "Pause",
+    "group": "Media controls",
+    "slug": "pause",
+    "aliases": []
+  },
+  {
+    "name": "UiStop",
+    "label": "Stop",
+    "group": "Media controls",
+    "slug": "stop",
+    "aliases": []
+  },
+  {
+    "name": "UiRecord",
+    "label": "Record",
+    "group": "Media controls",
+    "slug": "record-vinyl",
+    "aliases": [
+      "record"
+    ]
+  },
+  {
+    "name": "UiBackward",
+    "label": "Backward",
+    "group": "Media controls",
+    "slug": "backward",
+    "aliases": []
+  },
+  {
+    "name": "UiForward",
+    "label": "Forward",
+    "group": "Media controls",
+    "slug": "forward",
+    "aliases": []
+  },
+  {
+    "name": "UiPrevious",
+    "label": "Previous",
+    "group": "Media controls",
+    "slug": "backward-step",
+    "aliases": [
+      "step-backward",
+      "previous",
+      "skip-back"
+    ]
+  },
+  {
+    "name": "UiNext",
+    "label": "Next",
+    "group": "Media controls",
+    "slug": "forward-step",
+    "aliases": [
+      "step-forward",
+      "next",
+      "skip-forward"
+    ]
+  },
+  {
+    "name": "UiVolume",
+    "label": "Volume low",
+    "group": "Media controls",
+    "slug": "volume-low",
+    "aliases": [
+      "volume-down",
+      "volume"
+    ]
+  },
+  {
+    "name": "UiVolumeHigh",
+    "label": "Volume high",
+    "group": "Media controls",
+    "slug": "volume-high",
+    "aliases": [
+      "volume-up"
+    ]
+  },
+  {
+    "name": "UiMute",
+    "label": "Mute",
+    "group": "Media controls",
+    "slug": "volume-xmark",
+    "aliases": [
+      "volume-mute",
+      "mute",
+      "volume-off"
+    ]
+  },
+  {
+    "name": "UiMusic",
+    "label": "Music",
+    "group": "Media controls",
+    "slug": "music",
+    "aliases": []
+  },
+  {
+    "name": "UiHeadphones",
+    "label": "Headphones",
+    "group": "Media controls",
+    "slug": "headphones",
+    "aliases": []
+  },
+  {
+    "name": "UiVideo",
+    "label": "Video",
+    "group": "Media controls",
+    "slug": "video",
+    "aliases": [
+      "video-camera"
+    ]
+  },
+  {
+    "name": "UiExpand",
+    "label": "Expand",
+    "group": "Media controls",
+    "slug": "expand",
+    "aliases": [
+      "fullscreen"
+    ]
+  },
+  {
+    "name": "UiCompress",
+    "label": "Compress",
+    "group": "Media controls",
+    "slug": "compress",
+    "aliases": [
+      "exit-fullscreen"
+    ]
+  },
+  {
+    "name": "UiChartBar",
+    "label": "Chart bar",
+    "group": "Dashboards and tools",
+    "slug": "chart-bar",
+    "aliases": [
+      "bar-chart",
+      "chart-column"
+    ]
+  },
+  {
+    "name": "UiChartLine",
+    "label": "Chart line",
+    "group": "Dashboards and tools",
+    "slug": "chart-line",
+    "aliases": [
+      "line-chart"
+    ]
+  },
+  {
+    "name": "UiChartPie",
+    "label": "Chart pie",
+    "group": "Dashboards and tools",
+    "slug": "chart-pie",
+    "aliases": [
+      "pie-chart"
+    ]
+  },
+  {
+    "name": "UiDashboard",
+    "label": "Dashboard",
+    "group": "Dashboards and tools",
+    "slug": "gauge",
+    "aliases": [
+      "dashboard",
+      "tachometer-alt",
+      "gauge-high"
+    ]
+  },
+  {
+    "name": "UiLayers",
+    "label": "Layers",
+    "group": "Dashboards and tools",
+    "slug": "layer-group",
+    "aliases": [
+      "layers"
+    ]
+  },
+  {
+    "name": "UiPalette",
+    "label": "Palette",
+    "group": "Dashboards and tools",
+    "slug": "palette",
+    "aliases": []
+  },
+  {
+    "name": "UiBrush",
+    "label": "Brush",
+    "group": "Dashboards and tools",
+    "slug": "paintbrush",
+    "aliases": [
+      "paint-brush",
+      "brush"
+    ]
+  },
+  {
+    "name": "UiCrop",
+    "label": "Crop",
+    "group": "Dashboards and tools",
+    "slug": "crop",
+    "aliases": []
+  },
+  {
+    "name": "UiZoomIn",
+    "label": "Zoom in",
+    "group": "Dashboards and tools",
+    "slug": "magnifying-glass-plus",
+    "aliases": [
+      "search-plus",
+      "zoom-in"
+    ]
+  },
+  {
+    "name": "UiZoomOut",
+    "label": "Zoom out",
+    "group": "Dashboards and tools",
+    "slug": "magnifying-glass-minus",
+    "aliases": [
+      "search-minus",
+      "zoom-out"
+    ]
+  },
+  {
+    "name": "UiMaximize",
+    "label": "Maximize",
+    "group": "Dashboards and tools",
+    "slug": "window-maximize",
+    "aliases": [
+      "maximize"
+    ]
+  },
+  {
+    "name": "UiMinimize",
+    "label": "Minimize",
+    "group": "Dashboards and tools",
+    "slug": "window-minimize",
+    "aliases": [
+      "minimize"
+    ]
+  },
+  {
+    "name": "UiPinNote",
+    "label": "Thumbtack",
+    "group": "Dashboards and tools",
+    "slug": "thumbtack",
+    "aliases": [
+      "thumb-tack",
+      "pin-note"
+    ]
+  },
+  {
+    "name": "UiHistory",
+    "label": "History",
+    "group": "Dashboards and tools",
+    "slug": "clock-rotate-left",
+    "aliases": [
+      "history"
+    ]
+  },
+  {
+    "name": "UiTimer",
+    "label": "Timer",
+    "group": "Dashboards and tools",
+    "slug": "stopwatch",
+    "aliases": [
+      "timer"
+    ]
+  },
+  {
+    "name": "UiTrophy",
+    "label": "Trophy",
+    "group": "Dashboards and tools",
+    "slug": "trophy",
+    "aliases": []
+  },
+  {
+    "name": "UiUser",
+    "label": "User",
+    "group": "People and access",
+    "slug": "user",
+    "aliases": [
+      "person",
+      "profile"
+    ]
+  },
+  {
+    "name": "UiUsers",
+    "label": "Users",
+    "group": "People and access",
+    "slug": "users",
+    "aliases": [
+      "group",
+      "user-group"
+    ]
+  },
+  {
+    "name": "UiUserPlus",
+    "label": "User plus",
+    "group": "People and access",
+    "slug": "user-plus",
+    "aliases": [
+      "user-add"
+    ]
+  },
+  {
+    "name": "UiUserMinus",
+    "label": "User minus",
+    "group": "People and access",
+    "slug": "user-minus",
+    "aliases": []
+  },
+  {
+    "name": "UiUserCheck",
+    "label": "User check",
+    "group": "People and access",
+    "slug": "user-check",
+    "aliases": []
+  },
+  {
+    "name": "UiIdCard",
+    "label": "ID card",
+    "group": "People and access",
+    "slug": "id-card",
+    "aliases": [
+      "address-card"
+    ]
+  },
+  {
+    "name": "UiSignIn",
+    "label": "Sign in",
+    "group": "People and access",
+    "slug": "right-to-bracket",
+    "aliases": [
+      "sign-in",
+      "sign-in-alt",
+      "login",
+      "log-in"
+    ]
+  },
+  {
+    "name": "UiSignOut",
+    "label": "Sign out",
+    "group": "People and access",
+    "slug": "right-from-bracket",
+    "aliases": [
+      "sign-out",
+      "sign-out-alt",
+      "logout",
+      "log-out"
+    ]
+  },
+  {
+    "name": "UiKey",
+    "label": "Key",
+    "group": "People and access",
+    "slug": "key",
+    "aliases": []
+  },
+  {
+    "name": "UiLock",
+    "label": "Lock",
+    "group": "People and access",
+    "slug": "lock",
+    "aliases": []
+  },
+  {
+    "name": "UiUnlock",
+    "label": "Unlock",
+    "group": "People and access",
+    "slug": "unlock",
+    "aliases": [
+      "lock-open"
+    ]
+  },
+  {
+    "name": "UiShield",
+    "label": "Shield",
+    "group": "People and access",
+    "slug": "shield",
+    "aliases": [
+      "shield-alt",
+      "shield-halved"
+    ]
+  },
+  {
+    "name": "UiShieldCheck",
+    "label": "Shield check",
+    "group": "People and access",
+    "slug": "shield-check",
+    "aliases": []
+  },
+  {
+    "name": "UiFingerprint",
+    "label": "Fingerprint",
+    "group": "People and access",
+    "slug": "fingerprint",
+    "aliases": []
+  },
+  {
+    "name": "UiEye",
+    "label": "Eye",
+    "group": "People and access",
+    "slug": "eye",
+    "aliases": []
+  },
+  {
+    "name": "UiEyeSlash",
+    "label": "Hide",
+    "group": "People and access",
+    "slug": "eye-slash",
+    "aliases": [
+      "eye-off"
+    ]
+  },
+  {
+    "name": "UiEnvelope",
+    "label": "Envelope",
+    "group": "Messages and activity",
+    "slug": "envelope",
+    "aliases": [
+      "mail",
+      "email"
+    ]
+  },
+  {
+    "name": "UiEnvelopeOpen",
+    "label": "Envelope open",
+    "group": "Messages and activity",
+    "slug": "envelope-open",
+    "aliases": [
+      "mail-open"
+    ]
+  },
+  {
+    "name": "UiInbox",
+    "label": "Inbox",
+    "group": "Messages and activity",
+    "slug": "inbox",
+    "aliases": []
+  },
+  {
+    "name": "UiSend",
+    "label": "Send",
+    "group": "Messages and activity",
+    "slug": "paper-plane",
+    "aliases": [
+      "send"
+    ]
+  },
+  {
+    "name": "UiReply",
+    "label": "Reply",
+    "group": "Messages and activity",
+    "slug": "reply",
+    "aliases": []
+  },
+  {
+    "name": "UiReplyAll",
+    "label": "Reply all",
+    "group": "Messages and activity",
+    "slug": "reply-all",
+    "aliases": []
+  },
+  {
+    "name": "UiForwardMail",
+    "label": "Forward mail",
+    "group": "Messages and activity",
+    "slug": "share-mail",
+    "aliases": [
+      "forward-mail",
+      "mail-forward"
+    ]
+  },
+  {
+    "name": "UiComment",
+    "label": "Comment",
+    "group": "Messages and activity",
+    "slug": "comment",
+    "aliases": [
+      "message"
+    ]
+  },
+  {
+    "name": "UiComments",
+    "label": "Comments",
+    "group": "Messages and activity",
+    "slug": "comments",
+    "aliases": [
+      "messages"
+    ]
+  },
+  {
+    "name": "UiMessageDots",
+    "label": "Typing",
+    "group": "Messages and activity",
+    "slug": "comment-dots",
+    "aliases": [
+      "commenting",
+      "message-dots"
+    ]
+  },
+  {
+    "name": "UiPhone",
+    "label": "Phone",
+    "group": "Messages and activity",
+    "slug": "phone",
+    "aliases": []
+  },
+  {
+    "name": "UiPhoneSlash",
+    "label": "Phone off",
+    "group": "Messages and activity",
+    "slug": "phone-slash",
+    "aliases": []
+  },
+  {
+    "name": "UiBell",
+    "label": "Bell",
+    "group": "Messages and activity",
+    "slug": "bell",
+    "aliases": []
+  },
+  {
+    "name": "UiBellSlash",
+    "label": "Alerts off",
+    "group": "Messages and activity",
+    "slug": "bell-slash",
+    "aliases": [
+      "bell-off"
+    ]
+  },
+  {
+    "name": "UiThumbsUp",
+    "label": "Thumbs up",
+    "group": "Messages and activity",
+    "slug": "thumbs-up",
+    "aliases": []
+  },
+  {
+    "name": "UiThumbsDown",
+    "label": "Thumbs down",
+    "group": "Messages and activity",
+    "slug": "thumbs-down",
+    "aliases": []
+  },
+  {
+    "name": "UiCart",
+    "label": "Cart",
+    "group": "Shopping and places",
+    "slug": "cart-shopping",
+    "aliases": [
+      "shopping-cart",
+      "cart"
+    ]
+  },
+  {
+    "name": "UiCartPlus",
+    "label": "Cart plus",
+    "group": "Shopping and places",
+    "slug": "cart-plus",
+    "aliases": []
+  },
+  {
+    "name": "UiBasket",
+    "label": "Basket",
+    "group": "Shopping and places",
+    "slug": "basket-shopping",
+    "aliases": [
+      "shopping-basket",
+      "basket"
+    ]
+  },
+  {
+    "name": "UiBag",
+    "label": "Bag",
+    "group": "Shopping and places",
+    "slug": "bag-shopping",
+    "aliases": [
+      "shopping-bag",
+      "bag"
+    ]
+  },
+  {
+    "name": "UiStore",
+    "label": "Store",
+    "group": "Shopping and places",
+    "slug": "store",
+    "aliases": [
+      "shop"
+    ]
+  },
+  {
+    "name": "UiTag",
+    "label": "Tag",
+    "group": "Shopping and places",
+    "slug": "tag",
+    "aliases": []
+  },
+  {
+    "name": "UiTags",
+    "label": "Tags",
+    "group": "Shopping and places",
+    "slug": "tags",
+    "aliases": []
+  },
+  {
+    "name": "UiCreditCard",
+    "label": "Credit card",
+    "group": "Shopping and places",
+    "slug": "credit-card",
+    "aliases": []
+  },
+  {
+    "name": "UiWallet",
+    "label": "Wallet",
+    "group": "Shopping and places",
+    "slug": "wallet",
+    "aliases": []
+  },
+  {
+    "name": "UiCoins",
+    "label": "Coins",
+    "group": "Shopping and places",
+    "slug": "coins",
+    "aliases": []
+  },
+  {
+    "name": "UiGift",
+    "label": "Gift",
+    "group": "Shopping and places",
+    "slug": "gift",
+    "aliases": []
+  },
+  {
+    "name": "UiBox",
+    "label": "Box",
+    "group": "Shopping and places",
+    "slug": "box",
+    "aliases": [
+      "package"
+    ]
+  },
+  {
+    "name": "UiTruck",
+    "label": "Truck",
+    "group": "Shopping and places",
+    "slug": "truck",
+    "aliases": [
+      "shipping-fast"
+    ]
+  },
+  {
+    "name": "UiPin",
+    "label": "Location pin",
+    "group": "Shopping and places",
+    "slug": "location-dot",
+    "aliases": [
+      "map-marker-alt",
+      "map-marker",
+      "pin",
+      "map-pin"
+    ]
+  },
+  {
+    "name": "UiMap",
+    "label": "Map",
+    "group": "Shopping and places",
+    "slug": "map",
+    "aliases": []
+  },
+  {
+    "name": "UiGlobe",
+    "label": "Globe",
+    "group": "Shopping and places",
+    "slug": "globe",
+    "aliases": [
+      "earth"
+    ]
+  },
+  {
+    "name": "UiPencil",
+    "label": "Pencil",
+    "group": "Editing and files",
+    "slug": "pencil",
+    "aliases": [
+      "pen",
+      "edit",
+      "pencil-alt",
+      "pen-to-square"
+    ]
+  },
+  {
+    "name": "UiEraser",
+    "label": "Eraser",
+    "group": "Editing and files",
+    "slug": "eraser",
+    "aliases": []
+  },
+  {
+    "name": "UiScissors",
+    "label": "Scissors",
+    "group": "Editing and files",
+    "slug": "scissors",
+    "aliases": [
+      "cut"
+    ]
+  },
+  {
+    "name": "UiCopy",
+    "label": "Copy",
+    "group": "Editing and files",
+    "slug": "copy",
+    "aliases": [
+      "clone"
+    ]
+  },
+  {
+    "name": "UiPaste",
+    "label": "Paste",
+    "group": "Editing and files",
+    "slug": "paste",
+    "aliases": [
+      "clipboard"
+    ]
+  },
+  {
+    "name": "UiSave",
+    "label": "Save",
+    "group": "Editing and files",
+    "slug": "floppy-disk",
+    "aliases": [
+      "save"
+    ]
+  },
+  {
+    "name": "UiTrash",
+    "label": "Trash",
+    "group": "Editing and files",
+    "slug": "trash-can",
+    "aliases": [
+      "trash",
+      "trash-alt",
+      "delete"
+    ]
+  },
+  {
+    "name": "UiArchive",
+    "label": "Archive",
+    "group": "Editing and files",
+    "slug": "box-archive",
+    "aliases": [
+      "archive"
+    ]
+  },
+  {
+    "name": "UiFile",
+    "label": "File",
+    "group": "Editing and files",
+    "slug": "file",
+    "aliases": []
+  },
+  {
+    "name": "UiFilePlus",
+    "label": "File plus",
+    "group": "Editing and files",
+    "slug": "file-plus",
+    "aliases": []
+  },
+  {
+    "name": "UiFolder",
+    "label": "Folder",
+    "group": "Editing and files",
+    "slug": "folder",
+    "aliases": []
+  },
+  {
+    "name": "UiFolderPlus",
+    "label": "Folder plus",
+    "group": "Editing and files",
+    "slug": "folder-plus",
+    "aliases": []
+  },
+  {
+    "name": "UiPaperclip",
+    "label": "Paperclip",
+    "group": "Editing and files",
+    "slug": "paperclip",
+    "aliases": []
+  },
+  {
+    "name": "UiLink",
+    "label": "Link",
+    "group": "Editing and files",
+    "slug": "link",
+    "aliases": [
+      "chain"
+    ]
+  },
+  {
+    "name": "UiUnlink",
+    "label": "Unlink",
+    "group": "Editing and files",
+    "slug": "link-slash",
+    "aliases": [
+      "unlink",
+      "chain-broken"
+    ]
+  },
+  {
+    "name": "UiPrint",
+    "label": "Print",
+    "group": "Editing and files",
+    "slug": "print",
+    "aliases": [
+      "printer"
+    ]
+  },
+  {
+    "name": "UiBold",
+    "label": "Bold",
+    "group": "Type and layout",
+    "slug": "bold",
+    "aliases": []
+  },
+  {
+    "name": "UiItalic",
+    "label": "Italic",
+    "group": "Type and layout",
+    "slug": "italic",
+    "aliases": []
+  },
+  {
+    "name": "UiUnderline",
+    "label": "Underline",
+    "group": "Type and layout",
+    "slug": "underline",
+    "aliases": []
+  },
+  {
+    "name": "UiStrikethrough",
+    "label": "Strikethrough",
+    "group": "Type and layout",
+    "slug": "strikethrough",
+    "aliases": []
+  },
+  {
+    "name": "UiHeading",
+    "label": "Heading",
+    "group": "Type and layout",
+    "slug": "heading",
+    "aliases": [
+      "header"
+    ]
+  },
+  {
+    "name": "UiAlignLeft",
+    "label": "Align left",
+    "group": "Type and layout",
+    "slug": "align-left",
+    "aliases": []
+  },
+  {
+    "name": "UiAlignCenter",
+    "label": "Align center",
+    "group": "Type and layout",
+    "slug": "align-center",
+    "aliases": [
+      "align-centre"
+    ]
+  },
+  {
+    "name": "UiAlignRight",
+    "label": "Align right",
+    "group": "Type and layout",
+    "slug": "align-right",
+    "aliases": []
+  },
+  {
+    "name": "UiJustify",
+    "label": "Justify",
+    "group": "Type and layout",
+    "slug": "align-justify",
+    "aliases": [
+      "justify"
+    ]
+  },
+  {
+    "name": "UiList",
+    "label": "Bullet list",
+    "group": "Type and layout",
+    "slug": "list-ul",
+    "aliases": [
+      "list",
+      "unordered-list"
+    ]
+  },
+  {
+    "name": "UiListOrdered",
+    "label": "Numbered list",
+    "group": "Type and layout",
+    "slug": "list-ol",
+    "aliases": [
+      "list-ordered",
+      "ordered-list"
+    ]
+  },
+  {
+    "name": "UiIndent",
+    "label": "Indent",
+    "group": "Type and layout",
+    "slug": "indent",
+    "aliases": []
+  },
+  {
+    "name": "UiOutdent",
+    "label": "Outdent",
+    "group": "Type and layout",
+    "slug": "outdent",
+    "aliases": []
+  },
+  {
+    "name": "UiTable",
+    "label": "Table",
+    "group": "Type and layout",
+    "slug": "table",
+    "aliases": []
+  },
+  {
+    "name": "UiColumns",
+    "label": "Columns",
+    "group": "Type and layout",
+    "slug": "table-columns",
+    "aliases": [
+      "columns"
+    ]
+  },
+  {
+    "name": "UiSidebar",
+    "label": "Sidebar",
+    "group": "Type and layout",
+    "slug": "sidebar",
+    "aliases": [
+      "panel-left"
+    ]
+  },
+  {
+    "name": "UiCode",
+    "label": "Code",
+    "group": "Building and sharing",
+    "slug": "code",
+    "aliases": []
+  },
+  {
+    "name": "UiBraces",
+    "label": "Braces",
+    "group": "Building and sharing",
+    "slug": "braces",
+    "aliases": [
+      "curly-brackets"
+    ]
+  },
+  {
+    "name": "UiTerminal",
+    "label": "Terminal",
+    "group": "Building and sharing",
+    "slug": "terminal",
+    "aliases": [
+      "console"
+    ]
+  },
+  {
+    "name": "UiBranch",
+    "label": "Branch",
+    "group": "Building and sharing",
+    "slug": "code-branch",
+    "aliases": [
+      "branch",
+      "git-branch"
+    ]
+  },
+  {
+    "name": "UiMerge",
+    "label": "Merge",
+    "group": "Building and sharing",
+    "slug": "code-merge",
+    "aliases": [
+      "merge",
+      "git-merge"
+    ]
+  },
+  {
+    "name": "UiCommit",
+    "label": "Commit",
+    "group": "Building and sharing",
+    "slug": "code-commit",
+    "aliases": [
+      "commit",
+      "git-commit"
+    ]
+  },
+  {
+    "name": "UiPullRequest",
+    "label": "Pull request",
+    "group": "Building and sharing",
+    "slug": "code-pull-request",
+    "aliases": [
+      "pull-request",
+      "git-pull-request"
+    ]
+  },
+  {
+    "name": "UiDatabase",
+    "label": "Database",
+    "group": "Building and sharing",
+    "slug": "database",
+    "aliases": []
+  },
+  {
+    "name": "UiServer",
+    "label": "Server",
+    "group": "Building and sharing",
+    "slug": "server",
+    "aliases": []
+  },
+  {
+    "name": "UiCloud",
+    "label": "Cloud",
+    "group": "Building and sharing",
+    "slug": "cloud",
+    "aliases": []
+  },
+  {
+    "name": "UiCloudUpload",
+    "label": "Cloud upload",
+    "group": "Building and sharing",
+    "slug": "cloud-arrow-up",
+    "aliases": [
+      "cloud-upload",
+      "cloud-upload-alt"
+    ]
+  },
+  {
+    "name": "UiCloudDownload",
+    "label": "Cloud download",
+    "group": "Building and sharing",
+    "slug": "cloud-arrow-down",
+    "aliases": [
+      "cloud-download",
+      "cloud-download-alt"
+    ]
+  },
+  {
+    "name": "UiShare",
+    "label": "Share",
+    "group": "Building and sharing",
+    "slug": "share-nodes",
+    "aliases": [
+      "share-alt",
+      "share"
+    ]
+  },
+  {
+    "name": "UiQrCode",
+    "label": "QR code",
+    "group": "Building and sharing",
+    "slug": "qrcode",
+    "aliases": [
+      "qr-code"
+    ]
+  },
+  {
+    "name": "UiImage",
+    "label": "Image",
+    "group": "Building and sharing",
+    "slug": "image",
+    "aliases": [
+      "picture",
+      "photo"
+    ]
+  },
+  {
+    "name": "UiCamera",
+    "label": "Camera",
+    "group": "Building and sharing",
+    "slug": "camera",
+    "aliases": [
+      "camera-alt"
+    ]
+  }
+]

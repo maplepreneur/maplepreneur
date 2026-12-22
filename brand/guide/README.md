@@ -1,6 +1,6 @@
 # Maplepreneur brand guide
 
-[Illustrated PDF · 42 pages](Maplepreneur-Brand-Guide.pdf) · [Palette JSON](Colours.json) · [Icon library](../../icons/README.md) · [Live guide](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide)
+[Illustrated PDF · 55 pages](Maplepreneur-Brand-Guide.pdf) · [Palette JSON](Colours.json) · [Icon library](../../icons/README.md) · [Live guide](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide)
 
 ![A gold sun sinks behind violet mountains. A red canoe floats by the dock of a cabin lit from within.](../lakeside/maplepreneur-dusk.webp)
 
@@ -72,7 +72,7 @@ Write in the first person. Use Canadian spelling, ordinary verbs and details a r
 
 ## Icons
 
-[593 designs in 19 categories](../../icons/README.md) · [Transparent PNGs](../../icons/PNG/) · [Editable SVGs](../../icons/SVG/) · [458 animated designs](../../icons/Motion/)
+[785 designs in 20 categories](../../icons/README.md) · [Transparent PNGs](../../icons/PNG/) · [Editable SVGs](../../icons/SVG/) · [458 animated designs](../../icons/Motion/)
 
 | <img src="../../icons/PNG/Maple-Books.png" width="64" alt="Books"> | <img src="../../icons/PNG/Maple-Notebook.png" width="64" alt="Notebook"> | <img src="../../icons/PNG/Maple-Toolbox.png" width="64" alt="Toolbox"> | <img src="../../icons/PNG/Maple-Cabin.png" width="64" alt="Cabin"> |
 | --- | --- | --- | --- |
@@ -80,6 +80,14 @@ Write in the first person. Use Canadian spelling, ordinary verbs and details a r
 | Two offset spines and a bookmark | Four binding loops and a diagonal pencil | A handle and a gold latch | A lit window under a steep roof |
 
 Think of the inventory in a pixel-art adventure. At a glance, the object should tell you what you can do. Start with one strong feature. If you can identify the object from its silhouette at 32 px, the rest is lighting.
+
+### Interface controls
+
+These 192 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px or a note at 32 px. Use the larger illustrations when you need more detail.
+
+[Browse the controls](../../icons/gallery/interface-controls.md) · [Web setup](../../icons/web/) · [Download the kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip)
+
+For a search button, load `maple.css` once and put `<span class="mp mp-search" aria-hidden="true"></span>` beside the visible word “Search”. For an icon-only control, give the button an accessible name.
 
 ### Draw the next icon
 

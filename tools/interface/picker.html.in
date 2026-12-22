@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maplepreneur · Interface controls</title>
+<style>
+:root{color-scheme:dark;--paper:#221f22;--panel:#2d2a2e;--deep:#19181a;--ink:#fcfcfa;--sub:#c1c0c0;--edge:#49434b;--focus:#78dce8;--accent:#ffd866;--red:#ff6188;--violet:#ab9df2}
+:root.light{color-scheme:light;--paper:#fcfaf6;--panel:#f5f1ee;--deep:#fff;--ink:#302b30;--sub:#554f58;--edge:#d9d2d6;--focus:#086b79;--accent:#855a00;--red:#b22653;--violet:#6445b4}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 clamp(16px,4vw,66px);max-width:1550px;background:var(--paper);color:var(--ink);font:16px/1.45 'Dank Mono',ui-monospace,'Cascadia Code',monospace}
+button,input,select,textarea{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--edge);padding:10px 14px;border-radius:7px;min-width:0}
+button,select{cursor:pointer}
+button:hover,select:hover{border-color:var(--focus)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+header,.brand,.hero,.actions,.searchline,.selection{display:flex;align-items:center;gap:14px}
+header,.hero{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--edge)}
+header .brand{font-size:21px;letter-spacing:-1px}
+header a{color:var(--focus);font-size:14px}
+.hero{margin:30px 0 24px;flex-wrap:wrap}
+h1{margin:0;font-weight:700;font-family:inherit;font-size:clamp(26px,4vw,46px);line-height:1.15;letter-spacing:-.055em}
+.eyebrow{color:var(--red);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.searchline{flex-wrap:wrap}
+input{flex:2 1 295px;background:var(--deep)}
+#category{flex:1 1 212px}
+.grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.grid button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;font-size:13px;line-height:1.25;padding:14px 2px;min-height:calc(var(--sample,32px) + 72px)}
+.grid svg{width:var(--sample,32px);height:var(--sample,32px)}
+.grid button[aria-pressed=true]{background:var(--deep);border-color:var(--accent);color:var(--accent);box-shadow:inset 0 -3px var(--accent)}
+h2{font-size:18px;margin:0 0 12px;color:var(--accent)}
+section{margin:0 0 28px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(305px,26vw,390px);align-items:start;gap:clamp(18px,3vw,46px);margin-top:24px}
+aside{position:sticky;top:18px;border-left:1px solid var(--edge);padding-left:24px;min-width:0}
+.selection{background:var(--deep);border-radius:10px;padding:20px 15px;flex-wrap:wrap}
+.selection strong{display:block;font-size:20px;line-height:1.36}
+#id{font-size:13px;color:var(--focus);overflow-wrap:anywhere}
+#tags{font-size:14px;color:var(--sub);overflow-wrap:anywhere;margin:12px 0 18px}
+textarea{display:block;width:100%;resize:vertical;color:var(--accent);font-size:14px;background:var(--deep);margin:10px 0 14px;line-height:1.55;min-height:74px}
+#format{width:100%}
+#copy{background:var(--focus);color:var(--paper);font-weight:bold}
+#download{color:var(--focus);font-size:14px}
+#feedback{font-size:14px;color:var(--focus);margin-top:10px;min-height:21px}
+small,p,#total{color:var(--sub);font-size:14px}
+p{margin:9px 0 12px}
+#total{margin:14px 0}
+[hidden]{display:none!important}
+svg{display:block;shape-rendering:crispEdges}
+footer{margin:16px 0 32px;border-top:1px solid var(--edge);padding-top:12px;font-size:13px;color:var(--sub)}
+@media(min-width:781px) and (max-width:1200px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:780px){
+ main{display:flex;flex-direction:column;gap:12px}
+ main>*{width:100%}
+ aside{order:-1;position:static;display:grid;grid-template-columns:minmax(120px,1fr) minmax(100px,1.5fr);gap:9px;border:0;padding:0}
+ .selection{padding:9px;gap:4px;grid-row:1 / 3;flex-direction:column;justify-content:center;text-align:center}
+ .selection svg{width:48px;height:48px}
+ .selection strong{font-size:15px}
+ #tags,aside p,#id{display:none}
+ textarea{margin:0;font-size:12px;padding:6px}
+ #feedback{align-self:center;margin:0}
+ #copy,#download,button,select{font-size:13px;padding:8px}
+ .actions{gap:3px;grid-column:1/-1}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ header .brand{font-size:17px;gap:5px}
+ header a{font-size:12px}
+ header{gap:9px;padding:16px 0}
+ .hero{gap:10px;margin:18px 0}
+ #total{margin:8px 0}
+ .searchline{gap:8px}
+ .grid button{scroll-margin-top:12px}
+}
+@media(min-width:390px) and (max-width:780px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:1340px){.grid button{font-size:14px}}
+.grid button {overflow-wrap:anywhere}
+</style>
+<body>
+<div hidden>@@SYMBOLS@@</div>
+<header>
+  <div class="brand">@@LEAF@@<b>Maplepreneur</b></div>
+  <a href="https://github.com/maplepreneur/maplepreneur/tree/main/icons/web">Web guide ↗</a>
+</header>
+<div class="hero">
+  <div><div class="eyebrow">Pixel library &nbsp; / &nbsp; 16 × 16</div><h1>Interface controls</h1></div>
+  <button type="button" id="mode">Light background</button>
+</div>
+<div class="searchline">
+  <input id="search" type="search" autocomplete="off" aria-label="Search by name or class" placeholder="Search icons or paste fa-solid fa-house">
+  <select id="category" aria-label="Icon group"><option value="">All groups</option></select>
+  <select id="size" aria-label="Preview size"><option>16 px</option><option selected>32 px</option><option>48 px</option><option>64 px</option></select>
+</div>
+<div id="total" role="status"></div>
+<main>
+  <div id="results"></div>
+  <aside aria-label="Selected icon">
+    <div class="selection">
+      <svg width="80" height="80" aria-hidden="true"><use id="preview"></use></svg>
+      <div><strong id="name"></strong><span id="id"></span></div>
+    </div>
+    <div id="tags"></div>
+    <select id="format" aria-label="Snippet format">
+      <option value="html">HTML with CSS</option>
+      <option value="classes">CSS classes</option>
+      <option value="sprite">SVG sprite</option>
+      <option value="inline">Inline SVG</option>
+      <option value="obsidian">Obsidian embed</option>
+    </select>
+    <textarea id="snippet" rows="4" aria-label="Code to copy" readonly spellcheck="false"></textarea>
+    <div class="actions"><button id="copy">Copy code</button><a id="download" download>Save SVG</a><span id="feedback" role="status"></span></div>
+    <p id="hint"></p>
+  </aside>
+</main>
+<footer>© Maplepreneur™ · Original pixel artwork. Ask before redistributing.</footer>
+<script>
+'use strict';
+const icons = @@DATA@@;
+const el = id => document.getElementById(id);
+const groups = new Map();
+const rows = [];
+let active = icons[0];
+const descriptions = {
+  html: 'Load maple.css once. Pair this decorative icon with visible text, or label its button.',
+  classes: 'Use these classes on a span or i element with maple.css loaded.',
+  sprite: 'Serve maple.svg alongside the page. Label the control that contains the icon.',
+  inline: 'Paste the SVG directly into HTML. It needs no other files.',
+  obsidian: 'Use in a vault containing the matching Maple PNG. Change 32 to 16 or 64 for a different size.'
+};
+function show(icon) {
+  active = icon;
+  const {label, slug, aliases, name} = icon;
+  el('preview').setAttribute('href', '#mp-' + slug);
+  el('id').textContent = 'mp-' + slug;
+  el('name').textContent = label;
+  el('tags').textContent = [slug, ...aliases].map(n => 'fa-' + n).join(' · ');
+  const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">' + el('mp-' + slug).innerHTML + '</svg>';
+  const mode = el('format').value;
+  const snippets = {
+    html: '<span class="mp mp-' + slug + '" aria-hidden="true"></span>',
+    classes: 'mp mp-' + slug,
+    sprite: '<svg width="16" height="16" aria-hidden="true"><use href="maple.svg#mp-' + slug + '"></use></svg>',
+    inline: svg,
+    obsidian: '![[' + 'Maple-' + name + '.png|32]]'
+  };
+  el('snippet').value = snippets[mode];
+  el('hint').textContent = descriptions[mode];
+  el('download').href = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg.replace(' aria-hidden="true">', '><title>' + label + '</title>'));
+  el('download').download = 'Maple-' + name + '.svg';
+  el('feedback').textContent = '';
+  rows.forEach(({button,item}) => button.setAttribute('aria-pressed', String(item === active)));
+}
+for (const item of icons) {
+  if (!groups.has(item.group)) {
+    const section = document.createElement('section');
+    const title = document.createElement('h2');
+    title.textContent = item.group;
+    const grid = document.createElement('div');
+    grid.className = 'grid';
+    section.append(title, grid);
+    el('results').append(section);
+    groups.set(item.group, {section,grid});
+    el('category').add(new Option(item.group, item.group));
+  }
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.title = 'mp-' + item.slug;
+  button.innerHTML = '<svg aria-hidden="true"><use href="#mp-' + item.slug + '"></use></svg>';
+  button.append(item.label);
+  button.onclick = () => {
+    show(item);
+    if (matchMedia('(max-width:780px)').matches) document.querySelector('aside').scrollIntoView({block:'nearest'});
+  };
+  groups.get(item.group).grid.append(button);
+  rows.push({button,item,terms:[item.name.slice(2),item.label,item.slug,...item.aliases,item.group].join(' ').toLowerCase().replace(/-/g,' ')});
+}
+function filter(){
+  const query = el('search').value.toLowerCase().replace(/\b(fa-solid|fa-regular|fas|far|fa|mp)(?:-|\s|$)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
+  let n=0, first=null, exact=null, stillVisible=false;
+  for (const {item,button,terms} of rows) {
+    const match = (!el('category').value || item.group===el('category').value) && query.split(' ').every(v=>terms.includes(v));
+    button.hidden = !match;
+    if (match) {
+      n++;
+      first ||= item;
+      if ([item.slug,...item.aliases].includes(query.replaceAll(' ','-'))) exact=item;
+      if (item===active) stillVisible=true;
+    }
+  }
+  for (const {section,grid} of groups.values()) section.hidden=!grid.querySelector('button:not([hidden])');
+  el('total').textContent = n ? n + (n===1?' icon':' icons') + ' · Select an icon to copy or save it.' : 'No matches. Clear your search or choose another group.';
+  document.querySelector('aside').hidden=!n;
+  if(exact || (first && !stillVisible)) show(exact || first);
+}
+el('search').oninput=filter;
+el('category').onchange=filter;
+el('format').onchange=()=>show(active);
+el('size').onchange=()=>document.documentElement.style.setProperty('--sample',parseInt(el('size').value,10)+'px');
+el('mode').onclick=()=>{
+  const light=document.documentElement.classList.toggle('light');
+  el('mode').textContent=light?'Dark background':'Light background';
+};
+el('copy').onclick=async()=>{
+  try {
+    await navigator.clipboard.writeText(el('snippet').value);
+    el('feedback').textContent='Copied';
+  } catch {
+    el('snippet').focus();
+    el('snippet').select();
+    el('feedback').textContent='Selected for copying';
+  }
+};
+filter();
+show(active);
+</script>
+</body>
+</html>

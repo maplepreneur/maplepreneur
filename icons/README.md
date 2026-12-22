@@ -8,9 +8,11 @@
 
 # Maplepreneur icons
 
-**593 pixel illustrations** in 19 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
+**785 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
 
 [Live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library) · [Watch the motion sampler](Motion/Maplepreneur-Icons-in-Motion.mp4) · [Preview sheets](#preview-sheets) · [File formats](#file-formats)
+
+[**192 interface controls**](gallery/interface-controls.md) · [Download the offline picker and web kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [CSS and SVG setup](web/)
 
 ## Browse
 
@@ -35,6 +37,7 @@
 | <img src="PNG/Maple-GoogleMaps.png" alt="" width="32" height="32"> <img src="PNG/Maple-TaskList.png" alt="" width="32" height="32"> <img src="PNG/Maple-Kanban.png" alt="" width="32" height="32"> | **[Google and vault tools](gallery/google-and-vault-tools.md)** | 22 | 22 |
 | <img src="PNG/Maple-BrushTeeth.png" alt="" width="32" height="32"> <img src="PNG/Maple-DrinkWater.png" alt="" width="32" height="32"> <img src="PNG/Maple-RevealFile.png" alt="" width="32" height="32"> | **[Habits and file controls](gallery/habits-and-file-controls.md)** | 12 | — |
 | <img src="PNG/Maple-BarWifi4.png" alt="" width="32" height="32"> <img src="PNG/Maple-BarVolume3.png" alt="" width="32" height="32"> <img src="PNG/Maple-BarCharge6.png" alt="" width="32" height="32"> | **[Omarchy status icons](gallery/omarchy-status-icons.md)** | 122 | — |
+| <img src="PNG/Maple-UiHome.png" alt="" width="32" height="32"> <img src="PNG/Maple-UiSearch.png" alt="" width="32" height="32"> <img src="PNG/Maple-UiSave.png" alt="" width="32" height="32"> | **[Interface controls](gallery/interface-controls.md)** | 192 | — |
 
 ## File formats
 
@@ -55,6 +58,8 @@ The original sheets group designs by the sets in which they first appeared. The 
 [Family and interests](Sheets/Maplepreneur-Icon-Sheet-7.png) · [Places](Sheets/Maplepreneur-Icon-Sheet-8.png) · [Infrastructure and extras](Sheets/Maplepreneur-Icon-Sheet-9.png) · [Schools, weddings and markets](Sheets/Maplepreneur-Icon-Sheet-10.png) · [Christmas, Toronto and Christianity](Sheets/Maplepreneur-Icon-Sheet-11.png) · [Tools, security and Stoicism](Sheets/Maplepreneur-Icon-Sheet-12.png)
 
 [Faith and favourites](Sheets/Maplepreneur-Icon-Sheet-13.png) · [Goalkeepers and floorball](Sheets/Maplepreneur-Icon-Sheet-14.png) · [Files and folders](Sheets/Maplepreneur-Icon-Sheet-15.png) · [Desktop apps](Sheets/Maplepreneur-Icon-Sheet-16.png) · [Google apps](Sheets/Maplepreneur-Icon-Sheet-17.png) · [Vault tools](Sheets/Maplepreneur-Icon-Sheet-18.png)
+
+[Navigation and forms](Sheets/Maplepreneur-Icon-Sheet-19.png) · [Media and people](Sheets/Maplepreneur-Icon-Sheet-20.png) · [Shopping and editing](Sheets/Maplepreneur-Icon-Sheet-21.png)
 
 ## Artwork and permissions
 

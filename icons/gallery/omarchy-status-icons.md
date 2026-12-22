@@ -216,4 +216,4 @@ Each drawing fits a 16 × 16 px grid. For battery indicators, choose [battery le
 
 ---
 
-[← Habits and file controls](habits-and-file-controls.md) · [All icons](../README.md#browse)
+[← Habits and file controls](habits-and-file-controls.md) · [All icons](../README.md#browse) · [Interface controls →](interface-controls.md)

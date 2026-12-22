@@ -1,0 +1,688 @@
+"""Navigation and interface controls for 16-pixel grids."""
+from grid import Icon, Image
+
+def tile(name, pattern):
+    a=Icon('Ui'+name)
+    rows=pattern.split()
+    w,h=len(rows[0]),len(rows)
+    assert all(len(r)==w for r in rows) and max(w,h)<=12, (name,rows)
+    a.stamp((16-w)//2,(16-h)//2,rows)
+    return a
+
+def variant(a, name, transform):
+    b=Icon('Ui'+name)
+    b.mask.paste(a.mask.transpose(transform))
+    return b
+
+def four(name,pattern):
+    a=tile(name+'Right',pattern)
+    variant(a,name+'Left',Image.Transpose.FLIP_LEFT_RIGHT)
+    variant(a,name+'Up',Image.Transpose.ROTATE_90)
+    variant(a,name+'Down',Image.Transpose.ROTATE_270)
+
+def circle(name, color, hole=None):
+    a=Icon('Ui'+name)
+    a.oval(2,2,13,13,color)
+    if hole is not None:
+        a.oval(4,4,11,11,hole)
+    return a
+
+def check(a,x,y,color):
+    a.stamp(x,y,[row.replace('+',color) for row in ['      +','     ++','+   ++ ','++ ++  ',' +++   ','  +    ']])
+
+def lens(name, sign=None):
+    a=Icon('Ui'+name)
+    a.stamp(9,9,['oo   ','ooo  ',' ooo ','  ooo','   oo'])
+    a.rect(12,12,13,13,'y')
+    a.oval(2,2,11,11,'c')
+    a.oval(4,4,9,9,'.')
+    if sign is None:
+        a.dot(5,5,'h')
+        a.dot(6,5,'h')
+    else:
+        a.rect(5,7,8,7,'y')
+        if sign=='+':a.rect(6,5,6,8,'y')
+    return a
+
+# Navigation
+tile('Home','''
+.....rr...oo
+....rrrr..oo
+...rrhhrr.oo
+..rrwwwwrroo
+.rrwwwywwwrr
+rrwwwwwwwwrr
+.wwwwwwwwww.
+.wwwwkkwwww.
+.wwwwccwwww.
+.wwwwcywwww.
+.wwwwccwwww.
+.aaaaccaaaa.
+''')
+a=Icon('UiMenu')
+for y,c in [(3,'c'),(7,'w'),(11,'c')]:a.rect(2,y,13,y+1,c)
+lens('Search')
+a=Icon('UiGrid')
+for x,y,c in [(2,2,'r'),(9,2,'c'),(2,9,'y'),(9,9,'v')]:a.rect(x,y,x+4,y+4,c)
+four('Arrow','''
+......cc....
+......ccc...
+.......ccc..
+........ccc.
+cccccccccccc
+cccccccccccc
+........ccc.
+.......ccc..
+......ccc...
+......cc....
+''')
+four('Chevron','''
+vvv.....
+.vvv....
+..vvv...
+...vvv..
+....vvv.
+.....vvv
+.....vvv
+....vvv.
+...vvv..
+..vvv...
+.vvv....
+vvv.....
+''')
+tile('ExternalLink','''
+......yyyyyy
+......yyyyyy
+ccccc....yyy
+cc......yyyy
+cc.....yy.yy
+cc....yy..yy
+cc...yy.....
+cc..yy....cc
+cc........cc
+cc........cc
+cccccccccccc
+cccccccccccc
+''')
+tile('Refresh','''
+...cccccc...
+..cccccccc.c
+.ccc....cccc
+.cc......ccc
+cc......cccc
+cc..........
+..........gg
+gggg......gg
+ggg......gg.
+gggg....ggg.
+g.gggggggg..
+...gggggg...
+''')
+a=Icon('UiMore')
+for x in (3,7,11):a.rect(x,7,x+1,8,'w')
+variant(a,'MoreVertical',Image.Transpose.ROTATE_90)
+
+# Actions
+a=Icon('UiPlus')
+a.rect(2,6,13,9,'g')
+a.rect(6,2,9,13,'g')
+a=Icon('UiMinus')
+a.rect(2,6,13,9,'r')
+tile('Close','''
+rr........rr
+rrr......rrr
+.rrr....rrr.
+..rrr..rrr..
+...rrrrrr...
+....rrrr....
+....rrrr....
+...rrrrrr...
+..rrr..rrr..
+.rrr....rrr.
+rrr......rrr
+rr........rr
+''')
+tile('Check','''
+..........gg
+.........ggg
+........ggg.
+gg.....ggg..
+ggg...ggg...
+.ggg.ggg....
+..ggggg.....
+...ggg......
+....g.......
+''')
+tile('Filter','''
+cccccccccccc
+cccccccccccc
+.cccccccccc.
+..cccccccc..
+...cccccc...
+....cccc....
+.....yy.....
+.....yy.....
+.....yy.....
+.....y......
+''')
+a=Icon('UiSliders')
+for x,y,c in [(4,3,'c'),(9,7,'r'),(6,11,'y')]:
+    a.rect(2,y,13,y+1,'s')
+    a.rect(x-1,y-1,x+2,y+2,'k')
+    a.rect(x,y-1,x+1,y+2,c)
+tile('Gear','''
+.....ss.....
+.ss..ss..ss.
+.ssssssssss.
+..sssyysss..
+..ssyyyyss..
+sssyy..yysss
+sssyy..yysss
+..ssyyyyss..
+..sssyysss..
+.ssssssssss.
+.ss..ss..ss.
+.....ss.....
+''')
+a=tile('Download','''
+.....cc.....
+.....cc.....
+.....cc.....
+..cc.cc.cc..
+..cccccccc..
+...cccccc...
+....cccc....
+.....cc.....
+............
+ww........ww
+wwwwwwwwwwww
+wwwwwwwwwwww
+''')
+a=tile('Upload','''
+.....gg.....
+....gggg....
+...gggggg...
+..gggggggg..
+..gg.gg.gg..
+.....gg.....
+.....gg.....
+.....gg.....
+............
+ww........ww
+wwwwwwwwwwww
+wwwwwwwwwwww
+''')
+tile('Star','''
+.....yy.....
+.....yy.....
+....yyyy....
+....yiyy....
+yyyyyiyyyyyy
+.yyyyyyyyyy.
+..yyyyyyyy..
+...yyyyyy...
+...yyyyyy...
+..yyyyyyyy..
+..yyy..yyy..
+..y......y..
+''')
+tile('Bookmark','''
+.vvvvvvvvvv.
+.vvvvvvvvvv.
+.vvyyyyyyvv.
+.vvvvvvvvvv.
+.vvvvvvvvvv.
+.vvvvvvvvvv.
+.vvvvvvvvvv.
+.vvvvvvvvvv.
+.vvvv..vvvv.
+.vvv....vvv.
+.vv......vv.
+.v........v.
+''')
+tile('Heart','''
+.rrrr..rrrr.
+rrrrrrrrrrrr
+rhhrrrrrrrrr
+rhrrrrrrrrrr
+rrrrrrrrrrrr
+.rrrrrrrrrr.
+..rrrrrrrr..
+...rrrrrr...
+....rrrr....
+.....rr.....
+''')
+a=circle('Clock','v','w')
+a.line([(7,4),(7,8),(10,9)],'k')
+a.dot(7,8,'r')
+a=Icon('UiCalendar')
+a.rect(2,3,13,13,'w')
+a.rect(2,3,13,6,'r')
+for x in (4,10):
+    a.rect(x,2,x+1,4,'s')
+for y in (8,11):
+    for x in (4,7,10):a.rect(x,y,x+1,y+1,'r' if (x,y)==(7,8) else 'v')
+a=tile('Undo','''
+....yy......
+...yyy......
+..yyy.......
+.yyyyyyyy...
+yyyyyyyyyy..
+.yyy...yyyy.
+..yyy....yy.
+...yy....yy.
+.........yy.
+........yy..
+.......yy...
+''')
+variant(a,'Redo',Image.Transpose.FLIP_LEFT_RIGHT)
+
+# Forms and selection
+for name,c in [('Square','s'),('SquareCheck','g'),('SquareMinus','y')]:
+    a=Icon('Ui'+name)
+    a.rect(2,2,13,13,c)
+    a.rect(4,4,11,11,'.' if name=='Square' else 'k')
+    if name=='SquareCheck':check(a,4,5,'g')
+    if name=='SquareMinus':a.rect(5,7,10,8,'y')
+a=circle('Circle','s','.')
+a=circle('CircleDot','c','k')
+a.oval(6,6,9,9,'c')
+for name,c,x in [('ToggleOff','s',3),('ToggleOn','g',8)]:
+    a=Icon('Ui'+name)
+    a.oval(2,4,9,11,c)
+    a.oval(6,4,13,11,c)
+    a.rect(5,4,10,11,c)
+    a.oval(x-1,4,x+5,11,'k')
+    a.oval(x,5,x+4,10,'w')
+four('Caret','''
+vv....
+vvv...
+vvvv..
+vvvvv.
+vvvvvv
+vvvvvv
+vvvvv.
+vvvv..
+vvv...
+vv....
+''')
+a=Icon('UiSort')
+a.stamp(4,2,['...cc...','..cccc..','.cccccc.','cccccccc','cccccccc'])
+a.stamp(4,9,['yyyyyyyy','yyyyyyyy','.yyyyyy.','..yyyy..','...yy...'])
+a=tile('SortUp','''
+....cc....
+...cccc...
+..cccccc..
+.cccccccc.
+cccccccccc
+cccccccccc
+..........
+ssssssssss
+''')
+variant(a,'SortDown',Image.Transpose.FLIP_TOP_BOTTOM)
+tile('Drag','''
+.....cc.....
+....cccc....
+...cccccc...
+..c..cc..c..
+.cc..cc..cc.
+cccccccccccc
+cccccccccccc
+.cc..cc..cc.
+..c..cc..c..
+...cccccc...
+....cccc....
+.....cc.....
+''')
+a=Icon('UiGrip')
+for x in (4,9):
+    for y in (2,7,12):a.rect(x,y,x+2,y+1,'s')
+
+
+# Status and help
+a=circle('Info','c')
+a.rect(7,4,8,5,'k')
+a.rect(7,7,8,11,'k')
+a.rect(6,7,8,7,'k')
+a.rect(6,11,9,11,'k')
+a=circle('Question','v')
+a.stamp(5,4,[' kkkk ','kk  kk','    kk','   kk ','  kk  ','      ','  kk  ','  kk  '])
+a=circle('Success','g')
+check(a,4,5,'k')
+a=circle('Error','r')
+a.stamp(4,4,['        ',' kk  kk ','  kkkk  ','   kk   ','   kk   ','  kkkk  ',' kk  kk ','        '])
+tile('Warning','''
+.....yy.....
+.....yy.....
+....yyyy....
+....yyyy....
+...yykkyy...
+...yykkyy...
+..yyykkyyy..
+..yyyyyyyy..
+.yyyykkyyyy.
+.yyyykkyyyy.
+yyyyyyyyyyyy
+yyyyyyyyyyyy
+''')
+a=circle('Ban','r','.')
+a.line([(4,4),(11,11)],'r',2)
+a=circle('Alert','o')
+a.rect(7,4,8,8,'k')
+a.rect(7,10,8,11,'k')
+tile('Flag','''
+.y..........
+yyrrr.......
+ssrrrrr..rrr
+ssrrrrrrrrrr
+ssrrrrrrrrrr
+ssrrrrrrrrrr
+ssrrrrrrrrrr
+ss...rrrrrrr
+ss.....rr...
+ss..........
+ss..........
+ss..........
+''')
+a=circle('Spinner','v','.')
+a.rect(8,2,13,6,'.')
+a.rect(7,2,8,3,'w')
+a.rect(10,3,11,4,'y')
+tile('Bolt','''
+......yyyy
+.....yyyy.
+....yyyy..
+...yyyy...
+..yyyy....
+.yyyyyyyyy
+yyyyyyyyy.
+....yyyy..
+...yyyy...
+..yyyy....
+.yyyy.....
+.yy.......
+''')
+tile('Lightbulb','''
+...yyyy...
+..yyyyyy..
+.yhhyyyyy.
+.yhyyyyyy.
+.yyyyyyyy.
+.yyywwyyy.
+..yywwyy..
+...yooy...
+...kkkk...
+...ssss...
+...ssss...
+....vv....
+''')
+tile('Moon','''
+....vv......
+..vvvv....y.
+.vvvv....yyy
+.vvvv.....y.
+vvvvv.......
+vvvvv.......
+vvvvvv......
+.vvvvvv....v
+.vvvvvvvvvvv
+..vvvvvvvvv.
+...vvvvvvv..
+.....vvv....
+''')
+a=Icon('UiSun')
+for x,y in [(7,2),(2,7),(12,7),(7,12),(3,3),(11,3),(3,11),(11,11)]:
+    a.rect(x,y,x+1,y+1,'o')
+a.oval(5,5,10,10,'y')
+a=circle('Lifebuoy','w','.')
+for x,y in [(6,2),(6,11),(2,6),(11,6)]:a.rect(x,y,x+(3 if x==6 else 2),y+(2 if x==6 else 3),'r')
+tile('Bug','''
+...c....c...
+....rrrr....
+....rkkr....
+.r..rrrr..r.
+..rrkkkkrr..
+...rrkkrr...
+rrrrrkkrrrrr
+...rrkkrr...
+..rrrkkrrr..
+.r.rrkkrr.r.
+.r..rkkr..r.
+.....rr.....
+''')
+tile('Wand','''
+..y......vv.
+.yyy....vhvv
+..y....vhhv.
+......yvyv..
+.....vyyv...
+....vhvv..y.
+...vhvv..yyy
+..vhvv....y.
+.vhvv.......
+vhvv..y.....
+vvv..yyy....
+.v....y.....
+''')
+
+# Media controls
+tile('Play','''
+gg........
+gggg......
+gggggg....
+gggggggg..
+gggggggggg
+gggggggggg
+gggggggg..
+gggggg....
+gggg......
+gg........
+''')
+a=Icon('UiPause')
+for x in (3,9):a.rect(x,3,x+3,12,'y')
+a=Icon('UiStop')
+a.rect(3,3,12,12,'r')
+circle('Record','r')
+a=tile('Forward','''
+cc....cc....
+ccc...ccc...
+cccc..cccc..
+ccccc.ccccc.
+cccccccccccc
+cccccccccccc
+ccccc.ccccc.
+cccc..cccc..
+ccc...ccc...
+cc....cc....
+''')
+variant(a,'Backward',Image.Transpose.FLIP_LEFT_RIGHT)
+a=tile('Next','''
+vv........vv
+vvvv......vv
+vvvvv.....vv
+vvvvvvv...vv
+vvvvvvvv..vv
+vvvvvvvv..vv
+vvvvvvv...vv
+vvvvv.....vv
+vvvv......vv
+vv........vv
+''')
+variant(a,'Previous',Image.Transpose.FLIP_LEFT_RIGHT)
+for name in ('Volume','VolumeHigh','Mute'):
+    a=Icon('Ui'+name)
+    a.stamp(2,3,['....cc','...ccc','..cccc','sscccc','sscccc','sscccc','sscccc','..cccc','...ccc','....cc'])
+    if name=='Mute':
+        a.stamp(9,5,['r...r','.r.r.','..r..','..r..','.r.r.','r...r'])
+    else:
+        a.stamp(9,5,['c.','.c','.c','.c','.c','c.'])
+        if name=='VolumeHigh':a.stamp(11,3,['c..','.c.','.c.','..c','..c','..c','..c','.c.','.c.','c..'])
+tile('Music','''
+.........vvv
+.....vvvvvvv
+..vvvvvvvvvv
+..vvvvv...vv
+..vv......vv
+..vv......vv
+..vv......vv
+..vv....pppp
+..vv...ppppp
+.yyy....ppp.
+yyyy........
+yyy.........
+''')
+tile('Headphones','''
+....ssss....
+..ssssssss..
+.ss......ss.
+.ss......ss.
+ss........ss
+ss........ss
+ssrr....rrss
+rrrv....vrrr
+rrrv....vrrr
+rrrv....vrrr
+.rr......rr.
+''')
+tile('Video','''
+.vvvvvv.....
+vvvvvvvv...r
+vvvvvvvv..rr
+vvvvvvvv.rrr
+vvvvvvvv.rrr
+vvvvvvvv.rrr
+vvvvvvvv..rr
+.vvvvvv....r
+''')
+for name,pat in [('Expand',['ccccc','ccccc','cc...','cc...','cc...']),('Compress',['...cc','...cc','...cc','ccccc','ccccc'])]:
+    a=Icon('Ui'+name)
+    for i in range(4):
+        a.stamp(2,2,pat)
+        a.mask.paste(a.mask.transpose(Image.Transpose.ROTATE_90))
+
+# Dashboards and tools
+a=Icon('UiChartBar')
+for x,y,c in [(2,8,'r'),(6,5,'y'),(10,2,'c')]:a.rect(x,y,x+2,11,c)
+a.rect(2,13,13,13,'s')
+tile('ChartLine','''
+s......ggggg
+s.......gggg
+s........ggg
+s...gg..gg.g
+s..gggggg...
+s.gg..gg....
+sgg.........
+sg..........
+s...........
+ssssssssssss
+''')
+a=circle('ChartPie','c')
+a.rect(8,2,13,7,'.')
+a.line([(7,7),(11,11)],'k')
+a.poly([(9,2),(11,2),(13,4),(13,6),(9,6)],'r')
+tile('Dashboard','''
+...gggyyy...
+..ggggyyyy..
+.ggg....yor.
+gg.......rrr
+gg.h.....orr
+gg....y...rr
+gg...yy...rr
+gg..yyy...rr
+....yy......
+...yyyy.....
+''')
+a=Icon('UiLayers')
+for y,c in ((8,'v'),(5,'c'),(2,'y')):
+    a.stamp(2,y,[
+        row.replace('+',c) for row in ['     ++     ','   ++++++   ',' ++++++++++ ','++++++++++++','k++++++++++k',' kk++++++kk ']])
+tile('Palette','''
+....wwww....
+..wwwwwwww..
+.wwrrwwyyww.
+.wwrrwwyyww.
+wwwwwwwwwwww
+wggwwwww..ww
+wggwwwww..ww
+wwwwwwwwwwww
+.wwccwwwwww.
+.wwccww.....
+..wwwww.....
+....ww......
+''')
+tile('Brush','''
+..........vv
+.........vhv
+........vhvv
+.......vhvv.
+......vhvv..
+.....ssvv...
+....wwss....
+...yyyy.....
+..yyyyy.....
+..oyyy......
+.oooo.......
+ooo.........
+''')
+tile('Crop','''
+..cc........
+..cc........
+vvvvvvvvvv..
+vvvvvvvvvv..
+..cc....vv..
+..cc....vv..
+..cc....vv..
+..cc....vv..
+..cccccccccc
+..cccccccccc
+........vv..
+........vv..
+''')
+lens('ZoomIn','+')
+lens('ZoomOut','-')
+a=Icon('UiMaximize')
+a.rect(2,3,13,12,'c')
+a.rect(4,6,11,10,'.')
+a.dot(4,4,'r')
+a.dot(6,4,'y')
+a=Icon('UiMinimize')
+a.rect(2,10,13,12,'c')
+tile('PinNote','''
+......rr....
+......rrr...
+.....rrrrr..
+..r.rrrrrrr.
+..rrrrrrrrrr
+..rrrrrrr.rr
+...rrrrr....
+....rrrrrr..
+...ss..rrr..
+..ss....rr..
+.ss.........
+ss..........
+''')
+a=circle('History','y','.')
+a.rect(2,2,5,5,'.')
+a.stamp(2,3,['y..yy','y.yy.','yyy..','yyyy.'])
+a.line([(8,5),(8,8),(10,9)],'c')
+a=Icon('UiTimer')
+a.rect(6,2,9,3,'s')
+a.rect(12,4,13,5,'o')
+a.oval(3,4,12,13,'c')
+a.oval(5,6,10,11,'w')
+a.line([(7,9),(9,7)],'k')
+a.dot(7,9,'r')
+tile('Trophy','''
+..yyyyyyyy..
+yyyyyyyyyyyy
+y.yhyyyyyy.y
+y.yhyyyyyy.y
+.yyyyyyyyyy.
+..oyyyyyyo..
+....yyyy....
+.....yy.....
+.....yy.....
+....yyyy....
+...aaaaaa...
+..aaaaaaaa..
+''')

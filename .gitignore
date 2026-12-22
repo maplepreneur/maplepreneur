@@ -19,3 +19,8 @@ omarchy/artwork/**/*.png
 omarchy/artwork/art/
 brand/lakeside/animation/Rebuilt/
 brand/lakeside/animation/*-rebuilt.avif
+
+# Allow only the reproducible public interface bundle.
+!/icons/web/Maplepreneur-UI.zip
+/tools/interface/output/
+/tools/interface/*-proof.png
