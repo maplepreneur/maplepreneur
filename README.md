@@ -43,7 +43,7 @@ The sunset above follows me from my notes to my Linux desktop. Smoke drifts from
 
 [**Install the theme**](https://github.com/maplepreneur/maplepreneur/tree/main/omarchy) · [See the lake in motion](https://github.com/maplepreneur/maplepreneur/blob/main/brand/lakeside/animation/Lakeside-Preview.gif) · [Browse 785 icons](https://github.com/maplepreneur/maplepreneur/tree/main/icons) · [Read the brand guide](https://github.com/maplepreneur/maplepreneur/tree/main/brand/guide)
 
-I drew [192 pixel controls](https://github.com/maplepreneur/maplepreneur/blob/main/icons/gallery/interface-controls.md) for the buttons and menus I use every day. [Download the picker](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) to search by class name, copy the markup or save an SVG.
+I put all 785 pixel icons in one [offline picker](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip), from my dog Evie to the [192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) I use in buttons and menus. Search for a class like `fa-github`, copy the [HTML or SVG](https://github.com/maplepreneur/maplepreneur/tree/main/icons/web) or save the drawing.
 
 <details>
 <summary><strong>Tools and desk setup</strong></summary>

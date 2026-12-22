@@ -12,7 +12,9 @@
 
 [Live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library) · [Watch the motion sampler](Motion/Maplepreneur-Icons-in-Motion.mp4) · [Preview sheets](#preview-sheets) · [File formats](#file-formats)
 
-[**192 interface controls**](gallery/interface-controls.md) · [Download the offline picker and web kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [CSS and SVG setup](web/)
+[**Download the 785-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
+
+Open the included `index.html` to search by filename, label or class. The offline picker includes all 20 categories and links to the 458 available GIFs.
 
 ## Browse
 

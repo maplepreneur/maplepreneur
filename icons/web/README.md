@@ -1,15 +1,16 @@
-# Maplepreneur interface controls
+# Maplepreneur web icons
 
-[Download the kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Browse all 192 controls](https://github.com/maplepreneur/maplepreneur/blob/main/icons/gallery/interface-controls.md) · [Live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Interface+controls)
+[Download all 785 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Download just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [Browse the live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library)
 
-Unzip the kit and open [index.html](index.html) locally. Search by name, paste a class such as `fa-solid fa-house`, or filter by task. Choose a size and a background, then copy the HTML, class names, sprite reference, inline SVG or Obsidian embed. The picker also saves individual SVGs. It works offline.
+Unzip the kit and open [index.html](index.html) offline. Try `Maple-Evie.png`, `fa-brands fa-github` or `mp-house`. Filter by category or grid size, check a light or dark background, then copy the code or save an SVG. The full kit covers every illustration, file icon, desktop state and control across 20 categories. The smaller kit has the same control names and a lighter stylesheet.
 
-## Add a control
+## Use one stylesheet
 
-Copy [maple.css](maple.css) into your project. The images are embedded in the stylesheet and require no script, icon font or external requests.
+Copy [maple.css](maple.css) into your project. It contains the still images and needs no script, font or image requests. Use just one edition at a time.
 
 ```html
 <link rel="stylesheet" href="/assets/maple.css">
+
 <button type="button">
   <span class="mp mp-search" aria-hidden="true"></span> Search
 </button>
@@ -18,26 +19,24 @@ Copy [maple.css](maple.css) into your project. The images are embedded in the st
 </button>
 ```
 
-The native grid is 16 × 16. Icons are one em square by default. Set `--mp-size: 32px` on a control or its parent for a double-size drawing. Use multiples of 16 for the sharpest edges. Give icon-only buttons an accessible name and leave enough space for touch input.
+Icons are one em square. Set `--mp-size: 32px` on the icon or its parent for a size that fits both pixel grids. Use multiples of 16 for controls and multiples of 32 for illustrations. Pair decorative icons with text and label icon-only controls.
 
 ## Move existing markup across
 
-For supported names, replace the library or style class with `mp` and keep the icon name. Both `mp mp-house` and `mp fa-house` select the home icon. For a gradual migration, change one control at a time.
+For a supported name, replace the style class with `mp`. Both `mp mp-house` and `mp fa-house` work. The [index](icons.json) lists the available names and aliases. Font Awesome styles, modifiers and unlisted names need separate handling.
 
-| Action | Existing classes | Maplepreneur classes |
+| Icon | Existing classes | Maplepreneur classes |
 | --- | --- | --- |
 | Home | `fa-solid fa-house` | `mp mp-house` |
-| Find | `fas fa-magnifying-glass` | `mp mp-search` |
+| Search | `fas fa-magnifying-glass` | `mp mp-search` |
 | Menu | `fa fa-bars` | `mp mp-bars` |
 | Settings | `fas fa-cog` | `mp mp-gear` |
 | Save | `fa-regular fa-floppy-disk` | `mp mp-floppy-disk` |
 | Cart | `fas fa-shopping-cart` | `mp mp-cart-shopping` |
 
-The [index](icons.json) lists 192 primary names and 204 additional aliases. Each works with either prefix when the base class is `mp`. Coverage is limited to this set. Font Awesome font glyphs, JavaScript components, animation utilities, weights and brand logos are separate. Check for unsupported names before removing another library.
+## SVG and Obsidian
 
-## Use the SVG sprite
-
-Serve [maple.svg](maple.svg) from the same origin as the page. Use the primary name in the symbol ID. This option also works where a site's image policy blocks the embedded data URLs in the stylesheet.
+For a few icons, copy inline SVG from the picker or use individual files from the SVG or PNG folder. To share symbols, serve [maple.svg](maple.svg) on the same origin as the page and use the primary name.
 
 ```html
 <a href="/">
@@ -48,6 +47,24 @@ Serve [maple.svg](maple.svg) from the same origin as the page. Use the primary n
 </a>
 ```
 
-For one or two icons, use the picker’s inline SVG or a standalone file from the kit’s SVG folder. The PNG folder contains the matching 256 px transparent files. In an Obsidian vault containing the PNGs, paste `![[Maple-UiHome.png|32]]`.
+The matching PNGs are transparent 256 px files. In a vault containing the artwork, paste `![[Maple-UiHome.png|32]]`.
+
+## Optional motion and the full collection
+
+The full [index](icons.json) maps 785 drawings to 1,154 names including aliases. Each record includes the original filename stem, label, category, group, native size and motion availability. Try `mp mp-evie`, `mp fa-github`, `mp mp-bitcoin` or `mp mp-bar-wifi-4`. A shared name keeps the existing control. For example, `mp-heart` is the button icon and `mp-art-heart` is the illustration. `mp-x` closes a window and `mp-x-twitter` represents X.
+
+**458 illustrations have loops.** Add [maple-motion.css](maple-motion.css) after the still stylesheet. The public ZIP keeps GIFs separate. Select **With motion** and use **Get GIF** in the picker to download just the files you need. Put them in a folder named `Motion` next to the extracted CSS. In the repository, the stylesheet already points to the sibling `../Motion/` directory. Use **Play loop** there or in the complete offline edition.
+
+```html
+<link rel="stylesheet" href="/assets/maple.css">
+<link rel="stylesheet" href="/assets/maple-motion.css">
+
+<span class="mp mp-evie mp-animate" style="--mp-size: 64px" aria-hidden="true"></span>
+Evie
+```
+
+This example uses `Maple-Evie-Motion.gif`. Only icons marked `mp-animate` request a GIF. Readers who prefer reduced motion keep the still. Use one moving illustration at a time. For an Obsidian note, copy `![[Maple-Evie-Motion.gif|64]]` or the matching PNG for a still.
+
+## Artwork
 
 © Maplepreneur™. Original pixel artwork. Please [ask before reusing or redistributing](https://x.com/Maplepreneur). Other names and marks belong to their respective owners.

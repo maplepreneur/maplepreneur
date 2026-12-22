@@ -1,17 +1,32 @@
-# Build the interface controls
+# Build the Maplepreneur web kit
 
-Run from this directory using Python 3.11 or later and Pillow. Choose a fresh output directory. For example, with uv installed, use the following command.
+The [web kit](../../icons/web/) includes every entry in the [gallery](../../icons/). The 192 [interface controls](../../icons/gallery/interface-controls.md) also have drawing sources here. Run these commands from this directory in a full checkout with Python 3.11 or later and Pillow.
 
 ```sh
 uv run --with pillow python build.py ./output --full
 ```
 
-The build writes public PNG and SVG pairs, a standalone CSS file, an SVG sprite, an offline picker and a JSON name index. The optional `--full` flag adds 16 px originals and larger PNG exports. The build refuses to replace a nonempty output directory.
+Choose a fresh output directory. The build redraws the controls, copies the remaining SVG and PNG pairs unchanged and generates the picker, CSS files, SVG sprite and JSON index under `output/web/`. The optional `--full` flag adds native and high-resolution control PNGs. To preview animation, keep the standard GIFs under `../Motion/` relative to the generated stylesheets.
 
-[grid.py](grid.py) draws the contour and steps between the face, upper-left edge and lower-right shadow. The masks live in [controls.py](controls.py), [social.py](social.py) and [editor.py](editor.py). Add the same stem to [catalog.py](catalog.py), choose one primary class and check aliases for conflicts. Keep an empty margin of one pixel around each finished drawing.
+## Add an illustration
 
-For a proof, run `python grid.py controls social editor` with Pillow installed. Review the native, double-size and enlarged drawings. The [sheet renderer](sheets.py) uses your own licensed Dank Mono installation. It takes a font directory, a leaf PNG and an output directory.
+1. Add the PNG, SVG, optional standard motion GIF and corresponding gallery row under `icons/`. Make sure the category is in the Browse table.
+2. [library.py](library.py) reads the label and group from that row. It converts the stem into a class, reserves the existing controls and prefixes a conflicting illustration with `art-`. Use `SPECIAL` to preserve a spelling or add migration aliases. Keep existing names stable.
+3. Check the build against the published name index and review the native sprite grid. Confirm both the CSS and sprite render like the PNG. Check the still version with reduced motion enabled.
 
-Copy the reviewed output into the matching repository folders. Run `python pack.py ../../icons` after updating the web guide and artwork. This creates the portable archive from an explicit list of public files. Refresh the icon checksums last.
+## Draw a control
 
-[Web kit](../../icons/web/) · [Interface gallery](../../icons/gallery/interface-controls.md)
+[grid.py](grid.py) draws the contour and steps between the face, upper-left edge and lower-right shadow. The masks live in [controls.py](controls.py), [social.py](social.py) and [editor.py](editor.py). Add the same stem to [catalog.py](catalog.py) and the matching gallery table. Choose one primary class, check aliases and leave a one-pixel transparent margin.
+
+For a proof, run `python grid.py controls social editor` with Pillow installed. Review native, double-size and enlarged drawings. The [sheet renderer](sheets.py) uses your licensed Dank Mono installation. It takes a font directory, a leaf PNG and an output directory.
+
+## Package and verify
+
+Copy the reviewed web files and any changed control artwork into the corresponding repository folders. Update the web guide, then build the full and controls-only downloads and run the regression tests.
+
+```sh
+python3 pack.py ../../icons
+python3 test_library.py
+```
+
+The public downloads contain PNG and SVG pairs and an offline picker. The full kit includes an optional motion stylesheet and download links for individual GIFs. To include every loop for offline playback, pass `--offline /path/to/Maplepreneur-UI-Motion.zip` to the pack command, choosing a location outside the checkout. Keep that large archive private. Refresh the icon checksums after reviewing the staged files.

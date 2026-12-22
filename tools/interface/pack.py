@@ -1,32 +1,57 @@
-"""Export a standalone ZIP of the reviewed web assets, without account files or fonts."""
-from pathlib import Path
+"""Export portable web kits from reviewed public artwork only."""
 from argparse import ArgumentParser
-from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
-from catalog import items
-import os, tempfile
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
+import os
 
-def package(root):
-    paths=['web/'+f for f in ('maple.css','maple.svg','index.html','icons.json','README.md')]
-    for e in items():
-        for ext in ('png','svg'):
-            paths.append(f"{ext.upper()}/Maple-{e['name']}.{ext}")
-    dest=root/'web/Maplepreneur-UI.zip'
-    with tempfile.TemporaryDirectory(dir=dest.parent) as t:
-        temp=Path(t)/dest.name
-        with ZipFile(temp,'w') as z:
-            for rel in paths:
-                p=root/rel
-                if p.is_symlink() or not p.resolve().is_relative_to(root.resolve()) or p.stat().st_size==0:
-                    raise ValueError(rel)
-                info=ZipInfo('Maplepreneur-UI/'+rel.removeprefix('web/'),(2026,12,21,0,0,0))
-                info.external_attr=0o100644<<16
-                z.writestr(info,p.read_bytes(),compress_type=ZIP_DEFLATED,compresslevel=9)
+from library import render
+
+
+def package(root, dest, *, controls_only=False, include_motion=False):
+    with TemporaryDirectory(dir=dest.parent) as directory:
+        work = Path(directory)
+        web = work / 'web'
+        data = render(root, web, controls_only, motion_dir='Motion', portable=not include_motion)
+        edition = 'All icons with offline motion' if include_motion else (
+            'Interface controls only' if controls_only else 'All icons with optional GIF downloads')
+        readme = (root / 'web/README.md').read_text()
+        if controls_only:
+            readme = readme.split('## Optional motion')[0] + readme[readme.index('## Artwork'):]
+        (web / 'README.md').write_text(f'**This download** · {edition}\n\n' + readme)
+        paths = {p.name: p for p in sorted(web.iterdir())}
+        for item in data:
+            for ext in ('png', 'svg'):
+                key = f"{ext.upper()}/Maple-{item['name']}.{ext}"
+                paths[key] = root / key
+            if include_motion and item['motion']:
+                key = f"Motion/Maple-{item['name']}-Motion.gif"
+                paths[key] = root / key
+        temp = work / dest.name
+        with ZipFile(temp, 'w') as z:
+            for key, p in paths.items():
+                if (p.is_symlink() or not p.stat().st_size or
+                        not p.resolve().is_relative_to((web if p.parent == web else root).resolve())):
+                    raise ValueError(key)
+                info = ZipInfo('Maplepreneur-UI/' + key, (2026, 12, 22, 0, 0, 0))
+                info.external_attr = 0o100644 << 16
+                mode = ZIP_STORED if p.suffix == '.gif' else ZIP_DEFLATED
+                z.writestr(info, p.read_bytes(), compress_type=mode, compresslevel=9)
         with ZipFile(temp) as z:
-            assert z.testzip() is None and len(z.namelist())==len(paths)
-        os.replace(temp,dest)
-    print(dest,len(paths),'files')
+            if z.testzip() is not None or len(z.namelist()) != len(paths):
+                raise ValueError(f'Invalid ZIP for {dest}')
+        os.replace(temp, dest)
+    print(dest, len(paths), 'files')
 
-if __name__=='__main__':
-    parser=ArgumentParser(description=__doc__)
-    parser.add_argument('icons',type=Path)
-    package(parser.parse_args().icons)
+
+if __name__ == '__main__':
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument('icons', type=Path)
+    parser.add_argument('--offline', type=Path, help='also save a local ZIP with all the standard GIFs')
+    args = parser.parse_args()
+    package(args.icons, args.icons / 'web/Maplepreneur-UI.zip')
+    package(args.icons, args.icons / 'web/Maplepreneur-Controls.zip', controls_only=True)
+    if args.offline:
+        if args.offline.suffix.lower() != '.zip' or args.offline.resolve().is_relative_to(args.icons.resolve()):
+            parser.error('--offline must name a ZIP outside the public icon folder')
+        package(args.icons, args.offline, include_motion=True)

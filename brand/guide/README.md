@@ -85,7 +85,11 @@ Think of the inventory in a pixel-art adventure. At a glance, the object should 
 
 These 192 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px or a note at 32 px. Use the larger illustrations when you need more detail.
 
-[Browse the controls](../../icons/gallery/interface-controls.md) · [Web setup](../../icons/web/) · [Download the kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip)
+[Browse the controls](../../icons/gallery/interface-controls.md) · [Web setup](../../icons/web/) · [Full kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Controls only](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip)
+
+The offline picker covers all 785 icons. Search for `fa-brands fa-github` or `Maple-Evie.png` and copy the HTML, CSS classes, SVG or Obsidian embed. The controls keep their original names. For example, `mp-heart` is the small heart and `mp-art-heart` is the larger illustration.
+
+For one of the 458 loops, add `maple-motion.css` after `maple.css`, save the matching GIF in the kit’s `Motion` folder and add `mp-animate` to the icon. The stylesheet keeps the still for readers who prefer reduced motion.
 
 For a search button, load `maple.css` once and put `<span class="mp mp-search" aria-hidden="true"></span>` beside the visible word “Search”. For an icon-only control, give the button an accessible name.
 

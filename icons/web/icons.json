@@ -1,5 +1,6244 @@
 [
   {
+    "name": "Leaf",
+    "label": "Maple leaf",
+    "group": "Signature and sections",
+    "slug": "leaf",
+    "aliases": [
+      "maple-leaf",
+      "canadian-maple-leaf",
+      "maplepreneur"
+    ],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Books",
+    "label": "Blog books",
+    "group": "Signature and sections",
+    "slug": "books",
+    "aliases": [
+      "book",
+      "blog-books"
+    ],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Notebook",
+    "label": "Notebook",
+    "group": "Signature and sections",
+    "slug": "notebook",
+    "aliases": [
+      "notes-notebook"
+    ],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Quill",
+    "label": "Quill",
+    "group": "Writing and business",
+    "slug": "quill",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FountainPen",
+    "label": "Fountain pen",
+    "group": "Writing and business",
+    "slug": "fountain-pen",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Typewriter",
+    "label": "Typewriter",
+    "group": "Writing and business",
+    "slug": "typewriter",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Mail",
+    "label": "Mail",
+    "group": "Writing and business",
+    "slug": "art-mail",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Lightbulb",
+    "label": "Light bulb",
+    "group": "Writing and business",
+    "slug": "art-lightbulb",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Calendar",
+    "label": "Calendar",
+    "group": "Writing and business",
+    "slug": "art-calendar",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Clipboard",
+    "label": "Clipboard",
+    "group": "Writing and business",
+    "slug": "art-clipboard",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Folder",
+    "label": "Folder",
+    "group": "Writing and business",
+    "slug": "art-folder",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Stamp",
+    "label": "Stamp",
+    "group": "Writing and business",
+    "slug": "stamp",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Laptop",
+    "label": "Laptop",
+    "group": "At the desk",
+    "slug": "laptop",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Keyboard",
+    "label": "Keyboard",
+    "group": "At the desk",
+    "slug": "keyboard",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Mouse",
+    "label": "Mouse",
+    "group": "At the desk",
+    "slug": "mouse",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Hourglass",
+    "label": "Hourglass",
+    "group": "At the desk",
+    "slug": "hourglass",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Toolbox",
+    "label": "Toolbox",
+    "group": "At the desk",
+    "slug": "toolbox",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Camera",
+    "label": "Camera",
+    "group": "Video and audio",
+    "slug": "art-camera",
+    "aliases": [
+      "camera-retro"
+    ],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Clapperboard",
+    "label": "Clapperboard",
+    "group": "Video and audio",
+    "slug": "clapperboard",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Play",
+    "label": "Play",
+    "group": "Video and audio",
+    "slug": "art-play",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Television",
+    "label": "Television",
+    "group": "Video and audio",
+    "slug": "television",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Broadcast",
+    "label": "Broadcast",
+    "group": "Video and audio",
+    "slug": "broadcast",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Microphone",
+    "label": "Microphone",
+    "group": "Video and audio",
+    "slug": "microphone",
+    "aliases": [
+      "mic"
+    ],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Mixer",
+    "label": "Mixer",
+    "group": "Video and audio",
+    "slug": "mixer",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Headphones",
+    "label": "Headphones",
+    "group": "Video and audio",
+    "slug": "art-headphones",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Radio",
+    "label": "Radio",
+    "group": "Video and audio",
+    "slug": "art-radio",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Vinyl",
+    "label": "Record",
+    "group": "Video and audio",
+    "slug": "vinyl",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cassette",
+    "label": "Cassette",
+    "group": "Video and audio",
+    "slug": "cassette",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Terminal",
+    "label": "Terminal",
+    "group": "Retro studio",
+    "slug": "art-terminal",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Floppy",
+    "label": "Floppy disk",
+    "group": "Retro studio",
+    "slug": "floppy",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Gamepad",
+    "label": "Gamepad",
+    "group": "Retro studio",
+    "slug": "gamepad",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Canva",
+    "label": "Canva",
+    "group": "Design and ideas",
+    "slug": "canva",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Figma",
+    "label": "Figma",
+    "group": "Design and ideas",
+    "slug": "figma",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Idea",
+    "label": "Idea",
+    "group": "Design and ideas",
+    "slug": "idea",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Brain",
+    "label": "Brain",
+    "group": "Design and ideas",
+    "slug": "brain",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "StopSign",
+    "label": "Stop sign",
+    "group": "Signs and signals",
+    "slug": "stop-sign",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "WarningSign",
+    "label": "Warning sign",
+    "group": "Signs and signals",
+    "slug": "warning-sign",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GreenCheck",
+    "label": "Green check mark",
+    "group": "Signs and signals",
+    "slug": "green-check",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "AI",
+    "label": "AI",
+    "group": "AI assistants",
+    "slug": "ai",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ChatGPT",
+    "label": "ChatGPT",
+    "group": "AI assistants",
+    "slug": "chatgpt",
+    "aliases": [
+      "chat-gpt",
+      "openai",
+      "open-ai"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Dots",
+    "label": "ChatGPT Dots",
+    "group": "AI assistants",
+    "slug": "dots",
+    "aliases": [
+      "chatgpt-dots"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Codex",
+    "label": "Codex",
+    "group": "AI assistants",
+    "slug": "codex",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Anthropic",
+    "label": "Anthropic",
+    "group": "AI assistants",
+    "slug": "anthropic",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Gemini",
+    "label": "Gemini",
+    "group": "AI assistants",
+    "slug": "gemini",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Grok",
+    "label": "Grok",
+    "group": "AI assistants",
+    "slug": "grok",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBot",
+    "label": "Grok Bot",
+    "group": "AI assistants",
+    "slug": "grok-bot",
+    "aliases": [
+      "grokbot"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Kimi",
+    "label": "Kimi AI",
+    "group": "AI assistants",
+    "slug": "kimi",
+    "aliases": [
+      "kimi-ai"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Moonshot",
+    "label": "Moonshot AI",
+    "group": "AI assistants",
+    "slug": "moonshot",
+    "aliases": [
+      "moonshot-ai"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Developer",
+    "label": "Developer",
+    "group": "Programming",
+    "slug": "developer",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitHub",
+    "label": "GitHub",
+    "group": "Programming",
+    "slug": "github",
+    "aliases": [
+      "git-hub"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Ruby",
+    "label": "Ruby",
+    "group": "Programming",
+    "slug": "ruby",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Rails",
+    "label": "Ruby on Rails",
+    "group": "Programming",
+    "slug": "rails",
+    "aliases": [
+      "ruby-on-rails"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Rust",
+    "label": "Rust",
+    "group": "Programming",
+    "slug": "rust",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Go",
+    "label": "Go (Golang)",
+    "group": "Programming",
+    "slug": "go",
+    "aliases": [
+      "golang"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Elixir",
+    "label": "Elixir",
+    "group": "Programming",
+    "slug": "elixir",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Vue",
+    "label": "Vue",
+    "group": "Programming",
+    "slug": "vue",
+    "aliases": [
+      "vuejs",
+      "vue-js"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Astro",
+    "label": "Astro.js",
+    "group": "Programming",
+    "slug": "astro",
+    "aliases": [
+      "astro-js"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "VitePlus",
+    "label": "Vite+",
+    "group": "Programming",
+    "slug": "vite-plus",
+    "aliases": [
+      "viteplus",
+      "vite"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Omarchy",
+    "label": "Omarchy",
+    "group": "Desktops and tools",
+    "slug": "omarchy",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Linux",
+    "label": "Linux · Tux",
+    "group": "Desktops and tools",
+    "slug": "linux",
+    "aliases": [
+      "tux"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Zorin",
+    "label": "Zorin OS",
+    "group": "Desktops and tools",
+    "slug": "zorin",
+    "aliases": [
+      "zorin-os"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "PopOS",
+    "label": "Pop!_OS",
+    "group": "Desktops and tools",
+    "slug": "pop-os",
+    "aliases": [
+      "popos"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "T3Code",
+    "label": "T3 Code",
+    "group": "Desktops and tools",
+    "slug": "t3-code",
+    "aliases": [
+      "t3code"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Obsidian",
+    "label": "Obsidian",
+    "group": "Desktops and tools",
+    "slug": "obsidian",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "T3CodeBadge",
+    "label": "T3 Code app badge",
+    "group": "Coding tools",
+    "slug": "t3-code-badge",
+    "aliases": [
+      "t3code-badge"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "JetBrains",
+    "label": "JetBrains",
+    "group": "Coding tools",
+    "slug": "jetbrains",
+    "aliases": [
+      "jet-brains"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "RubyMine",
+    "label": "RubyMine",
+    "group": "Coding tools",
+    "slug": "rubymine",
+    "aliases": [
+      "ruby-mine"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "IntelliJ",
+    "label": "IntelliJ IDEA",
+    "group": "Coding tools",
+    "slug": "intellij",
+    "aliases": [
+      "intellij-idea",
+      "intelli-j"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "JetBrainsAir",
+    "label": "JetBrains Air",
+    "group": "Coding tools",
+    "slug": "jetbrains-air",
+    "aliases": [
+      "jet-brains-air"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "OpenCode",
+    "label": "OpenCode",
+    "group": "Coding tools",
+    "slug": "opencode",
+    "aliases": [
+      "open-code"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DigitalOcean",
+    "label": "DigitalOcean",
+    "group": "Hosting and databases",
+    "slug": "digitalocean",
+    "aliases": [
+      "digital-ocean"
+    ],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Hatchbox",
+    "label": "Hatchbox",
+    "group": "Hosting and databases",
+    "slug": "hatchbox",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "AWS",
+    "label": "AWS",
+    "group": "Hosting and databases",
+    "slug": "aws",
+    "aliases": [
+      "amazon-web-services"
+    ],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "PostgreSQL",
+    "label": "PostgreSQL",
+    "group": "Hosting and databases",
+    "slug": "postgresql",
+    "aliases": [
+      "postgres",
+      "postgre-sql"
+    ],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Browser",
+    "label": "Browser",
+    "group": "Infrastructure diagrams",
+    "slug": "browser",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DNS",
+    "label": "DNS",
+    "group": "Infrastructure diagrams",
+    "slug": "dns",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Router",
+    "label": "Router",
+    "group": "Infrastructure diagrams",
+    "slug": "router",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Firewall",
+    "label": "Firewall",
+    "group": "Infrastructure diagrams",
+    "slug": "firewall",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "LoadBalancer",
+    "label": "Load balancer",
+    "group": "Infrastructure diagrams",
+    "slug": "load-balancer",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cloud",
+    "label": "Cloud",
+    "group": "Infrastructure diagrams",
+    "slug": "art-cloud",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Server",
+    "label": "Server",
+    "group": "Infrastructure diagrams",
+    "slug": "art-server",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Container",
+    "label": "Container",
+    "group": "Infrastructure diagrams",
+    "slug": "container",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "API",
+    "label": "API",
+    "group": "Infrastructure diagrams",
+    "slug": "api",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Worker",
+    "label": "Worker",
+    "group": "Infrastructure diagrams",
+    "slug": "worker",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Database",
+    "label": "Database",
+    "group": "Data and storage",
+    "slug": "art-database",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cache",
+    "label": "Cache",
+    "group": "Data and storage",
+    "slug": "cache",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Queue",
+    "label": "Queue",
+    "group": "Data and storage",
+    "slug": "queue",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ObjectStorage",
+    "label": "Object storage",
+    "group": "Data and storage",
+    "slug": "object-storage",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Backup",
+    "label": "Backup",
+    "group": "Data and storage",
+    "slug": "backup",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cybersecurity",
+    "label": "Cybersecurity",
+    "group": "Desktop and security",
+    "slug": "cybersecurity",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Keys",
+    "label": "Keys",
+    "group": "Desktop and security",
+    "slug": "keys",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Lock",
+    "label": "Lock",
+    "group": "Desktop and security",
+    "slug": "art-lock",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Certificate",
+    "label": "Certificate",
+    "group": "Desktop and security",
+    "slug": "certificate",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "1Password",
+    "label": "1Password",
+    "group": "Desktop and security",
+    "slug": "1password",
+    "aliases": [
+      "1-password"
+    ],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Windscribe",
+    "label": "Windscribe",
+    "group": "Desktop and security",
+    "slug": "windscribe",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Monitoring",
+    "label": "Monitoring",
+    "group": "Desktop and security",
+    "slug": "monitoring",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Logs",
+    "label": "Logs",
+    "group": "Desktop and security",
+    "slug": "logs",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Bug",
+    "label": "Bug",
+    "group": "Cybersecurity",
+    "slug": "art-bug",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Vulnerability",
+    "label": "Vulnerability",
+    "group": "Cybersecurity",
+    "slug": "vulnerability",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "OWASP",
+    "label": "OWASP",
+    "group": "Cybersecurity",
+    "slug": "owasp",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Kali",
+    "label": "Kali Linux",
+    "group": "Cybersecurity",
+    "slug": "kali",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Metasploit",
+    "label": "Metasploit",
+    "group": "Cybersecurity",
+    "slug": "metasploit",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HackTheBox",
+    "label": "Hack The Box",
+    "group": "Cybersecurity",
+    "slug": "hack-the-box",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "OCSP",
+    "label": "OCSP · Certificate status",
+    "group": "Cybersecurity",
+    "slug": "ocsp",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Briefcase",
+    "label": "Briefcase",
+    "group": "Business and commerce",
+    "slug": "briefcase",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Rocket",
+    "label": "Rocket",
+    "group": "Business and commerce",
+    "slug": "rocket",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Membase",
+    "label": "Membase.ca",
+    "group": "Business and commerce",
+    "slug": "membase",
+    "aliases": [
+      "membase-ca"
+    ],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "VoxelNorth",
+    "label": "Voxel North",
+    "group": "Business and commerce",
+    "slug": "voxel-north",
+    "aliases": [
+      "voxelnorth"
+    ],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Shopify",
+    "label": "Shopify",
+    "group": "Business and commerce",
+    "slug": "shopify",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Stripe",
+    "label": "Stripe",
+    "group": "Business and commerce",
+    "slug": "stripe",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Webflow",
+    "label": "Webflow",
+    "group": "Business and commerce",
+    "slug": "webflow",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Walmart",
+    "label": "Walmart",
+    "group": "Shopping and services",
+    "slug": "walmart",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "WalmartAlt",
+    "label": "Walmart shopping bag",
+    "group": "Shopping and services",
+    "slug": "walmart-alt",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Costco",
+    "label": "Costco",
+    "group": "Shopping and services",
+    "slug": "costco",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Lululemon",
+    "label": "lululemon",
+    "group": "Shopping and services",
+    "slug": "lululemon",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Uber",
+    "label": "Uber",
+    "group": "Shopping and services",
+    "slug": "uber",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "StockChart",
+    "label": "Candlestick chart",
+    "group": "Stock charts",
+    "slug": "stock-chart",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BullMarket",
+    "label": "Bull market",
+    "group": "Stock charts",
+    "slug": "bull-market",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BearMarket",
+    "label": "Bear market",
+    "group": "Stock charts",
+    "slug": "bear-market",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Graph",
+    "label": "Graph",
+    "group": "Stock charts",
+    "slug": "graph",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Money",
+    "label": "Money",
+    "group": "Money and wallets",
+    "slug": "money",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cash",
+    "label": "Cash",
+    "group": "Money and wallets",
+    "slug": "cash",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Calculator",
+    "label": "Calculator",
+    "group": "Money and wallets",
+    "slug": "calculator",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Receipt",
+    "label": "Receipt",
+    "group": "Money and wallets",
+    "slug": "receipt",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Wealthsimple",
+    "label": "Wealthsimple",
+    "group": "Money and wallets",
+    "slug": "wealthsimple",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CashApp",
+    "label": "Cash App",
+    "group": "Money and wallets",
+    "slug": "cash-app",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Shakepay",
+    "label": "Shakepay",
+    "group": "Money and wallets",
+    "slug": "shakepay",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Ledger",
+    "label": "Ledger Nano",
+    "group": "Money and wallets",
+    "slug": "ledger",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Bitkey",
+    "label": "Bitkey",
+    "group": "Money and wallets",
+    "slug": "bitkey",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Bitcoin",
+    "label": "Bitcoin",
+    "group": "Bitcoin and crypto",
+    "slug": "bitcoin",
+    "aliases": [
+      "btc"
+    ],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BitcoinMark",
+    "label": "Bitcoin mark",
+    "group": "Bitcoin and crypto",
+    "slug": "bitcoin-mark",
+    "aliases": [
+      "bitcoin-sign"
+    ],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BitcoinStack",
+    "label": "Bitcoin stack",
+    "group": "Bitcoin and crypto",
+    "slug": "bitcoin-stack",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Crypto",
+    "label": "Blockchain",
+    "group": "Bitcoin and crypto",
+    "slug": "blockchain",
+    "aliases": [
+      "crypto",
+      "block-chain"
+    ],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Ethereum",
+    "label": "Ethereum",
+    "group": "Bitcoin and crypto",
+    "slug": "ethereum",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Solana",
+    "label": "Solana",
+    "group": "Bitcoin and crypto",
+    "slug": "solana",
+    "aliases": [],
+    "category": "Business and money",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "X",
+    "label": "X.com",
+    "group": "Apps and communities",
+    "slug": "x-twitter",
+    "aliases": [
+      "twitter",
+      "x-com",
+      "art-x"
+    ],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "LinkedIn",
+    "label": "LinkedIn",
+    "group": "Apps and communities",
+    "slug": "linkedin",
+    "aliases": [
+      "linkedin-in",
+      "linked-in"
+    ],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "YouTube",
+    "label": "YouTube",
+    "group": "Apps and communities",
+    "slug": "youtube",
+    "aliases": [
+      "you-tube"
+    ],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Discord",
+    "label": "Discord",
+    "group": "Apps and communities",
+    "slug": "discord",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Slack",
+    "label": "Slack",
+    "group": "Apps and communities",
+    "slug": "slack",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Duolingo",
+    "label": "Duolingo",
+    "group": "Apps and communities",
+    "slug": "duolingo",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Crunchyroll",
+    "label": "Crunchyroll",
+    "group": "Apps and communities",
+    "slug": "crunchyroll",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Twitch",
+    "label": "Twitch",
+    "group": "Streaming and desktop apps",
+    "slug": "twitch",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "YouTubeMusic",
+    "label": "YouTube Music",
+    "group": "Streaming and desktop apps",
+    "slug": "youtube-music",
+    "aliases": [
+      "you-tube-music"
+    ],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BrainFM",
+    "label": "Brain.fm",
+    "group": "Streaming and desktop apps",
+    "slug": "brain-fm",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Firefox",
+    "label": "Firefox",
+    "group": "Streaming and desktop apps",
+    "slug": "firefox",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Thunderbird",
+    "label": "Thunderbird",
+    "group": "Streaming and desktop apps",
+    "slug": "thunderbird",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Chat",
+    "label": "Chat",
+    "group": "Social and technology",
+    "slug": "chat",
+    "aliases": [
+      "comments-art"
+    ],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Bell",
+    "label": "Bell",
+    "group": "Social and technology",
+    "slug": "art-bell",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Heart",
+    "label": "Heart",
+    "group": "Social and technology",
+    "slug": "art-heart",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Google",
+    "label": "Google",
+    "group": "Social and technology",
+    "slug": "google",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SpaceX",
+    "label": "SpaceX",
+    "group": "Social and technology",
+    "slug": "spacex",
+    "aliases": [
+      "space-x"
+    ],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DJI",
+    "label": "DJI",
+    "group": "Social and technology",
+    "slug": "dji",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Xbox",
+    "label": "Xbox",
+    "group": "Games and leagues",
+    "slug": "xbox",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Blizzard",
+    "label": "Blizzard",
+    "group": "Games and leagues",
+    "slug": "blizzard",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BattleNet",
+    "label": "Battle.net",
+    "group": "Games and leagues",
+    "slug": "battle-net",
+    "aliases": [
+      "battlenet"
+    ],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SC2",
+    "label": "StarCraft II",
+    "group": "Games and leagues",
+    "slug": "sc2",
+    "aliases": [
+      "starcraft-2"
+    ],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "League",
+    "label": "League of Legends",
+    "group": "Games and leagues",
+    "slug": "league",
+    "aliases": [
+      "league-of-legends"
+    ],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Hearthstone",
+    "label": "Hearthstone",
+    "group": "Games and leagues",
+    "slug": "hearthstone",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HearthstoneH",
+    "label": "Hearthstone monogram",
+    "group": "Games and leagues",
+    "slug": "hearthstone-h",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "MTG",
+    "label": "Magic: The Gathering",
+    "group": "Games and leagues",
+    "slug": "mtg",
+    "aliases": [
+      "magic-the-gathering"
+    ],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "PokeBall",
+    "label": "Poké Ball",
+    "group": "Games and leagues",
+    "slug": "poke-ball",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Poker",
+    "label": "Poker",
+    "group": "Cards and boards",
+    "slug": "poker",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "WPT",
+    "label": "WPT",
+    "group": "Cards and boards",
+    "slug": "wpt",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Chess",
+    "label": "Chess",
+    "group": "Cards and boards",
+    "slug": "chess",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ChessCom",
+    "label": "Chess.com",
+    "group": "Cards and boards",
+    "slug": "chess-com",
+    "aliases": [
+      "chesscom"
+    ],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ChessKing",
+    "label": "King",
+    "group": "Chess pieces",
+    "slug": "chess-king",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ChessQueen",
+    "label": "Queen",
+    "group": "Chess pieces",
+    "slug": "chess-queen",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ChessRook",
+    "label": "Rook",
+    "group": "Chess pieces",
+    "slug": "chess-rook",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ChessBishop",
+    "label": "Bishop",
+    "group": "Chess pieces",
+    "slug": "chess-bishop",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ChessKnight",
+    "label": "Knight",
+    "group": "Chess pieces",
+    "slug": "chess-knight",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ChessPawn",
+    "label": "Pawn",
+    "group": "Chess pieces",
+    "slug": "chess-pawn",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BlueJays",
+    "label": "Toronto Blue Jays",
+    "group": "Toronto teams",
+    "slug": "blue-jays",
+    "aliases": [
+      "toronto-blue-jays"
+    ],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "JaysCap",
+    "label": "Toronto Blue Jays cap",
+    "group": "Toronto teams",
+    "slug": "jays-cap",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Raptors",
+    "label": "Toronto Raptors",
+    "group": "Toronto teams",
+    "slug": "raptors",
+    "aliases": [
+      "toronto-raptors"
+    ],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "RaptorsAlt",
+    "label": "Toronto Raptors claws",
+    "group": "Toronto teams",
+    "slug": "raptors-alt",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "MapleLeafs",
+    "label": "Toronto Maple Leafs",
+    "group": "Toronto teams",
+    "slug": "maple-leafs",
+    "aliases": [
+      "toronto-maple-leafs"
+    ],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "LeafsCrest",
+    "label": "Toronto Maple Leafs crest",
+    "group": "Toronto teams",
+    "slug": "leafs-crest",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "LeafsCap",
+    "label": "Toronto Maple Leafs toque",
+    "group": "Toronto teams",
+    "slug": "leafs-cap",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Sceptres",
+    "label": "Toronto Sceptres",
+    "group": "Toronto teams",
+    "slug": "sceptres",
+    "aliases": [
+      "toronto-sceptres"
+    ],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SceptresJersey",
+    "label": "Toronto Sceptres jersey",
+    "group": "Toronto teams",
+    "slug": "sceptres-jersey",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Hockey",
+    "label": "Hockey",
+    "group": "Hockey and floorball",
+    "slug": "hockey",
+    "aliases": [
+      "hockey-puck"
+    ],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HockeyCanada",
+    "label": "Hockey Canada",
+    "group": "Hockey and floorball",
+    "slug": "hockey-canada",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FloorballCanada",
+    "label": "Floorball Canada",
+    "group": "Hockey and floorball",
+    "slug": "floorball-canada",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Football",
+    "label": "American football",
+    "group": "Football and training",
+    "slug": "football",
+    "aliases": [
+      "football-ball"
+    ],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Bucs",
+    "label": "Tampa Bay Buccaneers",
+    "group": "Football and training",
+    "slug": "bucs",
+    "aliases": [
+      "tampa-bay-buccaneers"
+    ],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BucsFlag",
+    "label": "Tampa Bay Buccaneers flag",
+    "group": "Football and training",
+    "slug": "bucs-flag",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Coaching",
+    "label": "Coaching",
+    "group": "Football and training",
+    "slug": "coaching",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Refereeing",
+    "label": "Refereeing",
+    "group": "Football and training",
+    "slug": "refereeing",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Michigan",
+    "label": "Michigan Wolverines",
+    "group": "University sports",
+    "slug": "michigan",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "MichiganHelmet",
+    "label": "Michigan winged football helmet",
+    "group": "University sports",
+    "slug": "michigan-helmet",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Ryerson",
+    "label": "Ryerson University",
+    "group": "University sports",
+    "slug": "ryerson",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Eggy",
+    "label": "Eggy the Ram",
+    "group": "University sports",
+    "slug": "eggy",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "PremierLeague",
+    "label": "English Premier League",
+    "group": "English football",
+    "slug": "premier-league",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Spurs",
+    "label": "Tottenham Hotspur",
+    "group": "English football",
+    "slug": "spurs",
+    "aliases": [
+      "tottenham",
+      "tottenham-hotspur"
+    ],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SpursShield",
+    "label": "Tottenham Hotspur shield",
+    "group": "English football",
+    "slug": "spurs-shield",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SpursShirt",
+    "label": "Tottenham Hotspur shirt",
+    "group": "English football",
+    "slug": "spurs-shirt",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "F1",
+    "label": "Formula 1",
+    "group": "Teams and racing",
+    "slug": "f1",
+    "aliases": [
+      "formula-one"
+    ],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "McLaren",
+    "label": "McLaren F1",
+    "group": "Teams and racing",
+    "slug": "mclaren",
+    "aliases": [
+      "mc-laren"
+    ],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Golf",
+    "label": "Golf",
+    "group": "Games and fitness",
+    "slug": "golf",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Running",
+    "label": "Running",
+    "group": "Games and fitness",
+    "slug": "running",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Fitness",
+    "label": "Fitness",
+    "group": "Games and fitness",
+    "slug": "fitness",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Flex",
+    "label": "Flex",
+    "group": "Games and fitness",
+    "slug": "flex",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Kettlebell",
+    "label": "Kettlebell",
+    "group": "Games and fitness",
+    "slug": "kettlebell",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Peloton",
+    "label": "Peloton",
+    "group": "Games and fitness",
+    "slug": "peloton",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Meditation",
+    "label": "Meditation lotus",
+    "group": "Games and fitness",
+    "slug": "meditation",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Wedding",
+    "label": "Wedding cake",
+    "group": "Weddings",
+    "slug": "wedding",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Married",
+    "label": "Married · interlocking rings",
+    "group": "Weddings",
+    "slug": "married",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Bouquet",
+    "label": "Bridal bouquet",
+    "group": "Weddings",
+    "slug": "bouquet",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Dad",
+    "label": "Dad and child",
+    "group": "Fatherhood and family",
+    "slug": "dad",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BabyBottle",
+    "label": "Baby bottle",
+    "group": "Fatherhood and family",
+    "slug": "baby-bottle",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Pacifier",
+    "label": "Pacifier",
+    "group": "Fatherhood and family",
+    "slug": "pacifier",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Stroller",
+    "label": "Stroller",
+    "group": "Fatherhood and family",
+    "slug": "stroller",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TeddyBear",
+    "label": "Teddy bear",
+    "group": "Fatherhood and family",
+    "slug": "teddy-bear",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Blocks",
+    "label": "ABC blocks",
+    "group": "Fatherhood and family",
+    "slug": "blocks",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "RockingHorse",
+    "label": "Rocking horse",
+    "group": "Fatherhood and family",
+    "slug": "rocking-horse",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Storytime",
+    "label": "Story time",
+    "group": "Fatherhood and family",
+    "slug": "storytime",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Evie",
+    "label": "Evie",
+    "group": "Pets and expressions",
+    "slug": "evie",
+    "aliases": [
+      "dog-evie"
+    ],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Dog",
+    "label": "Dog",
+    "group": "Pets and expressions",
+    "slug": "dog",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Sunglasses",
+    "label": "Smiling face with sunglasses",
+    "group": "Pets and expressions",
+    "slug": "sunglasses",
+    "aliases": [],
+    "category": "Family and celebrations",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Mug",
+    "label": "Mug",
+    "group": "Home and coffee",
+    "slug": "mug",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Coffee",
+    "label": "Coffee",
+    "group": "Home and coffee",
+    "slug": "coffee",
+    "aliases": [
+      "mug-hot"
+    ],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "IcedCoffee",
+    "label": "Cold brew",
+    "group": "Home and coffee",
+    "slug": "iced-coffee",
+    "aliases": [
+      "cold-brew"
+    ],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Nespresso",
+    "label": "Nespresso",
+    "group": "Home and coffee",
+    "slug": "nespresso",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Capsule",
+    "label": "Nespresso capsule",
+    "group": "Home and coffee",
+    "slug": "capsule",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TimHortons",
+    "label": "Tim Hortons",
+    "group": "Home and coffee",
+    "slug": "tim-hortons",
+    "aliases": [
+      "timhortons"
+    ],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TimsCup",
+    "label": "Tim Hortons cup",
+    "group": "Home and coffee",
+    "slug": "tims-cup",
+    "aliases": [
+      "tim-hortons-cup"
+    ],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Timbits",
+    "label": "Timbits",
+    "group": "Home and coffee",
+    "slug": "timbits",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BubbleTea",
+    "label": "Bubble tea (boba)",
+    "group": "Home and coffee",
+    "slug": "bubble-tea",
+    "aliases": [
+      "boba"
+    ],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ChefsKiss",
+    "label": "Chef’s kiss",
+    "group": "Cooking and baking",
+    "slug": "chefs-kiss",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ChefKnife",
+    "label": "Chef’s knife",
+    "group": "Cooking and baking",
+    "slug": "chef-knife",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Skillet",
+    "label": "Skillet",
+    "group": "Cooking and baking",
+    "slug": "skillet",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "StandMixer",
+    "label": "Stand mixer",
+    "group": "Cooking and baking",
+    "slug": "stand-mixer",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Bread",
+    "label": "Bread",
+    "group": "Cooking and baking",
+    "slug": "bread",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Pie",
+    "label": "Pie",
+    "group": "Cooking and baking",
+    "slug": "pie",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "MapleSyrup",
+    "label": "Maple syrup",
+    "group": "Cooking and baking",
+    "slug": "maple-syrup",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Avocado",
+    "label": "Avocado",
+    "group": "Food",
+    "slug": "avocado",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Taco",
+    "label": "Taco",
+    "group": "Food",
+    "slug": "taco",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Pizza",
+    "label": "Pizza",
+    "group": "Food",
+    "slug": "pizza",
+    "aliases": [
+      "pizza-slice"
+    ],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Sushi",
+    "label": "Sushi",
+    "group": "Food",
+    "slug": "sushi",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Burger",
+    "label": "Burger",
+    "group": "Food",
+    "slug": "burger",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Ramen",
+    "label": "Ramen",
+    "group": "Food",
+    "slug": "ramen",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Pancakes",
+    "label": "Pancakes",
+    "group": "Sweet and savoury",
+    "slug": "pancakes",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Poutine",
+    "label": "Poutine",
+    "group": "Sweet and savoury",
+    "slug": "poutine",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Strawberry",
+    "label": "Strawberry",
+    "group": "Sweet and savoury",
+    "slug": "strawberry",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Pretzel",
+    "label": "Pretzel",
+    "group": "Sweet and savoury",
+    "slug": "pretzel",
+    "aliases": [],
+    "category": "Food and drink",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TorontoSkyline",
+    "label": "Toronto skyline",
+    "group": "Toronto",
+    "slug": "toronto-skyline",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CNTower",
+    "label": "CN Tower",
+    "group": "Toronto",
+    "slug": "cn-tower",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TorontoCityHall",
+    "label": "Toronto City Hall",
+    "group": "Toronto",
+    "slug": "toronto-city-hall",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TorontoFlag",
+    "label": "Toronto flag",
+    "group": "Toronto",
+    "slug": "toronto-flag",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TTC",
+    "label": "Toronto Transit Commission (TTC)",
+    "group": "Toronto",
+    "slug": "ttc",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Streetcar",
+    "label": "Toronto streetcar",
+    "group": "Toronto",
+    "slug": "streetcar",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TorontoSign",
+    "label": "Toronto sign",
+    "group": "Toronto",
+    "slug": "toronto-sign",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "IslandFerry",
+    "label": "Toronto Island ferry",
+    "group": "Toronto",
+    "slug": "island-ferry",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SkyDome",
+    "label": "Rogers Centre (SkyDome)",
+    "group": "Toronto",
+    "slug": "sky-dome",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CasaLoma",
+    "label": "Casa Loma",
+    "group": "Toronto",
+    "slug": "casa-loma",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Canada",
+    "label": "Canadian flag",
+    "group": "Québec and Ottawa",
+    "slug": "canada",
+    "aliases": [
+      "canadian-flag"
+    ],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Quebec",
+    "label": "Québec flag",
+    "group": "Québec and Ottawa",
+    "slug": "quebec",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Frontenac",
+    "label": "Château Frontenac, Québec City",
+    "group": "Québec and Ottawa",
+    "slug": "frontenac",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Montreal",
+    "label": "Montréal rosette",
+    "group": "Québec and Ottawa",
+    "slug": "montreal",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "OlympicStadium",
+    "label": "Montréal Olympic Stadium",
+    "group": "Québec and Ottawa",
+    "slug": "olympic-stadium",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Ottawa",
+    "label": "Ottawa",
+    "group": "Québec and Ottawa",
+    "slug": "ottawa",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Parliament",
+    "label": "Parliament Hill, Ottawa",
+    "group": "Québec and Ottawa",
+    "slug": "parliament",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "England",
+    "label": "England flag",
+    "group": "England and Scotland",
+    "slug": "england",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TudorRose",
+    "label": "English Tudor rose",
+    "group": "England and Scotland",
+    "slug": "tudor-rose",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BigBen",
+    "label": "Big Ben, London",
+    "group": "England and Scotland",
+    "slug": "big-ben",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "LondonBus",
+    "label": "London bus",
+    "group": "England and Scotland",
+    "slug": "london-bus",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Scotland",
+    "label": "Scotland",
+    "group": "England and Scotland",
+    "slug": "scotland",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Thistle",
+    "label": "Scottish thistle",
+    "group": "England and Scotland",
+    "slug": "thistle",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HighlandCastle",
+    "label": "Scottish Highland castle",
+    "group": "England and Scotland",
+    "slug": "highland-castle",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Florida",
+    "label": "Florida",
+    "group": "Florida",
+    "slug": "florida",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "PalmTree",
+    "label": "Palm tree",
+    "group": "Florida",
+    "slug": "palm-tree",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cabin",
+    "label": "Cabin",
+    "group": "By the lake",
+    "slug": "cabin",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Canoe",
+    "label": "Canoe",
+    "group": "By the lake",
+    "slug": "canoe",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Campfire",
+    "label": "Campfire",
+    "group": "By the lake",
+    "slug": "campfire",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Lighthouse",
+    "label": "Lighthouse",
+    "group": "By the lake",
+    "slug": "lighthouse",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Mountains",
+    "label": "Mountains",
+    "group": "By the lake",
+    "slug": "mountains",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Backpack",
+    "label": "Backpack",
+    "group": "On the trail",
+    "slug": "backpack",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Compass",
+    "label": "Compass",
+    "group": "On the trail",
+    "slug": "compass",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Tent",
+    "label": "Tent",
+    "group": "On the trail",
+    "slug": "tent",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Lantern",
+    "label": "Lantern",
+    "group": "On the trail",
+    "slug": "lantern",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Telescope",
+    "label": "Telescope",
+    "group": "On the trail",
+    "slug": "telescope",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Binoculars",
+    "label": "Binoculars",
+    "group": "On the trail",
+    "slug": "binoculars",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Axe",
+    "label": "Axe",
+    "group": "On the trail",
+    "slug": "axe",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Snowshoe",
+    "label": "Snowshoe",
+    "group": "On the trail",
+    "slug": "snowshoe",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Birch",
+    "label": "Paper birch",
+    "group": "Canadian trees",
+    "slug": "birch",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SugarMaple",
+    "label": "Sugar maple",
+    "group": "Canadian trees",
+    "slug": "sugar-maple",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Spruce",
+    "label": "White spruce",
+    "group": "Canadian trees",
+    "slug": "spruce",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cedar",
+    "label": "Cedar",
+    "group": "Canadian trees",
+    "slug": "cedar",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Oak",
+    "label": "Oak",
+    "group": "Canadian trees",
+    "slug": "oak",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Pine",
+    "label": "Pine",
+    "group": "Canadian trees",
+    "slug": "pine",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Acorn",
+    "label": "Acorn",
+    "group": "Canadian trees",
+    "slug": "acorn",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Mushroom",
+    "label": "Mushroom",
+    "group": "Canadian trees",
+    "slug": "mushroom",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Moose",
+    "label": "Moose",
+    "group": "Wildlife and birds",
+    "slug": "moose",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Beaver",
+    "label": "Beaver",
+    "group": "Wildlife and birds",
+    "slug": "beaver",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BlackBear",
+    "label": "Black bear",
+    "group": "Wildlife and birds",
+    "slug": "black-bear",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Fox",
+    "label": "Red fox",
+    "group": "Wildlife and birds",
+    "slug": "fox",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Caribou",
+    "label": "Caribou",
+    "group": "Wildlife and birds",
+    "slug": "caribou",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Otter",
+    "label": "Otter",
+    "group": "Wildlife and birds",
+    "slug": "otter",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HighlandCow",
+    "label": "Highland cow",
+    "group": "Wildlife and birds",
+    "slug": "highland-cow",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CanadaGoose",
+    "label": "Canada goose",
+    "group": "Wildlife and birds",
+    "slug": "canada-goose",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Loon",
+    "label": "Common loon",
+    "group": "Wildlife and birds",
+    "slug": "loon",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SnowyOwl",
+    "label": "Snowy owl",
+    "group": "Wildlife and birds",
+    "slug": "snowy-owl",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cardinal",
+    "label": "Cardinal",
+    "group": "Wildlife and birds",
+    "slug": "cardinal",
+    "aliases": [],
+    "category": "Nature and the outdoors",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ChristmasTree",
+    "label": "Christmas tree",
+    "group": "Christmas",
+    "slug": "christmas-tree",
+    "aliases": [
+      "tree-christmas"
+    ],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Stocking",
+    "label": "Stocking",
+    "group": "Christmas",
+    "slug": "stocking",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Gingerbread",
+    "label": "Gingerbread",
+    "group": "Christmas",
+    "slug": "gingerbread",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Present",
+    "label": "Present",
+    "group": "Christmas",
+    "slug": "present",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CandyCane",
+    "label": "Candy cane",
+    "group": "Christmas",
+    "slug": "candy-cane",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Snow",
+    "label": "Snow",
+    "group": "Christmas",
+    "slug": "snow",
+    "aliases": [
+      "snowflake"
+    ],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Santa",
+    "label": "Santa Claus",
+    "group": "Christmas",
+    "slug": "santa",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Elf",
+    "label": "Christmas elf",
+    "group": "Christmas",
+    "slug": "elf",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ElfMaker",
+    "label": "Toymaker elf",
+    "group": "Christmas",
+    "slug": "elf-maker",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Mittens",
+    "label": "Knitted mittens",
+    "group": "Christmas",
+    "slug": "mittens",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Reindeer",
+    "label": "Reindeer",
+    "group": "Christmas",
+    "slug": "reindeer",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Sleigh",
+    "label": "Santa’s sleigh",
+    "group": "Christmas",
+    "slug": "sleigh",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Grinch",
+    "label": "The Grinch",
+    "group": "Christmas",
+    "slug": "grinch",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "Tulip",
+    "label": "Tulip",
+    "group": "Spring",
+    "slug": "tulip",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "RainBoots",
+    "label": "Rain boots",
+    "group": "Spring",
+    "slug": "rain-boots",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Umbrella",
+    "label": "Umbrella",
+    "group": "Spring",
+    "slug": "umbrella",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Butterfly",
+    "label": "Butterfly",
+    "group": "Spring",
+    "slug": "butterfly",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Nest",
+    "label": "Robin’s nest",
+    "group": "Spring",
+    "slug": "nest",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Watermelon",
+    "label": "Watermelon",
+    "group": "Summer",
+    "slug": "watermelon",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "IceCream",
+    "label": "Ice cream",
+    "group": "Summer",
+    "slug": "ice-cream",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BeachBall",
+    "label": "Beach ball",
+    "group": "Summer",
+    "slug": "beach-ball",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Sandcastle",
+    "label": "Sandcastle",
+    "group": "Summer",
+    "slug": "sandcastle",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Lemonade",
+    "label": "Lemonade",
+    "group": "Summer",
+    "slug": "lemonade",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Pumpkin",
+    "label": "Pumpkin",
+    "group": "Fall",
+    "slug": "pumpkin",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FallLeaf",
+    "label": "Autumn leaf",
+    "group": "Fall",
+    "slug": "fall-leaf",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cider",
+    "label": "Hot cider",
+    "group": "Fall",
+    "slug": "cider",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Scarf",
+    "label": "Scarf",
+    "group": "Fall",
+    "slug": "scarf",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "AppleBasket",
+    "label": "Apple basket",
+    "group": "Fall",
+    "slug": "apple-basket",
+    "aliases": [],
+    "category": "Seasons and holidays",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cross",
+    "label": "Cross",
+    "group": "Scripture and worship",
+    "slug": "cross",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Bible",
+    "label": "Holy Bible",
+    "group": "Scripture and worship",
+    "slug": "bible",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Church",
+    "label": "Church",
+    "group": "Scripture and worship",
+    "slug": "church",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "WoodenCross",
+    "label": "Wooden cross",
+    "group": "Crosses",
+    "slug": "wooden-cross",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CelticCross",
+    "label": "Celtic cross",
+    "group": "Crosses",
+    "slug": "celtic-cross",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Calvary",
+    "label": "Calvary",
+    "group": "Crosses",
+    "slug": "calvary",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FloralCross",
+    "label": "Cross with Easter lilies",
+    "group": "Crosses",
+    "slug": "floral-cross",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "OpenBible",
+    "label": "Open Bible",
+    "group": "Bibles",
+    "slug": "open-bible",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "StudyBible",
+    "label": "Study Bible",
+    "group": "Bibles",
+    "slug": "study-bible",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BibleLight",
+    "label": "Radiant Bible",
+    "group": "Bibles",
+    "slug": "bible-light",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "PocketBible",
+    "label": "Pocket Bible",
+    "group": "Bibles",
+    "slug": "pocket-bible",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Dove",
+    "label": "Dove with an olive branch",
+    "group": "Symbols and prayer",
+    "slug": "dove",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Ichthys",
+    "label": "Ichthys (Christian fish)",
+    "group": "Symbols and prayer",
+    "slug": "ichthys",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Prayer",
+    "label": "Praying hands",
+    "group": "Symbols and prayer",
+    "slug": "prayer",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BethlehemStar",
+    "label": "Star of Bethlehem",
+    "group": "The life of Jesus",
+    "slug": "bethlehem-star",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Nativity",
+    "label": "Nativity",
+    "group": "The life of Jesus",
+    "slug": "nativity",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "EmptyTomb",
+    "label": "Empty tomb",
+    "group": "The life of Jesus",
+    "slug": "empty-tomb",
+    "aliases": [],
+    "category": "Christianity",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "StoicBust",
+    "label": "Stoic philosopher",
+    "group": "The Stoa",
+    "slug": "stoic-bust",
+    "aliases": [],
+    "category": "Stoicism",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "StoicColumn",
+    "label": "Ionic column",
+    "group": "The Stoa",
+    "slug": "stoic-column",
+    "aliases": [],
+    "category": "Stoicism",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "StoicScales",
+    "label": "Scales of justice",
+    "group": "Practising virtue",
+    "slug": "stoic-scales",
+    "aliases": [],
+    "category": "Stoicism",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "StoicJournal",
+    "label": "Reflection scroll",
+    "group": "Practising virtue",
+    "slug": "stoic-journal",
+    "aliases": [],
+    "category": "Stoicism",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "MementoMori",
+    "label": "Memento mori",
+    "group": "Mortality and acceptance",
+    "slug": "memento-mori",
+    "aliases": [],
+    "category": "Stoicism",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "AmorFati",
+    "label": "Amor fati",
+    "group": "Mortality and acceptance",
+    "slug": "amor-fati",
+    "aliases": [],
+    "category": "Stoicism",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FloorballStick",
+    "label": "Floorball stick",
+    "group": "Floorball",
+    "slug": "floorball-stick",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FloorballBall",
+    "label": "Floorball",
+    "group": "Floorball",
+    "slug": "floorball-ball",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FloorballGoal",
+    "label": "Floorball goal",
+    "group": "Floorball",
+    "slug": "floorball-goal",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FloorballMask",
+    "label": "Floorball goalie mask",
+    "group": "Floorball",
+    "slug": "floorball-mask",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FloorballJersey",
+    "label": "Floorball jersey",
+    "group": "Floorball",
+    "slug": "floorball-jersey",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FloorballCourt",
+    "label": "Floorball court",
+    "group": "Floorball",
+    "slug": "floorball-court",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoalieMask",
+    "label": "Hockey goalie mask",
+    "group": "Hockey goaltending",
+    "slug": "goalie-mask",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoaliePads",
+    "label": "Hockey goalie pads",
+    "group": "Hockey goaltending",
+    "slug": "goalie-pads",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoalieBlocker",
+    "label": "Hockey goalie blocker",
+    "group": "Hockey goaltending",
+    "slug": "goalie-blocker",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoalieCatcher",
+    "label": "Hockey goalie catcher",
+    "group": "Hockey goaltending",
+    "slug": "goalie-catcher",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoalieStick",
+    "label": "Hockey goalie stick",
+    "group": "Hockey goaltending",
+    "slug": "goalie-stick",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HockeyNet",
+    "label": "Hockey net",
+    "group": "Hockey goaltending",
+    "slug": "hockey-net",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KeeperGloves",
+    "label": "Goalkeeper gloves",
+    "group": "Soccer goalkeeping",
+    "slug": "keeper-gloves",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KeeperSave",
+    "label": "Goalkeeper save",
+    "group": "Soccer goalkeeping",
+    "slug": "keeper-save",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KeeperJersey",
+    "label": "Goalkeeper jersey",
+    "group": "Soccer goalkeeping",
+    "slug": "keeper-jersey",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SoccerGoal",
+    "label": "Soccer goal",
+    "group": "Soccer goalkeeping",
+    "slug": "soccer-goal",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SoccerBall",
+    "label": "Soccer ball",
+    "group": "Soccer goalkeeping",
+    "slug": "soccer-ball",
+    "aliases": [
+      "futbol"
+    ],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KeeperBoots",
+    "label": "Football boots",
+    "group": "Soccer goalkeeping",
+    "slug": "keeper-boots",
+    "aliases": [],
+    "category": "Floorball and goalkeeping",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileManager",
+    "label": "File manager",
+    "group": "Desktop and places",
+    "slug": "file-manager",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DeskHome",
+    "label": "Home folder",
+    "group": "Desktop and places",
+    "slug": "desk-home",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Desktop",
+    "label": "Desktop",
+    "group": "Desktop and places",
+    "slug": "desktop",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Trash",
+    "label": "Trash",
+    "group": "Desktop and places",
+    "slug": "art-trash",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TrashFull",
+    "label": "Full trash",
+    "group": "Desktop and places",
+    "slug": "trash-full",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "NetworkPlaces",
+    "label": "Network",
+    "group": "Desktop and places",
+    "slug": "network-places",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DeskFolder",
+    "label": "Maple folder",
+    "group": "Folders",
+    "slug": "desk-folder",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FolderOpen",
+    "label": "Open folder",
+    "group": "Folders",
+    "slug": "folder-open",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FolderDocuments",
+    "label": "Documents folder",
+    "group": "Folders",
+    "slug": "folder-documents",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FolderDownloads",
+    "label": "Downloads folder",
+    "group": "Folders",
+    "slug": "folder-downloads",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FolderPictures",
+    "label": "Pictures folder",
+    "group": "Folders",
+    "slug": "folder-pictures",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FolderVideos",
+    "label": "Videos folder",
+    "group": "Folders",
+    "slug": "folder-videos",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FolderMusic",
+    "label": "Music folder",
+    "group": "Libraries and drives",
+    "slug": "folder-music",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FolderCode",
+    "label": "Code folder",
+    "group": "Libraries and drives",
+    "slug": "folder-code",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FolderPublic",
+    "label": "Public folder",
+    "group": "Libraries and drives",
+    "slug": "folder-public",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FolderRemote",
+    "label": "Remote folder",
+    "group": "Libraries and drives",
+    "slug": "folder-remote",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Drive",
+    "label": "Drive",
+    "group": "Libraries and drives",
+    "slug": "drive",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FlashDrive",
+    "label": "USB drive",
+    "group": "Libraries and drives",
+    "slug": "flash-drive",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileBlank",
+    "label": "Blank file",
+    "group": "Files and media",
+    "slug": "file-blank",
+    "aliases": [
+      "file-empty"
+    ],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileText",
+    "label": "Text file",
+    "group": "Files and media",
+    "slug": "file-text",
+    "aliases": [
+      "file-lines"
+    ],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePDF",
+    "label": "PDF file",
+    "group": "Files and media",
+    "slug": "file-pdf",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCode",
+    "label": "Code file",
+    "group": "Files and media",
+    "slug": "file-code",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileImage",
+    "label": "Image file",
+    "group": "Files and media",
+    "slug": "file-image",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileMusic",
+    "label": "Audio file",
+    "group": "Files and media",
+    "slug": "file-music",
+    "aliases": [
+      "file-audio"
+    ],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileVideo",
+    "label": "Video file",
+    "group": "Documents",
+    "slug": "file-video",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileArchive",
+    "label": "Archive file",
+    "group": "Documents",
+    "slug": "file-archive",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSheet",
+    "label": "Spreadsheet file",
+    "group": "Documents",
+    "slug": "file-sheet",
+    "aliases": [
+      "file-excel"
+    ],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSlides",
+    "label": "Slides file",
+    "group": "Documents",
+    "slug": "file-slides",
+    "aliases": [
+      "file-powerpoint"
+    ],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileDraw",
+    "label": "Drawing file",
+    "group": "Documents",
+    "slug": "file-draw",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileMath",
+    "label": "Maths file",
+    "group": "Documents",
+    "slug": "file-math",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileDatabase",
+    "label": "Database file",
+    "group": "System and devices",
+    "slug": "file-database",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileFont",
+    "label": "Font file",
+    "group": "System and devices",
+    "slug": "file-font",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSigned",
+    "label": "Signed file",
+    "group": "System and devices",
+    "slug": "file-signed",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSettings",
+    "label": "Config file",
+    "group": "System and devices",
+    "slug": "file-settings",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Printer",
+    "label": "Printer",
+    "group": "System and devices",
+    "slug": "art-printer",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Settings",
+    "label": "Settings",
+    "group": "System and devices",
+    "slug": "art-settings",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Chrome",
+    "label": "Google Chrome",
+    "group": "Browsers and communication",
+    "slug": "chrome",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Chromium",
+    "label": "Chromium",
+    "group": "Browsers and communication",
+    "slug": "chromium",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "WebBrowser",
+    "label": "Web browser",
+    "group": "Browsers and communication",
+    "slug": "web-browser",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Signal",
+    "label": "Signal",
+    "group": "Browsers and communication",
+    "slug": "signal",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "WhatsApp",
+    "label": "WhatsApp",
+    "group": "Browsers and communication",
+    "slug": "whatsapp",
+    "aliases": [
+      "whats-app"
+    ],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Zoom",
+    "label": "Zoom",
+    "group": "Browsers and communication",
+    "slug": "zoom",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "LocalSend",
+    "label": "LocalSend",
+    "group": "Browsers and communication",
+    "slug": "localsend",
+    "aliases": [
+      "local-send"
+    ],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Docker",
+    "label": "Docker",
+    "group": "Developer apps",
+    "slug": "docker",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Neovim",
+    "label": "Neovim",
+    "group": "Developer apps",
+    "slug": "neovim",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Zed",
+    "label": "Zed",
+    "group": "Developer apps",
+    "slug": "zed",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SublimeText",
+    "label": "Sublime Text",
+    "group": "Developer apps",
+    "slug": "sublime-text",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "VSCode",
+    "label": "VS Code",
+    "group": "Developer apps",
+    "slug": "vscode",
+    "aliases": [
+      "vs-code",
+      "visual-studio-code"
+    ],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "JetBrainsToolbox",
+    "label": "JetBrains Toolbox",
+    "group": "Developer apps",
+    "slug": "jetbrains-toolbox",
+    "aliases": [
+      "jet-brains-toolbox"
+    ],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cursor",
+    "label": "Cursor",
+    "group": "Developer apps",
+    "slug": "cursor",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Steam",
+    "label": "Steam",
+    "group": "Studio and games",
+    "slug": "steam",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "OBSStudio",
+    "label": "OBS Studio",
+    "group": "Studio and games",
+    "slug": "obs-studio",
+    "aliases": [
+      "obs"
+    ],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Spotify",
+    "label": "Spotify",
+    "group": "Studio and games",
+    "slug": "spotify",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Palette",
+    "label": "Palette",
+    "group": "Studio and games",
+    "slug": "art-palette",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Screenshot",
+    "label": "Screenshot",
+    "group": "Studio and games",
+    "slug": "screenshot",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Dota",
+    "label": "Dota 2",
+    "group": "Studio and games",
+    "slug": "dota",
+    "aliases": [
+      "dota-2"
+    ],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Underlords",
+    "label": "Underlords",
+    "group": "Studio and games",
+    "slug": "underlords",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Notion",
+    "label": "Notion",
+    "group": "Productivity and AI",
+    "slug": "notion",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Todoist",
+    "label": "Todoist",
+    "group": "Productivity and AI",
+    "slug": "todoist",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Copilot",
+    "label": "Copilot",
+    "group": "Productivity and AI",
+    "slug": "copilot",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Antigravity",
+    "label": "Antigravity",
+    "group": "Productivity and AI",
+    "slug": "antigravity",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Qwen",
+    "label": "Qwen",
+    "group": "Productivity and AI",
+    "slug": "qwen",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "PiCode",
+    "label": "Pi",
+    "group": "Productivity and AI",
+    "slug": "pi-code",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "MuseCode",
+    "label": "Muse",
+    "group": "Productivity and AI",
+    "slug": "muse-code",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleDocs",
+    "label": "Google Docs",
+    "group": "Workspace",
+    "slug": "google-docs",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleSheets",
+    "label": "Google Sheets",
+    "group": "Workspace",
+    "slug": "google-sheets",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleSlides",
+    "label": "Google Slides (presentations)",
+    "group": "Workspace",
+    "slug": "google-slides",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleForms",
+    "label": "Google Forms",
+    "group": "Workspace",
+    "slug": "google-forms",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleDrive",
+    "label": "Google Drive",
+    "group": "Workspace",
+    "slug": "google-drive",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Gmail",
+    "label": "Gmail",
+    "group": "Workspace",
+    "slug": "gmail",
+    "aliases": [
+      "google-mail"
+    ],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleMeet",
+    "label": "Google Meet",
+    "group": "Workspace",
+    "slug": "google-meet",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleCalendar",
+    "label": "Google Calendar",
+    "group": "Workspace",
+    "slug": "google-calendar",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleMaps",
+    "label": "Google Maps",
+    "group": "Everyday apps",
+    "slug": "google-maps",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GooglePhotos",
+    "label": "Google Photos",
+    "group": "Everyday apps",
+    "slug": "google-photos",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleContacts",
+    "label": "Google Contacts",
+    "group": "Everyday apps",
+    "slug": "google-contacts",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleMessages",
+    "label": "Google Messages",
+    "group": "Everyday apps",
+    "slug": "google-messages",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleKeep",
+    "label": "Google Keep",
+    "group": "Everyday apps",
+    "slug": "google-keep",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleTranslate",
+    "label": "Google Translate",
+    "group": "Everyday apps",
+    "slug": "google-translate",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GooglePlay",
+    "label": "Google Play",
+    "group": "Everyday apps",
+    "slug": "google-play",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GoogleTasks",
+    "label": "Google Tasks",
+    "group": "Everyday apps",
+    "slug": "google-tasks",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TaskList",
+    "label": "Task list",
+    "group": "Organising the vault",
+    "slug": "task-list",
+    "aliases": [
+      "list-check",
+      "tasks"
+    ],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Project",
+    "label": "Project",
+    "group": "Organising the vault",
+    "slug": "project",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Cycle",
+    "label": "Cycle",
+    "group": "Organising the vault",
+    "slug": "cycle",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Notes",
+    "label": "Notes",
+    "group": "Organising the vault",
+    "slug": "notes",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Kanban",
+    "label": "Kanban",
+    "group": "Organising the vault",
+    "slug": "kanban",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Bases",
+    "label": "Obsidian Bases",
+    "group": "Organising the vault",
+    "slug": "bases",
+    "aliases": [],
+    "category": "Google and vault tools",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BrushTeeth",
+    "label": "Brush Teeth",
+    "group": "Daily habits",
+    "slug": "brush-teeth",
+    "aliases": [
+      "toothbrush"
+    ],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "DrinkWater",
+    "label": "Drink Water",
+    "group": "Daily habits",
+    "slug": "drink-water",
+    "aliases": [
+      "glass-water"
+    ],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "SkinCare",
+    "label": "Skin Care",
+    "group": "Daily habits",
+    "slug": "skin-care",
+    "aliases": [],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "Workout",
+    "label": "Workout",
+    "group": "Daily habits",
+    "slug": "workout",
+    "aliases": [],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "Journal",
+    "label": "Journal",
+    "group": "Daily habits",
+    "slug": "journal",
+    "aliases": [],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "DailyBread",
+    "label": "Daily Bread",
+    "group": "Daily habits",
+    "slug": "daily-bread",
+    "aliases": [],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "DailyDad",
+    "label": "Daily Dad",
+    "group": "Daily habits",
+    "slug": "daily-dad",
+    "aliases": [],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "DailyStoic",
+    "label": "Daily Stoic",
+    "group": "Daily habits",
+    "slug": "daily-stoic",
+    "aliases": [],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "Sort",
+    "label": "Sort files",
+    "group": "File explorer",
+    "slug": "art-sort",
+    "aliases": [],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "RevealFile",
+    "label": "Auto-reveal current file",
+    "group": "File explorer",
+    "slug": "reveal-file",
+    "aliases": [],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "CollapseAll",
+    "label": "Collapse all folders",
+    "group": "File explorer",
+    "slug": "collapse-all",
+    "aliases": [],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "ExpandAll",
+    "label": "Expand all folders",
+    "group": "File explorer",
+    "slug": "expand-all",
+    "aliases": [],
+    "category": "Habits and file controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWifiWeak",
+    "label": "Wi-Fi · Weak signal",
+    "group": "Wi-Fi and networks",
+    "slug": "bar-wifi-weak",
+    "aliases": [
+      "wifi-weak"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWifi0",
+    "label": "Wi-Fi · Level 0",
+    "group": "Wi-Fi and networks",
+    "slug": "bar-wifi-0",
+    "aliases": [
+      "bar-wifi0"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWifi1",
+    "label": "Wi-Fi · Level 1",
+    "group": "Wi-Fi and networks",
+    "slug": "bar-wifi-1",
+    "aliases": [
+      "bar-wifi1"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWifi2",
+    "label": "Wi-Fi · Level 2",
+    "group": "Wi-Fi and networks",
+    "slug": "bar-wifi-2",
+    "aliases": [
+      "bar-wifi2"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWifi3",
+    "label": "Wi-Fi · Level 3",
+    "group": "Wi-Fi and networks",
+    "slug": "bar-wifi-3",
+    "aliases": [
+      "bar-wifi3"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWifi4",
+    "label": "Wi-Fi · Level 4",
+    "group": "Wi-Fi and networks",
+    "slug": "bar-wifi-4",
+    "aliases": [
+      "wifi",
+      "wi-fi",
+      "bar-wifi4"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarEthernet",
+    "label": "Ethernet",
+    "group": "Wi-Fi and networks",
+    "slug": "bar-ethernet",
+    "aliases": [
+      "ethernet"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarNetworkOff",
+    "label": "Network off",
+    "group": "Wi-Fi and networks",
+    "slug": "bar-network-off",
+    "aliases": [
+      "wifi-off"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarAirplane",
+    "label": "Airplane mode",
+    "group": "Wi-Fi and networks",
+    "slug": "bar-airplane",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarGlobe",
+    "label": "Globe",
+    "group": "Wi-Fi and networks",
+    "slug": "bar-globe",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarVpn",
+    "label": "VPN",
+    "group": "Wi-Fi and networks",
+    "slug": "bar-vpn",
+    "aliases": [
+      "vpn"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBluetooth",
+    "label": "Bluetooth",
+    "group": "Bluetooth and Windscribe",
+    "slug": "bar-bluetooth",
+    "aliases": [
+      "bluetooth"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBluetoothSearch",
+    "label": "Bluetooth · Searching",
+    "group": "Bluetooth and Windscribe",
+    "slug": "bar-bluetooth-search",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBluetoothConnected",
+    "label": "Bluetooth · Connected",
+    "group": "Bluetooth and Windscribe",
+    "slug": "bar-bluetooth-connected",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBluetoothOff",
+    "label": "Bluetooth · Off",
+    "group": "Bluetooth and Windscribe",
+    "slug": "bar-bluetooth-off",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWindscribe",
+    "label": "Windscribe",
+    "group": "Bluetooth and Windscribe",
+    "slug": "bar-windscribe",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWindscribeOn",
+    "label": "Windscribe · On",
+    "group": "Bluetooth and Windscribe",
+    "slug": "bar-windscribe-on",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWindscribeOff",
+    "label": "Windscribe · Off",
+    "group": "Bluetooth and Windscribe",
+    "slug": "bar-windscribe-off",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWindscribeAlert",
+    "label": "Windscribe · Warning",
+    "group": "Bluetooth and Windscribe",
+    "slug": "bar-windscribe-alert",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarVolume0",
+    "label": "Speaker · Level 0",
+    "group": "Speakers and headphones",
+    "slug": "bar-volume-0",
+    "aliases": [
+      "bar-volume0"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarVolume1",
+    "label": "Speaker · Level 1",
+    "group": "Speakers and headphones",
+    "slug": "bar-volume-1",
+    "aliases": [
+      "bar-volume1"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarVolume2",
+    "label": "Speaker · Level 2",
+    "group": "Speakers and headphones",
+    "slug": "bar-volume-2",
+    "aliases": [
+      "bar-volume2"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarVolume3",
+    "label": "Speaker · Level 3",
+    "group": "Speakers and headphones",
+    "slug": "bar-volume-3",
+    "aliases": [
+      "bar-volume3"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarVolumeBoost",
+    "label": "Speaker boost",
+    "group": "Speakers and headphones",
+    "slug": "bar-volume-boost",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHeadphones",
+    "label": "Headphones",
+    "group": "Speakers and headphones",
+    "slug": "bar-headphones",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHeadphonesMuted",
+    "label": "Headphones · Muted",
+    "group": "Speakers and headphones",
+    "slug": "bar-headphones-muted",
+    "aliases": [
+      "headphones-muted"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarPhones1",
+    "label": "Headphones · Level 1",
+    "group": "Speakers and headphones",
+    "slug": "bar-phones-1",
+    "aliases": [
+      "bar-phones1"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarPhones2",
+    "label": "Headphones · Level 2",
+    "group": "Speakers and headphones",
+    "slug": "bar-phones-2",
+    "aliases": [
+      "bar-phones2"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarPhones3",
+    "label": "Headphones · Level 3",
+    "group": "Speakers and headphones",
+    "slug": "bar-phones-3",
+    "aliases": [
+      "bar-phones3"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarPhones4",
+    "label": "Headphones · Level 4",
+    "group": "Speakers and headphones",
+    "slug": "bar-phones-4",
+    "aliases": [
+      "bar-phones4"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarMusic",
+    "label": "Music",
+    "group": "Speakers and headphones",
+    "slug": "bar-music",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarPause",
+    "label": "Pause",
+    "group": "Speakers and headphones",
+    "slug": "bar-pause",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarMic",
+    "label": "Microphone",
+    "group": "Microphone and camera",
+    "slug": "bar-mic",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarMicLow",
+    "label": "Microphone · Low",
+    "group": "Microphone and camera",
+    "slug": "bar-mic-low",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarMicHigh",
+    "label": "Microphone · High",
+    "group": "Microphone and camera",
+    "slug": "bar-mic-high",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarMicMuted",
+    "label": "Microphone · Muted",
+    "group": "Microphone and camera",
+    "slug": "bar-mic-muted",
+    "aliases": [
+      "microphone-slash"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarDictation",
+    "label": "Dictation",
+    "group": "Microphone and camera",
+    "slug": "bar-dictation",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWebcam",
+    "label": "Webcam",
+    "group": "Microphone and camera",
+    "slug": "bar-webcam",
+    "aliases": [
+      "webcam"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarRecord",
+    "label": "Record",
+    "group": "Microphone and camera",
+    "slug": "bar-record",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarShare",
+    "label": "Screen sharing",
+    "group": "Microphone and camera",
+    "slug": "bar-share",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBattery0",
+    "label": "Battery · 0%",
+    "group": "Battery level",
+    "slug": "bar-battery-0",
+    "aliases": [
+      "battery-empty",
+      "bar-battery0"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBattery1",
+    "label": "Battery · 10%",
+    "group": "Battery level",
+    "slug": "bar-battery-1",
+    "aliases": [
+      "bar-battery1"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBattery2",
+    "label": "Battery · 20%",
+    "group": "Battery level",
+    "slug": "bar-battery-2",
+    "aliases": [
+      "bar-battery2"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBattery3",
+    "label": "Battery · 30%",
+    "group": "Battery level",
+    "slug": "bar-battery-3",
+    "aliases": [
+      "bar-battery3"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBattery4",
+    "label": "Battery · 40%",
+    "group": "Battery level",
+    "slug": "bar-battery-4",
+    "aliases": [
+      "bar-battery4"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBattery5",
+    "label": "Battery · 50%",
+    "group": "Battery level",
+    "slug": "bar-battery-5",
+    "aliases": [
+      "battery-half",
+      "bar-battery5"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBattery6",
+    "label": "Battery · 60%",
+    "group": "Battery level",
+    "slug": "bar-battery-6",
+    "aliases": [
+      "bar-battery6"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBattery7",
+    "label": "Battery · 70%",
+    "group": "Battery level",
+    "slug": "bar-battery-7",
+    "aliases": [
+      "bar-battery7"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBattery8",
+    "label": "Battery · 80%",
+    "group": "Battery level",
+    "slug": "bar-battery-8",
+    "aliases": [
+      "bar-battery8"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBattery9",
+    "label": "Battery · 90%",
+    "group": "Battery level",
+    "slug": "bar-battery-9",
+    "aliases": [
+      "bar-battery9"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBattery10",
+    "label": "Battery · 100%",
+    "group": "Battery level",
+    "slug": "bar-battery-10",
+    "aliases": [
+      "battery-full",
+      "bar-battery10"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCharge0",
+    "label": "Charging · 0%",
+    "group": "Charging",
+    "slug": "bar-charge-0",
+    "aliases": [
+      "bar-charge0"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCharge1",
+    "label": "Charging · 10%",
+    "group": "Charging",
+    "slug": "bar-charge-1",
+    "aliases": [
+      "bar-charge1"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCharge2",
+    "label": "Charging · 20%",
+    "group": "Charging",
+    "slug": "bar-charge-2",
+    "aliases": [
+      "bar-charge2"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCharge3",
+    "label": "Charging · 30%",
+    "group": "Charging",
+    "slug": "bar-charge-3",
+    "aliases": [
+      "bar-charge3"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCharge4",
+    "label": "Charging · 40%",
+    "group": "Charging",
+    "slug": "bar-charge-4",
+    "aliases": [
+      "bar-charge4"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCharge5",
+    "label": "Charging · 50%",
+    "group": "Charging",
+    "slug": "bar-charge-5",
+    "aliases": [
+      "bar-charge5"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCharge6",
+    "label": "Charging · 60%",
+    "group": "Charging",
+    "slug": "bar-charge-6",
+    "aliases": [
+      "bar-charge6"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCharge7",
+    "label": "Charging · 70%",
+    "group": "Charging",
+    "slug": "bar-charge-7",
+    "aliases": [
+      "bar-charge7"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCharge8",
+    "label": "Charging · 80%",
+    "group": "Charging",
+    "slug": "bar-charge-8",
+    "aliases": [
+      "bar-charge8"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCharge9",
+    "label": "Charging · 90%",
+    "group": "Charging",
+    "slug": "bar-charge-9",
+    "aliases": [
+      "bar-charge9"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCharge10",
+    "label": "Charging · 100%",
+    "group": "Charging",
+    "slug": "bar-charge-10",
+    "aliases": [
+      "bar-charge10"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHold0",
+    "label": "Charge held · 0%",
+    "group": "Charge held",
+    "slug": "bar-hold-0",
+    "aliases": [
+      "bar-hold0"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHold1",
+    "label": "Charge held · 10%",
+    "group": "Charge held",
+    "slug": "bar-hold-1",
+    "aliases": [
+      "bar-hold1"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHold2",
+    "label": "Charge held · 20%",
+    "group": "Charge held",
+    "slug": "bar-hold-2",
+    "aliases": [
+      "bar-hold2"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHold3",
+    "label": "Charge held · 30%",
+    "group": "Charge held",
+    "slug": "bar-hold-3",
+    "aliases": [
+      "bar-hold3"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHold4",
+    "label": "Charge held · 40%",
+    "group": "Charge held",
+    "slug": "bar-hold-4",
+    "aliases": [
+      "bar-hold4"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHold5",
+    "label": "Charge held · 50%",
+    "group": "Charge held",
+    "slug": "bar-hold-5",
+    "aliases": [
+      "bar-hold5"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHold6",
+    "label": "Charge held · 60%",
+    "group": "Charge held",
+    "slug": "bar-hold-6",
+    "aliases": [
+      "bar-hold6"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHold7",
+    "label": "Charge held · 70%",
+    "group": "Charge held",
+    "slug": "bar-hold-7",
+    "aliases": [
+      "bar-hold7"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHold8",
+    "label": "Charge held · 80%",
+    "group": "Charge held",
+    "slug": "bar-hold-8",
+    "aliases": [
+      "bar-hold8"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHold9",
+    "label": "Charge held · 90%",
+    "group": "Charge held",
+    "slug": "bar-hold-9",
+    "aliases": [
+      "bar-hold9"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarHold10",
+    "label": "Charge held · 100%",
+    "group": "Charge held",
+    "slug": "bar-hold-10",
+    "aliases": [
+      "bar-hold10"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarPlug",
+    "label": "Plugged in",
+    "group": "Power and hardware",
+    "slug": "bar-plug",
+    "aliases": [
+      "plug"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarPower",
+    "label": "Power",
+    "group": "Power and hardware",
+    "slug": "bar-power",
+    "aliases": [
+      "power-off"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarSaver",
+    "label": "Power saver",
+    "group": "Power and hardware",
+    "slug": "bar-saver",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarPerformance",
+    "label": "Performance",
+    "group": "Power and hardware",
+    "slug": "bar-performance",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCpu",
+    "label": "CPU",
+    "group": "Power and hardware",
+    "slug": "bar-cpu",
+    "aliases": [
+      "microchip"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarMemory",
+    "label": "Memory",
+    "group": "Power and hardware",
+    "slug": "bar-memory",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarTemp",
+    "label": "Temperature",
+    "group": "Power and hardware",
+    "slug": "bar-temp",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarMonitor",
+    "label": "Monitor",
+    "group": "Power and hardware",
+    "slug": "bar-monitor",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarKeyboard",
+    "label": "Keyboard",
+    "group": "Power and hardware",
+    "slug": "bar-keyboard",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarNightlight",
+    "label": "Night light",
+    "group": "Power and hardware",
+    "slug": "bar-nightlight",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarClear",
+    "label": "Clear sky",
+    "group": "Weather by day and night",
+    "slug": "bar-clear",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarPartly",
+    "label": "Partly cloudy",
+    "group": "Weather by day and night",
+    "slug": "bar-partly",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCloudy",
+    "label": "Cloudy",
+    "group": "Weather by day and night",
+    "slug": "bar-cloudy",
+    "aliases": [
+      "cloudy"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarNight",
+    "label": "Clear night",
+    "group": "Weather by day and night",
+    "slug": "bar-night",
+    "aliases": [
+      "weather-night"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarPartlyNight",
+    "label": "Partly cloudy night",
+    "group": "Weather by day and night",
+    "slug": "bar-partly-night",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarFog",
+    "label": "Fog",
+    "group": "Weather by day and night",
+    "slug": "bar-fog",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWind",
+    "label": "Wind",
+    "group": "Weather by day and night",
+    "slug": "bar-wind",
+    "aliases": [
+      "wind"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarDrizzle",
+    "label": "Drizzle",
+    "group": "Weather by day and night",
+    "slug": "bar-drizzle",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarRain",
+    "label": "Rain",
+    "group": "Weather by day and night",
+    "slug": "bar-rain",
+    "aliases": [
+      "rain"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarSleet",
+    "label": "Sleet",
+    "group": "Weather by day and night",
+    "slug": "bar-sleet",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarSnow",
+    "label": "Snow",
+    "group": "Weather by day and night",
+    "slug": "bar-snow",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarStorm",
+    "label": "Storm",
+    "group": "Weather by day and night",
+    "slug": "bar-storm",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarUnknown",
+    "label": "Unknown weather",
+    "group": "Weather by day and night",
+    "slug": "bar-unknown",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarClock",
+    "label": "Clock",
+    "group": "Dates and alerts",
+    "slug": "bar-clock",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCalendar",
+    "label": "Calendar",
+    "group": "Dates and alerts",
+    "slug": "bar-calendar",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarTimer",
+    "label": "Timer",
+    "group": "Dates and alerts",
+    "slug": "bar-timer",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarBell",
+    "label": "Bell",
+    "group": "Dates and alerts",
+    "slug": "bar-bell",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarSilent",
+    "label": "Silent",
+    "group": "Dates and alerts",
+    "slug": "bar-silent",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarDnd",
+    "label": "Do not disturb",
+    "group": "Dates and alerts",
+    "slug": "bar-dnd",
+    "aliases": [
+      "do-not-disturb"
+    ],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarWarning",
+    "label": "Warning",
+    "group": "Dates and alerts",
+    "slug": "bar-warning",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarUpdate",
+    "label": "Update",
+    "group": "Dates and alerts",
+    "slug": "bar-update",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarTile",
+    "label": "Tiled windows",
+    "group": "Workspace and navigation",
+    "slug": "bar-tile",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarFloating",
+    "label": "Floating windows",
+    "group": "Workspace and navigation",
+    "slug": "bar-floating",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarScrolling",
+    "label": "Scrolling windows",
+    "group": "Workspace and navigation",
+    "slug": "bar-scrolling",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarLeft",
+    "label": "Left",
+    "group": "Workspace and navigation",
+    "slug": "bar-left",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarRight",
+    "label": "Right",
+    "group": "Workspace and navigation",
+    "slug": "bar-right",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarUp",
+    "label": "Up",
+    "group": "Workspace and navigation",
+    "slug": "bar-up",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarDown",
+    "label": "Down",
+    "group": "Workspace and navigation",
+    "slug": "bar-down",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarClipboard",
+    "label": "Clipboard",
+    "group": "Workspace and navigation",
+    "slug": "bar-clipboard",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarEye",
+    "label": "Eye",
+    "group": "Workspace and navigation",
+    "slug": "bar-eye",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarGame",
+    "label": "Game",
+    "group": "Workspace and navigation",
+    "slug": "bar-game",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarRemote",
+    "label": "Remote desktop",
+    "group": "Workspace and navigation",
+    "slug": "bar-remote",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarLeaf",
+    "label": "Leaf",
+    "group": "Desktop shortcuts",
+    "slug": "bar-leaf",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarCoffee",
+    "label": "Coffee",
+    "group": "Desktop shortcuts",
+    "slug": "bar-coffee",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarAgent",
+    "label": "Agent",
+    "group": "Desktop shortcuts",
+    "slug": "bar-agent",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarAgentAlert",
+    "label": "Agent alert",
+    "group": "Desktop shortcuts",
+    "slug": "bar-agent-alert",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarLock",
+    "label": "Locked",
+    "group": "Desktop shortcuts",
+    "slug": "bar-lock",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarUnlock",
+    "label": "Unlocked",
+    "group": "Desktop shortcuts",
+    "slug": "bar-unlock",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "BarSudo",
+    "label": "Administrator access",
+    "group": "Desktop shortcuts",
+    "slug": "bar-sudo",
+    "aliases": [],
+    "category": "Omarchy status icons",
+    "motion": false,
+    "size": 16
+  },
+  {
     "name": "UiHome",
     "label": "Home",
     "group": "Navigation",
@@ -7,7 +6246,10 @@
     "aliases": [
       "home",
       "house-chimney"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMenu",
@@ -18,7 +6260,10 @@
       "menu",
       "navicon",
       "hamburger"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSearch",
@@ -27,7 +6272,10 @@
     "slug": "search",
     "aliases": [
       "magnifying-glass"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiGrid",
@@ -37,63 +6285,90 @@
     "aliases": [
       "table-cells-large",
       "th-large"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiArrowLeft",
     "label": "Arrow left",
     "group": "Navigation",
     "slug": "arrow-left",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiArrowRight",
     "label": "Arrow right",
     "group": "Navigation",
     "slug": "arrow-right",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiArrowUp",
     "label": "Arrow up",
     "group": "Navigation",
     "slug": "arrow-up",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiArrowDown",
     "label": "Arrow down",
     "group": "Navigation",
     "slug": "arrow-down",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiChevronLeft",
     "label": "Chevron left",
     "group": "Navigation",
     "slug": "chevron-left",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiChevronRight",
     "label": "Chevron right",
     "group": "Navigation",
     "slug": "chevron-right",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiChevronUp",
     "label": "Chevron up",
     "group": "Navigation",
     "slug": "chevron-up",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiChevronDown",
     "label": "Chevron down",
     "group": "Navigation",
     "slug": "chevron-down",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiExternalLink",
@@ -104,7 +6379,10 @@
       "up-right-from-square",
       "arrow-up-right-from-square",
       "external-link-alt"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiRefresh",
@@ -116,7 +6394,10 @@
       "sync",
       "arrows-rotate",
       "sync-alt"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMore",
@@ -126,7 +6407,10 @@
     "aliases": [
       "more",
       "ellipsis-h"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMoreVertical",
@@ -136,7 +6420,10 @@
     "aliases": [
       "more-vertical",
       "ellipsis-v"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPlus",
@@ -145,7 +6432,10 @@
     "slug": "plus",
     "aliases": [
       "add"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMinus",
@@ -154,7 +6444,10 @@
     "slug": "minus",
     "aliases": [
       "subtract"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiClose",
@@ -166,7 +6459,10 @@
       "times",
       "remove",
       "x"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCheck",
@@ -175,14 +6471,20 @@
     "slug": "check",
     "aliases": [
       "done"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiFilter",
     "label": "Filter",
     "group": "Common actions",
     "slug": "filter",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSliders",
@@ -191,7 +6493,10 @@
     "slug": "sliders",
     "aliases": [
       "sliders-h"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiGear",
@@ -201,42 +6506,60 @@
     "aliases": [
       "cog",
       "settings"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiDownload",
     "label": "Download",
     "group": "Common actions",
     "slug": "download",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiUpload",
     "label": "Upload",
     "group": "Common actions",
     "slug": "upload",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiStar",
     "label": "Star",
     "group": "Common actions",
     "slug": "star",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBookmark",
     "label": "Bookmark",
     "group": "Common actions",
     "slug": "bookmark",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiHeart",
     "label": "Heart",
     "group": "Common actions",
     "slug": "heart",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiClock",
@@ -245,7 +6568,10 @@
     "slug": "clock",
     "aliases": [
       "clock-o"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCalendar",
@@ -255,7 +6581,10 @@
     "aliases": [
       "calendar-days",
       "calendar-alt"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiUndo",
@@ -266,7 +6595,10 @@
       "rotate-left",
       "undo-alt",
       "arrow-rotate-left"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiRedo",
@@ -277,7 +6609,10 @@
       "rotate-right",
       "redo-alt",
       "arrow-rotate-right"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSquare",
@@ -286,7 +6621,10 @@
     "slug": "square",
     "aliases": [
       "checkbox"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSquareCheck",
@@ -296,7 +6634,10 @@
     "aliases": [
       "check-square",
       "checked"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSquareMinus",
@@ -306,7 +6647,10 @@
     "aliases": [
       "minus-square",
       "indeterminate"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCircle",
@@ -315,7 +6659,10 @@
     "slug": "circle",
     "aliases": [
       "radio"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCircleDot",
@@ -325,49 +6672,70 @@
     "aliases": [
       "dot-circle",
       "radio-checked"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiToggleOff",
     "label": "Toggle off",
     "group": "Forms and selection",
     "slug": "toggle-off",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiToggleOn",
     "label": "Toggle on",
     "group": "Forms and selection",
     "slug": "toggle-on",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCaretLeft",
     "label": "Caret left",
     "group": "Forms and selection",
     "slug": "caret-left",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCaretRight",
     "label": "Caret right",
     "group": "Forms and selection",
     "slug": "caret-right",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCaretUp",
     "label": "Caret up",
     "group": "Forms and selection",
     "slug": "caret-up",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCaretDown",
     "label": "Caret down",
     "group": "Forms and selection",
     "slug": "caret-down",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSort",
@@ -376,7 +6744,10 @@
     "slug": "sort",
     "aliases": [
       "unsorted"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSortUp",
@@ -385,7 +6756,10 @@
     "slug": "sort-up",
     "aliases": [
       "sort-asc"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSortDown",
@@ -394,7 +6768,10 @@
     "slug": "sort-down",
     "aliases": [
       "sort-desc"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiDrag",
@@ -406,7 +6783,10 @@
       "move",
       "drag",
       "arrows"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiGrip",
@@ -416,7 +6796,10 @@
     "aliases": [
       "grip",
       "grip-dots-vertical"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiInfo",
@@ -426,7 +6809,10 @@
     "aliases": [
       "info-circle",
       "info"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiQuestion",
@@ -437,7 +6823,10 @@
       "question-circle",
       "question",
       "help"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSuccess",
@@ -447,7 +6836,10 @@
     "aliases": [
       "check-circle",
       "success"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiError",
@@ -458,7 +6850,10 @@
       "times-circle",
       "xmark-circle",
       "error"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiWarning",
@@ -468,7 +6863,10 @@
     "aliases": [
       "exclamation-triangle",
       "warning"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBan",
@@ -477,7 +6875,10 @@
     "slug": "ban",
     "aliases": [
       "cancel"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiAlert",
@@ -487,14 +6888,20 @@
     "aliases": [
       "exclamation-circle",
       "alert"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiFlag",
     "label": "Flag",
     "group": "Status and help",
     "slug": "flag",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSpinner",
@@ -504,7 +6911,10 @@
     "aliases": [
       "loading",
       "circle-notch"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBolt",
@@ -514,7 +6924,10 @@
     "aliases": [
       "flash",
       "zap"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiLightbulb",
@@ -523,21 +6936,30 @@
     "slug": "lightbulb",
     "aliases": [
       "bulb"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMoon",
     "label": "Moon",
     "group": "Status and help",
     "slug": "moon",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSun",
     "label": "Sun",
     "group": "Status and help",
     "slug": "sun",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiLifebuoy",
@@ -547,14 +6969,20 @@
     "aliases": [
       "lifebuoy",
       "support"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBug",
     "label": "Bug",
     "group": "Status and help",
     "slug": "bug",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiWand",
@@ -565,28 +6993,40 @@
       "wand-magic",
       "magic",
       "wand"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPlay",
     "label": "Play",
     "group": "Media controls",
     "slug": "play",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPause",
     "label": "Pause",
     "group": "Media controls",
     "slug": "pause",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiStop",
     "label": "Stop",
     "group": "Media controls",
     "slug": "stop",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiRecord",
@@ -595,21 +7035,30 @@
     "slug": "record-vinyl",
     "aliases": [
       "record"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBackward",
     "label": "Backward",
     "group": "Media controls",
     "slug": "backward",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiForward",
     "label": "Forward",
     "group": "Media controls",
     "slug": "forward",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPrevious",
@@ -620,7 +7069,10 @@
       "step-backward",
       "previous",
       "skip-back"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiNext",
@@ -631,7 +7083,10 @@
       "step-forward",
       "next",
       "skip-forward"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiVolume",
@@ -641,7 +7096,10 @@
     "aliases": [
       "volume-down",
       "volume"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiVolumeHigh",
@@ -650,7 +7108,10 @@
     "slug": "volume-high",
     "aliases": [
       "volume-up"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMute",
@@ -661,21 +7122,30 @@
       "volume-mute",
       "mute",
       "volume-off"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMusic",
     "label": "Music",
     "group": "Media controls",
     "slug": "music",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiHeadphones",
     "label": "Headphones",
     "group": "Media controls",
     "slug": "headphones",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiVideo",
@@ -684,7 +7154,10 @@
     "slug": "video",
     "aliases": [
       "video-camera"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiExpand",
@@ -693,7 +7166,10 @@
     "slug": "expand",
     "aliases": [
       "fullscreen"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCompress",
@@ -702,7 +7178,10 @@
     "slug": "compress",
     "aliases": [
       "exit-fullscreen"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiChartBar",
@@ -712,7 +7191,10 @@
     "aliases": [
       "bar-chart",
       "chart-column"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiChartLine",
@@ -721,7 +7203,10 @@
     "slug": "chart-line",
     "aliases": [
       "line-chart"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiChartPie",
@@ -730,7 +7215,10 @@
     "slug": "chart-pie",
     "aliases": [
       "pie-chart"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiDashboard",
@@ -741,7 +7229,10 @@
       "dashboard",
       "tachometer-alt",
       "gauge-high"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiLayers",
@@ -750,14 +7241,20 @@
     "slug": "layer-group",
     "aliases": [
       "layers"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPalette",
     "label": "Palette",
     "group": "Dashboards and tools",
     "slug": "palette",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBrush",
@@ -767,14 +7264,20 @@
     "aliases": [
       "paint-brush",
       "brush"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCrop",
     "label": "Crop",
     "group": "Dashboards and tools",
     "slug": "crop",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiZoomIn",
@@ -784,7 +7287,10 @@
     "aliases": [
       "search-plus",
       "zoom-in"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiZoomOut",
@@ -794,7 +7300,10 @@
     "aliases": [
       "search-minus",
       "zoom-out"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMaximize",
@@ -803,7 +7312,10 @@
     "slug": "window-maximize",
     "aliases": [
       "maximize"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMinimize",
@@ -812,7 +7324,10 @@
     "slug": "window-minimize",
     "aliases": [
       "minimize"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPinNote",
@@ -822,7 +7337,10 @@
     "aliases": [
       "thumb-tack",
       "pin-note"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiHistory",
@@ -831,7 +7349,10 @@
     "slug": "clock-rotate-left",
     "aliases": [
       "history"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiTimer",
@@ -840,14 +7361,20 @@
     "slug": "stopwatch",
     "aliases": [
       "timer"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiTrophy",
     "label": "Trophy",
     "group": "Dashboards and tools",
     "slug": "trophy",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiUser",
@@ -857,7 +7384,10 @@
     "aliases": [
       "person",
       "profile"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiUsers",
@@ -867,7 +7397,10 @@
     "aliases": [
       "group",
       "user-group"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiUserPlus",
@@ -876,21 +7409,30 @@
     "slug": "user-plus",
     "aliases": [
       "user-add"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiUserMinus",
     "label": "User minus",
     "group": "People and access",
     "slug": "user-minus",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiUserCheck",
     "label": "User check",
     "group": "People and access",
     "slug": "user-check",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiIdCard",
@@ -899,7 +7441,10 @@
     "slug": "id-card",
     "aliases": [
       "address-card"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSignIn",
@@ -911,7 +7456,10 @@
       "sign-in-alt",
       "login",
       "log-in"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSignOut",
@@ -923,21 +7471,30 @@
       "sign-out-alt",
       "logout",
       "log-out"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiKey",
     "label": "Key",
     "group": "People and access",
     "slug": "key",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiLock",
     "label": "Lock",
     "group": "People and access",
     "slug": "lock",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiUnlock",
@@ -946,7 +7503,10 @@
     "slug": "unlock",
     "aliases": [
       "lock-open"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiShield",
@@ -956,28 +7516,40 @@
     "aliases": [
       "shield-alt",
       "shield-halved"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiShieldCheck",
     "label": "Shield check",
     "group": "People and access",
     "slug": "shield-check",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiFingerprint",
     "label": "Fingerprint",
     "group": "People and access",
     "slug": "fingerprint",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiEye",
     "label": "Eye",
     "group": "People and access",
     "slug": "eye",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiEyeSlash",
@@ -986,7 +7558,10 @@
     "slug": "eye-slash",
     "aliases": [
       "eye-off"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiEnvelope",
@@ -996,7 +7571,10 @@
     "aliases": [
       "mail",
       "email"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiEnvelopeOpen",
@@ -1005,14 +7583,20 @@
     "slug": "envelope-open",
     "aliases": [
       "mail-open"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiInbox",
     "label": "Inbox",
     "group": "Messages and activity",
     "slug": "inbox",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSend",
@@ -1021,21 +7605,30 @@
     "slug": "paper-plane",
     "aliases": [
       "send"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiReply",
     "label": "Reply",
     "group": "Messages and activity",
     "slug": "reply",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiReplyAll",
     "label": "Reply all",
     "group": "Messages and activity",
     "slug": "reply-all",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiForwardMail",
@@ -1045,7 +7638,10 @@
     "aliases": [
       "forward-mail",
       "mail-forward"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiComment",
@@ -1054,7 +7650,10 @@
     "slug": "comment",
     "aliases": [
       "message"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiComments",
@@ -1063,7 +7662,10 @@
     "slug": "comments",
     "aliases": [
       "messages"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMessageDots",
@@ -1073,28 +7675,40 @@
     "aliases": [
       "commenting",
       "message-dots"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPhone",
     "label": "Phone",
     "group": "Messages and activity",
     "slug": "phone",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPhoneSlash",
     "label": "Phone off",
     "group": "Messages and activity",
     "slug": "phone-slash",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBell",
     "label": "Bell",
     "group": "Messages and activity",
     "slug": "bell",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBellSlash",
@@ -1103,21 +7717,30 @@
     "slug": "bell-slash",
     "aliases": [
       "bell-off"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiThumbsUp",
     "label": "Thumbs up",
     "group": "Messages and activity",
     "slug": "thumbs-up",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiThumbsDown",
     "label": "Thumbs down",
     "group": "Messages and activity",
     "slug": "thumbs-down",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCart",
@@ -1127,14 +7750,20 @@
     "aliases": [
       "shopping-cart",
       "cart"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCartPlus",
     "label": "Cart plus",
     "group": "Shopping and places",
     "slug": "cart-plus",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBasket",
@@ -1144,7 +7773,10 @@
     "aliases": [
       "shopping-basket",
       "basket"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBag",
@@ -1154,7 +7786,10 @@
     "aliases": [
       "shopping-bag",
       "bag"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiStore",
@@ -1163,49 +7798,70 @@
     "slug": "store",
     "aliases": [
       "shop"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiTag",
     "label": "Tag",
     "group": "Shopping and places",
     "slug": "tag",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiTags",
     "label": "Tags",
     "group": "Shopping and places",
     "slug": "tags",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCreditCard",
     "label": "Credit card",
     "group": "Shopping and places",
     "slug": "credit-card",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiWallet",
     "label": "Wallet",
     "group": "Shopping and places",
     "slug": "wallet",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCoins",
     "label": "Coins",
     "group": "Shopping and places",
     "slug": "coins",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiGift",
     "label": "Gift",
     "group": "Shopping and places",
     "slug": "gift",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBox",
@@ -1214,7 +7870,10 @@
     "slug": "box",
     "aliases": [
       "package"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiTruck",
@@ -1223,7 +7882,10 @@
     "slug": "truck",
     "aliases": [
       "shipping-fast"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPin",
@@ -1235,14 +7897,20 @@
       "map-marker",
       "pin",
       "map-pin"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMap",
     "label": "Map",
     "group": "Shopping and places",
     "slug": "map",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiGlobe",
@@ -1251,7 +7919,10 @@
     "slug": "globe",
     "aliases": [
       "earth"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPencil",
@@ -1263,14 +7934,20 @@
       "edit",
       "pencil-alt",
       "pen-to-square"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiEraser",
     "label": "Eraser",
     "group": "Editing and files",
     "slug": "eraser",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiScissors",
@@ -1279,7 +7956,10 @@
     "slug": "scissors",
     "aliases": [
       "cut"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCopy",
@@ -1288,7 +7968,10 @@
     "slug": "copy",
     "aliases": [
       "clone"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPaste",
@@ -1297,7 +7980,10 @@
     "slug": "paste",
     "aliases": [
       "clipboard"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSave",
@@ -1306,7 +7992,10 @@
     "slug": "floppy-disk",
     "aliases": [
       "save"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiTrash",
@@ -1317,7 +8006,10 @@
       "trash",
       "trash-alt",
       "delete"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiArchive",
@@ -1326,42 +8018,60 @@
     "slug": "box-archive",
     "aliases": [
       "archive"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiFile",
     "label": "File",
     "group": "Editing and files",
     "slug": "file",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiFilePlus",
     "label": "File plus",
     "group": "Editing and files",
     "slug": "file-plus",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiFolder",
     "label": "Folder",
     "group": "Editing and files",
     "slug": "folder",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiFolderPlus",
     "label": "Folder plus",
     "group": "Editing and files",
     "slug": "folder-plus",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPaperclip",
     "label": "Paperclip",
     "group": "Editing and files",
     "slug": "paperclip",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiLink",
@@ -1370,7 +8080,10 @@
     "slug": "link",
     "aliases": [
       "chain"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiUnlink",
@@ -1380,7 +8093,10 @@
     "aliases": [
       "unlink",
       "chain-broken"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPrint",
@@ -1389,35 +8105,50 @@
     "slug": "print",
     "aliases": [
       "printer"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBold",
     "label": "Bold",
     "group": "Type and layout",
     "slug": "bold",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiItalic",
     "label": "Italic",
     "group": "Type and layout",
     "slug": "italic",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiUnderline",
     "label": "Underline",
     "group": "Type and layout",
     "slug": "underline",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiStrikethrough",
     "label": "Strikethrough",
     "group": "Type and layout",
     "slug": "strikethrough",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiHeading",
@@ -1426,14 +8157,20 @@
     "slug": "heading",
     "aliases": [
       "header"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiAlignLeft",
     "label": "Align left",
     "group": "Type and layout",
     "slug": "align-left",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiAlignCenter",
@@ -1442,14 +8179,20 @@
     "slug": "align-center",
     "aliases": [
       "align-centre"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiAlignRight",
     "label": "Align right",
     "group": "Type and layout",
     "slug": "align-right",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiJustify",
@@ -1458,7 +8201,10 @@
     "slug": "align-justify",
     "aliases": [
       "justify"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiList",
@@ -1468,7 +8214,10 @@
     "aliases": [
       "list",
       "unordered-list"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiListOrdered",
@@ -1478,28 +8227,40 @@
     "aliases": [
       "list-ordered",
       "ordered-list"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiIndent",
     "label": "Indent",
     "group": "Type and layout",
     "slug": "indent",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiOutdent",
     "label": "Outdent",
     "group": "Type and layout",
     "slug": "outdent",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiTable",
     "label": "Table",
     "group": "Type and layout",
     "slug": "table",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiColumns",
@@ -1508,7 +8269,10 @@
     "slug": "table-columns",
     "aliases": [
       "columns"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiSidebar",
@@ -1517,14 +8281,20 @@
     "slug": "sidebar",
     "aliases": [
       "panel-left"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCode",
     "label": "Code",
     "group": "Building and sharing",
     "slug": "code",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBraces",
@@ -1533,7 +8303,10 @@
     "slug": "braces",
     "aliases": [
       "curly-brackets"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiTerminal",
@@ -1542,7 +8315,10 @@
     "slug": "terminal",
     "aliases": [
       "console"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiBranch",
@@ -1552,7 +8328,10 @@
     "aliases": [
       "branch",
       "git-branch"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiMerge",
@@ -1562,7 +8341,10 @@
     "aliases": [
       "merge",
       "git-merge"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCommit",
@@ -1572,7 +8354,10 @@
     "aliases": [
       "commit",
       "git-commit"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiPullRequest",
@@ -1582,28 +8367,40 @@
     "aliases": [
       "pull-request",
       "git-pull-request"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiDatabase",
     "label": "Database",
     "group": "Building and sharing",
     "slug": "database",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiServer",
     "label": "Server",
     "group": "Building and sharing",
     "slug": "server",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCloud",
     "label": "Cloud",
     "group": "Building and sharing",
     "slug": "cloud",
-    "aliases": []
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCloudUpload",
@@ -1613,7 +8410,10 @@
     "aliases": [
       "cloud-upload",
       "cloud-upload-alt"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCloudDownload",
@@ -1623,7 +8423,10 @@
     "aliases": [
       "cloud-download",
       "cloud-download-alt"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiShare",
@@ -1633,7 +8436,10 @@
     "aliases": [
       "share-alt",
       "share"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiQrCode",
@@ -1642,7 +8448,10 @@
     "slug": "qrcode",
     "aliases": [
       "qr-code"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiImage",
@@ -1652,7 +8461,10 @@
     "aliases": [
       "picture",
       "photo"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   },
   {
     "name": "UiCamera",
@@ -1661,6 +8473,9 @@
     "slug": "camera",
     "aliases": [
       "camera-alt"
-    ]
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   }
 ]
