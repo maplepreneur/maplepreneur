@@ -128,6 +128,22 @@
   .mp.mp-dot-alert.mp-animate, .mp.fa-dot-alert.mp-animate { background-image: url("../Motion/Maple-DotAlert-Motion.gif"); }
   .mp.mp-dot-approved.mp-animate, .mp.fa-dot-approved.mp-animate { background-image: url("../Motion/Maple-DotApproved-Motion.gif"); }
   .mp.mp-dot-sleep.mp-animate, .mp.fa-dot-sleep.mp-animate { background-image: url("../Motion/Maple-DotSleep-Motion.gif"); }
+  .mp.mp-kimi-hockey.mp-animate, .mp.fa-kimi-hockey.mp-animate { background-image: url("../Motion/Maple-KimiHockey-Motion.gif"); }
+  .mp.mp-kimi-tuque.mp-animate, .mp.fa-kimi-tuque.mp-animate, .mp.mp-kimi-toque.mp-animate, .mp.fa-kimi-toque.mp-animate { background-image: url("../Motion/Maple-KimiTuque-Motion.gif"); }
+  .mp.mp-kimi-leafs-jersey.mp-animate, .mp.fa-kimi-leafs-jersey.mp-animate { background-image: url("../Motion/Maple-KimiLeafsJersey-Motion.gif"); }
+  .mp.mp-kimi-leafs-cap.mp-animate, .mp.fa-kimi-leafs-cap.mp-animate { background-image: url("../Motion/Maple-KimiLeafsCap-Motion.gif"); }
+  .mp.mp-kimi-team-canada.mp-animate, .mp.fa-kimi-team-canada.mp-animate { background-image: url("../Motion/Maple-KimiTeamCanada-Motion.gif"); }
+  .mp.mp-kimi-tims.mp-animate, .mp.fa-kimi-tims.mp-animate, .mp.mp-kimi-tim-hortons.mp-animate, .mp.fa-kimi-tim-hortons.mp-animate { background-image: url("../Motion/Maple-KimiTims-Motion.gif"); }
+  .mp.mp-kimi-skates.mp-animate, .mp.fa-kimi-skates.mp-animate { background-image: url("../Motion/Maple-KimiSkates-Motion.gif"); }
+  .mp.mp-kimi-maple.mp-animate, .mp.fa-kimi-maple.mp-animate { background-image: url("../Motion/Maple-KimiMaple-Motion.gif"); }
+  .mp.mp-grok-bot-hockey.mp-animate, .mp.fa-grok-bot-hockey.mp-animate { background-image: url("../Motion/Maple-GrokBotHockey-Motion.gif"); }
+  .mp.mp-grok-bot-tuque.mp-animate, .mp.fa-grok-bot-tuque.mp-animate, .mp.mp-grok-bot-toque.mp-animate, .mp.fa-grok-bot-toque.mp-animate { background-image: url("../Motion/Maple-GrokBotTuque-Motion.gif"); }
+  .mp.mp-grok-bot-leafs-jersey.mp-animate, .mp.fa-grok-bot-leafs-jersey.mp-animate { background-image: url("../Motion/Maple-GrokBotLeafsJersey-Motion.gif"); }
+  .mp.mp-grok-bot-leafs-cap.mp-animate, .mp.fa-grok-bot-leafs-cap.mp-animate { background-image: url("../Motion/Maple-GrokBotLeafsCap-Motion.gif"); }
+  .mp.mp-grok-bot-team-canada.mp-animate, .mp.fa-grok-bot-team-canada.mp-animate { background-image: url("../Motion/Maple-GrokBotTeamCanada-Motion.gif"); }
+  .mp.mp-grok-bot-tims.mp-animate, .mp.fa-grok-bot-tims.mp-animate, .mp.mp-grok-bot-tim-hortons.mp-animate, .mp.fa-grok-bot-tim-hortons.mp-animate { background-image: url("../Motion/Maple-GrokBotTims-Motion.gif"); }
+  .mp.mp-grok-bot-goalie.mp-animate, .mp.fa-grok-bot-goalie.mp-animate { background-image: url("../Motion/Maple-GrokBotGoalie-Motion.gif"); }
+  .mp.mp-grok-bot-snow.mp-animate, .mp.fa-grok-bot-snow.mp-animate { background-image: url("../Motion/Maple-GrokBotSnow-Motion.gif"); }
   .mp.mp-herdr.mp-animate, .mp.fa-herdr.mp-animate { background-image: url("../Motion/Maple-Herdr-Motion.gif"); }
   .mp.mp-herdr-terminal.mp-animate, .mp.fa-herdr-terminal.mp-animate { background-image: url("../Motion/Maple-HerdrTerminal-Motion.gif"); }
   .mp.mp-herdr-agents.mp-animate, .mp.fa-herdr-agents.mp-animate { background-image: url("../Motion/Maple-HerdrAgents-Motion.gif"); }

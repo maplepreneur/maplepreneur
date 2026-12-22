@@ -8,20 +8,20 @@
 
 # Maplepreneur icons
 
-**875 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
+**891 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
 
 [Live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library) · [Watch the motion sampler](Motion/Maplepreneur-Icons-in-Motion.mp4) · [Preview sheets](#preview-sheets) · [File formats](#file-formats)
 
-[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 875-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
+[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 891-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
 
-Open the included `index.html` to search by filename, label or class. The offline picker includes all 20 categories and links to the 546 available GIFs.
+Open the included `index.html` to search by filename, label or class. The offline picker includes all 20 categories and links to the 562 available GIFs.
 
 ## Browse
 
 | Preview | Collection | Icons | Loops |
 | :--- | :--- | ---: | ---: |
 | <img src="PNG/Maple-Leaf.png" alt="" width="32" height="32"> <img src="PNG/Maple-Notebook.png" alt="" width="32" height="32"> <img src="PNG/Maple-Headphones.png" alt="" width="32" height="32"> | **[Brand and creative work](gallery/brand-and-creative-work.md)** | 38 | 38 |
-| <img src="PNG/Maple-Ruby.png" alt="" width="32" height="32"> <img src="PNG/Maple-Codex.png" alt="" width="32" height="32"> <img src="PNG/Maple-Linux.png" alt="" width="32" height="32"> | **[Code and AI](gallery/code-and-ai.md)** | 118 | 116 |
+| <img src="PNG/Maple-Ruby.png" alt="" width="32" height="32"> <img src="PNG/Maple-Codex.png" alt="" width="32" height="32"> <img src="PNG/Maple-Linux.png" alt="" width="32" height="32"> | **[Code and AI](gallery/code-and-ai.md)** | 134 | 132 |
 | <img src="PNG/Maple-Server.png" alt="" width="32" height="32"> <img src="PNG/Maple-PostgreSQL.png" alt="" width="32" height="32"> <img src="PNG/Maple-Bug.png" alt="" width="32" height="32"> | **[Infrastructure and security](gallery/infrastructure-and-security.md)** | 38 | 38 |
 | <img src="PNG/Maple-Membase.png" alt="" width="32" height="32"> <img src="PNG/Maple-StockChart.png" alt="" width="32" height="32"> <img src="PNG/Maple-Bitcoin.png" alt="" width="32" height="32"> | **[Business and money](gallery/business-and-money.md)** | 31 | 31 |
 | <img src="PNG/Maple-Discord.png" alt="" width="32" height="32"> <img src="PNG/Maple-YouTube.png" alt="" width="32" height="32"> <img src="PNG/Maple-ChessKnight.png" alt="" width="32" height="32"> | **[Social media and games](gallery/social-media-and-games.md)** | 37 | 37 |
@@ -45,7 +45,7 @@ Open the included `index.html` to search by filename, label or class. The offlin
 
 - [PNG](PNG/) gives you a transparent 256 × 256 px still. Try 32 or 64 px in a note and 16 or 32 px for the desktop controls.
 - [SVG](SVG/) keeps the original pixel grid and solid colours editable. Use whole multiples of the grid size when exporting.
-- [Motion](Motion/) has 546 four-second GIFs at 256 px. Twelve also come in 1024 px for larger layouts. The gallery uses still previews so you can choose which loops to play.
+- [Motion](Motion/) has 562 four-second GIFs at 256 px. Twelve also come in 1024 px for larger layouts. The gallery uses still previews so you can choose which loops to play.
 
 [Rebuild an animation](../tools/icon-motion/README.md) as a website GIF, social GIF, WebM overlay or ProRes 4444 video.
 
@@ -63,7 +63,7 @@ The original sheets group designs by the sets in which they first appeared. The 
 
 [Navigation and forms](Sheets/Maplepreneur-Icon-Sheet-19.png) · [Media and people](Sheets/Maplepreneur-Icon-Sheet-20.png) · [Shopping and editing](Sheets/Maplepreneur-Icon-Sheet-21.png)
 
-[Personal automation](Sheets/Maplepreneur-Icon-Sheet-22.png) · [Kimi, Herdr and Tailscale](Sheets/Maplepreneur-Icon-Sheet-23.png) · [Kimi at work and play](Sheets/Maplepreneur-Icon-Sheet-24.png)
+[Personal automation](Sheets/Maplepreneur-Icon-Sheet-22.png) · [Kimi, Herdr and Tailscale](Sheets/Maplepreneur-Icon-Sheet-23.png) · [Kimi at work and play](Sheets/Maplepreneur-Icon-Sheet-24.png) · [Kimi and Grok Bot in Canada](Sheets/Maplepreneur-Icon-Sheet-25.png)
 
 ## Artwork and permissions
 

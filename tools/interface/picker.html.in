@@ -219,7 +219,16 @@ function snippet() {
   const title = document.createElement('title');
   title.textContent = label;
   el('download').href = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg.replace(' aria-hidden="true">', '>' + title.outerHTML));
-  el('download').download = 'Maple-' + name + '.svg';
+  if (embedded) {
+    // Publish sandboxes iframe downloads. Open the individual artwork instead.
+    el('download').removeAttribute('download');
+    el('download').target = '_blank';
+    el('download').rel = 'noopener';
+    el('download').textContent = 'Open SVG ↗';
+    el('download').href = 'https://github.com/maplepreneur/maplepreneur/blob/main/icons/SVG/Maple-' + name + '.svg';
+  } else {
+    el('download').download = 'Maple-' + name + '.svg';
+  }
   el('feedback').textContent = '';
 }
 function stopLoop() {
@@ -284,7 +293,8 @@ for (const item of icons) {
   button.innerHTML = '<svg aria-hidden="true"><use href="#mp-' + item.slug + '"></use></svg>';
   button.append(item.label);
   const keys = [item.slug, ...item.aliases];
-  const terms = normalize([item.name,item.label,...keys,item.group,item.category].join(' '));
+  const tags = item.group.endsWith(' in Canada') ? 'canadian hockey winter' : '';
+  const terms = normalize([item.name,item.label,...keys,item.group,item.category,tags].join(' '));
   const row = {button,item,sectionName,terms,keys};
   button.onclick = () => {
     show(row);
@@ -296,8 +306,8 @@ for (const item of icons) {
 const embedded = window.self !== window.top;
 const params = new URLSearchParams(location.search);
 let family = '';
-const inSet = (i,key) => i.group===key || i.group.startsWith(key+' ');
-const families = [['','All'],['Kimi','Kimi'],['Grok Bot','Grok Bot'],['Dot','Dot'],['Herdr','Herdr'],['Tailscale','Tailscale']];
+const inSet = (i,key) => key==='Canada' ? i.group.endsWith(' in Canada') : i.group===key || i.group.startsWith(key+' ');
+const families = [['','All'],['Kimi','Kimi'],['Canada','Canada'],['Grok Bot','Grok Bot'],['Dot','Dot'],['Herdr','Herdr'],['Tailscale','Tailscale']];
 if (embedded) {
   document.documentElement.classList.add('embed');
   el('format').value = 'obsidian';
@@ -351,7 +361,7 @@ function filter() {
     }
   }
   for (const {section,grid} of groups.values()) section.hidden=!grid.querySelector('button:not([hidden])');
-  el('total').textContent = n ? n + (n===1?' icon':' icons') + ' · Select an icon to copy or save it.' : 'No matches. Clear your search or choose another category.';
+  el('total').textContent = n ? n + (n===1?' icon':' icons') + ' · Select an icon to copy its code.' : 'No matches. Clear your search or choose another category.';
   document.querySelector('aside').hidden=!n;
   if (!n) stopLoop();
   if (exact || (first && !stillVisible)) show(exact || first);

@@ -2,12 +2,12 @@
 
 ![Maplepreneur at a Canadian lakeside](profile.png)
 
-[Brand guide](guide/) · [Illustrated PDF](guide/Maplepreneur-Brand-Guide.pdf) · [Palette](guide/Colours.json) · [875 icons](../icons/) · [Omarchy](../omarchy/)
+[Brand guide](guide/) · [Illustrated PDF](guide/Maplepreneur-Brand-Guide.pdf) · [Palette](guide/Colours.json) · [891 icons](../icons/) · [Omarchy](../omarchy/)
 
 | For | Start here |
 | --- | --- |
 | A new publication | [Leaf SVG](logo/Maple-Leaf.svg), [transparent PNGs](logo/), [social avatar](logo/Maplepreneur-X-Avatar-1200.png) and [favicon](logo/favicon-32x32.png) |
-| A website or app | [875 icons with CSS, SVG and an offline picker](../icons/web/) · [192 interface controls](../icons/gallery/interface-controls.md) |
+| A website or app | [891 icons with CSS, SVG and an offline picker](../icons/web/) · [192 interface controls](../icons/gallery/interface-controls.md) |
 | A profile | [GitHub banner](profile.png), [vector layout](profile.svg) and [unlettered X header](lakeside/Lakeside-X-Header-1500x500.png) |
 | A background | [Lakeside artwork](lakeside/), with stills and 20-second loops in both screen orientations |
 | A post, stream or video | [Creator kit](creator/), [examples](examples/) and [animation exporter](../tools/icon-motion/) |

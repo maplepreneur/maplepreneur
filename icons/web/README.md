@@ -2,13 +2,13 @@
 
 [Try it on Obsidian Publish](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [Open full-screen](https://maplepreneur.github.io/maplepreneur/)
 
-[Download all 875 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Download just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [Browse the live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library)
+[Download all 891 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Download just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [Browse the live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library)
 
 Unzip the kit and open [index.html](index.html) offline. Try `Maple-Evie.png`, `fa-brands fa-github` or `mp-house`. Filter by category or grid size, check a light or dark background, then copy the code or save an SVG. The full kit covers every illustration, file icon, desktop state and control across 20 categories. The smaller kit has the same control names and a lighter stylesheet.
 
 ## Personal automation
 
-Choose a set in the picker, then search within it. The [Kimi set](https://maplepreneur.github.io/maplepreneur/?set=kimi) includes the blue mascot, Kimi Claw, desktop workflows, coding, design and office tools. Try [Grok Bot](https://maplepreneur.github.io/maplepreneur/?set=grok-bot), [Dot](https://maplepreneur.github.io/maplepreneur/?set=dot), [Herdr](https://maplepreneur.github.io/maplepreneur/?set=herdr) or [Tailscale](https://maplepreneur.github.io/maplepreneur/?set=tailscale) for a comparison post. The front-facing and tilted portraits use `mp-kimi-orb` and `mp-kimi-tilt`. The original dark mark keeps `mp-kimi-ai`. The light version uses `mp-kimi-ai-mark`.
+Choose a set in the picker, then search within it. The [Kimi set](https://maplepreneur.github.io/maplepreneur/?set=kimi) includes the blue mascot, Kimi Claw, desktop workflows, coding, design and office tools. Open [Canada](https://maplepreneur.github.io/maplepreneur/?set=canada) for hockey, tuques and coffee. Try [Grok Bot](https://maplepreneur.github.io/maplepreneur/?set=grok-bot), [Dot](https://maplepreneur.github.io/maplepreneur/?set=dot), [Herdr](https://maplepreneur.github.io/maplepreneur/?set=herdr) or [Tailscale](https://maplepreneur.github.io/maplepreneur/?set=tailscale) for a comparison post. The front-facing and tilted portraits use `mp-kimi-orb` and `mp-kimi-tilt`. The original dark mark keeps `mp-kimi-ai`. The light version uses `mp-kimi-ai-mark`.
 
 ## Use one stylesheet
 
@@ -57,9 +57,9 @@ The matching PNGs are transparent 256 px files. In a vault containing the artwor
 
 ## Optional motion and the full collection
 
-The full [index](icons.json) maps 875 drawings to 1,264 names including aliases. Each record includes the original filename stem, label, category, group, native size and motion availability. Try `mp mp-evie`, `mp fa-github`, `mp mp-bitcoin` or `mp mp-bar-wifi-4`. A shared name keeps the existing control. For example, `mp-heart` is the button icon and `mp-art-heart` is the illustration. `mp-x` closes a window and `mp-x-twitter` represents X.
+The full [index](icons.json) maps 891 drawings to 1,284 names including aliases. Each record includes the original filename stem, label, category, group, native size and motion availability. Try `mp mp-evie`, `mp fa-github`, `mp mp-bitcoin` or `mp mp-bar-wifi-4`. A shared name keeps the existing control. For example, `mp-heart` is the button icon and `mp-art-heart` is the illustration. `mp-x` closes a window and `mp-x-twitter` represents X.
 
-**546 illustrations have loops.** Add [maple-motion.css](maple-motion.css) after the still stylesheet. The public ZIP keeps GIFs separate. Select **With motion** and use **Get GIF** in the picker to download just the files you need. Put them in a folder named `Motion` next to the extracted CSS. In the repository, the stylesheet already points to the sibling `../Motion/` directory. Use **Play loop** there or in the complete offline edition.
+**562 illustrations have loops.** Add [maple-motion.css](maple-motion.css) after the still stylesheet. The public ZIP keeps GIFs separate. Select **With motion** and use **Get GIF** in the picker to download just the files you need. Put them in a folder named `Motion` next to the extracted CSS. In the repository, the stylesheet already points to the sibling `../Motion/` directory. Use **Play loop** there or in the complete offline edition.
 
 ```html
 <link rel="stylesheet" href="/assets/maple.css">

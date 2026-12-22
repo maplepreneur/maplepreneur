@@ -2,9 +2,9 @@
 
 # Code and AI
 
-**118 icons** · **116 loops**
+**134 icons** · **132 loops**
 
-[AI assistants](#ai-assistants) · [Grok Bot automation](#grok-bot-automation) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools)
+[AI assistants](#ai-assistants) · [Grok Bot automation](#grok-bot-automation) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools)
 
 ## AI assistants
 
@@ -132,6 +132,32 @@
 | [<img src="../PNG/Maple-DotAlert.png" alt="Dot alert" width="64" height="64">](../PNG/Maple-DotAlert.png) | Dot alert | [PNG](../PNG/Maple-DotAlert.png) · [SVG](../SVG/Maple-DotAlert.svg) | [GIF](../Motion/Maple-DotAlert-Motion.gif) |
 | [<img src="../PNG/Maple-DotApproved.png" alt="Dot approved" width="64" height="64">](../PNG/Maple-DotApproved.png) | Dot approved | [PNG](../PNG/Maple-DotApproved.png) · [SVG](../SVG/Maple-DotApproved.svg) | [GIF](../Motion/Maple-DotApproved-Motion.gif) |
 | [<img src="../PNG/Maple-DotSleep.png" alt="Sleeping Dot" width="64" height="64">](../PNG/Maple-DotSleep.png) | Sleeping Dot | [PNG](../PNG/Maple-DotSleep.png) · [SVG](../SVG/Maple-DotSleep.svg) | [GIF](../Motion/Maple-DotSleep-Motion.gif) |
+
+## Kimi in Canada
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-KimiHockey.png" alt="Kimi hockey" width="64" height="64">](../PNG/Maple-KimiHockey.png) | Kimi hockey | [PNG](../PNG/Maple-KimiHockey.png) · [SVG](../SVG/Maple-KimiHockey.svg) | [GIF](../Motion/Maple-KimiHockey-Motion.gif) |
+| [<img src="../PNG/Maple-KimiTuque.png" alt="Kimi Canada toque" width="64" height="64">](../PNG/Maple-KimiTuque.png) | Kimi Canada toque | [PNG](../PNG/Maple-KimiTuque.png) · [SVG](../SVG/Maple-KimiTuque.svg) | [GIF](../Motion/Maple-KimiTuque-Motion.gif) |
+| [<img src="../PNG/Maple-KimiLeafsJersey.png" alt="Kimi Leafs jersey" width="64" height="64">](../PNG/Maple-KimiLeafsJersey.png) | Kimi Leafs jersey | [PNG](../PNG/Maple-KimiLeafsJersey.png) · [SVG](../SVG/Maple-KimiLeafsJersey.svg) | [GIF](../Motion/Maple-KimiLeafsJersey-Motion.gif) |
+| [<img src="../PNG/Maple-KimiLeafsCap.png" alt="Kimi Leafs cap" width="64" height="64">](../PNG/Maple-KimiLeafsCap.png) | Kimi Leafs cap | [PNG](../PNG/Maple-KimiLeafsCap.png) · [SVG](../SVG/Maple-KimiLeafsCap.svg) | [GIF](../Motion/Maple-KimiLeafsCap-Motion.gif) |
+| [<img src="../PNG/Maple-KimiTeamCanada.png" alt="Kimi Team Canada" width="64" height="64">](../PNG/Maple-KimiTeamCanada.png) | Kimi Team Canada | [PNG](../PNG/Maple-KimiTeamCanada.png) · [SVG](../SVG/Maple-KimiTeamCanada.svg) | [GIF](../Motion/Maple-KimiTeamCanada-Motion.gif) |
+| [<img src="../PNG/Maple-KimiTims.png" alt="Kimi Tim Hortons" width="64" height="64">](../PNG/Maple-KimiTims.png) | Kimi Tim Hortons | [PNG](../PNG/Maple-KimiTims.png) · [SVG](../SVG/Maple-KimiTims.svg) | [GIF](../Motion/Maple-KimiTims-Motion.gif) |
+| [<img src="../PNG/Maple-KimiSkates.png" alt="Kimi ice skates" width="64" height="64">](../PNG/Maple-KimiSkates.png) | Kimi ice skates | [PNG](../PNG/Maple-KimiSkates.png) · [SVG](../SVG/Maple-KimiSkates.svg) | [GIF](../Motion/Maple-KimiSkates-Motion.gif) |
+| [<img src="../PNG/Maple-KimiMaple.png" alt="Kimi maple taffy" width="64" height="64">](../PNG/Maple-KimiMaple.png) | Kimi maple taffy | [PNG](../PNG/Maple-KimiMaple.png) · [SVG](../SVG/Maple-KimiMaple.svg) | [GIF](../Motion/Maple-KimiMaple-Motion.gif) |
+
+## Grok Bot in Canada
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-GrokBotHockey.png" alt="Grok Bot · Hockey" width="64" height="64">](../PNG/Maple-GrokBotHockey.png) | Grok Bot · Hockey | [PNG](../PNG/Maple-GrokBotHockey.png) · [SVG](../SVG/Maple-GrokBotHockey.svg) | [GIF](../Motion/Maple-GrokBotHockey-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotTuque.png" alt="Grok Bot · Canada toque" width="64" height="64">](../PNG/Maple-GrokBotTuque.png) | Grok Bot · Canada toque | [PNG](../PNG/Maple-GrokBotTuque.png) · [SVG](../SVG/Maple-GrokBotTuque.svg) | [GIF](../Motion/Maple-GrokBotTuque-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotLeafsJersey.png" alt="Grok Bot · Leafs jersey" width="64" height="64">](../PNG/Maple-GrokBotLeafsJersey.png) | Grok Bot · Leafs jersey | [PNG](../PNG/Maple-GrokBotLeafsJersey.png) · [SVG](../SVG/Maple-GrokBotLeafsJersey.svg) | [GIF](../Motion/Maple-GrokBotLeafsJersey-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotLeafsCap.png" alt="Grok Bot · Leafs cap" width="64" height="64">](../PNG/Maple-GrokBotLeafsCap.png) | Grok Bot · Leafs cap | [PNG](../PNG/Maple-GrokBotLeafsCap.png) · [SVG](../SVG/Maple-GrokBotLeafsCap.svg) | [GIF](../Motion/Maple-GrokBotLeafsCap-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotTeamCanada.png" alt="Grok Bot · Team Canada" width="64" height="64">](../PNG/Maple-GrokBotTeamCanada.png) | Grok Bot · Team Canada | [PNG](../PNG/Maple-GrokBotTeamCanada.png) · [SVG](../SVG/Maple-GrokBotTeamCanada.svg) | [GIF](../Motion/Maple-GrokBotTeamCanada-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotTims.png" alt="Grok Bot · Tim Hortons" width="64" height="64">](../PNG/Maple-GrokBotTims.png) | Grok Bot · Tim Hortons | [PNG](../PNG/Maple-GrokBotTims.png) · [SVG](../SVG/Maple-GrokBotTims.svg) | [GIF](../Motion/Maple-GrokBotTims-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotGoalie.png" alt="Grok Bot · Goalie" width="64" height="64">](../PNG/Maple-GrokBotGoalie.png) | Grok Bot · Goalie | [PNG](../PNG/Maple-GrokBotGoalie.png) · [SVG](../SVG/Maple-GrokBotGoalie.svg) | [GIF](../Motion/Maple-GrokBotGoalie-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotSnow.png" alt="Grok Bot · Snowman" width="64" height="64">](../PNG/Maple-GrokBotSnow.png) | Grok Bot · Snowman | [PNG](../PNG/Maple-GrokBotSnow.png) · [SVG](../SVG/Maple-GrokBotSnow.svg) | [GIF](../Motion/Maple-GrokBotSnow-Motion.gif) |
 
 ## Herdr
 

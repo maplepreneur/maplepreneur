@@ -1358,6 +1358,174 @@
     "size": 32
   },
   {
+    "name": "KimiHockey",
+    "label": "Kimi hockey",
+    "group": "Kimi in Canada",
+    "slug": "kimi-hockey",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiTuque",
+    "label": "Kimi Canada toque",
+    "group": "Kimi in Canada",
+    "slug": "kimi-tuque",
+    "aliases": [
+      "kimi-toque"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiLeafsJersey",
+    "label": "Kimi Leafs jersey",
+    "group": "Kimi in Canada",
+    "slug": "kimi-leafs-jersey",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiLeafsCap",
+    "label": "Kimi Leafs cap",
+    "group": "Kimi in Canada",
+    "slug": "kimi-leafs-cap",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiTeamCanada",
+    "label": "Kimi Team Canada",
+    "group": "Kimi in Canada",
+    "slug": "kimi-team-canada",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiTims",
+    "label": "Kimi Tim Hortons",
+    "group": "Kimi in Canada",
+    "slug": "kimi-tims",
+    "aliases": [
+      "kimi-tim-hortons"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSkates",
+    "label": "Kimi ice skates",
+    "group": "Kimi in Canada",
+    "slug": "kimi-skates",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiMaple",
+    "label": "Kimi maple taffy",
+    "group": "Kimi in Canada",
+    "slug": "kimi-maple",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotHockey",
+    "label": "Grok Bot · Hockey",
+    "group": "Grok Bot in Canada",
+    "slug": "grok-bot-hockey",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTuque",
+    "label": "Grok Bot · Canada toque",
+    "group": "Grok Bot in Canada",
+    "slug": "grok-bot-tuque",
+    "aliases": [
+      "grok-bot-toque"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotLeafsJersey",
+    "label": "Grok Bot · Leafs jersey",
+    "group": "Grok Bot in Canada",
+    "slug": "grok-bot-leafs-jersey",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotLeafsCap",
+    "label": "Grok Bot · Leafs cap",
+    "group": "Grok Bot in Canada",
+    "slug": "grok-bot-leafs-cap",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTeamCanada",
+    "label": "Grok Bot · Team Canada",
+    "group": "Grok Bot in Canada",
+    "slug": "grok-bot-team-canada",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTims",
+    "label": "Grok Bot · Tim Hortons",
+    "group": "Grok Bot in Canada",
+    "slug": "grok-bot-tims",
+    "aliases": [
+      "grok-bot-tim-hortons"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotGoalie",
+    "label": "Grok Bot · Goalie",
+    "group": "Grok Bot in Canada",
+    "slug": "grok-bot-goalie",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSnow",
+    "label": "Grok Bot · Snowman",
+    "group": "Grok Bot in Canada",
+    "slug": "grok-bot-snow",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "Herdr",
     "label": "Herdr",
     "group": "Herdr",

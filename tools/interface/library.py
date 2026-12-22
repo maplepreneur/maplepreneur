@@ -21,6 +21,8 @@ SPECIAL = {
     'GrokBot':'grok-bot grokbot', 'Go':'go golang', 'Vue':'vue vuejs vue-js',
     'Rails':'rails ruby-on-rails', 'PostgreSQL':'postgresql postgres postgre-sql',
     'AWS':'aws amazon-web-services', 'DigitalOcean':'digitalocean digital-ocean',
+    'KimiTuque':'kimi-tuque kimi-toque', 'GrokBotTuque':'grok-bot-tuque grok-bot-toque',
+    'KimiTims':'kimi-tims kimi-tim-hortons', 'GrokBotTims':'grok-bot-tims grok-bot-tim-hortons',
     'KimiAI':'kimi-ai-mark kimi-logo', 'KimiMascot':'kimi-mascot kim',
     'KimiDesktop':'kimi-desktop kimi-work', 'KimiClaw':'kimi-claw kimiclaw',
     'KimiCLI':'kimi-cli kimi-code-cli', 'KimiIDE':'kimi-ide kimi-vscode',
