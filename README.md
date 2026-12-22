@@ -41,9 +41,11 @@ The sunset above follows me from my notes to my Linux desktop. Smoke drifts from
   &nbsp;<img src="icons/PNG/Maple-Coffee.png" alt="Coffee" width="48">
 </p>
 
-[**Install the theme**](https://github.com/maplepreneur/maplepreneur/tree/main/omarchy) · [See the lake in motion](https://github.com/maplepreneur/maplepreneur/blob/main/brand/lakeside/animation/Lakeside-Preview.gif) · [Browse 785 icons](https://github.com/maplepreneur/maplepreneur/tree/main/icons) · [Read the brand guide](https://github.com/maplepreneur/maplepreneur/tree/main/brand/guide)
+[**Install the theme**](https://github.com/maplepreneur/maplepreneur/tree/main/omarchy) · [See the lake in motion](https://github.com/maplepreneur/maplepreneur/blob/main/brand/lakeside/animation/Lakeside-Preview.gif) · [Browse 875 icons](https://github.com/maplepreneur/maplepreneur/tree/main/icons) · [Read the brand guide](https://github.com/maplepreneur/maplepreneur/tree/main/brand/guide)
 
-I put all 785 pixel icons in one [offline picker](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip), from my dog Evie to the [192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) I use in buttons and menus. Search for a class like `fa-github`, copy the [HTML or SVG](https://github.com/maplepreneur/maplepreneur/tree/main/icons/web) or save the drawing.
+I drew 875 pixel icons for my notes and apps. [Try the icon picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) to find a drawing, copy its Obsidian embed or grab the SVG. My favourite is [Kimi on a coffee break](https://maplepreneur.github.io/maplepreneur/?q=mp-kimi-coffee).
+
+[Download the offline kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [192 controls only](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS and SVG examples](https://github.com/maplepreneur/maplepreneur/tree/main/icons/web)
 
 <details>
 <summary><strong>Tools and desk setup</strong></summary>

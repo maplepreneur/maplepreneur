@@ -25,8 +25,12 @@ For a proof, run `python grid.py controls social editor` with Pillow installed. 
 Copy the reviewed web files and any changed control artwork into the corresponding repository folders. Update the web guide, then build the full and controls-only downloads and run the regression tests.
 
 ```sh
-python3 pack.py ../../icons
+python3 pack.py ../../icons --pages ../../docs
 python3 test_library.py
 ```
 
 The public downloads contain PNG and SVG pairs and an offline picker. The full kit includes an optional motion stylesheet and download links for individual GIFs. To include every loop for offline playback, pass `--offline /path/to/Maplepreneur-UI-Motion.zip` to the pack command, choosing a location outside the checkout. Keep that large archive private. Refresh the icon checksums after reviewing the staged files.
+
+## Live picker
+
+GitHub Pages serves only `docs/` on the main branch. The [Obsidian picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) embeds that page and links to its full-screen version. Stage the updated `docs/index.html` with each library release. GIF previews use the public Motion directory on demand. The embedded view starts with the Obsidian snippet. Test copying in a frame and verify that a still-only icon clears the animation controls.

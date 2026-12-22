@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 
 from catalog import items
 from library import render
-from pack import package
+from pack import package, publish_picker
 
 ROOT = Path(__file__).resolve().parents[2] / 'icons'
 WEB = ROOT / 'web'
@@ -56,6 +56,15 @@ class WebKitTest(unittest.TestCase):
             self.assertCountEqual(re.findall(pattern, css), keys)
             moving = [k for e in self.icons if e['motion'] for k in [e['slug'], *e['aliases']]]
             self.assertCountEqual(re.findall(pattern + r'\.mp-animate', motion), moving)
+
+    def test_live_picker(self):
+        with TemporaryDirectory() as temp:
+            target = Path(temp)
+            publish_picker(ROOT, target)
+            self.assertTrue((target / 'index.html').read_bytes() ==
+                            (ROOT.parent / 'docs/index.html').read_bytes())
+            self.assertEqual(self.by_name['KimiAI']['slug'], 'kimi-ai-mark')
+            self.assertIn('kimi-ai', self.by_name['Kimi']['aliases'])
 
     def test_rebuild_and_packages(self):
         with TemporaryDirectory() as temp:

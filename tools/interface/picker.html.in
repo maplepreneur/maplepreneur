@@ -86,6 +86,53 @@ footer{margin:16px 0 32px;border-top:1px solid var(--edge);padding-top:12px;font
  #category{flex-basis:100%}
  #size,#kind{flex:1 1 120px}
 }
+#sets{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+#sets button{padding:5px 10px;font-size:13px;border-radius:16px}
+#sets button[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--deep)}
+#sets .mini{width:20px;height:20px;display:inline-block;vertical-align:middle;margin-right:6px}
+#sets #mode{margin-left:auto}
+.embed body{display:flex;flex-direction:column;height:100dvh;min-height:560px;padding:14px;max-width:none}
+.embed header,.embed .hero,.embed footer,.embed #tags,.embed #hint{display:none}
+.embed .searchline{display:grid;grid-template-columns:minmax(100px,2fr) minmax(110px,1fr) auto auto;gap:6px}
+.embed #search,.embed select,.embed button{padding:9px;font-size:13px}
+.embed #search{font-size:16px}
+.embed #total{font-size:12px;margin:10px 0}
+.embed main{margin:0;min-height:0;display:flex;flex-direction:column;gap:12px;align-items:stretch}
+.embed aside{order:-1;position:static;display:grid;grid-template-columns:minmax(125px,1fr) minmax(100px,1.5fr);gap:7px;padding:0;border:0}
+.embed .selection{grid-row:1 / 4;padding:10px;gap:6px;align-items:center;justify-content:center;text-align:center}
+.embed .selection svg,.embed #gif{width:64px;height:64px}
+.embed .selection strong{font-size:15px}
+.embed .selection>div{min-width:0;flex:1 1 98px}
+@media(min-width:491px) and (max-width:780px){.embed .selection>div{flex:none}}
+.embed #native{display:none}
+.embed #id{display:block;font-size:12px}
+.embed #snippet{min-height:0;height:63px;margin:0;padding:7px;font-size:13px;resize:none}
+.embed .actions{grid-column:2;gap:10px}
+.embed #feedback{min-height:0;font-size:12px}
+.embed #results{overflow:auto;min-height:0;padding:5px;scrollbar-color:var(--edge) var(--deep)}
+.embed .grid{grid-template-columns:repeat(auto-fill,minmax(94px,1fr));gap:6px}
+.embed .grid button{padding:10px 3px;min-height:calc(var(--sample,32px) + 60px);font-size:12px}
+.embed h2{font-size:15px}
+@media(max-width:740px){
+ .embed .searchline{grid-template-columns:minmax(100px,1fr) minmax(85px,.8fr) auto}
+ .embed #search{grid-column:1/-1}
+}
+@media(max-width:490px){
+ .embed body{padding:8px}
+ .embed .searchline{grid-template-columns:1fr 1fr}
+ .embed #category{grid-column:1/-1}
+ .embed .selection{padding:7px;grid-row:1 / 3}
+ .embed .selection>div{flex:0 0 auto}
+ .embed .actions{grid-column:1/-1}
+ .embed #id{display:none}
+ .embed #snippet{height:94px}
+ .embed #sets button{font-size:12px;padding:5px 8px}
+ .embed #sets .mini,.embed #sets #mode{display:none}
+ .embed #sets{gap:4px;margin-top:7px}
+ .embed #sets button{padding:5px 6px}
+ .embed #total{margin:7px 0}
+ .embed .grid{grid-template-columns:repeat(auto-fill,minmax(78px,1fr))}
+}
 </style>
 <body>
 <div hidden>@@SYMBOLS@@</div>
@@ -98,11 +145,12 @@ footer{margin:16px 0 32px;border-top:1px solid var(--edge);padding-top:12px;font
   <button type="button" id="mode">Light background</button>
 </div>
 <div class="searchline">
-  <input id="search" type="search" autocomplete="off" aria-label="Search by name or class" placeholder="Search icons or paste fa-solid fa-house">
+  <input id="search" type="search" autocomplete="off" aria-label="Search by name or class" placeholder="Search icons or classes">
   <select id="category" aria-label="Icon group"><option value="">All categories</option></select>
   <select id="kind" aria-label="Filter by type"><option value="">All icons</option><option value="motion">With motion</option><option value="16">16 px originals</option><option value="32">32 px originals</option></select>
   <select id="size" aria-label="Preview size"><option>16 px</option><option selected>32 px</option><option>48 px</option><option>64 px</option></select>
 </div>
+<div id="sets" role="group" aria-label="Automation sets" hidden></div>
 <div id="total" role="status"></div>
 <main>
   <div id="results"></div>
@@ -240,12 +288,46 @@ for (const item of icons) {
   const row = {button,item,sectionName,terms,keys};
   button.onclick = () => {
     show(row);
-    if (matchMedia('(max-width:780px)').matches) document.querySelector('aside').scrollIntoView({block:'nearest'});
+    if (!embedded && matchMedia('(max-width:780px)').matches) document.querySelector('aside').scrollIntoView({block:'nearest'});
   };
   groups.get(sectionName).grid.append(button);
   rows.push(row);
 }
+const embedded = window.self !== window.top;
+const params = new URLSearchParams(location.search);
+let family = '';
+const inSet = (i,key) => i.group===key || i.group.startsWith(key+' ');
+const families = [['','All'],['Kimi','Kimi'],['Grok Bot','Grok Bot'],['Dot','Dot'],['Herdr','Herdr'],['Tailscale','Tailscale']];
+if (embedded) {
+  document.documentElement.classList.add('embed');
+  el('format').value = 'obsidian';
+}
+if (!controlsOnly) {
+  el('sets').hidden = false;
+  for (const [key,label] of families) {
+    const first = icons.find(i=>!key || inSet(i,key));
+    if (!first) continue;
+    const chip = document.createElement('button');
+    chip.type='button';
+    chip.dataset.family=key;
+    if (key) chip.innerHTML = `<svg class="mini" aria-hidden="true"><use href="#mp-${first.slug}"></use></svg>`;
+    chip.append(label);
+    chip.onclick = () => {
+      family=key;
+      el('search').value=el('category').value=el('kind').value='';
+      filter();
+    };
+    el('sets').append(chip);
+    if (key && key.toLowerCase().replaceAll(' ','-')===params.get('set')) family=key;
+  }
+  if (embedded) el('sets').append(el('mode'));
+}
+el('search').value=params.get('q') || '';
 function filter() {
+  el('results').scrollTop=0;
+  for (const chip of el('sets').querySelectorAll('[data-family]')) {
+    chip.setAttribute('aria-pressed', String(chip.dataset.family===family));
+  }
   const input = el('search').value.trim();
   const text = input.match(/class\s*=\s*["']([^"']+)/i)?.[1] || input;
   const stem = text.match(/(?:^|\/)Maple-([a-z0-9]+)(?:-Motion)?\.(?:png|svg|gif)$/i)?.[1];
@@ -256,7 +338,8 @@ function filter() {
   let n=0, first=null, exact=null, stillVisible=false;
   for (const row of rows) {
     const {item,button,terms,sectionName,keys} = row;
-    const match = (!category || sectionName===category) &&
+    const match = (!family || inSet(item,family)) &&
+      (!category || sectionName===category) &&
       (!kind || (kind==='motion' ? item.motion : String(item.size)===kind)) &&
       (stem ? stem.toLowerCase()===item.name.toLowerCase() : words.every(v=>terms.includes(v)));
     button.hidden = !match;
@@ -274,7 +357,8 @@ function filter() {
   if (exact || (first && !stillVisible)) show(exact || first);
 }
 el('search').oninput=filter;
-el('category').onchange=el('kind').onchange=filter;
+el('category').onchange=()=>{family='';filter();};
+el('kind').onchange=filter;
 el('format').onchange=snippet;
 el('size').onchange=()=>document.documentElement.style.setProperty('--sample',parseInt(el('size').value,10)+'px');
 el('mode').onclick=()=>{
@@ -288,7 +372,9 @@ el('copy').onclick=async()=>{
   } catch {
     el('snippet').focus();
     el('snippet').select();
-    el('feedback').textContent='Selected for copying';
+    let copied=false;
+    try { copied=document.execCommand('copy'); } catch {}
+    el('feedback').textContent=copied ? 'Copied' : 'Selected for copying';
   }
 };
 filter();

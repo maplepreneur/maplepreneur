@@ -2,9 +2,9 @@
 
 # Infrastructure and security
 
-**34 icons** · **34 loops**
+**38 icons** · **38 loops**
 
-[Hosting and databases](#hosting-and-databases) · [Infrastructure diagrams](#infrastructure-diagrams) · [Data and storage](#data-and-storage) · [Desktop and security](#desktop-and-security) · [Cybersecurity](#cybersecurity)
+[Hosting and databases](#hosting-and-databases) · [Tailscale](#tailscale) · [Infrastructure diagrams](#infrastructure-diagrams) · [Data and storage](#data-and-storage) · [Desktop and security](#desktop-and-security) · [Cybersecurity](#cybersecurity)
 
 ## Hosting and databases
 
@@ -14,6 +14,15 @@
 | [<img src="../PNG/Maple-Hatchbox.png" alt="Hatchbox" width="64" height="64">](../PNG/Maple-Hatchbox.png) | Hatchbox | [PNG](../PNG/Maple-Hatchbox.png) · [SVG](../SVG/Maple-Hatchbox.svg) | [GIF](../Motion/Maple-Hatchbox-Motion.gif) |
 | [<img src="../PNG/Maple-AWS.png" alt="AWS" width="64" height="64">](../PNG/Maple-AWS.png) | AWS | [PNG](../PNG/Maple-AWS.png) · [SVG](../SVG/Maple-AWS.svg) | [GIF](../Motion/Maple-AWS-Motion.gif) |
 | [<img src="../PNG/Maple-PostgreSQL.png" alt="PostgreSQL" width="64" height="64">](../PNG/Maple-PostgreSQL.png) | PostgreSQL | [PNG](../PNG/Maple-PostgreSQL.png) · [SVG](../SVG/Maple-PostgreSQL.svg) | [GIF](../Motion/Maple-PostgreSQL-Motion.gif) |
+
+## Tailscale
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-Tailscale.png" alt="Tailscale" width="64" height="64">](../PNG/Maple-Tailscale.png) | Tailscale | [PNG](../PNG/Maple-Tailscale.png) · [SVG](../SVG/Maple-Tailscale.svg) | [GIF](../Motion/Maple-Tailscale-Motion.gif) |
+| [<img src="../PNG/Maple-TailscaleMesh.png" alt="Tailscale mesh" width="64" height="64">](../PNG/Maple-TailscaleMesh.png) | Tailscale mesh | [PNG](../PNG/Maple-TailscaleMesh.png) · [SVG](../SVG/Maple-TailscaleMesh.svg) | [GIF](../Motion/Maple-TailscaleMesh-Motion.gif) |
+| [<img src="../PNG/Maple-TailscaleExit.png" alt="Tailscale exit node" width="64" height="64">](../PNG/Maple-TailscaleExit.png) | Tailscale exit node | [PNG](../PNG/Maple-TailscaleExit.png) · [SVG](../SVG/Maple-TailscaleExit.svg) | [GIF](../Motion/Maple-TailscaleExit-Motion.gif) |
+| [<img src="../PNG/Maple-TailscaleLock.png" alt="Tailscale lock" width="64" height="64">](../PNG/Maple-TailscaleLock.png) | Tailscale lock | [PNG](../PNG/Maple-TailscaleLock.png) · [SVG](../SVG/Maple-TailscaleLock.svg) | [GIF](../Motion/Maple-TailscaleLock-Motion.gif) |
 
 ## Infrastructure diagrams
 

@@ -48,6 +48,90 @@
   .mp.mp-grok-bot.mp-animate, .mp.fa-grok-bot.mp-animate, .mp.mp-grokbot.mp-animate, .mp.fa-grokbot.mp-animate { background-image: url("../Motion/Maple-GrokBot-Motion.gif"); }
   .mp.mp-kimi.mp-animate, .mp.fa-kimi.mp-animate, .mp.mp-kimi-ai.mp-animate, .mp.fa-kimi-ai.mp-animate { background-image: url("../Motion/Maple-Kimi-Motion.gif"); }
   .mp.mp-moonshot.mp-animate, .mp.fa-moonshot.mp-animate, .mp.mp-moonshot-ai.mp-animate, .mp.fa-moonshot-ai.mp-animate { background-image: url("../Motion/Maple-Moonshot-Motion.gif"); }
+  .mp.mp-grok-bot-morning.mp-animate, .mp.fa-grok-bot-morning.mp-animate { background-image: url("../Motion/Maple-GrokBotMorning-Motion.gif"); }
+  .mp.mp-grok-bot-night.mp-animate, .mp.fa-grok-bot-night.mp-animate { background-image: url("../Motion/Maple-GrokBotNight-Motion.gif"); }
+  .mp.mp-grok-bot-inbox.mp-animate, .mp.fa-grok-bot-inbox.mp-animate { background-image: url("../Motion/Maple-GrokBotInbox-Motion.gif"); }
+  .mp.mp-grok-bot-schedule.mp-animate, .mp.fa-grok-bot-schedule.mp-animate { background-image: url("../Motion/Maple-GrokBotSchedule-Motion.gif"); }
+  .mp.mp-grok-bot-tasks.mp-animate, .mp.fa-grok-bot-tasks.mp-animate { background-image: url("../Motion/Maple-GrokBotTasks-Motion.gif"); }
+  .mp.mp-grok-bot-search.mp-animate, .mp.fa-grok-bot-search.mp-animate { background-image: url("../Motion/Maple-GrokBotSearch-Motion.gif"); }
+  .mp.mp-grok-bot-writer.mp-animate, .mp.fa-grok-bot-writer.mp-animate { background-image: url("../Motion/Maple-GrokBotWriter-Motion.gif"); }
+  .mp.mp-grok-bot-voice.mp-animate, .mp.fa-grok-bot-voice.mp-animate { background-image: url("../Motion/Maple-GrokBotVoice-Motion.gif"); }
+  .mp.mp-grok-bot-reminder.mp-animate, .mp.fa-grok-bot-reminder.mp-animate { background-image: url("../Motion/Maple-GrokBotReminder-Motion.gif"); }
+  .mp.mp-grok-bot-code.mp-animate, .mp.fa-grok-bot-code.mp-animate { background-image: url("../Motion/Maple-GrokBotCode-Motion.gif"); }
+  .mp.mp-grok-bot-browser.mp-animate, .mp.fa-grok-bot-browser.mp-animate { background-image: url("../Motion/Maple-GrokBotBrowser-Motion.gif"); }
+  .mp.mp-grok-bot-magic.mp-animate, .mp.fa-grok-bot-magic.mp-animate { background-image: url("../Motion/Maple-GrokBotMagic-Motion.gif"); }
+  .mp.mp-grok-bot-repair.mp-animate, .mp.fa-grok-bot-repair.mp-animate { background-image: url("../Motion/Maple-GrokBotRepair-Motion.gif"); }
+  .mp.mp-grok-bot-key.mp-animate, .mp.fa-grok-bot-key.mp-animate { background-image: url("../Motion/Maple-GrokBotKey-Motion.gif"); }
+  .mp.mp-grok-bot-guard.mp-animate, .mp.fa-grok-bot-guard.mp-animate { background-image: url("../Motion/Maple-GrokBotGuard-Motion.gif"); }
+  .mp.mp-grok-bot-launch.mp-animate, .mp.fa-grok-bot-launch.mp-animate { background-image: url("../Motion/Maple-GrokBotLaunch-Motion.gif"); }
+  .mp.mp-grok-bot-signal.mp-animate, .mp.fa-grok-bot-signal.mp-animate, .mp.mp-grok-bot-webhook.mp-animate, .mp.fa-grok-bot-webhook.mp-animate { background-image: url("../Motion/Maple-GrokBotSignal-Motion.gif"); }
+  .mp.mp-grok-bot-travel.mp-animate, .mp.fa-grok-bot-travel.mp-animate { background-image: url("../Motion/Maple-GrokBotTravel-Motion.gif"); }
+  .mp.mp-grok-bot-success.mp-animate, .mp.fa-grok-bot-success.mp-animate { background-image: url("../Motion/Maple-GrokBotSuccess-Motion.gif"); }
+  .mp.mp-grok-bot-bug.mp-animate, .mp.fa-grok-bot-bug.mp-animate { background-image: url("../Motion/Maple-GrokBotBug-Motion.gif"); }
+  .mp.mp-kimi-ai-mark.mp-animate, .mp.fa-kimi-ai-mark.mp-animate, .mp.mp-kimi-logo.mp-animate, .mp.fa-kimi-logo.mp-animate { background-image: url("../Motion/Maple-KimiAI-Motion.gif"); }
+  .mp.mp-kimi-code.mp-animate, .mp.fa-kimi-code.mp-animate { background-image: url("../Motion/Maple-KimiCode-Motion.gif"); }
+  .mp.mp-kimi-research.mp-animate, .mp.fa-kimi-research.mp-animate, .mp.mp-kimi-deep-research.mp-animate, .mp.fa-kimi-deep-research.mp-animate { background-image: url("../Motion/Maple-KimiResearch-Motion.gif"); }
+  .mp.mp-kimi-schedule.mp-animate, .mp.fa-kimi-schedule.mp-animate { background-image: url("../Motion/Maple-KimiSchedule-Motion.gif"); }
+  .mp.mp-kimi-inbox.mp-animate, .mp.fa-kimi-inbox.mp-animate { background-image: url("../Motion/Maple-KimiInbox-Motion.gif"); }
+  .mp.mp-kimi-swarm.mp-animate, .mp.fa-kimi-swarm.mp-animate, .mp.mp-kimi-agent-swarm.mp-animate, .mp.fa-kimi-agent-swarm.mp-animate { background-image: url("../Motion/Maple-KimiSwarm-Motion.gif"); }
+  .mp.mp-kimi-orb.mp-animate, .mp.fa-kimi-orb.mp-animate { background-image: url("../Motion/Maple-KimiOrb-Motion.gif"); }
+  .mp.mp-kimi-tilt.mp-animate, .mp.fa-kimi-tilt.mp-animate { background-image: url("../Motion/Maple-KimiTilt-Motion.gif"); }
+  .mp.mp-kimi-coffee.mp-animate, .mp.fa-kimi-coffee.mp-animate { background-image: url("../Motion/Maple-KimiCoffee-Motion.gif"); }
+  .mp.mp-kimi-sleep.mp-animate, .mp.fa-kimi-sleep.mp-animate { background-image: url("../Motion/Maple-KimiSleep-Motion.gif"); }
+  .mp.mp-kimi-laptop.mp-animate, .mp.fa-kimi-laptop.mp-animate { background-image: url("../Motion/Maple-KimiLaptop-Motion.gif"); }
+  .mp.mp-kimi-tasks.mp-animate, .mp.fa-kimi-tasks.mp-animate { background-image: url("../Motion/Maple-KimiTasks-Motion.gif"); }
+  .mp.mp-kimi-reading.mp-animate, .mp.fa-kimi-reading.mp-animate { background-image: url("../Motion/Maple-KimiReading-Motion.gif"); }
+  .mp.mp-kimi-thinking.mp-animate, .mp.fa-kimi-thinking.mp-animate { background-image: url("../Motion/Maple-KimiThinking-Motion.gif"); }
+  .mp.mp-kimi-happy.mp-animate, .mp.fa-kimi-happy.mp-animate { background-image: url("../Motion/Maple-KimiHappy-Motion.gif"); }
+  .mp.mp-kimi-focus.mp-animate, .mp.fa-kimi-focus.mp-animate { background-image: url("../Motion/Maple-KimiFocus-Motion.gif"); }
+  .mp.mp-kimi-headset.mp-animate, .mp.fa-kimi-headset.mp-animate { background-image: url("../Motion/Maple-KimiHeadset-Motion.gif"); }
+  .mp.mp-kimi-planner.mp-animate, .mp.fa-kimi-planner.mp-animate { background-image: url("../Motion/Maple-KimiPlanner-Motion.gif"); }
+  .mp.mp-kimi-mail.mp-animate, .mp.fa-kimi-mail.mp-animate { background-image: url("../Motion/Maple-KimiMail-Motion.gif"); }
+  .mp.mp-kimi-artist.mp-animate, .mp.fa-kimi-artist.mp-animate { background-image: url("../Motion/Maple-KimiArtist-Motion.gif"); }
+  .mp.mp-kimi-debug.mp-animate, .mp.fa-kimi-debug.mp-animate { background-image: url("../Motion/Maple-KimiDebug-Motion.gif"); }
+  .mp.mp-kimi-rocket.mp-animate, .mp.fa-kimi-rocket.mp-animate { background-image: url("../Motion/Maple-KimiRocket-Motion.gif"); }
+  .mp.mp-kimi-wizard.mp-animate, .mp.fa-kimi-wizard.mp-animate { background-image: url("../Motion/Maple-KimiWizard-Motion.gif"); }
+  .mp.mp-kimi-chef.mp-animate, .mp.fa-kimi-chef.mp-animate { background-image: url("../Motion/Maple-KimiChef-Motion.gif"); }
+  .mp.mp-kimi-music.mp-animate, .mp.fa-kimi-music.mp-animate { background-image: url("../Motion/Maple-KimiMusic-Motion.gif"); }
+  .mp.mp-kimi-done.mp-animate, .mp.fa-kimi-done.mp-animate { background-image: url("../Motion/Maple-KimiDone-Motion.gif"); }
+  .mp.mp-kimi-desktop.mp-animate, .mp.fa-kimi-desktop.mp-animate, .mp.mp-kimi-work.mp-animate, .mp.fa-kimi-work.mp-animate { background-image: url("../Motion/Maple-KimiDesktop-Motion.gif"); }
+  .mp.mp-kimi-mobile.mp-animate, .mp.fa-kimi-mobile.mp-animate { background-image: url("../Motion/Maple-KimiMobile-Motion.gif"); }
+  .mp.mp-kimi-chat.mp-animate, .mp.fa-kimi-chat.mp-animate { background-image: url("../Motion/Maple-KimiChat-Motion.gif"); }
+  .mp.mp-kimi-cli.mp-animate, .mp.fa-kimi-cli.mp-animate, .mp.mp-kimi-code-cli.mp-animate, .mp.fa-kimi-code-cli.mp-animate { background-image: url("../Motion/Maple-KimiCLI-Motion.gif"); }
+  .mp.mp-kimi-ide.mp-animate, .mp.fa-kimi-ide.mp-animate, .mp.mp-kimi-vscode.mp-animate, .mp.fa-kimi-vscode.mp-animate { background-image: url("../Motion/Maple-KimiIDE-Motion.gif"); }
+  .mp.mp-kimi-api.mp-animate, .mp.fa-kimi-api.mp-animate { background-image: url("../Motion/Maple-KimiAPI-Motion.gif"); }
+  .mp.mp-kimi-tools.mp-animate, .mp.fa-kimi-tools.mp-animate, .mp.mp-kimi-mcp.mp-animate, .mp.fa-kimi-mcp.mp-animate { background-image: url("../Motion/Maple-KimiTools-Motion.gif"); }
+  .mp.mp-kimi-skills.mp-animate, .mp.fa-kimi-skills.mp-animate { background-image: url("../Motion/Maple-KimiSkills-Motion.gif"); }
+  .mp.mp-kimi-workflow.mp-animate, .mp.fa-kimi-workflow.mp-animate { background-image: url("../Motion/Maple-KimiWorkflow-Motion.gif"); }
+  .mp.mp-kimi-memory.mp-animate, .mp.fa-kimi-memory.mp-animate { background-image: url("../Motion/Maple-KimiMemory-Motion.gif"); }
+  .mp.mp-kimi-files.mp-animate, .mp.fa-kimi-files.mp-animate { background-image: url("../Motion/Maple-KimiFiles-Motion.gif"); }
+  .mp.mp-kimi-goal.mp-animate, .mp.fa-kimi-goal.mp-animate, .mp.mp-kimi-goal-mode.mp-animate, .mp.fa-kimi-goal-mode.mp-animate { background-image: url("../Motion/Maple-KimiGoal-Motion.gif"); }
+  .mp.mp-kimi-design.mp-animate, .mp.fa-kimi-design.mp-animate { background-image: url("../Motion/Maple-KimiDesign-Motion.gif"); }
+  .mp.mp-kimi-slides.mp-animate, .mp.fa-kimi-slides.mp-animate, .mp.mp-kimi-ppt.mp-animate, .mp.fa-kimi-ppt.mp-animate { background-image: url("../Motion/Maple-KimiSlides-Motion.gif"); }
+  .mp.mp-kimi-sheets.mp-animate, .mp.fa-kimi-sheets.mp-animate, .mp.mp-kimi-spreadsheets.mp-animate, .mp.fa-kimi-spreadsheets.mp-animate { background-image: url("../Motion/Maple-KimiSheets-Motion.gif"); }
+  .mp.mp-kimi-docs.mp-animate, .mp.fa-kimi-docs.mp-animate, .mp.mp-kimi-documents.mp-animate, .mp.fa-kimi-documents.mp-animate { background-image: url("../Motion/Maple-KimiDocs-Motion.gif"); }
+  .mp.mp-kimi-websites.mp-animate, .mp.fa-kimi-websites.mp-animate, .mp.mp-kimi-web.mp-animate, .mp.fa-kimi-web.mp-animate { background-image: url("../Motion/Maple-KimiWebsites-Motion.gif"); }
+  .mp.mp-kimi-image.mp-animate, .mp.fa-kimi-image.mp-animate { background-image: url("../Motion/Maple-KimiImage-Motion.gif"); }
+  .mp.mp-kimi-audio.mp-animate, .mp.fa-kimi-audio.mp-animate { background-image: url("../Motion/Maple-KimiAudio-Motion.gif"); }
+  .mp.mp-kimi-video.mp-animate, .mp.fa-kimi-video.mp-animate { background-image: url("../Motion/Maple-KimiVideo-Motion.gif"); }
+  .mp.mp-kimi-writer.mp-animate, .mp.fa-kimi-writer.mp-animate { background-image: url("../Motion/Maple-KimiWriter-Motion.gif"); }
+  .mp.mp-kimi-translate.mp-animate, .mp.fa-kimi-translate.mp-animate { background-image: url("../Motion/Maple-KimiTranslate-Motion.gif"); }
+  .mp.mp-kimi-pdf.mp-animate, .mp.fa-kimi-pdf.mp-animate { background-image: url("../Motion/Maple-KimiPDF-Motion.gif"); }
+  .mp.mp-kimi-search.mp-animate, .mp.fa-kimi-search.mp-animate { background-image: url("../Motion/Maple-KimiSearch-Motion.gif"); }
+  .mp.mp-dot-crown.mp-animate, .mp.fa-dot-crown.mp-animate, .mp.mp-crowned-dot.mp-animate, .mp.fa-crowned-dot.mp-animate, .mp.mp-chatgpt-dot.mp-animate, .mp.fa-chatgpt-dot.mp-animate { background-image: url("../Motion/Maple-DotCrown-Motion.gif"); }
+  .mp.mp-dot-inbox.mp-animate, .mp.fa-dot-inbox.mp-animate { background-image: url("../Motion/Maple-DotInbox-Motion.gif"); }
+  .mp.mp-dot-schedule.mp-animate, .mp.fa-dot-schedule.mp-animate { background-image: url("../Motion/Maple-DotSchedule-Motion.gif"); }
+  .mp.mp-dot-research.mp-animate, .mp.fa-dot-research.mp-animate { background-image: url("../Motion/Maple-DotResearch-Motion.gif"); }
+  .mp.mp-dot-writer.mp-animate, .mp.fa-dot-writer.mp-animate { background-image: url("../Motion/Maple-DotWriter-Motion.gif"); }
+  .mp.mp-dot-code.mp-animate, .mp.fa-dot-code.mp-animate { background-image: url("../Motion/Maple-DotCode-Motion.gif"); }
+  .mp.mp-dot-voice.mp-animate, .mp.fa-dot-voice.mp-animate { background-image: url("../Motion/Maple-DotVoice-Motion.gif"); }
+  .mp.mp-dot-alert.mp-animate, .mp.fa-dot-alert.mp-animate { background-image: url("../Motion/Maple-DotAlert-Motion.gif"); }
+  .mp.mp-dot-approved.mp-animate, .mp.fa-dot-approved.mp-animate { background-image: url("../Motion/Maple-DotApproved-Motion.gif"); }
+  .mp.mp-dot-sleep.mp-animate, .mp.fa-dot-sleep.mp-animate { background-image: url("../Motion/Maple-DotSleep-Motion.gif"); }
+  .mp.mp-herdr.mp-animate, .mp.fa-herdr.mp-animate { background-image: url("../Motion/Maple-Herdr-Motion.gif"); }
+  .mp.mp-herdr-terminal.mp-animate, .mp.fa-herdr-terminal.mp-animate { background-image: url("../Motion/Maple-HerdrTerminal-Motion.gif"); }
+  .mp.mp-herdr-agents.mp-animate, .mp.fa-herdr-agents.mp-animate { background-image: url("../Motion/Maple-HerdrAgents-Motion.gif"); }
+  .mp.mp-herdr-alert.mp-animate, .mp.fa-herdr-alert.mp-animate, .mp.mp-herdr-blocked.mp-animate, .mp.fa-herdr-blocked.mp-animate { background-image: url("../Motion/Maple-HerdrAlert-Motion.gif"); }
   .mp.mp-developer.mp-animate, .mp.fa-developer.mp-animate { background-image: url("../Motion/Maple-Developer-Motion.gif"); }
   .mp.mp-github.mp-animate, .mp.fa-github.mp-animate, .mp.mp-git-hub.mp-animate, .mp.fa-git-hub.mp-animate { background-image: url("../Motion/Maple-GitHub-Motion.gif"); }
   .mp.mp-ruby.mp-animate, .mp.fa-ruby.mp-animate { background-image: url("../Motion/Maple-Ruby-Motion.gif"); }
@@ -74,6 +158,10 @@
   .mp.mp-hatchbox.mp-animate, .mp.fa-hatchbox.mp-animate { background-image: url("../Motion/Maple-Hatchbox-Motion.gif"); }
   .mp.mp-aws.mp-animate, .mp.fa-aws.mp-animate, .mp.mp-amazon-web-services.mp-animate, .mp.fa-amazon-web-services.mp-animate { background-image: url("../Motion/Maple-AWS-Motion.gif"); }
   .mp.mp-postgresql.mp-animate, .mp.fa-postgresql.mp-animate, .mp.mp-postgres.mp-animate, .mp.fa-postgres.mp-animate, .mp.mp-postgre-sql.mp-animate, .mp.fa-postgre-sql.mp-animate { background-image: url("../Motion/Maple-PostgreSQL-Motion.gif"); }
+  .mp.mp-tailscale.mp-animate, .mp.fa-tailscale.mp-animate { background-image: url("../Motion/Maple-Tailscale-Motion.gif"); }
+  .mp.mp-tailscale-mesh.mp-animate, .mp.fa-tailscale-mesh.mp-animate, .mp.mp-tailnet.mp-animate, .mp.fa-tailnet.mp-animate { background-image: url("../Motion/Maple-TailscaleMesh-Motion.gif"); }
+  .mp.mp-tailscale-exit.mp-animate, .mp.fa-tailscale-exit.mp-animate, .mp.mp-tailscale-exit-node.mp-animate, .mp.fa-tailscale-exit-node.mp-animate { background-image: url("../Motion/Maple-TailscaleExit-Motion.gif"); }
+  .mp.mp-tailscale-lock.mp-animate, .mp.fa-tailscale-lock.mp-animate { background-image: url("../Motion/Maple-TailscaleLock-Motion.gif"); }
   .mp.mp-browser.mp-animate, .mp.fa-browser.mp-animate { background-image: url("../Motion/Maple-Browser-Motion.gif"); }
   .mp.mp-dns.mp-animate, .mp.fa-dns.mp-animate { background-image: url("../Motion/Maple-DNS-Motion.gif"); }
   .mp.mp-router.mp-animate, .mp.fa-router.mp-animate { background-image: url("../Motion/Maple-Router-Motion.gif"); }

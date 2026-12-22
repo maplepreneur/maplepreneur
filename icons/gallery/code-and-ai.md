@@ -2,9 +2,9 @@
 
 # Code and AI
 
-**32 icons** · **32 loops**
+**118 icons** · **116 loops**
 
-[AI assistants](#ai-assistants) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools)
+[AI assistants](#ai-assistants) · [Grok Bot automation](#grok-bot-automation) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools)
 
 ## AI assistants
 
@@ -20,6 +20,127 @@
 | [<img src="../PNG/Maple-GrokBot.png" alt="Grok Bot" width="64" height="64">](../PNG/Maple-GrokBot.png) | Grok Bot | [PNG](../PNG/Maple-GrokBot.png) · [SVG](../SVG/Maple-GrokBot.svg) | [GIF](../Motion/Maple-GrokBot-Motion.gif) |
 | [<img src="../PNG/Maple-Kimi.png" alt="Kimi AI" width="64" height="64">](../PNG/Maple-Kimi.png) | Kimi AI | [PNG](../PNG/Maple-Kimi.png) · [SVG](../SVG/Maple-Kimi.svg) | [GIF](../Motion/Maple-Kimi-Motion.gif) |
 | [<img src="../PNG/Maple-Moonshot.png" alt="Moonshot AI" width="64" height="64">](../PNG/Maple-Moonshot.png) | Moonshot AI | [PNG](../PNG/Maple-Moonshot.png) · [SVG](../SVG/Maple-Moonshot.svg) | [GIF](../Motion/Maple-Moonshot-Motion.gif) |
+
+## Grok Bot automation
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-GrokBotMorning.png" alt="Grok Bot · Morning digest" width="64" height="64">](../PNG/Maple-GrokBotMorning.png) | Grok Bot · Morning digest | [PNG](../PNG/Maple-GrokBotMorning.png) · [SVG](../SVG/Maple-GrokBotMorning.svg) | [GIF](../Motion/Maple-GrokBotMorning-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotNight.png" alt="Grok Bot · Overnight run" width="64" height="64">](../PNG/Maple-GrokBotNight.png) | Grok Bot · Overnight run | [PNG](../PNG/Maple-GrokBotNight.png) · [SVG](../SVG/Maple-GrokBotNight.svg) | [GIF](../Motion/Maple-GrokBotNight-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotInbox.png" alt="Grok Bot · Inbox triage" width="64" height="64">](../PNG/Maple-GrokBotInbox.png) | Grok Bot · Inbox triage | [PNG](../PNG/Maple-GrokBotInbox.png) · [SVG](../SVG/Maple-GrokBotInbox.svg) | [GIF](../Motion/Maple-GrokBotInbox-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotSchedule.png" alt="Grok Bot · Schedule" width="64" height="64">](../PNG/Maple-GrokBotSchedule.png) | Grok Bot · Schedule | [PNG](../PNG/Maple-GrokBotSchedule.png) · [SVG](../SVG/Maple-GrokBotSchedule.svg) | [GIF](../Motion/Maple-GrokBotSchedule-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotTasks.png" alt="Grok Bot · Task list" width="64" height="64">](../PNG/Maple-GrokBotTasks.png) | Grok Bot · Task list | [PNG](../PNG/Maple-GrokBotTasks.png) · [SVG](../SVG/Maple-GrokBotTasks.svg) | [GIF](../Motion/Maple-GrokBotTasks-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotSearch.png" alt="Grok Bot · Research" width="64" height="64">](../PNG/Maple-GrokBotSearch.png) | Grok Bot · Research | [PNG](../PNG/Maple-GrokBotSearch.png) · [SVG](../SVG/Maple-GrokBotSearch.svg) | [GIF](../Motion/Maple-GrokBotSearch-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotWriter.png" alt="Grok Bot · Drafting" width="64" height="64">](../PNG/Maple-GrokBotWriter.png) | Grok Bot · Drafting | [PNG](../PNG/Maple-GrokBotWriter.png) · [SVG](../SVG/Maple-GrokBotWriter.svg) | [GIF](../Motion/Maple-GrokBotWriter-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotVoice.png" alt="Grok Bot · Voice agent" width="64" height="64">](../PNG/Maple-GrokBotVoice.png) | Grok Bot · Voice agent | [PNG](../PNG/Maple-GrokBotVoice.png) · [SVG](../SVG/Maple-GrokBotVoice.svg) | [GIF](../Motion/Maple-GrokBotVoice-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotReminder.png" alt="Grok Bot · Reminder" width="64" height="64">](../PNG/Maple-GrokBotReminder.png) | Grok Bot · Reminder | [PNG](../PNG/Maple-GrokBotReminder.png) · [SVG](../SVG/Maple-GrokBotReminder.svg) | [GIF](../Motion/Maple-GrokBotReminder-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotCode.png" alt="Grok Bot · Coding" width="64" height="64">](../PNG/Maple-GrokBotCode.png) | Grok Bot · Coding | [PNG](../PNG/Maple-GrokBotCode.png) · [SVG](../SVG/Maple-GrokBotCode.svg) | [GIF](../Motion/Maple-GrokBotCode-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotBrowser.png" alt="Grok Bot · Browser agent" width="64" height="64">](../PNG/Maple-GrokBotBrowser.png) | Grok Bot · Browser agent | [PNG](../PNG/Maple-GrokBotBrowser.png) · [SVG](../SVG/Maple-GrokBotBrowser.svg) | [GIF](../Motion/Maple-GrokBotBrowser-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotMagic.png" alt="Grok Bot · Workflow wizard" width="64" height="64">](../PNG/Maple-GrokBotMagic.png) | Grok Bot · Workflow wizard | [PNG](../PNG/Maple-GrokBotMagic.png) · [SVG](../SVG/Maple-GrokBotMagic.svg) | [GIF](../Motion/Maple-GrokBotMagic-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotRepair.png" alt="Grok Bot · Troubleshooting" width="64" height="64">](../PNG/Maple-GrokBotRepair.png) | Grok Bot · Troubleshooting | [PNG](../PNG/Maple-GrokBotRepair.png) · [SVG](../SVG/Maple-GrokBotRepair.svg) | [GIF](../Motion/Maple-GrokBotRepair-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotKey.png" alt="Grok Bot · Permissions" width="64" height="64">](../PNG/Maple-GrokBotKey.png) | Grok Bot · Permissions | [PNG](../PNG/Maple-GrokBotKey.png) · [SVG](../SVG/Maple-GrokBotKey.svg) | [GIF](../Motion/Maple-GrokBotKey-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotGuard.png" alt="Grok Bot · Safety check" width="64" height="64">](../PNG/Maple-GrokBotGuard.png) | Grok Bot · Safety check | [PNG](../PNG/Maple-GrokBotGuard.png) · [SVG](../SVG/Maple-GrokBotGuard.svg) | [GIF](../Motion/Maple-GrokBotGuard-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotLaunch.png" alt="Grok Bot · Deployment" width="64" height="64">](../PNG/Maple-GrokBotLaunch.png) | Grok Bot · Deployment | [PNG](../PNG/Maple-GrokBotLaunch.png) · [SVG](../SVG/Maple-GrokBotLaunch.svg) | [GIF](../Motion/Maple-GrokBotLaunch-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotSignal.png" alt="Grok Bot · Webhook listener" width="64" height="64">](../PNG/Maple-GrokBotSignal.png) | Grok Bot · Webhook listener | [PNG](../PNG/Maple-GrokBotSignal.png) · [SVG](../SVG/Maple-GrokBotSignal.svg) | [GIF](../Motion/Maple-GrokBotSignal-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotTravel.png" alt="Grok Bot · Travel planner" width="64" height="64">](../PNG/Maple-GrokBotTravel.png) | Grok Bot · Travel planner | [PNG](../PNG/Maple-GrokBotTravel.png) · [SVG](../SVG/Maple-GrokBotTravel.svg) | [GIF](../Motion/Maple-GrokBotTravel-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotSuccess.png" alt="Grok Bot · Run complete" width="64" height="64">](../PNG/Maple-GrokBotSuccess.png) | Grok Bot · Run complete | [PNG](../PNG/Maple-GrokBotSuccess.png) · [SVG](../SVG/Maple-GrokBotSuccess.svg) | [GIF](../Motion/Maple-GrokBotSuccess-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotBug.png" alt="Grok Bot · Bug report" width="64" height="64">](../PNG/Maple-GrokBotBug.png) | Grok Bot · Bug report | [PNG](../PNG/Maple-GrokBotBug.png) · [SVG](../SVG/Maple-GrokBotBug.svg) | [GIF](../Motion/Maple-GrokBotBug-Motion.gif) |
+
+## Kimi automation
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-KimiClaw.png" alt="Kimi Claw" width="64" height="64">](../PNG/Maple-KimiClaw.png) | Kimi Claw | [PNG](../PNG/Maple-KimiClaw.png) · [SVG](../SVG/Maple-KimiClaw.svg) | — |
+| [<img src="../PNG/Maple-KimiMascot.png" alt="Kimi mascot" width="64" height="64">](../PNG/Maple-KimiMascot.png) | Kimi mascot | [PNG](../PNG/Maple-KimiMascot.png) · [SVG](../SVG/Maple-KimiMascot.svg) | — |
+| [<img src="../PNG/Maple-KimiAI.png" alt="Kimi AI mark" width="64" height="64">](../PNG/Maple-KimiAI.png) | Kimi AI mark | [PNG](../PNG/Maple-KimiAI.png) · [SVG](../SVG/Maple-KimiAI.svg) | [GIF](../Motion/Maple-KimiAI-Motion.gif) |
+| [<img src="../PNG/Maple-KimiCode.png" alt="Kimi Code" width="64" height="64">](../PNG/Maple-KimiCode.png) | Kimi Code | [PNG](../PNG/Maple-KimiCode.png) · [SVG](../SVG/Maple-KimiCode.svg) | [GIF](../Motion/Maple-KimiCode-Motion.gif) |
+| [<img src="../PNG/Maple-KimiResearch.png" alt="Kimi research" width="64" height="64">](../PNG/Maple-KimiResearch.png) | Kimi research | [PNG](../PNG/Maple-KimiResearch.png) · [SVG](../SVG/Maple-KimiResearch.svg) | [GIF](../Motion/Maple-KimiResearch-Motion.gif) |
+| [<img src="../PNG/Maple-KimiSchedule.png" alt="Kimi schedule" width="64" height="64">](../PNG/Maple-KimiSchedule.png) | Kimi schedule | [PNG](../PNG/Maple-KimiSchedule.png) · [SVG](../SVG/Maple-KimiSchedule.svg) | [GIF](../Motion/Maple-KimiSchedule-Motion.gif) |
+| [<img src="../PNG/Maple-KimiInbox.png" alt="Kimi inbox" width="64" height="64">](../PNG/Maple-KimiInbox.png) | Kimi inbox | [PNG](../PNG/Maple-KimiInbox.png) · [SVG](../SVG/Maple-KimiInbox.svg) | [GIF](../Motion/Maple-KimiInbox-Motion.gif) |
+| [<img src="../PNG/Maple-KimiSwarm.png" alt="Kimi agent swarm" width="64" height="64">](../PNG/Maple-KimiSwarm.png) | Kimi agent swarm | [PNG](../PNG/Maple-KimiSwarm.png) · [SVG](../SVG/Maple-KimiSwarm.svg) | [GIF](../Motion/Maple-KimiSwarm-Motion.gif) |
+
+## Kimi mascot
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-KimiOrb.png" alt="Kimi orb" width="64" height="64">](../PNG/Maple-KimiOrb.png) | Kimi orb | [PNG](../PNG/Maple-KimiOrb.png) · [SVG](../SVG/Maple-KimiOrb.svg) | [GIF](../Motion/Maple-KimiOrb-Motion.gif) |
+| [<img src="../PNG/Maple-KimiTilt.png" alt="Kimi tilt" width="64" height="64">](../PNG/Maple-KimiTilt.png) | Kimi tilt | [PNG](../PNG/Maple-KimiTilt.png) · [SVG](../SVG/Maple-KimiTilt.svg) | [GIF](../Motion/Maple-KimiTilt-Motion.gif) |
+| [<img src="../PNG/Maple-KimiCoffee.png" alt="Kimi coffee" width="64" height="64">](../PNG/Maple-KimiCoffee.png) | Kimi coffee | [PNG](../PNG/Maple-KimiCoffee.png) · [SVG](../SVG/Maple-KimiCoffee.svg) | [GIF](../Motion/Maple-KimiCoffee-Motion.gif) |
+| [<img src="../PNG/Maple-KimiSleep.png" alt="Kimi sleep" width="64" height="64">](../PNG/Maple-KimiSleep.png) | Kimi sleep | [PNG](../PNG/Maple-KimiSleep.png) · [SVG](../SVG/Maple-KimiSleep.svg) | [GIF](../Motion/Maple-KimiSleep-Motion.gif) |
+| [<img src="../PNG/Maple-KimiLaptop.png" alt="Kimi laptop" width="64" height="64">](../PNG/Maple-KimiLaptop.png) | Kimi laptop | [PNG](../PNG/Maple-KimiLaptop.png) · [SVG](../SVG/Maple-KimiLaptop.svg) | [GIF](../Motion/Maple-KimiLaptop-Motion.gif) |
+| [<img src="../PNG/Maple-KimiTasks.png" alt="Kimi tasks" width="64" height="64">](../PNG/Maple-KimiTasks.png) | Kimi tasks | [PNG](../PNG/Maple-KimiTasks.png) · [SVG](../SVG/Maple-KimiTasks.svg) | [GIF](../Motion/Maple-KimiTasks-Motion.gif) |
+| [<img src="../PNG/Maple-KimiReading.png" alt="Kimi reading" width="64" height="64">](../PNG/Maple-KimiReading.png) | Kimi reading | [PNG](../PNG/Maple-KimiReading.png) · [SVG](../SVG/Maple-KimiReading.svg) | [GIF](../Motion/Maple-KimiReading-Motion.gif) |
+| [<img src="../PNG/Maple-KimiThinking.png" alt="Kimi thinking" width="64" height="64">](../PNG/Maple-KimiThinking.png) | Kimi thinking | [PNG](../PNG/Maple-KimiThinking.png) · [SVG](../SVG/Maple-KimiThinking.svg) | [GIF](../Motion/Maple-KimiThinking-Motion.gif) |
+| [<img src="../PNG/Maple-KimiHappy.png" alt="Kimi happy" width="64" height="64">](../PNG/Maple-KimiHappy.png) | Kimi happy | [PNG](../PNG/Maple-KimiHappy.png) · [SVG](../SVG/Maple-KimiHappy.svg) | [GIF](../Motion/Maple-KimiHappy-Motion.gif) |
+| [<img src="../PNG/Maple-KimiFocus.png" alt="Kimi focus" width="64" height="64">](../PNG/Maple-KimiFocus.png) | Kimi focus | [PNG](../PNG/Maple-KimiFocus.png) · [SVG](../SVG/Maple-KimiFocus.svg) | [GIF](../Motion/Maple-KimiFocus-Motion.gif) |
+| [<img src="../PNG/Maple-KimiHeadset.png" alt="Kimi headset" width="64" height="64">](../PNG/Maple-KimiHeadset.png) | Kimi headset | [PNG](../PNG/Maple-KimiHeadset.png) · [SVG](../SVG/Maple-KimiHeadset.svg) | [GIF](../Motion/Maple-KimiHeadset-Motion.gif) |
+| [<img src="../PNG/Maple-KimiPlanner.png" alt="Kimi planner" width="64" height="64">](../PNG/Maple-KimiPlanner.png) | Kimi planner | [PNG](../PNG/Maple-KimiPlanner.png) · [SVG](../SVG/Maple-KimiPlanner.svg) | [GIF](../Motion/Maple-KimiPlanner-Motion.gif) |
+| [<img src="../PNG/Maple-KimiMail.png" alt="Kimi mail" width="64" height="64">](../PNG/Maple-KimiMail.png) | Kimi mail | [PNG](../PNG/Maple-KimiMail.png) · [SVG](../SVG/Maple-KimiMail.svg) | [GIF](../Motion/Maple-KimiMail-Motion.gif) |
+| [<img src="../PNG/Maple-KimiArtist.png" alt="Kimi artist" width="64" height="64">](../PNG/Maple-KimiArtist.png) | Kimi artist | [PNG](../PNG/Maple-KimiArtist.png) · [SVG](../SVG/Maple-KimiArtist.svg) | [GIF](../Motion/Maple-KimiArtist-Motion.gif) |
+| [<img src="../PNG/Maple-KimiDebug.png" alt="Kimi debugging" width="64" height="64">](../PNG/Maple-KimiDebug.png) | Kimi debugging | [PNG](../PNG/Maple-KimiDebug.png) · [SVG](../SVG/Maple-KimiDebug.svg) | [GIF](../Motion/Maple-KimiDebug-Motion.gif) |
+| [<img src="../PNG/Maple-KimiRocket.png" alt="Kimi rocket" width="64" height="64">](../PNG/Maple-KimiRocket.png) | Kimi rocket | [PNG](../PNG/Maple-KimiRocket.png) · [SVG](../SVG/Maple-KimiRocket.svg) | [GIF](../Motion/Maple-KimiRocket-Motion.gif) |
+| [<img src="../PNG/Maple-KimiWizard.png" alt="Kimi wizard" width="64" height="64">](../PNG/Maple-KimiWizard.png) | Kimi wizard | [PNG](../PNG/Maple-KimiWizard.png) · [SVG](../SVG/Maple-KimiWizard.svg) | [GIF](../Motion/Maple-KimiWizard-Motion.gif) |
+| [<img src="../PNG/Maple-KimiChef.png" alt="Kimi chef" width="64" height="64">](../PNG/Maple-KimiChef.png) | Kimi chef | [PNG](../PNG/Maple-KimiChef.png) · [SVG](../SVG/Maple-KimiChef.svg) | [GIF](../Motion/Maple-KimiChef-Motion.gif) |
+| [<img src="../PNG/Maple-KimiMusic.png" alt="Kimi music" width="64" height="64">](../PNG/Maple-KimiMusic.png) | Kimi music | [PNG](../PNG/Maple-KimiMusic.png) · [SVG](../SVG/Maple-KimiMusic.svg) | [GIF](../Motion/Maple-KimiMusic-Motion.gif) |
+| [<img src="../PNG/Maple-KimiDone.png" alt="Kimi task complete" width="64" height="64">](../PNG/Maple-KimiDone.png) | Kimi task complete | [PNG](../PNG/Maple-KimiDone.png) · [SVG](../SVG/Maple-KimiDone.svg) | [GIF](../Motion/Maple-KimiDone-Motion.gif) |
+
+## Kimi desktop and coding
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-KimiDesktop.png" alt="Kimi Work desktop" width="64" height="64">](../PNG/Maple-KimiDesktop.png) | Kimi Work desktop | [PNG](../PNG/Maple-KimiDesktop.png) · [SVG](../SVG/Maple-KimiDesktop.svg) | [GIF](../Motion/Maple-KimiDesktop-Motion.gif) |
+| [<img src="../PNG/Maple-KimiMobile.png" alt="Kimi mobile" width="64" height="64">](../PNG/Maple-KimiMobile.png) | Kimi mobile | [PNG](../PNG/Maple-KimiMobile.png) · [SVG](../SVG/Maple-KimiMobile.svg) | [GIF](../Motion/Maple-KimiMobile-Motion.gif) |
+| [<img src="../PNG/Maple-KimiChat.png" alt="Kimi chat" width="64" height="64">](../PNG/Maple-KimiChat.png) | Kimi chat | [PNG](../PNG/Maple-KimiChat.png) · [SVG](../SVG/Maple-KimiChat.svg) | [GIF](../Motion/Maple-KimiChat-Motion.gif) |
+| [<img src="../PNG/Maple-KimiCLI.png" alt="Kimi CLI" width="64" height="64">](../PNG/Maple-KimiCLI.png) | Kimi CLI | [PNG](../PNG/Maple-KimiCLI.png) · [SVG](../SVG/Maple-KimiCLI.svg) | [GIF](../Motion/Maple-KimiCLI-Motion.gif) |
+| [<img src="../PNG/Maple-KimiIDE.png" alt="Kimi IDE" width="64" height="64">](../PNG/Maple-KimiIDE.png) | Kimi IDE | [PNG](../PNG/Maple-KimiIDE.png) · [SVG](../SVG/Maple-KimiIDE.svg) | [GIF](../Motion/Maple-KimiIDE-Motion.gif) |
+| [<img src="../PNG/Maple-KimiAPI.png" alt="Kimi API" width="64" height="64">](../PNG/Maple-KimiAPI.png) | Kimi API | [PNG](../PNG/Maple-KimiAPI.png) · [SVG](../SVG/Maple-KimiAPI.svg) | [GIF](../Motion/Maple-KimiAPI-Motion.gif) |
+| [<img src="../PNG/Maple-KimiTools.png" alt="Kimi MCP tools" width="64" height="64">](../PNG/Maple-KimiTools.png) | Kimi MCP tools | [PNG](../PNG/Maple-KimiTools.png) · [SVG](../SVG/Maple-KimiTools.svg) | [GIF](../Motion/Maple-KimiTools-Motion.gif) |
+| [<img src="../PNG/Maple-KimiSkills.png" alt="Kimi skills" width="64" height="64">](../PNG/Maple-KimiSkills.png) | Kimi skills | [PNG](../PNG/Maple-KimiSkills.png) · [SVG](../SVG/Maple-KimiSkills.svg) | [GIF](../Motion/Maple-KimiSkills-Motion.gif) |
+| [<img src="../PNG/Maple-KimiWorkflow.png" alt="Kimi workflow" width="64" height="64">](../PNG/Maple-KimiWorkflow.png) | Kimi workflow | [PNG](../PNG/Maple-KimiWorkflow.png) · [SVG](../SVG/Maple-KimiWorkflow.svg) | [GIF](../Motion/Maple-KimiWorkflow-Motion.gif) |
+| [<img src="../PNG/Maple-KimiMemory.png" alt="Kimi memory" width="64" height="64">](../PNG/Maple-KimiMemory.png) | Kimi memory | [PNG](../PNG/Maple-KimiMemory.png) · [SVG](../SVG/Maple-KimiMemory.svg) | [GIF](../Motion/Maple-KimiMemory-Motion.gif) |
+| [<img src="../PNG/Maple-KimiFiles.png" alt="Kimi files" width="64" height="64">](../PNG/Maple-KimiFiles.png) | Kimi files | [PNG](../PNG/Maple-KimiFiles.png) · [SVG](../SVG/Maple-KimiFiles.svg) | [GIF](../Motion/Maple-KimiFiles-Motion.gif) |
+| [<img src="../PNG/Maple-KimiGoal.png" alt="Kimi Goal mode" width="64" height="64">](../PNG/Maple-KimiGoal.png) | Kimi Goal mode | [PNG](../PNG/Maple-KimiGoal.png) · [SVG](../SVG/Maple-KimiGoal.svg) | [GIF](../Motion/Maple-KimiGoal-Motion.gif) |
+
+## Kimi design and documents
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-KimiDesign.png" alt="Kimi Design" width="64" height="64">](../PNG/Maple-KimiDesign.png) | Kimi Design | [PNG](../PNG/Maple-KimiDesign.png) · [SVG](../SVG/Maple-KimiDesign.svg) | [GIF](../Motion/Maple-KimiDesign-Motion.gif) |
+| [<img src="../PNG/Maple-KimiSlides.png" alt="Kimi Slides" width="64" height="64">](../PNG/Maple-KimiSlides.png) | Kimi Slides | [PNG](../PNG/Maple-KimiSlides.png) · [SVG](../SVG/Maple-KimiSlides.svg) | [GIF](../Motion/Maple-KimiSlides-Motion.gif) |
+| [<img src="../PNG/Maple-KimiSheets.png" alt="Kimi Sheets" width="64" height="64">](../PNG/Maple-KimiSheets.png) | Kimi Sheets | [PNG](../PNG/Maple-KimiSheets.png) · [SVG](../SVG/Maple-KimiSheets.svg) | [GIF](../Motion/Maple-KimiSheets-Motion.gif) |
+| [<img src="../PNG/Maple-KimiDocs.png" alt="Kimi Docs" width="64" height="64">](../PNG/Maple-KimiDocs.png) | Kimi Docs | [PNG](../PNG/Maple-KimiDocs.png) · [SVG](../SVG/Maple-KimiDocs.svg) | [GIF](../Motion/Maple-KimiDocs-Motion.gif) |
+| [<img src="../PNG/Maple-KimiWebsites.png" alt="Kimi Websites" width="64" height="64">](../PNG/Maple-KimiWebsites.png) | Kimi Websites | [PNG](../PNG/Maple-KimiWebsites.png) · [SVG](../SVG/Maple-KimiWebsites.svg) | [GIF](../Motion/Maple-KimiWebsites-Motion.gif) |
+| [<img src="../PNG/Maple-KimiImage.png" alt="Kimi Image" width="64" height="64">](../PNG/Maple-KimiImage.png) | Kimi Image | [PNG](../PNG/Maple-KimiImage.png) · [SVG](../SVG/Maple-KimiImage.svg) | [GIF](../Motion/Maple-KimiImage-Motion.gif) |
+| [<img src="../PNG/Maple-KimiAudio.png" alt="Kimi Audio" width="64" height="64">](../PNG/Maple-KimiAudio.png) | Kimi Audio | [PNG](../PNG/Maple-KimiAudio.png) · [SVG](../SVG/Maple-KimiAudio.svg) | [GIF](../Motion/Maple-KimiAudio-Motion.gif) |
+| [<img src="../PNG/Maple-KimiVideo.png" alt="Kimi Video" width="64" height="64">](../PNG/Maple-KimiVideo.png) | Kimi Video | [PNG](../PNG/Maple-KimiVideo.png) · [SVG](../SVG/Maple-KimiVideo.svg) | [GIF](../Motion/Maple-KimiVideo-Motion.gif) |
+| [<img src="../PNG/Maple-KimiWriter.png" alt="Kimi Writer" width="64" height="64">](../PNG/Maple-KimiWriter.png) | Kimi Writer | [PNG](../PNG/Maple-KimiWriter.png) · [SVG](../SVG/Maple-KimiWriter.svg) | [GIF](../Motion/Maple-KimiWriter-Motion.gif) |
+| [<img src="../PNG/Maple-KimiTranslate.png" alt="Kimi Translate" width="64" height="64">](../PNG/Maple-KimiTranslate.png) | Kimi Translate | [PNG](../PNG/Maple-KimiTranslate.png) · [SVG](../SVG/Maple-KimiTranslate.svg) | [GIF](../Motion/Maple-KimiTranslate-Motion.gif) |
+| [<img src="../PNG/Maple-KimiPDF.png" alt="Kimi PDF" width="64" height="64">](../PNG/Maple-KimiPDF.png) | Kimi PDF | [PNG](../PNG/Maple-KimiPDF.png) · [SVG](../SVG/Maple-KimiPDF.svg) | [GIF](../Motion/Maple-KimiPDF-Motion.gif) |
+| [<img src="../PNG/Maple-KimiSearch.png" alt="Kimi Search" width="64" height="64">](../PNG/Maple-KimiSearch.png) | Kimi Search | [PNG](../PNG/Maple-KimiSearch.png) · [SVG](../SVG/Maple-KimiSearch.svg) | [GIF](../Motion/Maple-KimiSearch-Motion.gif) |
+
+## Dot automation
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-DotCrown.png" alt="Crowned Dot" width="64" height="64">](../PNG/Maple-DotCrown.png) | Crowned Dot | [PNG](../PNG/Maple-DotCrown.png) · [SVG](../SVG/Maple-DotCrown.svg) | [GIF](../Motion/Maple-DotCrown-Motion.gif) |
+| [<img src="../PNG/Maple-DotInbox.png" alt="Dot inbox" width="64" height="64">](../PNG/Maple-DotInbox.png) | Dot inbox | [PNG](../PNG/Maple-DotInbox.png) · [SVG](../SVG/Maple-DotInbox.svg) | [GIF](../Motion/Maple-DotInbox-Motion.gif) |
+| [<img src="../PNG/Maple-DotSchedule.png" alt="Dot schedule" width="64" height="64">](../PNG/Maple-DotSchedule.png) | Dot schedule | [PNG](../PNG/Maple-DotSchedule.png) · [SVG](../SVG/Maple-DotSchedule.svg) | [GIF](../Motion/Maple-DotSchedule-Motion.gif) |
+| [<img src="../PNG/Maple-DotResearch.png" alt="Dot research" width="64" height="64">](../PNG/Maple-DotResearch.png) | Dot research | [PNG](../PNG/Maple-DotResearch.png) · [SVG](../SVG/Maple-DotResearch.svg) | [GIF](../Motion/Maple-DotResearch-Motion.gif) |
+| [<img src="../PNG/Maple-DotWriter.png" alt="Dot writer" width="64" height="64">](../PNG/Maple-DotWriter.png) | Dot writer | [PNG](../PNG/Maple-DotWriter.png) · [SVG](../SVG/Maple-DotWriter.svg) | [GIF](../Motion/Maple-DotWriter-Motion.gif) |
+| [<img src="../PNG/Maple-DotCode.png" alt="Dot code" width="64" height="64">](../PNG/Maple-DotCode.png) | Dot code | [PNG](../PNG/Maple-DotCode.png) · [SVG](../SVG/Maple-DotCode.svg) | [GIF](../Motion/Maple-DotCode-Motion.gif) |
+| [<img src="../PNG/Maple-DotVoice.png" alt="Dot voice" width="64" height="64">](../PNG/Maple-DotVoice.png) | Dot voice | [PNG](../PNG/Maple-DotVoice.png) · [SVG](../SVG/Maple-DotVoice.svg) | [GIF](../Motion/Maple-DotVoice-Motion.gif) |
+| [<img src="../PNG/Maple-DotAlert.png" alt="Dot alert" width="64" height="64">](../PNG/Maple-DotAlert.png) | Dot alert | [PNG](../PNG/Maple-DotAlert.png) · [SVG](../SVG/Maple-DotAlert.svg) | [GIF](../Motion/Maple-DotAlert-Motion.gif) |
+| [<img src="../PNG/Maple-DotApproved.png" alt="Dot approved" width="64" height="64">](../PNG/Maple-DotApproved.png) | Dot approved | [PNG](../PNG/Maple-DotApproved.png) · [SVG](../SVG/Maple-DotApproved.svg) | [GIF](../Motion/Maple-DotApproved-Motion.gif) |
+| [<img src="../PNG/Maple-DotSleep.png" alt="Sleeping Dot" width="64" height="64">](../PNG/Maple-DotSleep.png) | Sleeping Dot | [PNG](../PNG/Maple-DotSleep.png) · [SVG](../SVG/Maple-DotSleep.svg) | [GIF](../Motion/Maple-DotSleep-Motion.gif) |
+
+## Herdr
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-Herdr.png" alt="Herdr" width="64" height="64">](../PNG/Maple-Herdr.png) | Herdr | [PNG](../PNG/Maple-Herdr.png) · [SVG](../SVG/Maple-Herdr.svg) | [GIF](../Motion/Maple-Herdr-Motion.gif) |
+| [<img src="../PNG/Maple-HerdrTerminal.png" alt="Herdr terminal" width="64" height="64">](../PNG/Maple-HerdrTerminal.png) | Herdr terminal | [PNG](../PNG/Maple-HerdrTerminal.png) · [SVG](../SVG/Maple-HerdrTerminal.svg) | [GIF](../Motion/Maple-HerdrTerminal-Motion.gif) |
+| [<img src="../PNG/Maple-HerdrAgents.png" alt="Herdr agents" width="64" height="64">](../PNG/Maple-HerdrAgents.png) | Herdr agents | [PNG](../PNG/Maple-HerdrAgents.png) · [SVG](../SVG/Maple-HerdrAgents.svg) | [GIF](../Motion/Maple-HerdrAgents-Motion.gif) |
+| [<img src="../PNG/Maple-HerdrAlert.png" alt="Herdr needs attention" width="64" height="64">](../PNG/Maple-HerdrAlert.png) | Herdr needs attention | [PNG](../PNG/Maple-HerdrAlert.png) · [SVG](../SVG/Maple-HerdrAlert.svg) | [GIF](../Motion/Maple-HerdrAlert-Motion.gif) |
 
 ## Programming
 

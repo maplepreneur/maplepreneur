@@ -44,11 +44,25 @@ def package(root, dest, *, controls_only=False, include_motion=False):
     print(dest, len(paths), 'files')
 
 
+def publish_picker(root, destination):
+    """Stage only the self-contained picker, with on-demand previews of published loops."""
+    base = 'https://raw.githubusercontent.com/maplepreneur/maplepreneur/main/icons/Motion'
+    with TemporaryDirectory() as directory:
+        output = Path(directory)
+        render(root, output, motion_dir=base)
+        destination.mkdir(parents=True, exist_ok=True)
+        (destination / '.nojekyll').touch()
+        (destination / 'index.html').write_bytes((output / 'index.html').read_bytes())
+
+
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('icons', type=Path)
     parser.add_argument('--offline', type=Path, help='also save a local ZIP with all the standard GIFs')
+    parser.add_argument('--pages', type=Path, help='stage the hosted picker in this GitHub Pages folder')
     args = parser.parse_args()
+    if args.pages:
+        publish_picker(args.icons, args.pages)
     package(args.icons, args.icons / 'web/Maplepreneur-UI.zip')
     package(args.icons, args.icons / 'web/Maplepreneur-Controls.zip', controls_only=True)
     if args.offline:

@@ -505,6 +505,901 @@
     "size": 32
   },
   {
+    "name": "GrokBotMorning",
+    "label": "Grok Bot · Morning digest",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-morning",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotNight",
+    "label": "Grok Bot · Overnight run",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-night",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotInbox",
+    "label": "Grok Bot · Inbox triage",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-inbox",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSchedule",
+    "label": "Grok Bot · Schedule",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-schedule",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTasks",
+    "label": "Grok Bot · Task list",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-tasks",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSearch",
+    "label": "Grok Bot · Research",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-search",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotWriter",
+    "label": "Grok Bot · Drafting",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-writer",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotVoice",
+    "label": "Grok Bot · Voice agent",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-voice",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotReminder",
+    "label": "Grok Bot · Reminder",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-reminder",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotCode",
+    "label": "Grok Bot · Coding",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-code",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotBrowser",
+    "label": "Grok Bot · Browser agent",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-browser",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotMagic",
+    "label": "Grok Bot · Workflow wizard",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-magic",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotRepair",
+    "label": "Grok Bot · Troubleshooting",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-repair",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotKey",
+    "label": "Grok Bot · Permissions",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-key",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotGuard",
+    "label": "Grok Bot · Safety check",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-guard",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotLaunch",
+    "label": "Grok Bot · Deployment",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-launch",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSignal",
+    "label": "Grok Bot · Webhook listener",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-signal",
+    "aliases": [
+      "grok-bot-webhook"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTravel",
+    "label": "Grok Bot · Travel planner",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-travel",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSuccess",
+    "label": "Grok Bot · Run complete",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-success",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotBug",
+    "label": "Grok Bot · Bug report",
+    "group": "Grok Bot automation",
+    "slug": "grok-bot-bug",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiClaw",
+    "label": "Kimi Claw",
+    "group": "Kimi automation",
+    "slug": "kimi-claw",
+    "aliases": [
+      "kimiclaw"
+    ],
+    "category": "Code and AI",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "KimiMascot",
+    "label": "Kimi mascot",
+    "group": "Kimi automation",
+    "slug": "kimi-mascot",
+    "aliases": [
+      "kim"
+    ],
+    "category": "Code and AI",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "KimiAI",
+    "label": "Kimi AI mark",
+    "group": "Kimi automation",
+    "slug": "kimi-ai-mark",
+    "aliases": [
+      "kimi-logo"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiCode",
+    "label": "Kimi Code",
+    "group": "Kimi automation",
+    "slug": "kimi-code",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiResearch",
+    "label": "Kimi research",
+    "group": "Kimi automation",
+    "slug": "kimi-research",
+    "aliases": [
+      "kimi-deep-research"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSchedule",
+    "label": "Kimi schedule",
+    "group": "Kimi automation",
+    "slug": "kimi-schedule",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiInbox",
+    "label": "Kimi inbox",
+    "group": "Kimi automation",
+    "slug": "kimi-inbox",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSwarm",
+    "label": "Kimi agent swarm",
+    "group": "Kimi automation",
+    "slug": "kimi-swarm",
+    "aliases": [
+      "kimi-agent-swarm"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiOrb",
+    "label": "Kimi orb",
+    "group": "Kimi mascot",
+    "slug": "kimi-orb",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiTilt",
+    "label": "Kimi tilt",
+    "group": "Kimi mascot",
+    "slug": "kimi-tilt",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiCoffee",
+    "label": "Kimi coffee",
+    "group": "Kimi mascot",
+    "slug": "kimi-coffee",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSleep",
+    "label": "Kimi sleep",
+    "group": "Kimi mascot",
+    "slug": "kimi-sleep",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiLaptop",
+    "label": "Kimi laptop",
+    "group": "Kimi mascot",
+    "slug": "kimi-laptop",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiTasks",
+    "label": "Kimi tasks",
+    "group": "Kimi mascot",
+    "slug": "kimi-tasks",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiReading",
+    "label": "Kimi reading",
+    "group": "Kimi mascot",
+    "slug": "kimi-reading",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiThinking",
+    "label": "Kimi thinking",
+    "group": "Kimi mascot",
+    "slug": "kimi-thinking",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiHappy",
+    "label": "Kimi happy",
+    "group": "Kimi mascot",
+    "slug": "kimi-happy",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiFocus",
+    "label": "Kimi focus",
+    "group": "Kimi mascot",
+    "slug": "kimi-focus",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiHeadset",
+    "label": "Kimi headset",
+    "group": "Kimi mascot",
+    "slug": "kimi-headset",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiPlanner",
+    "label": "Kimi planner",
+    "group": "Kimi mascot",
+    "slug": "kimi-planner",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiMail",
+    "label": "Kimi mail",
+    "group": "Kimi mascot",
+    "slug": "kimi-mail",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiArtist",
+    "label": "Kimi artist",
+    "group": "Kimi mascot",
+    "slug": "kimi-artist",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiDebug",
+    "label": "Kimi debugging",
+    "group": "Kimi mascot",
+    "slug": "kimi-debug",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiRocket",
+    "label": "Kimi rocket",
+    "group": "Kimi mascot",
+    "slug": "kimi-rocket",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiWizard",
+    "label": "Kimi wizard",
+    "group": "Kimi mascot",
+    "slug": "kimi-wizard",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiChef",
+    "label": "Kimi chef",
+    "group": "Kimi mascot",
+    "slug": "kimi-chef",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiMusic",
+    "label": "Kimi music",
+    "group": "Kimi mascot",
+    "slug": "kimi-music",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiDone",
+    "label": "Kimi task complete",
+    "group": "Kimi mascot",
+    "slug": "kimi-done",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiDesktop",
+    "label": "Kimi Work desktop",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-desktop",
+    "aliases": [
+      "kimi-work"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiMobile",
+    "label": "Kimi mobile",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-mobile",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiChat",
+    "label": "Kimi chat",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-chat",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiCLI",
+    "label": "Kimi CLI",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-cli",
+    "aliases": [
+      "kimi-code-cli"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiIDE",
+    "label": "Kimi IDE",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-ide",
+    "aliases": [
+      "kimi-vscode"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiAPI",
+    "label": "Kimi API",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-api",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiTools",
+    "label": "Kimi MCP tools",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-tools",
+    "aliases": [
+      "kimi-mcp"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSkills",
+    "label": "Kimi skills",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-skills",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiWorkflow",
+    "label": "Kimi workflow",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-workflow",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiMemory",
+    "label": "Kimi memory",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-memory",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiFiles",
+    "label": "Kimi files",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-files",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiGoal",
+    "label": "Kimi Goal mode",
+    "group": "Kimi desktop and coding",
+    "slug": "kimi-goal",
+    "aliases": [
+      "kimi-goal-mode"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiDesign",
+    "label": "Kimi Design",
+    "group": "Kimi design and documents",
+    "slug": "kimi-design",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSlides",
+    "label": "Kimi Slides",
+    "group": "Kimi design and documents",
+    "slug": "kimi-slides",
+    "aliases": [
+      "kimi-ppt"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSheets",
+    "label": "Kimi Sheets",
+    "group": "Kimi design and documents",
+    "slug": "kimi-sheets",
+    "aliases": [
+      "kimi-spreadsheets"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiDocs",
+    "label": "Kimi Docs",
+    "group": "Kimi design and documents",
+    "slug": "kimi-docs",
+    "aliases": [
+      "kimi-documents"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiWebsites",
+    "label": "Kimi Websites",
+    "group": "Kimi design and documents",
+    "slug": "kimi-websites",
+    "aliases": [
+      "kimi-web"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiImage",
+    "label": "Kimi Image",
+    "group": "Kimi design and documents",
+    "slug": "kimi-image",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiAudio",
+    "label": "Kimi Audio",
+    "group": "Kimi design and documents",
+    "slug": "kimi-audio",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiVideo",
+    "label": "Kimi Video",
+    "group": "Kimi design and documents",
+    "slug": "kimi-video",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiWriter",
+    "label": "Kimi Writer",
+    "group": "Kimi design and documents",
+    "slug": "kimi-writer",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiTranslate",
+    "label": "Kimi Translate",
+    "group": "Kimi design and documents",
+    "slug": "kimi-translate",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiPDF",
+    "label": "Kimi PDF",
+    "group": "Kimi design and documents",
+    "slug": "kimi-pdf",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSearch",
+    "label": "Kimi Search",
+    "group": "Kimi design and documents",
+    "slug": "kimi-search",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DotCrown",
+    "label": "Crowned Dot",
+    "group": "Dot automation",
+    "slug": "dot-crown",
+    "aliases": [
+      "crowned-dot",
+      "chatgpt-dot"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DotInbox",
+    "label": "Dot inbox",
+    "group": "Dot automation",
+    "slug": "dot-inbox",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DotSchedule",
+    "label": "Dot schedule",
+    "group": "Dot automation",
+    "slug": "dot-schedule",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DotResearch",
+    "label": "Dot research",
+    "group": "Dot automation",
+    "slug": "dot-research",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DotWriter",
+    "label": "Dot writer",
+    "group": "Dot automation",
+    "slug": "dot-writer",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DotCode",
+    "label": "Dot code",
+    "group": "Dot automation",
+    "slug": "dot-code",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DotVoice",
+    "label": "Dot voice",
+    "group": "Dot automation",
+    "slug": "dot-voice",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DotAlert",
+    "label": "Dot alert",
+    "group": "Dot automation",
+    "slug": "dot-alert",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DotApproved",
+    "label": "Dot approved",
+    "group": "Dot automation",
+    "slug": "dot-approved",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "DotSleep",
+    "label": "Sleeping Dot",
+    "group": "Dot automation",
+    "slug": "dot-sleep",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Herdr",
+    "label": "Herdr",
+    "group": "Herdr",
+    "slug": "herdr",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HerdrTerminal",
+    "label": "Herdr terminal",
+    "group": "Herdr",
+    "slug": "herdr-terminal",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HerdrAgents",
+    "label": "Herdr agents",
+    "group": "Herdr",
+    "slug": "herdr-agents",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HerdrAlert",
+    "label": "Herdr needs attention",
+    "group": "Herdr",
+    "slug": "herdr-alert",
+    "aliases": [
+      "herdr-blocked"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "Developer",
     "label": "Developer",
     "group": "Programming",
@@ -802,6 +1697,50 @@
       "postgres",
       "postgre-sql"
     ],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Tailscale",
+    "label": "Tailscale",
+    "group": "Tailscale",
+    "slug": "tailscale",
+    "aliases": [],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TailscaleMesh",
+    "label": "Tailscale mesh",
+    "group": "Tailscale",
+    "slug": "tailscale-mesh",
+    "aliases": [
+      "tailnet"
+    ],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TailscaleExit",
+    "label": "Tailscale exit node",
+    "group": "Tailscale",
+    "slug": "tailscale-exit",
+    "aliases": [
+      "tailscale-exit-node"
+    ],
+    "category": "Infrastructure and security",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TailscaleLock",
+    "label": "Tailscale lock",
+    "group": "Tailscale",
+    "slug": "tailscale-lock",
+    "aliases": [],
     "category": "Infrastructure and security",
     "motion": true,
     "size": 32

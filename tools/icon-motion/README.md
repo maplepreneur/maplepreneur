@@ -1,6 +1,6 @@
 # Maplepreneur motion exports
 
-Rebuild the [458 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
+Rebuild the [546 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
 
 ## Export a loop
 
