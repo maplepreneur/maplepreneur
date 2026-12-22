@@ -14,6 +14,8 @@ Choose a fresh output directory. The build redraws the controls, copies the rema
 2. [library.py](library.py) reads the label and group from that row. It converts the stem into a class, reserves the existing controls and prefixes a conflicting illustration with `art-`. Use `SPECIAL` to preserve a spelling or add migration aliases. Keep existing names stable.
 3. Check the build against the published name index and review the native sprite grid. Confirm both the CSS and sprite render like the PNG. Check the still version with reduced motion enabled.
 
+Update the [filename map](../../icons/editor/files.json) when adding a file type. Run the picker tests and rebuild the [VS Code package](../../icons/editor/) together so both use the same associations.
+
 ## Draw a control
 
 [grid.py](grid.py) draws the contour and steps between the face, upper-left edge and lower-right shadow. The masks live in [controls.py](controls.py), [social.py](social.py) and [editor.py](editor.py). Add the same stem to [catalog.py](catalog.py) and the matching gallery table. Choose one primary class, check aliases and leave a one-pixel transparent margin.

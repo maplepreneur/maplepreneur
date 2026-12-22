@@ -34,6 +34,10 @@ async function check(browser) {
   const search = page.locator('#search');
   const id = page.locator('#id');
   for (const [term,slug] of Object.entries({
+    '.tsx':'file-tsx', 'Gemfile':'file-gemfile', 'src/App.vue':'file-vue',
+    'Dockerfile':'file-docker', 'foo.test.tsx':'file-test', '.gitignore':'file-git-ignore',
+    'C:\\app\\index.html.erb':'file-erb', 'One Sec':'one-sec', 'mp-file-ruby':'file-ruby',
+    'README.md':'file-readme', '.env':'file-env', 'tsconfig.json':'file-ts-config',
     'git cherry-pick':'git-cherry-pick', 'PR':'art-git-pull-request', 'CI/CD':'github-actions',
     'git checkout':'art-git-branch', 'mp-git-branch':'code-branch', 'mp-art-git-branch':'art-git-branch',
     'nyt':'new-york-times', 'NYC taxi':'nyc-taxi', 'new york city':'nyc', 'wall-e':'wall-e',
@@ -45,6 +49,28 @@ async function check(browser) {
     assert.equal(await id.textContent(),'mp-'+slug,term);
   }
   await search.fill('');
+  await page.click('[data-family="Code files"]');
+  assert.equal(await page.locator('.grid button:visible').count(),216);
+  const mapping = require('../../icons/editor/files.json');
+  const misses = await page.evaluate(({fileExtensions,fileNames,languageIds}) => {
+    const wrong = [];
+    for (const [ext,name] of Object.entries(fileExtensions)) {
+      if (fileMatch('sample.'+ext)!==name) wrong.push(ext);
+    }
+    for (const [file,name] of Object.entries(fileNames)) {
+      if (fileMatch('src/'+file.toUpperCase())!==name) wrong.push(file);
+    }
+    for (const [lang,name] of Object.entries(languageIds)) {
+      if (fileMatch('untitled-1',lang)!==name) wrong.push(lang);
+    }
+    return wrong;
+  },mapping);
+  assert.deepEqual(misses,[]);
+  await search.fill('tsx');
+  assert.equal(await id.textContent(),'mp-file-tsx');
+  await search.fill('');
+  assert.equal(await page.evaluate(()=>fileMatch('sample.m','matlab')),'FileMATLAB');
+  assert.equal(await page.evaluate(()=>fileMatch('sample.m')),'FileObjectiveC');
   await page.click('[data-family="Git"]');
   const git = icons.filter(i => ['Git essentials','Git history and remotes','Code collaboration','GitHub Actions','Coding workbench'].includes(i.group));
   assert.deepEqual(await page.locator('.grid button:visible').evaluateAll(bs=>bs.map(b=>b.title)),git.map(i=>'mp-'+i.slug));

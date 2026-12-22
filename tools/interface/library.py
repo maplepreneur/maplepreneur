@@ -358,6 +358,14 @@ def render(root, out, controls_only=False, motion_dir='../Motion', art_root=None
     leaf=(HERE/'leaf.svg').read_text().replace('<svg ', '<svg aria-hidden="true" width="32" height="32" ', 1)
     picker=(HERE/'picker.html.in').read_text().replace('@@LEAF@@',leaf)
     picker=picker.replace('@@STRIPS@@', '{}' if controls_only else (HERE/'menu-strips.json').read_text().strip())
+    mapping = {} if controls_only else json.loads((root/'editor/files.json').read_text())
+    if mapping:
+        available = {entry['name'] for entry in data}
+        for table, associations in mapping.items():
+            missing = set(associations.values()) - available
+            if missing:
+                raise ValueError(f'Unknown icons in {table}: {sorted(missing)}')
+    picker=picker.replace('@@FILEMAP@@',json.dumps(mapping,separators=(',', ':')).replace('<',r'\u003c'))
     picker=picker.replace('@@SYMBOLS@@',(out/'maple.svg').read_text())
     picker=picker.replace('@@DATA@@',json.dumps(data,ensure_ascii=False).replace('</','<\\/'))
     picker=picker.replace('@@MOTION@@',motion_dir).replace('@@PORTABLE@@',json.dumps(portable))

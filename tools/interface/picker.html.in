@@ -208,7 +208,7 @@ footer{margin:16px 0 32px;border-top:1px solid var(--edge);padding-top:12px;font
   <button type="button" id="mode">Light background</button>
 </div>
 <div class="searchline">
-  <div class="searchbox"><svg aria-hidden="true"><use href="#mp-search"/></svg><input id="search" type="search" autocomplete="off" aria-label="Search by name, food emoji or class" placeholder="Search icons, emoji or classes"></div>
+  <div class="searchbox"><svg aria-hidden="true"><use href="#mp-search"/></svg><input id="search" type="search" autocomplete="off" aria-label="Search by name, filename, food emoji or class" placeholder="Search icons, files, emoji or classes"></div>
   <select id="category" aria-label="Category"><option value="">All categories</option></select>
   <select id="group" aria-label="Topic"></select>
   <select id="kind" aria-label="Filter by type"><option value="">All icons</option><option value="motion">With motion</option><option value="still">Still only</option><option value="16">16 px originals</option><option value="32">32 px originals</option></select>
@@ -255,6 +255,32 @@ footer{margin:16px 0 32px;border-top:1px solid var(--edge);padding-top:12px;font
 <script>
 'use strict';
 const icons = @@DATA@@;
+const fileMap = @@FILEMAP@@;
+const suffixes = new Map(Object.entries(fileMap.fileExtensions || {}));
+const basenames = new Map(Object.entries(fileMap.fileNames || {}));
+const languages = new Map(Object.entries(fileMap.languageIds || {}));
+const codeTopics = new Set([
+  'Web source', 'Styles and templates', 'Server languages',
+  'Native code', 'Functional and scripting', 'Shell and bytecode',
+  'Data and notebooks', 'Databases and APIs', 'Writing and docs',
+  'Build tools', 'Package files', 'Cloud and containers',
+  'Repository settings', 'Tests and editors', 'AI and project files',
+  'Image and media files', 'More frameworks', 'Workspace files',
+]);
+
+// Bare words like "ruby" must still find the original illustration.
+// Names and extensions use the same map as the editor package.
+function fileMatch(value, language = '') {
+  const file = value.toLowerCase().split(/[\\/]/).pop();
+  if (basenames.has(file)) return basenames.get(file);
+  const hint = languages.get(language.toLowerCase());
+  if (hint && /\.(m|pl|fs|ts)$/.test(file) && file.indexOf('.')===file.lastIndexOf('.')) return hint;
+  for (let i=file.indexOf('.'); i!==-1; i=file.indexOf('.',i+1)) {
+    const suffix = file.slice(i+1);
+    if (suffixes.has(suffix)) return suffixes.get(suffix);
+  }
+  return hint;
+}
 const el = id => document.getElementById(id);
 const portable = @@PORTABLE@@;
 const categories = new Set(icons.map(i => i.category));
@@ -419,7 +445,12 @@ function show(row) {
   el('id').textContent = 'mp-' + slug;
   el('name').textContent = label;
   el('native').textContent = size + ' × ' + size + ' · ' + group;
-  el('tags').textContent = [slug, ...aliases].map(n => 'fa-' + n).join(' · ');
+  const tags = [slug, ...aliases].map(n => 'fa-' + n);
+  if (codeTopics.has(active.group)) {
+    tags.push(...[...suffixes].filter(([,name]) => name===active.name)
+      .map(([ext])=>'.'+ext).sort((a,b)=>a.length-b.length).slice(0,3));
+  }
+  el('tags').textContent = tags.join(' · ');
   el('play').hidden = !motion || portable;
   el('get').hidden = !motion || !portable;
   if (portable && motion) el('get').href = 'https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/Motion/' + filename();
@@ -604,6 +635,7 @@ for (const name of [...groups.keys()].sort(byName)) {
 }
 function inSet({group,name,category,emoji}, key) {
   switch (key) {
+    case 'Code files': return codeTopics.has(group);
     case 'Food emoji': return Boolean(emoji);
     case 'Proton': return group === 'Proton apps';
     case 'Coffee': return group === 'Coffee counter' || group === 'Home and coffee' && name !== 'BubbleTea' || /Coffee|Starbucks|Cappuccino|TimsCup/.test(name);
@@ -626,7 +658,7 @@ function inSet({group,name,category,emoji}, key) {
     default: return group === key || group.startsWith(key + ' ');
   }
 }
-const families = ['Git','GitHub Actions','Coding workbench','Web controls','New York','Character portraits','Evie','Claude Code','Kimi','Grok Bot','Dot',
+const families = ['Code files','Git','GitHub Actions','Coding workbench','Web controls','New York','Character portraits','Evie','Claude Code','Kimi','Grok Bot','Dot',
   'Food emoji','Coffee','Proton','Developer tools','Brands and gaming','Adventure','Lakeside arcade','Reactions','Hobbies','Drinks',
   'Membase','Voxel North','Team gear','Soccer','Canada','Herdr','Tailscale','Interface'];
 const collections = new Map();
@@ -698,6 +730,9 @@ function queryFor(input) {
   const className = text.match(/(?:^|\s)(?:mp|fa)-([a-z0-9-]+)(?=\s|$)/gi)?.map(s=>s.trim().toLowerCase().slice(3))
     .find(s=>!['solid','regular','brands','light','thin','duotone','animate'].includes(s));
   const stem = text.match(/\bMaple-([a-z0-9]+)(?:-(?:Motion|Loop))?\.(?:png|svg|gif|webm|mov)\b/i)?.[1];
+  const path = !stem && !className && text.length<4096 && fileMatch(text);
+  const bare = text.toLowerCase();
+  const alternative = suffixes.get(bare) || languages.get(bare);
   const phrase = normalize(text.replace(/\b(?:fa-(?:solid|regular|brands|light|thin|duotone)|mp-animate|fa[srbltd]?|mp)(?:\s|$)/gi,' ').replace(/\b(?:fa|mp)-/gi,''));
   const words = phrase.split(' ');
   const compact = words.join('');
@@ -706,10 +741,14 @@ function queryFor(input) {
     if (!input) return 0;
     if (emoji) return row.item.name===emoji ? 0 : Infinity;
     if (stem) return row.item.name.toLowerCase()===stem.toLowerCase() ? 0 : Infinity;
+    if (path && row.item.name===path) return -2;
+    if (path && /[.\\/]/.test(text)) return Infinity;
+    if (alternative===row.item.name && topic.value==='set:Code files') return -1;
     if (!phrase) return Infinity;
     if (className && row.keys.includes(className)) return -1;
     if (phrase==='git' && !gitTopics.has(row.item.group) && !row.item.name.includes('Git') && !row.keys.some(k=>k.startsWith('git-'))) return Infinity;
     if (key===row.item.slug || row.stem===compact || row.label===phrase) return 0;
+    if (alternative===row.item.name) return 1;
     if (row.keys.includes(key)) return 1;
     if (phrase==='pr' || phrase==='ci cd' || phrase==='cicd') {
       if (phrase==='pr') return row.item.name==='GitPullRequest' ? 1 : row.terms.split(' ').includes('pr') ? 3 : Infinity;

@@ -2,7 +2,7 @@
 
 # Desktop apps
 
-**40 icons** · **40 loops**
+**41 icons** · **41 loops**
 
 [Browsers and communication](#browsers-and-communication) · [Developer apps](#developer-apps) · [Studio and games](#studio-and-games) · [Productivity and AI](#productivity-and-ai) · [Proton apps](#proton-apps)
 
@@ -53,6 +53,7 @@
 | [<img src="../PNG/Maple-Qwen.png" alt="Qwen" width="64" height="64">](../PNG/Maple-Qwen.png) | Qwen | [PNG](../PNG/Maple-Qwen.png) · [SVG](../SVG/Maple-Qwen.svg) | [GIF](../Motion/Maple-Qwen-Motion.gif) |
 | [<img src="../PNG/Maple-PiCode.png" alt="Pi" width="64" height="64">](../PNG/Maple-PiCode.png) | Pi | [PNG](../PNG/Maple-PiCode.png) · [SVG](../SVG/Maple-PiCode.svg) | [GIF](../Motion/Maple-PiCode-Motion.gif) |
 | [<img src="../PNG/Maple-MuseCode.png" alt="Muse" width="64" height="64">](../PNG/Maple-MuseCode.png) | Muse | [PNG](../PNG/Maple-MuseCode.png) · [SVG](../SVG/Maple-MuseCode.svg) | [GIF](../Motion/Maple-MuseCode-Motion.gif) |
+| [<img src="../PNG/Maple-OneSec.png" alt="one sec" width="64" height="64">](../PNG/Maple-OneSec.png) | one sec | [PNG](../PNG/Maple-OneSec.png) · [SVG](../SVG/Maple-OneSec.svg) | [GIF](../Motion/Maple-OneSec-Motion.gif) |
 
 ## Proton apps
 

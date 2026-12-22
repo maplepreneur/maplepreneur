@@ -4,7 +4,7 @@
 
 These 192 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px or a note at 32 px. Use the larger illustrations when you need more detail.
 
-[Download all 1,314 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS and SVG examples](https://github.com/maplepreneur/maplepreneur/tree/main/icons/web)
+[Download all 1,531 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS and SVG examples](https://github.com/maplepreneur/maplepreneur/tree/main/icons/web)
 
 [Navigation](#navigation) · [Common actions](#common-actions) · [Forms and selection](#forms-and-selection) · [Status and help](#status-and-help) · [Media controls](#media-controls) · [Dashboards and tools](#dashboards-and-tools) · [People and access](#people-and-access) · [Messages and activity](#messages-and-activity) · [Shopping and places](#shopping-and-places) · [Editing and files](#editing-and-files) · [Type and layout](#type-and-layout) · [Building and sharing](#building-and-sharing)
 

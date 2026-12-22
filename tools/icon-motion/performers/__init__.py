@@ -1,7 +1,7 @@
 """Each four-second animation owns the timing of its individual parts."""
 import numpy as np
 from . import arcade, business, evie_faces, evie_cozy, evie_outdoor, dots, drinks, fun, pastimes, reactions, web_controls
-from . import git_ops, git_actions, git_work
+from . import code_files, git_ops, git_actions, git_work
 
 # Use the artists' catalogues directly so adding a new drawing does not
 # require another list of names in the GIF and video exporters.
@@ -10,6 +10,7 @@ for module, items in (
     (reactions, reactions.items),
     (fun, fun.ITEMS),
     (web_controls, web_controls.ITEMS),
+    (code_files, code_files.ITEMS),
     (git_ops, git_ops.ITEMS),
     (git_actions, git_actions.ITEMS),
     (git_work, git_work.ITEMS),

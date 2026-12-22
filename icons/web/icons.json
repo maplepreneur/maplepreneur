@@ -9743,6 +9743,2166 @@
     "size": 32
   },
   {
+    "name": "FileHTML",
+    "label": "HTML file",
+    "group": "Web source",
+    "slug": "file-html",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCSS",
+    "label": "CSS file",
+    "group": "Web source",
+    "slug": "file-css",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileJavaScript",
+    "label": "JavaScript file",
+    "group": "Web source",
+    "slug": "file-java-script",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileTypeScript",
+    "label": "TypeScript file",
+    "group": "Web source",
+    "slug": "file-type-script",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileJSX",
+    "label": "JSX file",
+    "group": "Web source",
+    "slug": "file-jsx",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileTSX",
+    "label": "TSX file",
+    "group": "Web source",
+    "slug": "file-tsx",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileReact",
+    "label": "React file",
+    "group": "Web source",
+    "slug": "file-react",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileVue",
+    "label": "Vue file",
+    "group": "Web source",
+    "slug": "file-vue",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSvelte",
+    "label": "Svelte file",
+    "group": "Web source",
+    "slug": "file-svelte",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileAstro",
+    "label": "Astro file",
+    "group": "Web source",
+    "slug": "file-astro",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileAngular",
+    "label": "Angular file",
+    "group": "Web source",
+    "slug": "file-angular",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileNextJS",
+    "label": "Next.js",
+    "group": "Web source",
+    "slug": "file-next-js",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSass",
+    "label": "Sass file",
+    "group": "Styles and templates",
+    "slug": "file-sass",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSCSS",
+    "label": "SCSS file",
+    "group": "Styles and templates",
+    "slug": "file-scss",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileLess",
+    "label": "Less file",
+    "group": "Styles and templates",
+    "slug": "file-less",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePostCSS",
+    "label": "PostCSS file",
+    "group": "Styles and templates",
+    "slug": "file-post-css",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileTailwind",
+    "label": "Tailwind file",
+    "group": "Styles and templates",
+    "slug": "file-tailwind",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileStylus",
+    "label": "Stylus file",
+    "group": "Styles and templates",
+    "slug": "file-stylus",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileHandlebars",
+    "label": "Handlebars file",
+    "group": "Styles and templates",
+    "slug": "file-handlebars",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePug",
+    "label": "Pug file",
+    "group": "Styles and templates",
+    "slug": "file-pug",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileTwig",
+    "label": "Twig file",
+    "group": "Styles and templates",
+    "slug": "file-twig",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileBlade",
+    "label": "Blade file",
+    "group": "Styles and templates",
+    "slug": "file-blade",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileERB",
+    "label": "ERB file",
+    "group": "Styles and templates",
+    "slug": "file-erb",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileHaml",
+    "label": "Haml file",
+    "group": "Styles and templates",
+    "slug": "file-haml",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileRuby",
+    "label": "Ruby file",
+    "group": "Server languages",
+    "slug": "file-ruby",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileRails",
+    "label": "Rails file",
+    "group": "Server languages",
+    "slug": "file-rails",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePython",
+    "label": "Python file",
+    "group": "Server languages",
+    "slug": "file-python",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePHP",
+    "label": "PHP file",
+    "group": "Server languages",
+    "slug": "file-php",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileJava",
+    "label": "Java file",
+    "group": "Server languages",
+    "slug": "file-java",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileKotlin",
+    "label": "Kotlin file",
+    "group": "Server languages",
+    "slug": "file-kotlin",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileScala",
+    "label": "Scala file",
+    "group": "Server languages",
+    "slug": "file-scala",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGo",
+    "label": "Go file",
+    "group": "Server languages",
+    "slug": "file-go",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileRust",
+    "label": "Rust file",
+    "group": "Server languages",
+    "slug": "file-rust",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileElixir",
+    "label": "Elixir file",
+    "group": "Server languages",
+    "slug": "file-elixir",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileErlang",
+    "label": "Erlang file",
+    "group": "Server languages",
+    "slug": "file-erlang",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCrystal",
+    "label": "Crystal file",
+    "group": "Server languages",
+    "slug": "file-crystal",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileC",
+    "label": "C file",
+    "group": "Native code",
+    "slug": "file-c",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCpp",
+    "label": "C++ file",
+    "group": "Native code",
+    "slug": "file-cpp",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCSharp",
+    "label": "C# file",
+    "group": "Native code",
+    "slug": "file-c-sharp",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileFSharp",
+    "label": "F# file",
+    "group": "Native code",
+    "slug": "file-f-sharp",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileObjectiveC",
+    "label": "Objective-C file",
+    "group": "Native code",
+    "slug": "file-objective-c",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSwift",
+    "label": "Swift file",
+    "group": "Native code",
+    "slug": "file-swift",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileDart",
+    "label": "Dart file",
+    "group": "Native code",
+    "slug": "file-dart",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileFortran",
+    "label": "Fortran file",
+    "group": "Native code",
+    "slug": "file-fortran",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileZig",
+    "label": "Zig file",
+    "group": "Native code",
+    "slug": "file-zig",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileOdin",
+    "label": "Odin file",
+    "group": "Native code",
+    "slug": "file-odin",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileNim",
+    "label": "Nim file",
+    "group": "Native code",
+    "slug": "file-nim",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileAssembly",
+    "label": "Assembly file",
+    "group": "Native code",
+    "slug": "file-assembly",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileClojure",
+    "label": "Clojure file",
+    "group": "Functional and scripting",
+    "slug": "file-clojure",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileElm",
+    "label": "Elm file",
+    "group": "Functional and scripting",
+    "slug": "file-elm",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGleam",
+    "label": "Gleam file",
+    "group": "Functional and scripting",
+    "slug": "file-gleam",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileHaskell",
+    "label": "Haskell file",
+    "group": "Functional and scripting",
+    "slug": "file-haskell",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileLisp",
+    "label": "Lisp file",
+    "group": "Functional and scripting",
+    "slug": "file-lisp",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileOCaml",
+    "label": "OCaml file",
+    "group": "Functional and scripting",
+    "slug": "file-o-caml",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileReason",
+    "label": "Reason file",
+    "group": "Functional and scripting",
+    "slug": "file-reason",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileProlog",
+    "label": "Prolog file",
+    "group": "Functional and scripting",
+    "slug": "file-prolog",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileLua",
+    "label": "Lua file",
+    "group": "Functional and scripting",
+    "slug": "file-lua",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePerl",
+    "label": "Perl file",
+    "group": "Functional and scripting",
+    "slug": "file-perl",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileHare",
+    "label": "Hare file",
+    "group": "Functional and scripting",
+    "slug": "file-hare",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileHaxe",
+    "label": "Haxe file",
+    "group": "Functional and scripting",
+    "slug": "file-haxe",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileShell",
+    "label": "Shell file",
+    "group": "Shell and bytecode",
+    "slug": "file-shell",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileBash",
+    "label": "Bash file",
+    "group": "Shell and bytecode",
+    "slug": "file-bash",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileFish",
+    "label": "Fish file",
+    "group": "Shell and bytecode",
+    "slug": "file-fish",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileZsh",
+    "label": "Zsh file",
+    "group": "Shell and bytecode",
+    "slug": "file-zsh",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePowerShell",
+    "label": "PowerShell file",
+    "group": "Shell and bytecode",
+    "slug": "file-power-shell",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileBatch",
+    "label": "Batch file",
+    "group": "Shell and bytecode",
+    "slug": "file-batch",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileAppleScript",
+    "label": "AppleScript file",
+    "group": "Shell and bytecode",
+    "slug": "file-apple-script",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCoffeeScript",
+    "label": "CoffeeScript file",
+    "group": "Shell and bytecode",
+    "slug": "file-coffee-script",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSolidity",
+    "label": "Solidity file",
+    "group": "Shell and bytecode",
+    "slug": "file-solidity",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileWebAssembly",
+    "label": "WebAssembly file",
+    "group": "Shell and bytecode",
+    "slug": "file-web-assembly",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileOpenGL",
+    "label": "OpenGL file",
+    "group": "Shell and bytecode",
+    "slug": "file-open-gl",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileBinary",
+    "label": "Binary file",
+    "group": "Shell and bytecode",
+    "slug": "file-binary",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileJSON",
+    "label": "JSON file",
+    "group": "Data and notebooks",
+    "slug": "file-json",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileJSONC",
+    "label": "JSONC file",
+    "group": "Data and notebooks",
+    "slug": "file-jsonc",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileYAML",
+    "label": "YAML file",
+    "group": "Data and notebooks",
+    "slug": "file-yaml",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileTOML",
+    "label": "TOML file",
+    "group": "Data and notebooks",
+    "slug": "file-toml",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileXML",
+    "label": "XML file",
+    "group": "Data and notebooks",
+    "slug": "file-xml",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCSV",
+    "label": "CSV file",
+    "group": "Data and notebooks",
+    "slug": "file-csv",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileR",
+    "label": "R file",
+    "group": "Data and notebooks",
+    "slug": "file-r",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileJulia",
+    "label": "Julia file",
+    "group": "Data and notebooks",
+    "slug": "file-julia",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileMATLAB",
+    "label": "MATLAB file",
+    "group": "Data and notebooks",
+    "slug": "file-matlab",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileJupyter",
+    "label": "Jupyter file",
+    "group": "Data and notebooks",
+    "slug": "file-jupyter",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePolyglot",
+    "label": "Polyglot notebook file",
+    "group": "Data and notebooks",
+    "slug": "file-polyglot",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSpark",
+    "label": "Spark file",
+    "group": "Data and notebooks",
+    "slug": "file-spark",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSQL",
+    "label": "SQL file",
+    "group": "Databases and APIs",
+    "slug": "file-sql",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileMySQL",
+    "label": "MySQL file",
+    "group": "Databases and APIs",
+    "slug": "file-my-sql",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePostgreSQL",
+    "label": "PostgreSQL file",
+    "group": "Databases and APIs",
+    "slug": "file-postgre-sql",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSQLite",
+    "label": "SQLite file",
+    "group": "Databases and APIs",
+    "slug": "file-sq-lite",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileHQL",
+    "label": "HQL file",
+    "group": "Databases and APIs",
+    "slug": "file-hql",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGraphQL",
+    "label": "GraphQL file",
+    "group": "Databases and APIs",
+    "slug": "file-graph-ql",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGROQ",
+    "label": "GROQ file",
+    "group": "Databases and APIs",
+    "slug": "file-groq",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePrisma",
+    "label": "Prisma file",
+    "group": "Databases and APIs",
+    "slug": "file-prisma",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileProtocolBuffers",
+    "label": "Protocol Buffers file",
+    "group": "Databases and APIs",
+    "slug": "file-protocol-buffers",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileOpenAPI",
+    "label": "OpenAPI file",
+    "group": "Databases and APIs",
+    "slug": "file-open-api",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileFlink",
+    "label": "Flink file",
+    "group": "Databases and APIs",
+    "slug": "file-flink",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileHTTP",
+    "label": "HTTP file",
+    "group": "Databases and APIs",
+    "slug": "file-http",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileMarkdown",
+    "label": "Markdown file",
+    "group": "Writing and docs",
+    "slug": "file-markdown",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileMDX",
+    "label": "MDX file",
+    "group": "Writing and docs",
+    "slug": "file-mdx",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileReST",
+    "label": "reStructuredText file",
+    "group": "Writing and docs",
+    "slug": "file-re-st",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileTeX",
+    "label": "TeX file",
+    "group": "Writing and docs",
+    "slug": "file-te-x",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileREADME",
+    "label": "README file",
+    "group": "Writing and docs",
+    "slug": "file-readme",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileTODO",
+    "label": "TODO file",
+    "group": "Writing and docs",
+    "slug": "file-todo",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileLicense",
+    "label": "License file",
+    "group": "Writing and docs",
+    "slug": "file-license",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileChangelog",
+    "label": "Changelog file",
+    "group": "Writing and docs",
+    "slug": "file-changelog",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileAsciiDoc",
+    "label": "AsciiDoc file",
+    "group": "Writing and docs",
+    "slug": "file-ascii-doc",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileOrg",
+    "label": "Org file",
+    "group": "Writing and docs",
+    "slug": "file-org",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileLog",
+    "label": "Log file",
+    "group": "Writing and docs",
+    "slug": "file-log",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileDiff",
+    "label": "Diff file",
+    "group": "Writing and docs",
+    "slug": "file-diff",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileVite",
+    "label": "Vite file",
+    "group": "Build tools",
+    "slug": "file-vite",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileWebpack",
+    "label": "Webpack file",
+    "group": "Build tools",
+    "slug": "file-webpack",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileRollup",
+    "label": "Rollup file",
+    "group": "Build tools",
+    "slug": "file-rollup",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGulp",
+    "label": "Gulp file",
+    "group": "Build tools",
+    "slug": "file-gulp",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGrunt",
+    "label": "Grunt file",
+    "group": "Build tools",
+    "slug": "file-grunt",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileBun",
+    "label": "Bun file",
+    "group": "Build tools",
+    "slug": "file-bun",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileNodeJS",
+    "label": "Node.js",
+    "group": "Build tools",
+    "slug": "file-node-js",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileDeno",
+    "label": "Deno file",
+    "group": "Build tools",
+    "slug": "file-deno",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileAdonisJS",
+    "label": "AdonisJS file",
+    "group": "Build tools",
+    "slug": "file-adonis-js",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGradle",
+    "label": "Gradle file",
+    "group": "Build tools",
+    "slug": "file-gradle",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileMaven",
+    "label": "Maven file",
+    "group": "Build tools",
+    "slug": "file-maven",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileMakefile",
+    "label": "Makefile",
+    "group": "Build tools",
+    "slug": "file-makefile",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileNPM",
+    "label": "npm file",
+    "group": "Package files",
+    "slug": "file-npm",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileYarn",
+    "label": "Yarn file",
+    "group": "Package files",
+    "slug": "file-yarn",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePNPM",
+    "label": "pnpm file",
+    "group": "Package files",
+    "slug": "file-pnpm",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePackageJSON",
+    "label": "package.json",
+    "group": "Package files",
+    "slug": "file-package-json",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileLock",
+    "label": "Dependency lock file",
+    "group": "Package files",
+    "slug": "file-lock",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGemfile",
+    "label": "Gemfile",
+    "group": "Package files",
+    "slug": "file-gemfile",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGemspec",
+    "label": "Gemspec file",
+    "group": "Package files",
+    "slug": "file-gemspec",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCargo",
+    "label": "Cargo file",
+    "group": "Package files",
+    "slug": "file-cargo",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGoMod",
+    "label": "go.mod",
+    "group": "Package files",
+    "slug": "file-go-mod",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePyProject",
+    "label": "pyproject.toml",
+    "group": "Package files",
+    "slug": "file-py-project",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileRequirements",
+    "label": "Requirements file",
+    "group": "Package files",
+    "slug": "file-requirements",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileComposer",
+    "label": "Composer file",
+    "group": "Package files",
+    "slug": "file-composer",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileDocker",
+    "label": "Dockerfile",
+    "group": "Cloud and containers",
+    "slug": "file-docker",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileDockerCompose",
+    "label": "Docker Compose file",
+    "group": "Cloud and containers",
+    "slug": "file-docker-compose",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileAnsible",
+    "label": "Ansible file",
+    "group": "Cloud and containers",
+    "slug": "file-ansible",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileTerraform",
+    "label": "Terraform file",
+    "group": "Cloud and containers",
+    "slug": "file-terraform",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileKubernetes",
+    "label": "Kubernetes file",
+    "group": "Cloud and containers",
+    "slug": "file-kubernetes",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileHelm",
+    "label": "Helm file",
+    "group": "Cloud and containers",
+    "slug": "file-helm",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileNginx",
+    "label": "Nginx file",
+    "group": "Cloud and containers",
+    "slug": "file-nginx",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileApache",
+    "label": "Apache file",
+    "group": "Cloud and containers",
+    "slug": "file-apache",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileNix",
+    "label": "Nix file",
+    "group": "Cloud and containers",
+    "slug": "file-nix",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileEnv",
+    "label": ".env",
+    "group": "Cloud and containers",
+    "slug": "file-env",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileINI",
+    "label": "INI file",
+    "group": "Cloud and containers",
+    "slug": "file-ini",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileConfig",
+    "label": "Config file",
+    "group": "Cloud and containers",
+    "slug": "file-config",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGit",
+    "label": "Git file",
+    "group": "Repository settings",
+    "slug": "file-git",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGitIgnore",
+    "label": ".gitignore",
+    "group": "Repository settings",
+    "slug": "file-git-ignore",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGitAttributes",
+    "label": ".gitattributes",
+    "group": "Repository settings",
+    "slug": "file-git-attributes",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGitModules",
+    "label": ".gitmodules",
+    "group": "Repository settings",
+    "slug": "file-git-modules",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGitHubActions",
+    "label": "GitHub Actions file",
+    "group": "Repository settings",
+    "slug": "file-git-hub-actions",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGitLabCI",
+    "label": "GitLab CI file",
+    "group": "Repository settings",
+    "slug": "file-git-lab-ci",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileJenkinsfile",
+    "label": "Jenkinsfile",
+    "group": "Repository settings",
+    "slug": "file-jenkinsfile",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileEditorConfig",
+    "label": "EditorConfig file",
+    "group": "Repository settings",
+    "slug": "file-editor-config",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileESLint",
+    "label": "ESLint file",
+    "group": "Repository settings",
+    "slug": "file-es-lint",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileOXC",
+    "label": "OXC file",
+    "group": "Repository settings",
+    "slug": "file-oxc",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileStylelint",
+    "label": "Stylelint file",
+    "group": "Repository settings",
+    "slug": "file-stylelint",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePrettier",
+    "label": "Prettier file",
+    "group": "Repository settings",
+    "slug": "file-prettier",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileTest",
+    "label": "Test file",
+    "group": "Tests and editors",
+    "slug": "file-test",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileVitest",
+    "label": "Vitest file",
+    "group": "Tests and editors",
+    "slug": "file-vitest",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileJest",
+    "label": "Jest file",
+    "group": "Tests and editors",
+    "slug": "file-jest",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileRSpec",
+    "label": "RSpec file",
+    "group": "Tests and editors",
+    "slug": "file-r-spec",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCypress",
+    "label": "Cypress file",
+    "group": "Tests and editors",
+    "slug": "file-cypress",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePlaywright",
+    "label": "Playwright file",
+    "group": "Tests and editors",
+    "slug": "file-playwright",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSublime",
+    "label": "Sublime file",
+    "group": "Tests and editors",
+    "slug": "file-sublime",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileVisualStudio",
+    "label": "Visual Studio file",
+    "group": "Tests and editors",
+    "slug": "file-visual-studio",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileVSCode",
+    "label": "VS Code file",
+    "group": "Tests and editors",
+    "slug": "file-vs-code",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileVim",
+    "label": "Vim file",
+    "group": "Tests and editors",
+    "slug": "file-vim",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileEmacs",
+    "label": "Emacs file",
+    "group": "Tests and editors",
+    "slug": "file-emacs",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileDebug",
+    "label": "Debug file",
+    "group": "Tests and editors",
+    "slug": "file-debug",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileAgents",
+    "label": "AGENTS.md",
+    "group": "AI and project files",
+    "slug": "file-agents",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileClaude",
+    "label": "CLAUDE.md",
+    "group": "AI and project files",
+    "slug": "file-claude",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGemini",
+    "label": "GEMINI.md",
+    "group": "AI and project files",
+    "slug": "file-gemini",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSkill",
+    "label": "SKILL.md",
+    "group": "AI and project files",
+    "slug": "file-skill",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePrompt",
+    "label": "Prompt file",
+    "group": "AI and project files",
+    "slug": "file-prompt",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCopilot",
+    "label": "Copilot file",
+    "group": "AI and project files",
+    "slug": "file-copilot",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCursor",
+    "label": "Cursor file",
+    "group": "AI and project files",
+    "slug": "file-cursor",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileKimi",
+    "label": "KIMI.md",
+    "group": "AI and project files",
+    "slug": "file-kimi",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileModel",
+    "label": "Model file",
+    "group": "AI and project files",
+    "slug": "file-model",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSymlink",
+    "label": "Symlink file",
+    "group": "AI and project files",
+    "slug": "file-symlink",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSource",
+    "label": "Source file",
+    "group": "AI and project files",
+    "slug": "file-source",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileHaxeAlt",
+    "label": "Haxe alternate file",
+    "group": "AI and project files",
+    "slug": "file-haxe-alt",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSVG",
+    "label": "SVG file",
+    "group": "Image and media files",
+    "slug": "file-svg",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePNG",
+    "label": "PNG file",
+    "group": "Image and media files",
+    "slug": "file-png",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileJPEG",
+    "label": "JPEG file",
+    "group": "Image and media files",
+    "slug": "file-jpeg",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileWebP",
+    "label": "WebP file",
+    "group": "Image and media files",
+    "slug": "file-web-p",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGIF",
+    "label": "GIF file",
+    "group": "Image and media files",
+    "slug": "file-gif",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileICO",
+    "label": "ICO file",
+    "group": "Image and media files",
+    "slug": "file-ico",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileAVIF",
+    "label": "AVIF file",
+    "group": "Image and media files",
+    "slug": "file-avif",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePSD",
+    "label": "PSD file",
+    "group": "Image and media files",
+    "slug": "file-psd",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileIllustrator",
+    "label": "Illustrator file",
+    "group": "Image and media files",
+    "slug": "file-illustrator",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileFigma",
+    "label": "Figma file",
+    "group": "Image and media files",
+    "slug": "file-figma",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileMP4",
+    "label": "MP4 file",
+    "group": "Image and media files",
+    "slug": "file-mp4",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileMP3",
+    "label": "MP3 file",
+    "group": "Image and media files",
+    "slug": "file-mp3",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileNuxt",
+    "label": "Nuxt file",
+    "group": "More frameworks",
+    "slug": "file-nuxt",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileRemix",
+    "label": "Remix file",
+    "group": "More frameworks",
+    "slug": "file-remix",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSolid",
+    "label": "SolidJS file",
+    "group": "More frameworks",
+    "slug": "file-solid",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileTailwindConfig",
+    "label": "Tailwind config file",
+    "group": "More frameworks",
+    "slug": "file-tailwind-config",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileBootstrap",
+    "label": "Bootstrap file",
+    "group": "More frameworks",
+    "slug": "file-bootstrap",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileLaravel",
+    "label": "Laravel file",
+    "group": "More frameworks",
+    "slug": "file-laravel",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileDjango",
+    "label": "Django file",
+    "group": "More frameworks",
+    "slug": "file-django",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileFlask",
+    "label": "Flask file",
+    "group": "More frameworks",
+    "slug": "file-flask",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilePhoenix",
+    "label": "Phoenix file",
+    "group": "More frameworks",
+    "slug": "file-phoenix",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileSpring",
+    "label": "Spring file",
+    "group": "More frameworks",
+    "slug": "file-spring",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileAndroid",
+    "label": "Android file",
+    "group": "More frameworks",
+    "slug": "file-android",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileiOS",
+    "label": "iOS file",
+    "group": "More frameworks",
+    "slug": "filei-os",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCHeader",
+    "label": "C header file",
+    "group": "Workspace files",
+    "slug": "file-c-header",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCppHeader",
+    "label": "C++ header file",
+    "group": "Workspace files",
+    "slug": "file-cpp-header",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileCMake",
+    "label": "CMake file",
+    "group": "Workspace files",
+    "slug": "file-c-make",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileDotNet",
+    "label": ".NET",
+    "group": "Workspace files",
+    "slug": "file-dot-net",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileGradleKTS",
+    "label": "Gradle Kotlin file",
+    "group": "Workspace files",
+    "slug": "file-gradle-kts",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileTSConfig",
+    "label": "tsconfig.json",
+    "group": "Workspace files",
+    "slug": "file-ts-config",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileVagrantfile",
+    "label": "Vagrantfile",
+    "group": "Workspace files",
+    "slug": "file-vagrantfile",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileProcfile",
+    "label": "Procfile",
+    "group": "Workspace files",
+    "slug": "file-procfile",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileProjectRoot",
+    "label": "Project root",
+    "group": "Workspace files",
+    "slug": "file-project-root",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileProjectRootOpen",
+    "label": "Open project root",
+    "group": "Workspace files",
+    "slug": "file-project-root-open",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileFolderSelected",
+    "label": "Selected folder",
+    "group": "Workspace files",
+    "slug": "file-folder-selected",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FileFolderSelectedOpen",
+    "label": "Selected open folder",
+    "group": "Workspace files",
+    "slug": "file-folder-selected-open",
+    "aliases": [],
+    "category": "Files and folders",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "Chrome",
     "label": "Google Chrome",
     "group": "Browsers and communication",
@@ -10030,6 +12190,16 @@
     "label": "Muse",
     "group": "Productivity and AI",
     "slug": "muse-code",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "OneSec",
+    "label": "one sec",
+    "group": "Productivity and AI",
+    "slug": "one-sec",
     "aliases": [],
     "category": "Desktop apps",
     "motion": true,
