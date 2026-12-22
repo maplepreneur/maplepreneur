@@ -2,9 +2,9 @@
 
 # Sports and fitness
 
-**34 icons** · **34 loops**
+**47 icons** · **44 loops**
 
-[Toronto teams](#toronto-teams) · [Hockey and floorball](#hockey-and-floorball) · [Football and training](#football-and-training) · [University sports](#university-sports) · [English football](#english-football) · [Teams and racing](#teams-and-racing) · [Games and fitness](#games-and-fitness)
+[Toronto teams](#toronto-teams) · [Toronto FC](#toronto-fc) · [Canada Soccer](#canada-soccer) · [Hockey and floorball](#hockey-and-floorball) · [Football and training](#football-and-training) · [University sports](#university-sports) · [English football](#english-football) · [Teams and racing](#teams-and-racing) · [Games and fitness](#games-and-fitness)
 
 ## Toronto teams
 
@@ -19,6 +19,33 @@
 | [<img src="../PNG/Maple-LeafsCap.png" alt="Toronto Maple Leafs toque" width="64" height="64">](../PNG/Maple-LeafsCap.png) | Toronto Maple Leafs toque | [PNG](../PNG/Maple-LeafsCap.png) · [SVG](../SVG/Maple-LeafsCap.svg) | [GIF](../Motion/Maple-LeafsCap-Motion.gif) |
 | [<img src="../PNG/Maple-Sceptres.png" alt="Toronto Sceptres" width="64" height="64">](../PNG/Maple-Sceptres.png) | Toronto Sceptres | [PNG](../PNG/Maple-Sceptres.png) · [SVG](../SVG/Maple-Sceptres.svg) | [GIF](../Motion/Maple-Sceptres-Motion.gif) |
 | [<img src="../PNG/Maple-SceptresJersey.png" alt="Toronto Sceptres jersey" width="64" height="64">](../PNG/Maple-SceptresJersey.png) | Toronto Sceptres jersey | [PNG](../PNG/Maple-SceptresJersey.png) · [SVG](../SVG/Maple-SceptresJersey.svg) | [GIF](../Motion/Maple-SceptresJersey-Motion.gif) |
+
+## Toronto FC
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-TorontoFC.png" alt="Toronto FC crest" width="64" height="64">](../PNG/Maple-TorontoFC.png) | Toronto FC crest | [PNG](../PNG/Maple-TorontoFC.png) · [SVG](../SVG/Maple-TorontoFC.svg) | [GIF](../Motion/Maple-TorontoFC-Motion.gif) |
+| [<img src="../PNG/Maple-TorontoFCStar.png" alt="Toronto FC · Championship star" width="64" height="64">](../PNG/Maple-TorontoFCStar.png) | Toronto FC · Championship star | [PNG](../PNG/Maple-TorontoFCStar.png) · [SVG](../SVG/Maple-TorontoFCStar.svg) | [GIF](../Motion/Maple-TorontoFCStar-Motion.gif) |
+| [<img src="../PNG/Maple-TorontoFCHawk.png" alt="Toronto FC · BMO Field hawk" width="64" height="64">](../PNG/Maple-TorontoFCHawk.png) | Toronto FC · BMO Field hawk | [PNG](../PNG/Maple-TorontoFCHawk.png) · [SVG](../SVG/Maple-TorontoFCHawk.svg) | — |
+| [<img src="../PNG/Maple-TorontoFCEagle.png" alt="Toronto FC fan eagle" width="64" height="64">](../PNG/Maple-TorontoFCEagle.png) | Toronto FC fan eagle | [PNG](../PNG/Maple-TorontoFCEagle.png) · [SVG](../SVG/Maple-TorontoFCEagle.svg) | — |
+| [<img src="../PNG/Maple-TorontoFCEnergy2023.png" alt="Toronto FC · 2023 Energy Kit" width="64" height="64">](../PNG/Maple-TorontoFCEnergy2023.png) | Toronto FC · 2023 Energy Kit | [PNG](../PNG/Maple-TorontoFCEnergy2023.png) · [SVG](../SVG/Maple-TorontoFCEnergy2023.svg) | [GIF](../Motion/Maple-TorontoFCEnergy2023-Motion.gif) |
+| [<img src="../PNG/Maple-TorontoFCCommunity2024.png" alt="Toronto FC · 2024 Community Kit" width="64" height="64">](../PNG/Maple-TorontoFCCommunity2024.png) | Toronto FC · 2024 Community Kit | [PNG](../PNG/Maple-TorontoFCCommunity2024.png) · [SVG](../SVG/Maple-TorontoFCCommunity2024.svg) | [GIF](../Motion/Maple-TorontoFCCommunity2024-Motion.gif) |
+| [<img src="../PNG/Maple-TorontoFCClub2025.png" alt="Toronto FC · 2025 Club Kit" width="64" height="64">](../PNG/Maple-TorontoFCClub2025.png) | Toronto FC · 2025 Club Kit | [PNG](../PNG/Maple-TorontoFCClub2025.png) · [SVG](../SVG/Maple-TorontoFCClub2025.svg) | [GIF](../Motion/Maple-TorontoFCClub2025-Motion.gif) |
+
+The [BMO Field guardian](https://www.torontofc.ca/news/bmo-field-guardian) is a Harris’s hawk. The eagle in a red scarf is a Maplepreneur fan illustration.
+
+## Canada Soccer
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-CanadaSoccer.png" alt="Canada Soccer crest" width="64" height="64">](../PNG/Maple-CanadaSoccer.png) | Canada Soccer crest | [PNG](../PNG/Maple-CanadaSoccer.png) · [SVG](../SVG/Maple-CanadaSoccer.svg) | [GIF](../Motion/Maple-CanadaSoccer-Motion.gif) |
+| [<img src="../PNG/Maple-CanadaSoccerLeaf.png" alt="Canada Soccer · Leaf and ball" width="64" height="64">](../PNG/Maple-CanadaSoccerLeaf.png) | Canada Soccer · Leaf and ball | [PNG](../PNG/Maple-CanadaSoccerLeaf.png) · [SVG](../SVG/Maple-CanadaSoccerLeaf.svg) | [GIF](../Motion/Maple-CanadaSoccerLeaf-Motion.gif) |
+| [<img src="../PNG/Maple-CanadaSoccerMoose.png" alt="Canada · Maple the Moose · 2026 World Cup" width="64" height="64">](../PNG/Maple-CanadaSoccerMoose.png) | Canada · Maple the Moose · 2026 World Cup | [PNG](../PNG/Maple-CanadaSoccerMoose.png) · [SVG](../SVG/Maple-CanadaSoccerMoose.svg) | — |
+| [<img src="../PNG/Maple-CanadaSoccerHome2020.png" alt="Canada women · 2020 home" width="64" height="64">](../PNG/Maple-CanadaSoccerHome2020.png) | Canada women · 2020 home | [PNG](../PNG/Maple-CanadaSoccerHome2020.png) · [SVG](../SVG/Maple-CanadaSoccerHome2020.svg) | [GIF](../Motion/Maple-CanadaSoccerHome2020-Motion.gif) |
+| [<img src="../PNG/Maple-CanadaSoccerAway2024.png" alt="Canada · 2024 away" width="64" height="64">](../PNG/Maple-CanadaSoccerAway2024.png) | Canada · 2024 away | [PNG](../PNG/Maple-CanadaSoccerAway2024.png) · [SVG](../SVG/Maple-CanadaSoccerAway2024.svg) | [GIF](../Motion/Maple-CanadaSoccerAway2024-Motion.gif) |
+| [<img src="../PNG/Maple-CanadaSoccerAway2026.png" alt="Canada men · 2026 away" width="64" height="64">](../PNG/Maple-CanadaSoccerAway2026.png) | Canada men · 2026 away | [PNG](../PNG/Maple-CanadaSoccerAway2026.png) · [SVG](../SVG/Maple-CanadaSoccerAway2026.svg) | [GIF](../Motion/Maple-CanadaSoccerAway2026-Motion.gif) |
+
+[Maple the Moose](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/mascots) represents Canada at the 2026 World Cup. The shirts include the women’s 2020 home kit, the 2024 away kit and the men’s 2026 away kit.
 
 ## Hockey and floorball
 

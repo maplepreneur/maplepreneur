@@ -1526,6 +1526,466 @@
     "size": 32
   },
   {
+    "name": "KimiBaking",
+    "label": "Kimi baking",
+    "group": "Kimi reactions",
+    "slug": "kimi-baking",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiHeartEyes",
+    "label": "Kimi heart eyes",
+    "group": "Kimi reactions",
+    "slug": "kimi-heart-eyes",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiAngry",
+    "label": "Kimi angry",
+    "group": "Kimi reactions",
+    "slug": "kimi-angry",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiJoy",
+    "label": "Kimi joy",
+    "group": "Kimi reactions",
+    "slug": "kimi-joy",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiLaugh",
+    "label": "Kimi laughing",
+    "group": "Kimi reactions",
+    "slug": "kimi-laugh",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSick",
+    "label": "Kimi sick",
+    "group": "Kimi reactions",
+    "slug": "kimi-sick",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSad",
+    "label": "Kimi sad",
+    "group": "Kimi reactions",
+    "slug": "kimi-sad",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSweat",
+    "label": "Kimi nervous smile",
+    "group": "Kimi reactions",
+    "slug": "kimi-sweat",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiLaughCry",
+    "label": "Kimi laughing to tears",
+    "group": "Kimi reactions",
+    "slug": "kimi-laugh-cry",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiShock",
+    "label": "Kimi shocked",
+    "group": "Kimi reactions",
+    "slug": "kimi-shock",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiWink",
+    "label": "Kimi wink",
+    "group": "Kimi reactions",
+    "slug": "kimi-wink",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiMischief",
+    "label": "Kimi mischief",
+    "group": "Kimi reactions",
+    "slug": "kimi-mischief",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotBaking",
+    "label": "Grok Bot baking",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-baking",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotHeartEyes",
+    "label": "Grok Bot heart eyes",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-heart-eyes",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotAngry",
+    "label": "Grok Bot angry",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-angry",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotJoy",
+    "label": "Grok Bot joy",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-joy",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotLaugh",
+    "label": "Grok Bot laughing",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-laugh",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSick",
+    "label": "Grok Bot sick",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-sick",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSad",
+    "label": "Grok Bot sad",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-sad",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSweat",
+    "label": "Grok Bot nervous smile",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-sweat",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotLaughCry",
+    "label": "Grok Bot laughing to tears",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-laugh-cry",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotShock",
+    "label": "Grok Bot shocked",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-shock",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotWink",
+    "label": "Grok Bot wink",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-wink",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotMischief",
+    "label": "Grok Bot mischief",
+    "group": "Grok Bot reactions",
+    "slug": "grok-bot-mischief",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiPoker",
+    "label": "Kimi · Poker",
+    "group": "Kimi hobbies",
+    "slug": "kimi-poker",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiChess",
+    "label": "Kimi · Chess",
+    "group": "Kimi hobbies",
+    "slug": "kimi-chess",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiMagicCards",
+    "label": "Kimi · Magic the Gathering",
+    "group": "Kimi hobbies",
+    "slug": "kimi-magic-cards",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiHearthstone",
+    "label": "Kimi · Hearthstone",
+    "group": "Kimi hobbies",
+    "slug": "kimi-hearthstone",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiBeer",
+    "label": "Kimi · Beer",
+    "group": "Kimi hobbies",
+    "slug": "kimi-beer",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiWine",
+    "label": "Kimi · Wine",
+    "group": "Kimi hobbies",
+    "slug": "kimi-wine",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSceptres",
+    "label": "Kimi · Toronto Sceptres",
+    "group": "Kimi team gear",
+    "slug": "kimi-sceptres",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiBlueJays",
+    "label": "Kimi · Toronto Blue Jays",
+    "group": "Kimi team gear",
+    "slug": "kimi-blue-jays",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiSpurs",
+    "label": "Kimi · Tottenham Hotspur",
+    "group": "Kimi team gear",
+    "slug": "kimi-spurs",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiRaptors",
+    "label": "Kimi · Toronto Raptors",
+    "group": "Kimi team gear",
+    "slug": "kimi-raptors",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "KimiTorontoFC",
+    "label": "Kimi · Toronto FC",
+    "group": "Kimi team gear",
+    "slug": "kimi-toronto-fc",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotPoker",
+    "label": "Grok Bot · Poker",
+    "group": "Grok Bot hobbies",
+    "slug": "grok-bot-poker",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotChess",
+    "label": "Grok Bot · Chess",
+    "group": "Grok Bot hobbies",
+    "slug": "grok-bot-chess",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotMagicCards",
+    "label": "Grok Bot · Magic the Gathering",
+    "group": "Grok Bot hobbies",
+    "slug": "grok-bot-magic-cards",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotHearthstone",
+    "label": "Grok Bot · Hearthstone",
+    "group": "Grok Bot hobbies",
+    "slug": "grok-bot-hearthstone",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotBeer",
+    "label": "Grok Bot · Beer",
+    "group": "Grok Bot hobbies",
+    "slug": "grok-bot-beer",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotWine",
+    "label": "Grok Bot · Wine",
+    "group": "Grok Bot hobbies",
+    "slug": "grok-bot-wine",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSceptres",
+    "label": "Grok Bot · Toronto Sceptres",
+    "group": "Grok Bot team gear",
+    "slug": "grok-bot-sceptres",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotBlueJays",
+    "label": "Grok Bot · Toronto Blue Jays",
+    "group": "Grok Bot team gear",
+    "slug": "grok-bot-blue-jays",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSpurs",
+    "label": "Grok Bot · Tottenham Hotspur",
+    "group": "Grok Bot team gear",
+    "slug": "grok-bot-spurs",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotRaptors",
+    "label": "Grok Bot · Toronto Raptors",
+    "group": "Grok Bot team gear",
+    "slug": "grok-bot-raptors",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTorontoFC",
+    "label": "Grok Bot · Toronto FC",
+    "group": "Grok Bot team gear",
+    "slug": "grok-bot-toronto-fc",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "Herdr",
     "label": "Herdr",
     "group": "Herdr",
@@ -3024,6 +3484,136 @@
     "label": "Toronto Sceptres jersey",
     "group": "Toronto teams",
     "slug": "sceptres-jersey",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TorontoFC",
+    "label": "Toronto FC crest",
+    "group": "Toronto FC",
+    "slug": "toronto-fc",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TorontoFCStar",
+    "label": "Toronto FC · Championship star",
+    "group": "Toronto FC",
+    "slug": "toronto-fc-star",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TorontoFCHawk",
+    "label": "Toronto FC · BMO Field hawk",
+    "group": "Toronto FC",
+    "slug": "toronto-fc-hawk",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "TorontoFCEagle",
+    "label": "Toronto FC fan eagle",
+    "group": "Toronto FC",
+    "slug": "toronto-fc-eagle",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "TorontoFCEnergy2023",
+    "label": "Toronto FC · 2023 Energy Kit",
+    "group": "Toronto FC",
+    "slug": "toronto-fc-energy2023",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TorontoFCCommunity2024",
+    "label": "Toronto FC · 2024 Community Kit",
+    "group": "Toronto FC",
+    "slug": "toronto-fc-community2024",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "TorontoFCClub2025",
+    "label": "Toronto FC · 2025 Club Kit",
+    "group": "Toronto FC",
+    "slug": "toronto-fc-club2025",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CanadaSoccer",
+    "label": "Canada Soccer crest",
+    "group": "Canada Soccer",
+    "slug": "canada-soccer",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CanadaSoccerLeaf",
+    "label": "Canada Soccer · Leaf and ball",
+    "group": "Canada Soccer",
+    "slug": "canada-soccer-leaf",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CanadaSoccerMoose",
+    "label": "Canada · Maple the Moose · 2026 World Cup",
+    "group": "Canada Soccer",
+    "slug": "canada-soccer-moose",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "CanadaSoccerHome2020",
+    "label": "Canada women · 2020 home",
+    "group": "Canada Soccer",
+    "slug": "canada-soccer-home2020",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CanadaSoccerAway2024",
+    "label": "Canada · 2024 away",
+    "group": "Canada Soccer",
+    "slug": "canada-soccer-away2024",
+    "aliases": [],
+    "category": "Sports and fitness",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CanadaSoccerAway2026",
+    "label": "Canada men · 2026 away",
+    "group": "Canada Soccer",
+    "slug": "canada-soccer-away2026",
     "aliases": [],
     "category": "Sports and fitness",
     "motion": true,

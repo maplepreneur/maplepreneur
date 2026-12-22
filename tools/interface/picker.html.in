@@ -150,7 +150,7 @@ footer{margin:16px 0 32px;border-top:1px solid var(--edge);padding-top:12px;font
   <select id="kind" aria-label="Filter by type"><option value="">All icons</option><option value="motion">With motion</option><option value="16">16 px originals</option><option value="32">32 px originals</option></select>
   <select id="size" aria-label="Preview size"><option>16 px</option><option selected>32 px</option><option>48 px</option><option>64 px</option></select>
 </div>
-<div id="sets" role="group" aria-label="Automation sets" hidden></div>
+<div id="sets" role="group" aria-label="Icon sets" hidden></div>
 <div id="total" role="status"></div>
 <main>
   <div id="results"></div>
@@ -293,8 +293,18 @@ for (const item of icons) {
   button.innerHTML = '<svg aria-hidden="true"><use href="#mp-' + item.slug + '"></use></svg>';
   button.append(item.label);
   const keys = [item.slug, ...item.aliases];
-  const tags = item.group.endsWith(' in Canada') ? 'canadian hockey winter' : '';
-  const terms = normalize([item.name,item.label,...keys,item.group,item.category,tags].join(' '));
+  const tags = [];
+  if (item.group.endsWith(' in Canada')) tags.push('canadian hockey winter');
+  if (item.group.endsWith(' reactions')) tags.push('emoji emote face');
+  if (item.group.endsWith(' team gear')) tags.push('jersey sports');
+  if (item.group === 'Toronto FC' || item.group === 'Canada Soccer') tags.push('football soccer');
+  if (item.name.endsWith('LaughCry')) tags.push('meme sweat crying');
+  if (item.name.endsWith('HeartEyes')) tags.push('in love');
+  if (item.name.endsWith('MagicCards')) tags.push('mtg');
+  if (item.name.endsWith('TorontoFC') || item.name.startsWith('TorontoFC')) tags.push('tfc');
+  if (item.name.endsWith('Spurs')) tags.push('tottenham hotspurs');
+  if (/^(TorontoFC|CanadaSoccer).*\d{4}$/.test(item.name)) tags.push('kit jersey shirt');
+  const terms = normalize([item.name,item.label,...keys,item.group,item.category,...tags].join(' '));
   const row = {button,item,sectionName,terms,keys};
   button.onclick = () => {
     show(row);
@@ -306,22 +316,33 @@ for (const item of icons) {
 const embedded = window.self !== window.top;
 const params = new URLSearchParams(location.search);
 let family = '';
-const inSet = (i,key) => key==='Canada' ? i.group.endsWith(' in Canada') : i.group===key || i.group.startsWith(key+' ');
-const families = [['','All'],['Kimi','Kimi'],['Canada','Canada'],['Grok Bot','Grok Bot'],['Dot','Dot'],['Herdr','Herdr'],['Tailscale','Tailscale']];
+function inSet(item, key) {
+  const group = item.group;
+  switch (key) {
+    case 'Canada': return group.endsWith(' in Canada');
+    case 'Reactions': return group.endsWith(' reactions');
+    case 'Hobbies': return group.endsWith(' hobbies');
+    case 'Team gear': return group.endsWith(' team gear');
+    case 'Soccer': return group === 'Toronto FC' || group === 'Canada Soccer';
+    default: return group === key || group.startsWith(key + ' ');
+  }
+}
+const families = ['', 'Kimi', 'Grok Bot', 'Reactions', 'Hobbies', 'Team gear',
+                  'Soccer', 'Canada', 'Dot', 'Herdr', 'Tailscale'];
 if (embedded) {
   document.documentElement.classList.add('embed');
   el('format').value = 'obsidian';
 }
 if (!controlsOnly) {
   el('sets').hidden = false;
-  for (const [key,label] of families) {
+  for (const key of families) {
     const first = icons.find(i=>!key || inSet(i,key));
     if (!first) continue;
     const chip = document.createElement('button');
     chip.type='button';
     chip.dataset.family=key;
     if (key) chip.innerHTML = `<svg class="mini" aria-hidden="true"><use href="#mp-${first.slug}"></use></svg>`;
-    chip.append(label);
+    chip.append(key || 'All');
     chip.onclick = () => {
       family=key;
       el('search').value=el('category').value=el('kind').value='';

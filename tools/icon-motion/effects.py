@@ -3,6 +3,7 @@
 import math
 
 import numpy as np
+import performers
 
 seconds = 4
 tau = math.tau
@@ -186,6 +187,8 @@ def field_motion(n, art, a, t):
 
 
 def frame(n, art, t):
+    if n in performers.NAMES:
+        return performers.frame(n, t)
     t = t % seconds
     a = art.copy()
     field_motion(n, art, a, t)
@@ -420,4 +423,6 @@ def frame(n, art, t):
 
 
 def offset(n, t, s):
+    if n in performers.NAMES:
+        return 0
     return round(s * 0.029 * math.sin(math.pi * t)) + (-s // 32 if n == "Mug" else 0)

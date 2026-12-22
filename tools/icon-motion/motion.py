@@ -12,6 +12,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
+import performers
 from PIL import Image
 
 from effects import frame, offset, seconds
@@ -105,6 +106,8 @@ def gif(n, frames, s, path):
 def video(n, frames, paths):
     extra = 32 if n == "Mug" else 0
     vf = f"scale=1024:1024:flags=neighbor,format=rgba,pad=1024:1152:0:64:color=black@0,crop=1024:1024:0:64+round(29.696*sin(PI*t))-{extra}"
+    if n in performers.NAMES:
+        vf = "scale=1024:1024:flags=neighbor,format=rgba"
     cmd = [
         "ffmpeg",
         "-v",

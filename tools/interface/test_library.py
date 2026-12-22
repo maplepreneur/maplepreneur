@@ -66,6 +66,15 @@ class WebKitTest(unittest.TestCase):
             self.assertEqual(self.by_name['KimiAI']['slug'], 'kimi-ai-mark')
             self.assertIn('kimi-ai', self.by_name['Kimi']['aliases'])
 
+    def test_match_day_variants(self):
+        for prefix in ('Kimi', 'GrokBot'):
+            for pose in ('Joy', 'LaughCry', 'MagicCards', 'Spurs', 'TorontoFC'):
+                self.assertTrue(self.by_name[prefix + pose]['motion'])
+        for stem in ('CanadaSoccerMoose', 'TorontoFCHawk', 'TorontoFCEagle'):
+            self.assertFalse(self.by_name[stem]['motion'])
+        self.assertEqual(self.by_name['TorontoFC']['group'], 'Toronto FC')
+        self.assertEqual(self.by_name['CanadaSoccer']['group'], 'Canada Soccer')
+
     def test_rebuild_and_packages(self):
         with TemporaryDirectory() as temp:
             out = Path(temp)
