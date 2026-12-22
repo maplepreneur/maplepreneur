@@ -3123,6 +3123,608 @@
     "size": 32
   },
   {
+    "name": "Git",
+    "label": "Git",
+    "group": "Git essentials",
+    "slug": "git",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitRepository",
+    "label": "Git repository",
+    "group": "Git essentials",
+    "slug": "git-repository",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitInit",
+    "label": "Git init",
+    "group": "Git essentials",
+    "slug": "git-init",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitClone",
+    "label": "Git clone",
+    "group": "Git essentials",
+    "slug": "git-clone",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitFork",
+    "label": "Git fork",
+    "group": "Git essentials",
+    "slug": "git-fork",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitBranch",
+    "label": "Git branch",
+    "group": "Git essentials",
+    "slug": "art-git-branch",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitSwitch",
+    "label": "Git switch",
+    "group": "Git essentials",
+    "slug": "git-switch",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitAdd",
+    "label": "Git add",
+    "group": "Git essentials",
+    "slug": "git-add",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitCommit",
+    "label": "Git commit",
+    "group": "Git essentials",
+    "slug": "art-git-commit",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitStatus",
+    "label": "Git status",
+    "group": "Git essentials",
+    "slug": "git-status",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitDiff",
+    "label": "Git diff",
+    "group": "Git essentials",
+    "slug": "git-diff",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitLog",
+    "label": "Git log",
+    "group": "Git essentials",
+    "slug": "git-log",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitFetch",
+    "label": "Git fetch",
+    "group": "Git history and remotes",
+    "slug": "git-fetch",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitPull",
+    "label": "Git pull",
+    "group": "Git history and remotes",
+    "slug": "git-pull",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitPush",
+    "label": "Git push",
+    "group": "Git history and remotes",
+    "slug": "git-push",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitMerge",
+    "label": "Git merge",
+    "group": "Git history and remotes",
+    "slug": "art-git-merge",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitRebase",
+    "label": "Git rebase",
+    "group": "Git history and remotes",
+    "slug": "git-rebase",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitConflict",
+    "label": "Git conflict",
+    "group": "Git history and remotes",
+    "slug": "git-conflict",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitStash",
+    "label": "Git stash",
+    "group": "Git history and remotes",
+    "slug": "git-stash",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitCherryPick",
+    "label": "Git cherry-pick",
+    "group": "Git history and remotes",
+    "slug": "git-cherry-pick",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitRevert",
+    "label": "Git revert",
+    "group": "Git history and remotes",
+    "slug": "git-revert",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitReset",
+    "label": "Git reset",
+    "group": "Git history and remotes",
+    "slug": "git-reset",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitTag",
+    "label": "Git tag",
+    "group": "Git history and remotes",
+    "slug": "git-tag",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitWorktree",
+    "label": "Git worktree",
+    "group": "Git history and remotes",
+    "slug": "git-worktree",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitPullRequest",
+    "label": "Pull request",
+    "group": "Code collaboration",
+    "slug": "art-git-pull-request",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitDraftPR",
+    "label": "Draft pull request",
+    "group": "Code collaboration",
+    "slug": "git-draft-pr",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitCodeReview",
+    "label": "Code review",
+    "group": "Code collaboration",
+    "slug": "git-code-review",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitReviewComment",
+    "label": "Review comment",
+    "group": "Code collaboration",
+    "slug": "git-review-comment",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitApprove",
+    "label": "Approve review",
+    "group": "Code collaboration",
+    "slug": "git-approve",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitRequestChanges",
+    "label": "Request changes",
+    "group": "Code collaboration",
+    "slug": "git-request-changes",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitMergeQueue",
+    "label": "Merge queue",
+    "group": "Code collaboration",
+    "slug": "git-merge-queue",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitIssue",
+    "label": "Open issue",
+    "group": "Code collaboration",
+    "slug": "git-issue",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitIssueClosed",
+    "label": "Closed issue",
+    "group": "Code collaboration",
+    "slug": "git-issue-closed",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitMilestone",
+    "label": "Milestone",
+    "group": "Code collaboration",
+    "slug": "git-milestone",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitRelease",
+    "label": "Release",
+    "group": "Code collaboration",
+    "slug": "git-release",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitBranchProtect",
+    "label": "Protected branch",
+    "group": "Code collaboration",
+    "slug": "git-branch-protect",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitHubActions",
+    "label": "GitHub Actions",
+    "group": "GitHub Actions",
+    "slug": "github-actions",
+    "aliases": [
+      "git-hub-actions"
+    ],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitWorkflow",
+    "label": "Workflow",
+    "group": "GitHub Actions",
+    "slug": "git-workflow",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitTrigger",
+    "label": "Workflow trigger",
+    "group": "GitHub Actions",
+    "slug": "git-trigger",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitRunner",
+    "label": "Actions runner",
+    "group": "GitHub Actions",
+    "slug": "git-runner",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitJobQueue",
+    "label": "Queued job",
+    "group": "GitHub Actions",
+    "slug": "git-job-queue",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitJobRunning",
+    "label": "Running job",
+    "group": "GitHub Actions",
+    "slug": "git-job-running",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitJobPassed",
+    "label": "Job passed",
+    "group": "GitHub Actions",
+    "slug": "git-job-passed",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitJobFailed",
+    "label": "Job failed",
+    "group": "GitHub Actions",
+    "slug": "git-job-failed",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitJobCancelled",
+    "label": "Job cancelled",
+    "group": "GitHub Actions",
+    "slug": "git-job-cancelled",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitRerun",
+    "label": "Rerun job",
+    "group": "GitHub Actions",
+    "slug": "git-rerun",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitArtifact",
+    "label": "Build artifact",
+    "group": "GitHub Actions",
+    "slug": "git-artifact",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GitDeploy",
+    "label": "Deploy",
+    "group": "GitHub Actions",
+    "slug": "git-deploy",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodeEditor",
+    "label": "Code editor",
+    "group": "Coding workbench",
+    "slug": "code-editor",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodeTerminal",
+    "label": "Command line",
+    "group": "Coding workbench",
+    "slug": "code-terminal",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodeSnippet",
+    "label": "Code snippet",
+    "group": "Coding workbench",
+    "slug": "code-snippet",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodeSearch",
+    "label": "Search code",
+    "group": "Coding workbench",
+    "slug": "code-search",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodeDebug",
+    "label": "Debugger",
+    "group": "Coding workbench",
+    "slug": "code-debug",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodeBreakpoint",
+    "label": "Breakpoint",
+    "group": "Coding workbench",
+    "slug": "code-breakpoint",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodeTest",
+    "label": "Unit tests",
+    "group": "Coding workbench",
+    "slug": "code-test",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodeLint",
+    "label": "Lint check",
+    "group": "Coding workbench",
+    "slug": "code-lint",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodeBuild",
+    "label": "Build",
+    "group": "Coding workbench",
+    "slug": "code-build",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodePackage",
+    "label": "Package",
+    "group": "Coding workbench",
+    "slug": "code-package",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodeHotReload",
+    "label": "Hot reload",
+    "group": "Coding workbench",
+    "slug": "code-hot-reload",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "CodeDocs",
+    "label": "Documentation",
+    "group": "Coding workbench",
+    "slug": "code-docs",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "DigitalOcean",
     "label": "DigitalOcean",
     "group": "Hosting and databases",

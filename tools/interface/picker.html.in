@@ -436,7 +436,41 @@ function show(row) {
 const emojiKey = value => value.replace(/[\uFE0E\uFE0F]/g, '');
 const emojiIndex = new Map(icons.filter(item => item.emoji).map(item => [emojiKey(item.emoji),item.name]));
 const normalize = str => str.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const gitTopics = new Set(['Git essentials','Git history and remotes','Code collaboration','GitHub Actions','Coding workbench']);
 const synonyms = {
+  Git:'source control vcs version control',
+  GitRepository:'repo origin remote source control',
+  GitInit:'initialize initialise new repo',
+  GitClone:'copy download repo origin', GitFork:'fork upstream',
+  GitSwitch:'checkout branch', GitBranch:'checkout branches main feature',
+  GitAdd:'stage staging index git add', GitCommit:'save changes snapshot',
+  GitStatus:'working tree status', GitDiff:'patch compare changes',
+  GitLog:'commit history changelog', GitFetch:'remote origin sync',
+  GitPull:'remote sync download changes', GitPush:'upload publish origin',
+  GitMerge:'combine branches', GitRebase:'interactive rewrite history squash',
+  GitConflict:'merge conflicts resolve', GitStash:'save changes pop apply',
+  GitCherryPick:'cherrypick pick commit', GitRevert:'undo rollback',
+  GitReset:'undo head restore', GitTag:'version release', GitWorktree:'work tree checkout parallel',
+  GitPullRequest:'pr pull request open merge request mr',
+  GitDraftPR:'pr draft pull request work in progress wip',
+  GitCodeReview:'pr diff reviewer', GitReviewComment:'pr discussion feedback',
+  GitApprove:'pr approved lgtm', GitRequestChanges:'pr review feedback revise',
+  GitMergeQueue:'pr merge queue', GitIssue:'ticket bug tracker', GitIssueClosed:'resolved done',
+  GitMilestone:'roadmap sprint', GitRelease:'ship publish version',
+  GitBranchProtect:'branch protection rules checks',
+  GitHubActions:'github actions gha workflow', GitWorkflow:'pipeline yaml jobs',
+  GitTrigger:'event webhook schedule cron dispatch', GitRunner:'runner worker agent',
+  GitJobQueue:'pending waiting', GitJobRunning:'progress active loading',
+  GitJobPassed:'successful success green check tests', GitJobFailed:'failure error red cross',
+  GitJobCancelled:'canceled stop abort', GitRerun:'retry restart rerun',
+  GitArtifact:'artifacts package output build', GitDeploy:'deployment production ship cd',
+  CodeEditor:'ide syntax highlighting', CodeTerminal:'terminal shell console prompt cli',
+  CodeSnippet:'brackets copy paste', CodeSearch:'find grep', CodeDebug:'debug bug fix',
+  CodeBreakpoint:'pause debug', CodeTest:'tests testing suite spec tdd',
+  CodeLint:'linting formatting linter', CodeBuild:'compile compiler build tools',
+  CodePackage:'dependencies dependency install npm', CodeHotReload:'hmr refresh development',
+  CodeDocs:'docs readme manual',
+
   NewYorkTimes:'nyt nytimes newspaper press news journalism crossword',
   NYC:'ny skyline manhattan empire state building big apple',
   NYCTaxi:'cab yellow cab manhattan',
@@ -477,6 +511,9 @@ for (const item of icons) {
   const keys = [item.slug, ...item.aliases];
   const tags = [synonyms[item.name] || ''];
   if (item.group==='New York') tags.push('nyc');
+  if (gitTopics.has(item.group)) tags.push('git programming developer coding');
+  if (item.group==='GitHub Actions') tags.push('ci cd cicd github actions continuous integration delivery automation pipeline');
+  if (item.group==='Code collaboration') tags.push('github collaboration');
   if (item.group==='Web controls') tags.push('ui website interface');
   if (item.emoji) tags.push(item.emojiLabel, 'food emoji');
   if (item.name.startsWith('ClaudeCode')) tags.push('clawd anthropic coding mascot');
@@ -583,12 +620,13 @@ function inSet({group,name,category,emoji}, key) {
     case 'Team gear': return group.endsWith(' team gear') || /Jersey|Uniform/.test(name);
     case 'Soccer': return ['Toronto FC','Canada Soccer','English football','Soccer goalkeeping'].includes(group) || /Soccer|TorontoFC|Spurs|Tottenham/.test(name);
     case 'Character portraits': return group === key || /^(OpenCodeHex|WallE)/.test(name);
+    case 'Git': return gitTopics.has(group);
     case 'Web controls': return group === key;
     case 'Interface': return category==='Interface controls';
     default: return group === key || group.startsWith(key + ' ');
   }
 }
-const families = ['Web controls','New York','Character portraits','Evie','Claude Code','Kimi','Grok Bot','Dot',
+const families = ['Git','GitHub Actions','Coding workbench','Web controls','New York','Character portraits','Evie','Claude Code','Kimi','Grok Bot','Dot',
   'Food emoji','Coffee','Proton','Developer tools','Brands and gaming','Adventure','Lakeside arcade','Reactions','Hobbies','Drinks',
   'Membase','Voxel North','Team gear','Soccer','Canada','Herdr','Tailscale','Interface'];
 const collections = new Map();
@@ -670,8 +708,13 @@ function queryFor(input) {
     if (stem) return row.item.name.toLowerCase()===stem.toLowerCase() ? 0 : Infinity;
     if (!phrase) return Infinity;
     if (className && row.keys.includes(className)) return -1;
+    if (phrase==='git' && !gitTopics.has(row.item.group) && !row.item.name.includes('Git') && !row.keys.some(k=>k.startsWith('git-'))) return Infinity;
     if (key===row.item.slug || row.stem===compact || row.label===phrase) return 0;
     if (row.keys.includes(key)) return 1;
+    if (phrase==='pr' || phrase==='ci cd' || phrase==='cicd') {
+      if (phrase==='pr') return row.item.name==='GitPullRequest' ? 1 : row.terms.split(' ').includes('pr') ? 3 : Infinity;
+      return row.item.name==='GitHubActions' ? 1 : row.item.group==='GitHub Actions' ? 3 : Infinity;
+    }
     if (row.label.startsWith(phrase) || row.stem.startsWith(compact)) return 2;
     if (row.stem.includes(compact) || words.every(v=>row.label.includes(v))) return 3;
     if (words.every(v=>row.terms.includes(v))) return 4;

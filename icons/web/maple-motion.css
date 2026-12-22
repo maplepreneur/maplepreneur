@@ -274,6 +274,66 @@
   .mp.mp-claude.mp-animate, .mp.fa-claude.mp-animate { background-image: url("../Motion/Maple-Claude-Motion.gif"); }
   .mp.mp-post-hog.mp-animate, .mp.fa-post-hog.mp-animate { background-image: url("../Motion/Maple-PostHog-Motion.gif"); }
   .mp.mp-datadog.mp-animate, .mp.fa-datadog.mp-animate { background-image: url("../Motion/Maple-Datadog-Motion.gif"); }
+  .mp.mp-git.mp-animate, .mp.fa-git.mp-animate { background-image: url("../Motion/Maple-Git-Motion.gif"); }
+  .mp.mp-git-repository.mp-animate, .mp.fa-git-repository.mp-animate { background-image: url("../Motion/Maple-GitRepository-Motion.gif"); }
+  .mp.mp-git-init.mp-animate, .mp.fa-git-init.mp-animate { background-image: url("../Motion/Maple-GitInit-Motion.gif"); }
+  .mp.mp-git-clone.mp-animate, .mp.fa-git-clone.mp-animate { background-image: url("../Motion/Maple-GitClone-Motion.gif"); }
+  .mp.mp-git-fork.mp-animate, .mp.fa-git-fork.mp-animate { background-image: url("../Motion/Maple-GitFork-Motion.gif"); }
+  .mp.mp-art-git-branch.mp-animate, .mp.fa-art-git-branch.mp-animate { background-image: url("../Motion/Maple-GitBranch-Motion.gif"); }
+  .mp.mp-git-switch.mp-animate, .mp.fa-git-switch.mp-animate { background-image: url("../Motion/Maple-GitSwitch-Motion.gif"); }
+  .mp.mp-git-add.mp-animate, .mp.fa-git-add.mp-animate { background-image: url("../Motion/Maple-GitAdd-Motion.gif"); }
+  .mp.mp-art-git-commit.mp-animate, .mp.fa-art-git-commit.mp-animate { background-image: url("../Motion/Maple-GitCommit-Motion.gif"); }
+  .mp.mp-git-status.mp-animate, .mp.fa-git-status.mp-animate { background-image: url("../Motion/Maple-GitStatus-Motion.gif"); }
+  .mp.mp-git-diff.mp-animate, .mp.fa-git-diff.mp-animate { background-image: url("../Motion/Maple-GitDiff-Motion.gif"); }
+  .mp.mp-git-log.mp-animate, .mp.fa-git-log.mp-animate { background-image: url("../Motion/Maple-GitLog-Motion.gif"); }
+  .mp.mp-git-fetch.mp-animate, .mp.fa-git-fetch.mp-animate { background-image: url("../Motion/Maple-GitFetch-Motion.gif"); }
+  .mp.mp-git-pull.mp-animate, .mp.fa-git-pull.mp-animate { background-image: url("../Motion/Maple-GitPull-Motion.gif"); }
+  .mp.mp-git-push.mp-animate, .mp.fa-git-push.mp-animate { background-image: url("../Motion/Maple-GitPush-Motion.gif"); }
+  .mp.mp-art-git-merge.mp-animate, .mp.fa-art-git-merge.mp-animate { background-image: url("../Motion/Maple-GitMerge-Motion.gif"); }
+  .mp.mp-git-rebase.mp-animate, .mp.fa-git-rebase.mp-animate { background-image: url("../Motion/Maple-GitRebase-Motion.gif"); }
+  .mp.mp-git-conflict.mp-animate, .mp.fa-git-conflict.mp-animate { background-image: url("../Motion/Maple-GitConflict-Motion.gif"); }
+  .mp.mp-git-stash.mp-animate, .mp.fa-git-stash.mp-animate { background-image: url("../Motion/Maple-GitStash-Motion.gif"); }
+  .mp.mp-git-cherry-pick.mp-animate, .mp.fa-git-cherry-pick.mp-animate { background-image: url("../Motion/Maple-GitCherryPick-Motion.gif"); }
+  .mp.mp-git-revert.mp-animate, .mp.fa-git-revert.mp-animate { background-image: url("../Motion/Maple-GitRevert-Motion.gif"); }
+  .mp.mp-git-reset.mp-animate, .mp.fa-git-reset.mp-animate { background-image: url("../Motion/Maple-GitReset-Motion.gif"); }
+  .mp.mp-git-tag.mp-animate, .mp.fa-git-tag.mp-animate { background-image: url("../Motion/Maple-GitTag-Motion.gif"); }
+  .mp.mp-git-worktree.mp-animate, .mp.fa-git-worktree.mp-animate { background-image: url("../Motion/Maple-GitWorktree-Motion.gif"); }
+  .mp.mp-art-git-pull-request.mp-animate, .mp.fa-art-git-pull-request.mp-animate { background-image: url("../Motion/Maple-GitPullRequest-Motion.gif"); }
+  .mp.mp-git-draft-pr.mp-animate, .mp.fa-git-draft-pr.mp-animate { background-image: url("../Motion/Maple-GitDraftPR-Motion.gif"); }
+  .mp.mp-git-code-review.mp-animate, .mp.fa-git-code-review.mp-animate { background-image: url("../Motion/Maple-GitCodeReview-Motion.gif"); }
+  .mp.mp-git-review-comment.mp-animate, .mp.fa-git-review-comment.mp-animate { background-image: url("../Motion/Maple-GitReviewComment-Motion.gif"); }
+  .mp.mp-git-approve.mp-animate, .mp.fa-git-approve.mp-animate { background-image: url("../Motion/Maple-GitApprove-Motion.gif"); }
+  .mp.mp-git-request-changes.mp-animate, .mp.fa-git-request-changes.mp-animate { background-image: url("../Motion/Maple-GitRequestChanges-Motion.gif"); }
+  .mp.mp-git-merge-queue.mp-animate, .mp.fa-git-merge-queue.mp-animate { background-image: url("../Motion/Maple-GitMergeQueue-Motion.gif"); }
+  .mp.mp-git-issue.mp-animate, .mp.fa-git-issue.mp-animate { background-image: url("../Motion/Maple-GitIssue-Motion.gif"); }
+  .mp.mp-git-issue-closed.mp-animate, .mp.fa-git-issue-closed.mp-animate { background-image: url("../Motion/Maple-GitIssueClosed-Motion.gif"); }
+  .mp.mp-git-milestone.mp-animate, .mp.fa-git-milestone.mp-animate { background-image: url("../Motion/Maple-GitMilestone-Motion.gif"); }
+  .mp.mp-git-release.mp-animate, .mp.fa-git-release.mp-animate { background-image: url("../Motion/Maple-GitRelease-Motion.gif"); }
+  .mp.mp-git-branch-protect.mp-animate, .mp.fa-git-branch-protect.mp-animate { background-image: url("../Motion/Maple-GitBranchProtect-Motion.gif"); }
+  .mp.mp-github-actions.mp-animate, .mp.fa-github-actions.mp-animate, .mp.mp-git-hub-actions.mp-animate, .mp.fa-git-hub-actions.mp-animate { background-image: url("../Motion/Maple-GitHubActions-Motion.gif"); }
+  .mp.mp-git-workflow.mp-animate, .mp.fa-git-workflow.mp-animate { background-image: url("../Motion/Maple-GitWorkflow-Motion.gif"); }
+  .mp.mp-git-trigger.mp-animate, .mp.fa-git-trigger.mp-animate { background-image: url("../Motion/Maple-GitTrigger-Motion.gif"); }
+  .mp.mp-git-runner.mp-animate, .mp.fa-git-runner.mp-animate { background-image: url("../Motion/Maple-GitRunner-Motion.gif"); }
+  .mp.mp-git-job-queue.mp-animate, .mp.fa-git-job-queue.mp-animate { background-image: url("../Motion/Maple-GitJobQueue-Motion.gif"); }
+  .mp.mp-git-job-running.mp-animate, .mp.fa-git-job-running.mp-animate { background-image: url("../Motion/Maple-GitJobRunning-Motion.gif"); }
+  .mp.mp-git-job-passed.mp-animate, .mp.fa-git-job-passed.mp-animate { background-image: url("../Motion/Maple-GitJobPassed-Motion.gif"); }
+  .mp.mp-git-job-failed.mp-animate, .mp.fa-git-job-failed.mp-animate { background-image: url("../Motion/Maple-GitJobFailed-Motion.gif"); }
+  .mp.mp-git-job-cancelled.mp-animate, .mp.fa-git-job-cancelled.mp-animate { background-image: url("../Motion/Maple-GitJobCancelled-Motion.gif"); }
+  .mp.mp-git-rerun.mp-animate, .mp.fa-git-rerun.mp-animate { background-image: url("../Motion/Maple-GitRerun-Motion.gif"); }
+  .mp.mp-git-artifact.mp-animate, .mp.fa-git-artifact.mp-animate { background-image: url("../Motion/Maple-GitArtifact-Motion.gif"); }
+  .mp.mp-git-deploy.mp-animate, .mp.fa-git-deploy.mp-animate { background-image: url("../Motion/Maple-GitDeploy-Motion.gif"); }
+  .mp.mp-code-editor.mp-animate, .mp.fa-code-editor.mp-animate { background-image: url("../Motion/Maple-CodeEditor-Motion.gif"); }
+  .mp.mp-code-terminal.mp-animate, .mp.fa-code-terminal.mp-animate { background-image: url("../Motion/Maple-CodeTerminal-Motion.gif"); }
+  .mp.mp-code-snippet.mp-animate, .mp.fa-code-snippet.mp-animate { background-image: url("../Motion/Maple-CodeSnippet-Motion.gif"); }
+  .mp.mp-code-search.mp-animate, .mp.fa-code-search.mp-animate { background-image: url("../Motion/Maple-CodeSearch-Motion.gif"); }
+  .mp.mp-code-debug.mp-animate, .mp.fa-code-debug.mp-animate { background-image: url("../Motion/Maple-CodeDebug-Motion.gif"); }
+  .mp.mp-code-breakpoint.mp-animate, .mp.fa-code-breakpoint.mp-animate { background-image: url("../Motion/Maple-CodeBreakpoint-Motion.gif"); }
+  .mp.mp-code-test.mp-animate, .mp.fa-code-test.mp-animate { background-image: url("../Motion/Maple-CodeTest-Motion.gif"); }
+  .mp.mp-code-lint.mp-animate, .mp.fa-code-lint.mp-animate { background-image: url("../Motion/Maple-CodeLint-Motion.gif"); }
+  .mp.mp-code-build.mp-animate, .mp.fa-code-build.mp-animate { background-image: url("../Motion/Maple-CodeBuild-Motion.gif"); }
+  .mp.mp-code-package.mp-animate, .mp.fa-code-package.mp-animate { background-image: url("../Motion/Maple-CodePackage-Motion.gif"); }
+  .mp.mp-code-hot-reload.mp-animate, .mp.fa-code-hot-reload.mp-animate { background-image: url("../Motion/Maple-CodeHotReload-Motion.gif"); }
+  .mp.mp-code-docs.mp-animate, .mp.fa-code-docs.mp-animate { background-image: url("../Motion/Maple-CodeDocs-Motion.gif"); }
   .mp.mp-digitalocean.mp-animate, .mp.fa-digitalocean.mp-animate, .mp.mp-digital-ocean.mp-animate, .mp.fa-digital-ocean.mp-animate { background-image: url("../Motion/Maple-DigitalOcean-Motion.gif"); }
   .mp.mp-hatchbox.mp-animate, .mp.fa-hatchbox.mp-animate { background-image: url("../Motion/Maple-Hatchbox-Motion.gif"); }
   .mp.mp-aws.mp-animate, .mp.fa-aws.mp-animate, .mp.mp-amazon-web-services.mp-animate, .mp.fa-amazon-web-services.mp-animate { background-image: url("../Motion/Maple-AWS-Motion.gif"); }

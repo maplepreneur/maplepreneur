@@ -2,9 +2,9 @@
 
 # Code and AI
 
-**245 icons** · **217 loops**
+**305 icons** · **277 loops**
 
-[AI assistants](#ai-assistants) · [Grok Bot automation](#grok-bot-automation) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools) · [Developer tools](#developer-tools) · [Claude Code reactions](#claude-code-reactions) · [Claude Code at work](#claude-code-at-work)
+[AI assistants](#ai-assistants) · [Grok Bot automation](#grok-bot-automation) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools) · [Developer tools](#developer-tools) · [Claude Code reactions](#claude-code-reactions) · [Claude Code at work](#claude-code-at-work) · [Git essentials](#git-essentials) · [Git history and remotes](#git-history-and-remotes) · [Code collaboration](#code-collaboration) · [GitHub Actions](#github-actions) · [Coding workbench](#coding-workbench)
 
 ## AI assistants
 
@@ -385,6 +385,91 @@
 | [<img src="../PNG/Maple-ClaudeCodeGame.png" alt="Claude Code · Game night" width="64" height="64">](../PNG/Maple-ClaudeCodeGame.png) | Claude Code · Game night | [PNG](../PNG/Maple-ClaudeCodeGame.png) · [SVG](../SVG/Maple-ClaudeCodeGame.svg) | Still |
 | [<img src="../PNG/Maple-ClaudeCodeHockey.png" alt="Claude Code · Hockey" width="64" height="64">](../PNG/Maple-ClaudeCodeHockey.png) | Claude Code · Hockey | [PNG](../PNG/Maple-ClaudeCodeHockey.png) · [SVG](../SVG/Maple-ClaudeCodeHockey.svg) | Still |
 | [<img src="../PNG/Maple-ClaudeCodeMaple.png" alt="Claude Code · Snow day" width="64" height="64">](../PNG/Maple-ClaudeCodeMaple.png) | Claude Code · Snow day | [PNG](../PNG/Maple-ClaudeCodeMaple.png) · [SVG](../SVG/Maple-ClaudeCodeMaple.svg) | Still |
+
+## Git essentials
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-Git.png" alt="Git" width="64" height="64">](../PNG/Maple-Git.png) | Git | [PNG](../PNG/Maple-Git.png) · [SVG](../SVG/Maple-Git.svg) | [GIF](../Motion/Maple-Git-Motion.gif) |
+| [<img src="../PNG/Maple-GitRepository.png" alt="Git repository" width="64" height="64">](../PNG/Maple-GitRepository.png) | Git repository | [PNG](../PNG/Maple-GitRepository.png) · [SVG](../SVG/Maple-GitRepository.svg) | [GIF](../Motion/Maple-GitRepository-Motion.gif) |
+| [<img src="../PNG/Maple-GitInit.png" alt="Git init" width="64" height="64">](../PNG/Maple-GitInit.png) | Git init | [PNG](../PNG/Maple-GitInit.png) · [SVG](../SVG/Maple-GitInit.svg) | [GIF](../Motion/Maple-GitInit-Motion.gif) |
+| [<img src="../PNG/Maple-GitClone.png" alt="Git clone" width="64" height="64">](../PNG/Maple-GitClone.png) | Git clone | [PNG](../PNG/Maple-GitClone.png) · [SVG](../SVG/Maple-GitClone.svg) | [GIF](../Motion/Maple-GitClone-Motion.gif) |
+| [<img src="../PNG/Maple-GitFork.png" alt="Git fork" width="64" height="64">](../PNG/Maple-GitFork.png) | Git fork | [PNG](../PNG/Maple-GitFork.png) · [SVG](../SVG/Maple-GitFork.svg) | [GIF](../Motion/Maple-GitFork-Motion.gif) |
+| [<img src="../PNG/Maple-GitBranch.png" alt="Git branch" width="64" height="64">](../PNG/Maple-GitBranch.png) | Git branch | [PNG](../PNG/Maple-GitBranch.png) · [SVG](../SVG/Maple-GitBranch.svg) | [GIF](../Motion/Maple-GitBranch-Motion.gif) |
+| [<img src="../PNG/Maple-GitSwitch.png" alt="Git switch" width="64" height="64">](../PNG/Maple-GitSwitch.png) | Git switch | [PNG](../PNG/Maple-GitSwitch.png) · [SVG](../SVG/Maple-GitSwitch.svg) | [GIF](../Motion/Maple-GitSwitch-Motion.gif) |
+| [<img src="../PNG/Maple-GitAdd.png" alt="Git add" width="64" height="64">](../PNG/Maple-GitAdd.png) | Git add | [PNG](../PNG/Maple-GitAdd.png) · [SVG](../SVG/Maple-GitAdd.svg) | [GIF](../Motion/Maple-GitAdd-Motion.gif) |
+| [<img src="../PNG/Maple-GitCommit.png" alt="Git commit" width="64" height="64">](../PNG/Maple-GitCommit.png) | Git commit | [PNG](../PNG/Maple-GitCommit.png) · [SVG](../SVG/Maple-GitCommit.svg) | [GIF](../Motion/Maple-GitCommit-Motion.gif) |
+| [<img src="../PNG/Maple-GitStatus.png" alt="Git status" width="64" height="64">](../PNG/Maple-GitStatus.png) | Git status | [PNG](../PNG/Maple-GitStatus.png) · [SVG](../SVG/Maple-GitStatus.svg) | [GIF](../Motion/Maple-GitStatus-Motion.gif) |
+| [<img src="../PNG/Maple-GitDiff.png" alt="Git diff" width="64" height="64">](../PNG/Maple-GitDiff.png) | Git diff | [PNG](../PNG/Maple-GitDiff.png) · [SVG](../SVG/Maple-GitDiff.svg) | [GIF](../Motion/Maple-GitDiff-Motion.gif) |
+| [<img src="../PNG/Maple-GitLog.png" alt="Git log" width="64" height="64">](../PNG/Maple-GitLog.png) | Git log | [PNG](../PNG/Maple-GitLog.png) · [SVG](../SVG/Maple-GitLog.svg) | [GIF](../Motion/Maple-GitLog-Motion.gif) |
+
+## Git history and remotes
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-GitFetch.png" alt="Git fetch" width="64" height="64">](../PNG/Maple-GitFetch.png) | Git fetch | [PNG](../PNG/Maple-GitFetch.png) · [SVG](../SVG/Maple-GitFetch.svg) | [GIF](../Motion/Maple-GitFetch-Motion.gif) |
+| [<img src="../PNG/Maple-GitPull.png" alt="Git pull" width="64" height="64">](../PNG/Maple-GitPull.png) | Git pull | [PNG](../PNG/Maple-GitPull.png) · [SVG](../SVG/Maple-GitPull.svg) | [GIF](../Motion/Maple-GitPull-Motion.gif) |
+| [<img src="../PNG/Maple-GitPush.png" alt="Git push" width="64" height="64">](../PNG/Maple-GitPush.png) | Git push | [PNG](../PNG/Maple-GitPush.png) · [SVG](../SVG/Maple-GitPush.svg) | [GIF](../Motion/Maple-GitPush-Motion.gif) |
+| [<img src="../PNG/Maple-GitMerge.png" alt="Git merge" width="64" height="64">](../PNG/Maple-GitMerge.png) | Git merge | [PNG](../PNG/Maple-GitMerge.png) · [SVG](../SVG/Maple-GitMerge.svg) | [GIF](../Motion/Maple-GitMerge-Motion.gif) |
+| [<img src="../PNG/Maple-GitRebase.png" alt="Git rebase" width="64" height="64">](../PNG/Maple-GitRebase.png) | Git rebase | [PNG](../PNG/Maple-GitRebase.png) · [SVG](../SVG/Maple-GitRebase.svg) | [GIF](../Motion/Maple-GitRebase-Motion.gif) |
+| [<img src="../PNG/Maple-GitConflict.png" alt="Git conflict" width="64" height="64">](../PNG/Maple-GitConflict.png) | Git conflict | [PNG](../PNG/Maple-GitConflict.png) · [SVG](../SVG/Maple-GitConflict.svg) | [GIF](../Motion/Maple-GitConflict-Motion.gif) |
+| [<img src="../PNG/Maple-GitStash.png" alt="Git stash" width="64" height="64">](../PNG/Maple-GitStash.png) | Git stash | [PNG](../PNG/Maple-GitStash.png) · [SVG](../SVG/Maple-GitStash.svg) | [GIF](../Motion/Maple-GitStash-Motion.gif) |
+| [<img src="../PNG/Maple-GitCherryPick.png" alt="Git cherry-pick" width="64" height="64">](../PNG/Maple-GitCherryPick.png) | Git cherry-pick | [PNG](../PNG/Maple-GitCherryPick.png) · [SVG](../SVG/Maple-GitCherryPick.svg) | [GIF](../Motion/Maple-GitCherryPick-Motion.gif) |
+| [<img src="../PNG/Maple-GitRevert.png" alt="Git revert" width="64" height="64">](../PNG/Maple-GitRevert.png) | Git revert | [PNG](../PNG/Maple-GitRevert.png) · [SVG](../SVG/Maple-GitRevert.svg) | [GIF](../Motion/Maple-GitRevert-Motion.gif) |
+| [<img src="../PNG/Maple-GitReset.png" alt="Git reset" width="64" height="64">](../PNG/Maple-GitReset.png) | Git reset | [PNG](../PNG/Maple-GitReset.png) · [SVG](../SVG/Maple-GitReset.svg) | [GIF](../Motion/Maple-GitReset-Motion.gif) |
+| [<img src="../PNG/Maple-GitTag.png" alt="Git tag" width="64" height="64">](../PNG/Maple-GitTag.png) | Git tag | [PNG](../PNG/Maple-GitTag.png) · [SVG](../SVG/Maple-GitTag.svg) | [GIF](../Motion/Maple-GitTag-Motion.gif) |
+| [<img src="../PNG/Maple-GitWorktree.png" alt="Git worktree" width="64" height="64">](../PNG/Maple-GitWorktree.png) | Git worktree | [PNG](../PNG/Maple-GitWorktree.png) · [SVG](../SVG/Maple-GitWorktree.svg) | [GIF](../Motion/Maple-GitWorktree-Motion.gif) |
+
+## Code collaboration
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-GitPullRequest.png" alt="Pull request" width="64" height="64">](../PNG/Maple-GitPullRequest.png) | Pull request | [PNG](../PNG/Maple-GitPullRequest.png) · [SVG](../SVG/Maple-GitPullRequest.svg) | [GIF](../Motion/Maple-GitPullRequest-Motion.gif) |
+| [<img src="../PNG/Maple-GitDraftPR.png" alt="Draft pull request" width="64" height="64">](../PNG/Maple-GitDraftPR.png) | Draft pull request | [PNG](../PNG/Maple-GitDraftPR.png) · [SVG](../SVG/Maple-GitDraftPR.svg) | [GIF](../Motion/Maple-GitDraftPR-Motion.gif) |
+| [<img src="../PNG/Maple-GitCodeReview.png" alt="Code review" width="64" height="64">](../PNG/Maple-GitCodeReview.png) | Code review | [PNG](../PNG/Maple-GitCodeReview.png) · [SVG](../SVG/Maple-GitCodeReview.svg) | [GIF](../Motion/Maple-GitCodeReview-Motion.gif) |
+| [<img src="../PNG/Maple-GitReviewComment.png" alt="Review comment" width="64" height="64">](../PNG/Maple-GitReviewComment.png) | Review comment | [PNG](../PNG/Maple-GitReviewComment.png) · [SVG](../SVG/Maple-GitReviewComment.svg) | [GIF](../Motion/Maple-GitReviewComment-Motion.gif) |
+| [<img src="../PNG/Maple-GitApprove.png" alt="Approve review" width="64" height="64">](../PNG/Maple-GitApprove.png) | Approve review | [PNG](../PNG/Maple-GitApprove.png) · [SVG](../SVG/Maple-GitApprove.svg) | [GIF](../Motion/Maple-GitApprove-Motion.gif) |
+| [<img src="../PNG/Maple-GitRequestChanges.png" alt="Request changes" width="64" height="64">](../PNG/Maple-GitRequestChanges.png) | Request changes | [PNG](../PNG/Maple-GitRequestChanges.png) · [SVG](../SVG/Maple-GitRequestChanges.svg) | [GIF](../Motion/Maple-GitRequestChanges-Motion.gif) |
+| [<img src="../PNG/Maple-GitMergeQueue.png" alt="Merge queue" width="64" height="64">](../PNG/Maple-GitMergeQueue.png) | Merge queue | [PNG](../PNG/Maple-GitMergeQueue.png) · [SVG](../SVG/Maple-GitMergeQueue.svg) | [GIF](../Motion/Maple-GitMergeQueue-Motion.gif) |
+| [<img src="../PNG/Maple-GitIssue.png" alt="Open issue" width="64" height="64">](../PNG/Maple-GitIssue.png) | Open issue | [PNG](../PNG/Maple-GitIssue.png) · [SVG](../SVG/Maple-GitIssue.svg) | [GIF](../Motion/Maple-GitIssue-Motion.gif) |
+| [<img src="../PNG/Maple-GitIssueClosed.png" alt="Closed issue" width="64" height="64">](../PNG/Maple-GitIssueClosed.png) | Closed issue | [PNG](../PNG/Maple-GitIssueClosed.png) · [SVG](../SVG/Maple-GitIssueClosed.svg) | [GIF](../Motion/Maple-GitIssueClosed-Motion.gif) |
+| [<img src="../PNG/Maple-GitMilestone.png" alt="Milestone" width="64" height="64">](../PNG/Maple-GitMilestone.png) | Milestone | [PNG](../PNG/Maple-GitMilestone.png) · [SVG](../SVG/Maple-GitMilestone.svg) | [GIF](../Motion/Maple-GitMilestone-Motion.gif) |
+| [<img src="../PNG/Maple-GitRelease.png" alt="Release" width="64" height="64">](../PNG/Maple-GitRelease.png) | Release | [PNG](../PNG/Maple-GitRelease.png) · [SVG](../SVG/Maple-GitRelease.svg) | [GIF](../Motion/Maple-GitRelease-Motion.gif) |
+| [<img src="../PNG/Maple-GitBranchProtect.png" alt="Protected branch" width="64" height="64">](../PNG/Maple-GitBranchProtect.png) | Protected branch | [PNG](../PNG/Maple-GitBranchProtect.png) · [SVG](../SVG/Maple-GitBranchProtect.svg) | [GIF](../Motion/Maple-GitBranchProtect-Motion.gif) |
+
+## GitHub Actions
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-GitHubActions.png" alt="GitHub Actions" width="64" height="64">](../PNG/Maple-GitHubActions.png) | GitHub Actions | [PNG](../PNG/Maple-GitHubActions.png) · [SVG](../SVG/Maple-GitHubActions.svg) | [GIF](../Motion/Maple-GitHubActions-Motion.gif) |
+| [<img src="../PNG/Maple-GitWorkflow.png" alt="Workflow" width="64" height="64">](../PNG/Maple-GitWorkflow.png) | Workflow | [PNG](../PNG/Maple-GitWorkflow.png) · [SVG](../SVG/Maple-GitWorkflow.svg) | [GIF](../Motion/Maple-GitWorkflow-Motion.gif) |
+| [<img src="../PNG/Maple-GitTrigger.png" alt="Workflow trigger" width="64" height="64">](../PNG/Maple-GitTrigger.png) | Workflow trigger | [PNG](../PNG/Maple-GitTrigger.png) · [SVG](../SVG/Maple-GitTrigger.svg) | [GIF](../Motion/Maple-GitTrigger-Motion.gif) |
+| [<img src="../PNG/Maple-GitRunner.png" alt="Actions runner" width="64" height="64">](../PNG/Maple-GitRunner.png) | Actions runner | [PNG](../PNG/Maple-GitRunner.png) · [SVG](../SVG/Maple-GitRunner.svg) | [GIF](../Motion/Maple-GitRunner-Motion.gif) |
+| [<img src="../PNG/Maple-GitJobQueue.png" alt="Queued job" width="64" height="64">](../PNG/Maple-GitJobQueue.png) | Queued job | [PNG](../PNG/Maple-GitJobQueue.png) · [SVG](../SVG/Maple-GitJobQueue.svg) | [GIF](../Motion/Maple-GitJobQueue-Motion.gif) |
+| [<img src="../PNG/Maple-GitJobRunning.png" alt="Running job" width="64" height="64">](../PNG/Maple-GitJobRunning.png) | Running job | [PNG](../PNG/Maple-GitJobRunning.png) · [SVG](../SVG/Maple-GitJobRunning.svg) | [GIF](../Motion/Maple-GitJobRunning-Motion.gif) |
+| [<img src="../PNG/Maple-GitJobPassed.png" alt="Job passed" width="64" height="64">](../PNG/Maple-GitJobPassed.png) | Job passed | [PNG](../PNG/Maple-GitJobPassed.png) · [SVG](../SVG/Maple-GitJobPassed.svg) | [GIF](../Motion/Maple-GitJobPassed-Motion.gif) |
+| [<img src="../PNG/Maple-GitJobFailed.png" alt="Job failed" width="64" height="64">](../PNG/Maple-GitJobFailed.png) | Job failed | [PNG](../PNG/Maple-GitJobFailed.png) · [SVG](../SVG/Maple-GitJobFailed.svg) | [GIF](../Motion/Maple-GitJobFailed-Motion.gif) |
+| [<img src="../PNG/Maple-GitJobCancelled.png" alt="Job cancelled" width="64" height="64">](../PNG/Maple-GitJobCancelled.png) | Job cancelled | [PNG](../PNG/Maple-GitJobCancelled.png) · [SVG](../SVG/Maple-GitJobCancelled.svg) | [GIF](../Motion/Maple-GitJobCancelled-Motion.gif) |
+| [<img src="../PNG/Maple-GitRerun.png" alt="Rerun job" width="64" height="64">](../PNG/Maple-GitRerun.png) | Rerun job | [PNG](../PNG/Maple-GitRerun.png) · [SVG](../SVG/Maple-GitRerun.svg) | [GIF](../Motion/Maple-GitRerun-Motion.gif) |
+| [<img src="../PNG/Maple-GitArtifact.png" alt="Build artifact" width="64" height="64">](../PNG/Maple-GitArtifact.png) | Build artifact | [PNG](../PNG/Maple-GitArtifact.png) · [SVG](../SVG/Maple-GitArtifact.svg) | [GIF](../Motion/Maple-GitArtifact-Motion.gif) |
+| [<img src="../PNG/Maple-GitDeploy.png" alt="Deploy" width="64" height="64">](../PNG/Maple-GitDeploy.png) | Deploy | [PNG](../PNG/Maple-GitDeploy.png) · [SVG](../SVG/Maple-GitDeploy.svg) | [GIF](../Motion/Maple-GitDeploy-Motion.gif) |
+
+## Coding workbench
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-CodeEditor.png" alt="Code editor" width="64" height="64">](../PNG/Maple-CodeEditor.png) | Code editor | [PNG](../PNG/Maple-CodeEditor.png) · [SVG](../SVG/Maple-CodeEditor.svg) | [GIF](../Motion/Maple-CodeEditor-Motion.gif) |
+| [<img src="../PNG/Maple-CodeTerminal.png" alt="Command line" width="64" height="64">](../PNG/Maple-CodeTerminal.png) | Command line | [PNG](../PNG/Maple-CodeTerminal.png) · [SVG](../SVG/Maple-CodeTerminal.svg) | [GIF](../Motion/Maple-CodeTerminal-Motion.gif) |
+| [<img src="../PNG/Maple-CodeSnippet.png" alt="Code snippet" width="64" height="64">](../PNG/Maple-CodeSnippet.png) | Code snippet | [PNG](../PNG/Maple-CodeSnippet.png) · [SVG](../SVG/Maple-CodeSnippet.svg) | [GIF](../Motion/Maple-CodeSnippet-Motion.gif) |
+| [<img src="../PNG/Maple-CodeSearch.png" alt="Search code" width="64" height="64">](../PNG/Maple-CodeSearch.png) | Search code | [PNG](../PNG/Maple-CodeSearch.png) · [SVG](../SVG/Maple-CodeSearch.svg) | [GIF](../Motion/Maple-CodeSearch-Motion.gif) |
+| [<img src="../PNG/Maple-CodeDebug.png" alt="Debugger" width="64" height="64">](../PNG/Maple-CodeDebug.png) | Debugger | [PNG](../PNG/Maple-CodeDebug.png) · [SVG](../SVG/Maple-CodeDebug.svg) | [GIF](../Motion/Maple-CodeDebug-Motion.gif) |
+| [<img src="../PNG/Maple-CodeBreakpoint.png" alt="Breakpoint" width="64" height="64">](../PNG/Maple-CodeBreakpoint.png) | Breakpoint | [PNG](../PNG/Maple-CodeBreakpoint.png) · [SVG](../SVG/Maple-CodeBreakpoint.svg) | [GIF](../Motion/Maple-CodeBreakpoint-Motion.gif) |
+| [<img src="../PNG/Maple-CodeTest.png" alt="Unit tests" width="64" height="64">](../PNG/Maple-CodeTest.png) | Unit tests | [PNG](../PNG/Maple-CodeTest.png) · [SVG](../SVG/Maple-CodeTest.svg) | [GIF](../Motion/Maple-CodeTest-Motion.gif) |
+| [<img src="../PNG/Maple-CodeLint.png" alt="Lint check" width="64" height="64">](../PNG/Maple-CodeLint.png) | Lint check | [PNG](../PNG/Maple-CodeLint.png) · [SVG](../SVG/Maple-CodeLint.svg) | [GIF](../Motion/Maple-CodeLint-Motion.gif) |
+| [<img src="../PNG/Maple-CodeBuild.png" alt="Build" width="64" height="64">](../PNG/Maple-CodeBuild.png) | Build | [PNG](../PNG/Maple-CodeBuild.png) · [SVG](../SVG/Maple-CodeBuild.svg) | [GIF](../Motion/Maple-CodeBuild-Motion.gif) |
+| [<img src="../PNG/Maple-CodePackage.png" alt="Package" width="64" height="64">](../PNG/Maple-CodePackage.png) | Package | [PNG](../PNG/Maple-CodePackage.png) · [SVG](../SVG/Maple-CodePackage.svg) | [GIF](../Motion/Maple-CodePackage-Motion.gif) |
+| [<img src="../PNG/Maple-CodeHotReload.png" alt="Hot reload" width="64" height="64">](../PNG/Maple-CodeHotReload.png) | Hot reload | [PNG](../PNG/Maple-CodeHotReload.png) · [SVG](../SVG/Maple-CodeHotReload.svg) | [GIF](../Motion/Maple-CodeHotReload-Motion.gif) |
+| [<img src="../PNG/Maple-CodeDocs.png" alt="Documentation" width="64" height="64">](../PNG/Maple-CodeDocs.png) | Documentation | [PNG](../PNG/Maple-CodeDocs.png) · [SVG](../SVG/Maple-CodeDocs.svg) | [GIF](../Motion/Maple-CodeDocs-Motion.gif) |
 
 ---
 

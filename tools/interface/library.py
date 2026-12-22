@@ -12,6 +12,7 @@ HERE = Path(__file__).resolve().parent
 CONTROLS = 'Interface controls'
 # First choice is the stable public slug. Keep common spellings as aliases.
 SPECIAL = {
+    'GitHubActions':'github-actions',
     'Leaf':'leaf maple-leaf canadian-maple-leaf maplepreneur',
     'Books':'books book blog-books', 'Notebook':'notebook notes-notebook',
     'Crypto':'blockchain crypto block-chain', 'IcedCoffee':'iced-coffee cold-brew',

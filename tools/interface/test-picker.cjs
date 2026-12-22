@@ -34,6 +34,8 @@ async function check(browser) {
   const search = page.locator('#search');
   const id = page.locator('#id');
   for (const [term,slug] of Object.entries({
+    'git cherry-pick':'git-cherry-pick', 'PR':'art-git-pull-request', 'CI/CD':'github-actions',
+    'git checkout':'art-git-branch', 'mp-git-branch':'code-branch', 'mp-art-git-branch':'art-git-branch',
     'nyt':'new-york-times', 'NYC taxi':'nyc-taxi', 'new york city':'nyc', 'wall-e':'wall-e',
     'hex wave':'open-code-hex-wave', '3 lines':'web-menu','hamburger menu':'burger-menu',
     'magnifying glass':'search-lens','<i class="fa-solid fa-magnifying-glass"></i>':'search',
@@ -42,6 +44,13 @@ async function check(browser) {
     await search.fill(term);
     assert.equal(await id.textContent(),'mp-'+slug,term);
   }
+  await search.fill('');
+  await page.click('[data-family="Git"]');
+  const git = icons.filter(i => ['Git essentials','Git history and remotes','Code collaboration','GitHub Actions','Coding workbench'].includes(i.group));
+  assert.deepEqual(await page.locator('.grid button:visible').evaluateAll(bs=>bs.map(b=>b.title)),git.map(i=>'mp-'+i.slug));
+  await search.fill('CI/CD');
+  assert.equal(await page.locator('.grid button:visible').count(),git.filter(i=>i.group==='GitHub Actions').length);
+  await page.click('#reset');
   await search.fill('nyc');
   await page.selectOption('#kind','motion');
   await page.selectOption('#category','Code and AI');
