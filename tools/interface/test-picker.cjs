@@ -34,6 +34,7 @@ async function check(browser) {
   const search = page.locator('#search');
   const id = page.locator('#id');
   for (const [term,slug] of Object.entries({
+    'mp-jira':'jira', 'fa-brands fa-zendesk':'zendesk', 'Maple-Atlassian.png':'atlassian',
     '.tsx':'file-tsx', 'Gemfile':'file-gemfile', 'src/App.vue':'file-vue',
     'Dockerfile':'file-docker', 'foo.test.tsx':'file-test', '.gitignore':'file-git-ignore',
     'C:\\app\\index.html.erb':'file-erb', 'One Sec':'one-sec', 'mp-file-ruby':'file-ruby',

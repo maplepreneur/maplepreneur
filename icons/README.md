@@ -8,17 +8,19 @@
 
 # Maplepreneur icons
 
-**1,531 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
+**1,534 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
 
 [Live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library) · [Watch the motion sampler](Motion/Maplepreneur-Icons-in-Motion.mp4) · [Preview sheets](#preview-sheets) · [File formats](#file-formats)
 
-[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 1,531-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
+[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 1,534-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
 
-Open the included `index.html` to search by filename, label or class. The offline picker includes all 20 categories and links to the 1,170 available GIFs.
+Open the included `index.html` to search by filename, label or class. The offline picker includes all 20 categories and links to the 1,173 available GIFs.
 
 [Git](https://maplepreneur.github.io/maplepreneur/?set=git) · [GitHub Actions](https://maplepreneur.github.io/maplepreneur/?set=github-actions) · [Coding workbench](https://maplepreneur.github.io/maplepreneur/?set=coding-workbench)
 
 [Code files](https://maplepreneur.github.io/maplepreneur/?set=code-files) · [Sublime Text and VS Code themes](editor/) · [one sec](https://maplepreneur.github.io/maplepreneur/?q=one%20sec)
+
+[Support and planning](https://maplepreneur.github.io/maplepreneur/?group=support-and-planning) · [Desktop apps](gallery/desktop-apps.md)
 
 [Web controls](https://maplepreneur.github.io/maplepreneur/?set=web-controls) · [New York](https://maplepreneur.github.io/maplepreneur/?set=new-york) · [Character portraits](https://maplepreneur.github.io/maplepreneur/?set=character-portraits)
 
@@ -47,7 +49,7 @@ Open the included `index.html` to search by filename, label or class. The offlin
 | <img src="PNG/Maple-StoicBust.png" alt="" width="32" height="32"> <img src="PNG/Maple-StoicScales.png" alt="" width="32" height="32"> <img src="PNG/Maple-AmorFati.png" alt="" width="32" height="32"> | **[Stoicism](gallery/stoicism.md)** | 6 | 6 |
 | <img src="PNG/Maple-FloorballStick.png" alt="" width="32" height="32"> <img src="PNG/Maple-GoalieMask.png" alt="" width="32" height="32"> <img src="PNG/Maple-KeeperGloves.png" alt="" width="32" height="32"> | **[Floorball and goalkeeping](gallery/floorball-and-goalkeeping.md)** | 18 | 18 |
 | <img src="PNG/Maple-FolderOpen.png" alt="" width="32" height="32"> <img src="PNG/Maple-FileCode.png" alt="" width="32" height="32"> <img src="PNG/Maple-FlashDrive.png" alt="" width="32" height="32"> | **[Files and folders](gallery/files-and-folders.md)** | 252 | 252 |
-| <img src="PNG/Maple-Signal.png" alt="" width="32" height="32"> <img src="PNG/Maple-Neovim.png" alt="" width="32" height="32"> <img src="PNG/Maple-OBSStudio.png" alt="" width="32" height="32"> | **[Desktop apps](gallery/desktop-apps.md)** | 41 | 41 |
+| <img src="PNG/Maple-Signal.png" alt="" width="32" height="32"> <img src="PNG/Maple-Neovim.png" alt="" width="32" height="32"> <img src="PNG/Maple-OBSStudio.png" alt="" width="32" height="32"> | **[Desktop apps](gallery/desktop-apps.md)** | 44 | 44 |
 | <img src="PNG/Maple-GoogleMaps.png" alt="" width="32" height="32"> <img src="PNG/Maple-TaskList.png" alt="" width="32" height="32"> <img src="PNG/Maple-Kanban.png" alt="" width="32" height="32"> | **[Google and vault tools](gallery/google-and-vault-tools.md)** | 22 | 22 |
 | <img src="PNG/Maple-BrushTeeth.png" alt="" width="32" height="32"> <img src="PNG/Maple-DrinkWater.png" alt="" width="32" height="32"> <img src="PNG/Maple-RevealFile.png" alt="" width="32" height="32"> | **[Habits and file controls](gallery/habits-and-file-controls.md)** | 12 | — |
 | <img src="PNG/Maple-BarWifi4.png" alt="" width="32" height="32"> <img src="PNG/Maple-BarVolume3.png" alt="" width="32" height="32"> <img src="PNG/Maple-BarCharge6.png" alt="" width="32" height="32"> | **[Omarchy status icons](gallery/omarchy-status-icons.md)** | 122 | — |
@@ -57,7 +59,7 @@ Open the included `index.html` to search by filename, label or class. The offlin
 
 - [PNG](PNG/) gives you a transparent 256 × 256 px still. Try 32 or 64 px in a note and 16 or 32 px for the desktop controls.
 - [SVG](SVG/) keeps the original pixel grid and solid colours editable. Use whole multiples of the grid size when exporting.
-- [Motion](Motion/) has 1,170 four-second GIFs at 256 px. Twelve also come in 1024 px for larger layouts. The gallery uses still previews so you can choose which loops to play.
+- [Motion](Motion/) has 1,173 four-second GIFs at 256 px. Twelve also come in 1024 px for larger layouts. The gallery uses still previews so you can choose which loops to play.
 
 [Rebuild an animation](../tools/icon-motion/README.md) as a website GIF, social GIF, WebM overlay or ProRes 4444 video.
 
@@ -98,6 +100,8 @@ The original sheets group designs by the sets in which they first appeared. The 
 [Git essentials](Sheets/Maplepreneur-Icon-Sheet-51.png) · [Git history and remotes](Sheets/Maplepreneur-Icon-Sheet-52.png) · [Code collaboration](Sheets/Maplepreneur-Icon-Sheet-53.png) · [GitHub Actions](Sheets/Maplepreneur-Icon-Sheet-54.png) · [Coding workbench](Sheets/Maplepreneur-Icon-Sheet-55.png)
 
 [Web source](Sheets/Maplepreneur-Icon-Sheet-56.png) · [Styles and templates](Sheets/Maplepreneur-Icon-Sheet-57.png) · [Server languages](Sheets/Maplepreneur-Icon-Sheet-58.png) · [Native code](Sheets/Maplepreneur-Icon-Sheet-59.png) · [Functional and scripting](Sheets/Maplepreneur-Icon-Sheet-60.png) · [Shell and bytecode](Sheets/Maplepreneur-Icon-Sheet-61.png) · [Data and notebooks](Sheets/Maplepreneur-Icon-Sheet-62.png) · [Databases and APIs](Sheets/Maplepreneur-Icon-Sheet-63.png) · [Writing and docs](Sheets/Maplepreneur-Icon-Sheet-64.png) · [Build tools](Sheets/Maplepreneur-Icon-Sheet-65.png) · [Package files](Sheets/Maplepreneur-Icon-Sheet-66.png) · [Cloud and containers](Sheets/Maplepreneur-Icon-Sheet-67.png) · [Repository settings](Sheets/Maplepreneur-Icon-Sheet-68.png) · [Tests and editors](Sheets/Maplepreneur-Icon-Sheet-69.png) · [AI and project files](Sheets/Maplepreneur-Icon-Sheet-70.png) · [Image and media files](Sheets/Maplepreneur-Icon-Sheet-71.png) · [More frameworks](Sheets/Maplepreneur-Icon-Sheet-72.png) · [Workspace files](Sheets/Maplepreneur-Icon-Sheet-73.png)
+
+[Support and planning](Sheets/Maplepreneur-Icon-Sheet-74.png)
 
 ## Artwork and permissions
 

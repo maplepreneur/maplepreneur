@@ -12206,6 +12206,36 @@
     "size": 32
   },
   {
+    "name": "Jira",
+    "label": "Jira",
+    "group": "Support and planning",
+    "slug": "jira",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Zendesk",
+    "label": "Zendesk",
+    "group": "Support and planning",
+    "slug": "zendesk",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Atlassian",
+    "label": "Atlassian",
+    "group": "Support and planning",
+    "slug": "atlassian",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "Proton",
     "label": "Proton",
     "group": "Proton apps",

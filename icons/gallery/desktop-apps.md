@@ -2,9 +2,9 @@
 
 # Desktop apps
 
-**41 icons** · **41 loops**
+**44 icons** · **44 loops**
 
-[Browsers and communication](#browsers-and-communication) · [Developer apps](#developer-apps) · [Studio and games](#studio-and-games) · [Productivity and AI](#productivity-and-ai) · [Proton apps](#proton-apps)
+[Browsers and communication](#browsers-and-communication) · [Developer apps](#developer-apps) · [Studio and games](#studio-and-games) · [Productivity and AI](#productivity-and-ai) · [Support and planning](#support-and-planning) · [Proton apps](#proton-apps)
 
 ## Browsers and communication
 
@@ -54,6 +54,14 @@
 | [<img src="../PNG/Maple-PiCode.png" alt="Pi" width="64" height="64">](../PNG/Maple-PiCode.png) | Pi | [PNG](../PNG/Maple-PiCode.png) · [SVG](../SVG/Maple-PiCode.svg) | [GIF](../Motion/Maple-PiCode-Motion.gif) |
 | [<img src="../PNG/Maple-MuseCode.png" alt="Muse" width="64" height="64">](../PNG/Maple-MuseCode.png) | Muse | [PNG](../PNG/Maple-MuseCode.png) · [SVG](../SVG/Maple-MuseCode.svg) | [GIF](../Motion/Maple-MuseCode-Motion.gif) |
 | [<img src="../PNG/Maple-OneSec.png" alt="one sec" width="64" height="64">](../PNG/Maple-OneSec.png) | one sec | [PNG](../PNG/Maple-OneSec.png) · [SVG](../SVG/Maple-OneSec.svg) | [GIF](../Motion/Maple-OneSec-Motion.gif) |
+
+## Support and planning
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-Jira.png" alt="Jira" width="64" height="64">](../PNG/Maple-Jira.png) | Jira | [PNG](../PNG/Maple-Jira.png) · [SVG](../SVG/Maple-Jira.svg) | [GIF](../Motion/Maple-Jira-Motion.gif) |
+| [<img src="../PNG/Maple-Zendesk.png" alt="Zendesk" width="64" height="64">](../PNG/Maple-Zendesk.png) | Zendesk | [PNG](../PNG/Maple-Zendesk.png) · [SVG](../SVG/Maple-Zendesk.svg) | [GIF](../Motion/Maple-Zendesk-Motion.gif) |
+| [<img src="../PNG/Maple-Atlassian.png" alt="Atlassian" width="64" height="64">](../PNG/Maple-Atlassian.png) | Atlassian | [PNG](../PNG/Maple-Atlassian.png) · [SVG](../SVG/Maple-Atlassian.svg) | [GIF](../Motion/Maple-Atlassian-Motion.gif) |
 
 ## Proton apps
 
