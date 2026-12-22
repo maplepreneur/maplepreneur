@@ -2,9 +2,9 @@
 
 # Places and travel
 
-**26 icons** · **26 loops**
+**30 icons** · **30 loops**
 
-[Toronto](#toronto) · [Québec and Ottawa](#québec-and-ottawa) · [England and Scotland](#england-and-scotland) · [Florida](#florida)
+[Toronto](#toronto) · [Québec and Ottawa](#québec-and-ottawa) · [England and Scotland](#england-and-scotland) · [Florida](#florida) · [New York](#new-york)
 
 ## Toronto
 
@@ -51,6 +51,15 @@
 | :---: | :--- | :--- | :--- |
 | [<img src="../PNG/Maple-Florida.png" alt="Florida" width="64" height="64">](../PNG/Maple-Florida.png) | Florida | [PNG](../PNG/Maple-Florida.png) · [SVG](../SVG/Maple-Florida.svg) | [GIF](../Motion/Maple-Florida-Motion.gif) |
 | [<img src="../PNG/Maple-PalmTree.png" alt="Palm tree" width="64" height="64">](../PNG/Maple-PalmTree.png) | Palm tree | [PNG](../PNG/Maple-PalmTree.png) · [SVG](../SVG/Maple-PalmTree.svg) | [GIF](../Motion/Maple-PalmTree-Motion.gif) |
+
+## New York
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-NewYorkTimes.png" alt="The New York Times" width="64" height="64">](../PNG/Maple-NewYorkTimes.png) | The New York Times | [PNG](../PNG/Maple-NewYorkTimes.png) · [SVG](../SVG/Maple-NewYorkTimes.svg) | [GIF](../Motion/Maple-NewYorkTimes-Motion.gif) |
+| [<img src="../PNG/Maple-NYC.png" alt="New York City" width="64" height="64">](../PNG/Maple-NYC.png) | New York City | [PNG](../PNG/Maple-NYC.png) · [SVG](../SVG/Maple-NYC.svg) | [GIF](../Motion/Maple-NYC-Motion.gif) |
+| [<img src="../PNG/Maple-StatueOfLiberty.png" alt="Statue of Liberty" width="64" height="64">](../PNG/Maple-StatueOfLiberty.png) | Statue of Liberty | [PNG](../PNG/Maple-StatueOfLiberty.png) · [SVG](../SVG/Maple-StatueOfLiberty.svg) | [GIF](../Motion/Maple-StatueOfLiberty-Motion.gif) |
+| [<img src="../PNG/Maple-NYCTaxi.png" alt="New York taxi" width="64" height="64">](../PNG/Maple-NYCTaxi.png) | New York taxi | [PNG](../PNG/Maple-NYCTaxi.png) · [SVG](../SVG/Maple-NYCTaxi.svg) | [GIF](../Motion/Maple-NYCTaxi-Motion.gif) |
 
 ---
 

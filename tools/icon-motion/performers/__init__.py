@@ -1,6 +1,6 @@
 """Each four-second animation owns the timing of its individual parts."""
 import numpy as np
-from . import arcade, business, evie_faces, evie_cozy, evie_outdoor, dots, drinks, fun, pastimes, reactions
+from . import arcade, business, evie_faces, evie_cozy, evie_outdoor, dots, drinks, fun, pastimes, reactions, web_controls
 
 # Use the artists' catalogues directly so adding a new drawing does not
 # require another list of names in the GIF and video exporters.
@@ -8,6 +8,7 @@ _RENDER = {name: pastimes.draw for name in pastimes.ROWS}
 for module, items in (
     (reactions, reactions.items),
     (fun, fun.ITEMS),
+    (web_controls, web_controls.ITEMS),
     (dots, dots.ITEMS),
     (drinks, drinks.ITEMS),
     (arcade, arcade.ITEMS),

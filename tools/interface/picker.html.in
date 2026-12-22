@@ -133,6 +133,69 @@ footer{margin:16px 0 32px;border-top:1px solid var(--edge);padding-top:12px;font
  .embed #total{margin:7px 0}
  .embed .grid{grid-template-columns:repeat(auto-fill,minmax(78px,1fr))}
 }
+/* Keep all categories and their topic lists within reach in the Publish iframe. */
+.searchline,.embed .searchline{display:grid;grid-template-columns:minmax(12rem,1.6fr) minmax(0,1fr) minmax(0,1fr) auto auto;gap:8px}
+.searchline>*{max-width:100%;width:100%}
+.searchline select{font-size:14px}
+.searchbox{position:relative;min-width:0}
+.searchbox input{width:100%;padding-left:42px}
+.searchbox svg{position:absolute;width:24px;height:24px;left:10px;top:calc(50% - 12px);pointer-events:none}
+.embed .searchbox #search{padding-left:39px}
+#sets{align-items:center;flex-wrap:nowrap;gap:8px;margin:12px 0 0}
+#quick{display:flex;gap:6px;align-items:center;overflow-x:auto;min-width:0;scrollbar-width:thin;padding:3px 0 5px;scrollbar-color:var(--edge) transparent}
+#quick button{white-space:nowrap;flex-shrink:0;padding:5px 9px;font-size:13px}
+#quick .mini{display:inline-block}
+#sets #mode{flex-shrink:0;font-size:12px}
+#summaryline{display:flex;flex-wrap:wrap;align-items:center;gap:3px 14px;margin:7px 0 13px}
+#summaryline #total{margin:0;font-size:13px}
+#summaryline button,#try,#demo button{background:none;padding:2px 0;font-size:13px;color:var(--focus);border:0;text-decoration:underline;text-underline-offset:3px}
+#summaryline #reset{margin-left:auto}
+#try{font-weight:bold}
+#normal{display:contents}
+#normal>div{min-width:0;overflow-wrap:anywhere;flex:1 1 108px}
+#demo{min-height:85px;position:relative;flex:auto;width:100%}
+#demo details{display:block;text-align:left}
+#demo summary{color:var(--accent);justify-content:center}
+#demo nav{min-width:0;text-align:left;position:static;box-shadow:none}
+#demo nav a{padding:6px 8px;font-size:14px}
+#demo button{display:block;margin:7px auto}
+#empty{margin:1em 0;color:var(--sub)}
+#format{min-width:0}
+#results h2{display:flex;align-items:center;gap:8px}
+#results h2 small{font-weight:400;font-size:12px}
+#results h2 svg{width:22px;height:22px}
+#results button{max-width:100%}
+.embed #summaryline{margin:2px 0 9px}
+.embed #quick{padding-bottom:6px}
+.embed .selection{overflow:visible}
+#sets,#summaryline,.searchline{flex-shrink:0}
+@media(max-width:1150px) {
+ .searchline,.embed .searchline{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.85fr) minmax(5.2rem,.6fr)}
+ .searchline .searchbox,.embed .searchline .searchbox{grid-column:1/-1}
+}
+@media(max-width:780px) {
+ #normal>div{flex:0 1 auto;max-width:100%}
+ .searchline,.embed .searchline{gap:6px}
+ #quick button,.embed #quick button{font-size:12px;padding:6px 9px}
+ #summaryline #total{font-size:12px}
+ .embed #sets{margin:5px 0 0}
+ .embed #normal>div{flex:0 1 auto}
+ #demo{width:100%}
+}
+@media(max-width:580px) {
+ .searchline,.embed .searchline{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .searchline select,.embed .searchline select{grid-column:auto!important;font-size:13px;padding:7px}
+ .embed #summaryline{margin:4px 0 6px}
+ .embed #search{padding:8px}
+ #sets #mode{display:none}
+ .searchbox #search::placeholder{font-size:13px}
+ .embed .selection{flex-direction:column}
+ #summaryline{gap:2px 8px}
+ .embed #normal>div{flex:none}
+ .embed #quick .mini{width:17px;height:17px;margin-right:4px}
+ .embed .grid button{min-height:calc(var(--sample,32px) + 57px)}
+ .embed #snippet{height:76px}
+}
 </style>
 <body>
 <div hidden>@@SYMBOLS@@</div>
@@ -145,22 +208,32 @@ footer{margin:16px 0 32px;border-top:1px solid var(--edge);padding-top:12px;font
   <button type="button" id="mode">Light background</button>
 </div>
 <div class="searchline">
-  <input id="search" type="search" autocomplete="off" aria-label="Search by name, food emoji or class" placeholder="Search icons, food emoji or classes">
-  <select id="category" aria-label="Icon group"><option value="">All categories</option></select>
-  <select id="kind" aria-label="Filter by type"><option value="">All icons</option><option value="motion">With motion</option><option value="16">16 px originals</option><option value="32">32 px originals</option></select>
+  <div class="searchbox"><svg aria-hidden="true"><use href="#mp-search"/></svg><input id="search" type="search" autocomplete="off" aria-label="Search by name, food emoji or class" placeholder="Search icons, emoji or classes"></div>
+  <select id="category" aria-label="Category"><option value="">All categories</option></select>
+  <select id="group" aria-label="Topic"></select>
+  <select id="kind" aria-label="Filter by type"><option value="">All icons</option><option value="motion">With motion</option><option value="still">Still only</option><option value="16">16 px originals</option><option value="32">32 px originals</option></select>
   <select id="size" aria-label="Preview size"><option>16 px</option><option selected>32 px</option><option>48 px</option><option>64 px</option></select>
 </div>
-<div id="sets" role="group" aria-label="Icon sets" hidden></div>
-<div id="total" role="status"></div>
+<div id="sets" role="group" aria-label="Quick collections" hidden><div id="quick"></div></div>
+<div id="summaryline">
+  <div id="total" role="status"></div>
+  <button type="button" id="global" hidden>Search all</button>
+  <button type="button" id="reset" hidden>Reset</button>
+</div>
+<p id="empty" hidden>Try a shorter search, change the topic or reset your filters.</p>
 <main>
   <div id="results"></div>
   <aside aria-label="Selected icon">
     <div class="selection">
+      <div id="normal">
       <svg width="96" height="96" aria-hidden="true"><use id="preview"></use></svg>
       <img width="96" height="96" id="gif" alt="" hidden>
       <div><strong id="name"></strong><span id="id"></span><small id="native"></small></div>
       <button id="play" type="button" hidden>Play loop</button>
       <a id="get" target="_blank" rel="noopener" hidden>Get GIF ↗</a>
+      <button type="button" id="try" hidden>Try menu</button>
+      </div>
+      <div id="demo" hidden></div>
     </div>
     <div id="tags"></div>
     <select id="format" aria-label="Snippet format">
@@ -169,6 +242,7 @@ footer{margin:16px 0 32px;border-top:1px solid var(--edge);padding-top:12px;font
       <option value="sprite">SVG sprite</option>
       <option value="inline">Inline SVG</option>
       <option value="obsidian">Obsidian embed</option>
+      <option value="menu">Interactive menu</option>
       <option value="animate">Animated HTML</option>
       <option value="gif">Obsidian GIF</option>
     </select>
@@ -201,7 +275,72 @@ const descriptions = {
   inline: 'Paste the SVG directly into HTML. It needs no other files.',
   obsidian: 'Use in a vault containing the matching PNG. Change 32 to 64 for a larger preview.',
   animate: 'Load maple.css and maple-motion.css. Put the matching GIF in the Motion folder. Reduced motion keeps the still.',
+  menu: 'Toggle Menu to try it. Copy this self-contained HTML and replace the three example links.',
   gif: 'Use in a vault containing this GIF. Use the PNG for a still alternative.'
+};
+const menuStrips = @@STRIPS@@;
+function menuType(name) {
+  if (name==='WebMenu' || name==='WebMenuClose') return 'WebMenu';
+  if (name==='BurgerMenu' || name==='BurgerMenuOpen') return 'BurgerMenu';
+  return '';
+}
+// Native disclosure keeps the keyboard, accessible state and animation in sync.
+function menuMarkup(kind) {
+  if (!kind) return '';
+  const cls = kind==='BurgerMenu' ? 'maple-burger' : 'maple-bars';
+  const css = '.'+cls;
+  return `<style>
+${css} {position:relative;display:inline-block;font:inherit}
+${css} > summary {display:flex;gap:.55rem;align-items:center;cursor:pointer;min-height:44px;min-width:44px;list-style:none}
+${css} > summary::-webkit-details-marker {display:none}
+${css} > summary::before {content:"";display:block;width:32px;height:32px;
+  image-rendering:pixelated;background:url("data:image/png;base64,${menuStrips[kind]}") 0 0/1300% 100% no-repeat}
+${css}[open] > summary::before {background-position:100% 0}
+@media (prefers-reduced-motion:no-preference) {
+  ${css} > summary::before {transition:background-position .32s steps(12,end)}
+}
+${css} > nav {background:#221f22;border:1px solid #605763;border-radius:10px;padding:.4rem;
+  position:absolute;z-index:5;inset-inline-start:0;top:100%;min-width:9rem;box-shadow:0 6px 20px #140c2240}
+${css} > nav a {display:block;color:#fcfcfa;text-decoration:none;padding:.7rem;border-radius:6px}
+${css} > nav a:is(:focus-visible,:hover) {color:#ffd866;background:#39343e}
+</style>
+<details class="${cls}">
+  <summary>Menu</summary>
+  <nav aria-label="Main">
+    <a href="/">Home</a>
+    <a href="/articles">Articles</a>
+    <a href="/about">About</a>
+  </nav>
+</details>`;
+}
+function demo() {
+  const isMenu = el('format').value === 'menu';
+  el('demo').hidden = !isMenu;
+  if (isMenu) {
+    stopLoop();
+    el('demo').innerHTML = menuMarkup(menuType(active.name));
+    const back = document.createElement('button');
+    back.type = 'button';
+    back.textContent = 'Back to preview';
+    back.onclick = () => {
+      el('format').value = embedded ? 'obsidian' : 'html';
+      snippet();
+      autoplay();
+      el('try').focus();
+    };
+    el('demo').append(back);
+  } else {
+    el('demo').replaceChildren();
+  }
+  el('normal').hidden = isMenu;
+}
+el('demo').onclick = event => {
+  const link = event.target.closest('a');
+  if (link) {
+    event.preventDefault();
+    el('demo').querySelector('details').open = false;
+    el('feedback').textContent = 'Example link · ' + link.textContent;
+  }
 };
 function snippet() {
   const {label, slug, name, size} = active;
@@ -214,6 +353,7 @@ function snippet() {
     inline: svg,
     obsidian: `![[Maple-${name}.png|32]]`,
     animate: `<span class="mp mp-${slug} mp-animate" aria-hidden="true"></span>`,
+    menu: mode==='menu' ? menuMarkup(menuType(name)) : '',
     gif: `![[Maple-${name}-Motion.gif|64]]`
   };
   el('snippet').value = snippets[mode];
@@ -232,6 +372,7 @@ function snippet() {
     el('download').download = 'Maple-' + name + '.svg';
   }
   el('feedback').textContent = '';
+  demo();
 }
 function stopLoop() {
   el('gif').hidden = true;
@@ -257,7 +398,7 @@ el('play').onclick = () => {
   else playLoop();
 };
 function autoplay() {
-  if (reducedMotion.matches || stopped) stopLoop();
+  if (reducedMotion.matches || stopped || el('format').value==='menu') stopLoop();
   else if (selected) playLoop();
 }
 reducedMotion.addEventListener('change', autoplay);
@@ -283,16 +424,38 @@ function show(row) {
   el('get').hidden = !motion || !portable;
   if (portable && motion) el('get').href = 'https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/Motion/' + filename();
   const format = el('format');
+  el('try').hidden = !menuType(active.name);
   for (const opt of format.options) {
+    if (opt.value==='menu') opt.hidden = opt.disabled = !menuType(active.name);
     if (['animate','gif'].includes(opt.value)) opt.hidden = opt.disabled = !motion;
   }
-  if (format.selectedOptions[0]?.disabled) format.value = format.value === 'gif' ? 'obsidian' : 'html';
+  if (format.selectedOptions[0]?.disabled) format.value = format.value === 'gif' || embedded ? 'obsidian' : 'html';
   snippet();
   autoplay();
 }
 const emojiKey = value => value.replace(/[\uFE0E\uFE0F]/g, '');
 const emojiIndex = new Map(icons.filter(item => item.emoji).map(item => [emojiKey(item.emoji),item.name]));
 const normalize = str => str.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const synonyms = {
+  NewYorkTimes:'nyt nytimes newspaper press news journalism crossword',
+  NYC:'ny skyline manhattan empire state building big apple',
+  NYCTaxi:'cab yellow cab manhattan',
+  StatueOfLiberty:'nyc landmark monument manhattan',
+  WebMenu:'menu hamburger bars navigation navbar mobile three lines 3 lines open toggle',
+  WebMenuClose:'menu hamburger bars navigation navbar mobile three lines 3 lines x close toggle',
+  BurgerMenu:'hamburger cheeseburger sandwich burger menu mobile navbar navigation toggle',
+  BurgerMenuOpen:'hamburger cheeseburger sandwich burger menu mobile navigation expanded toggle',
+  SearchLens:'magnify magnifier magnifying glass magnifine glass loupe search find lookup',
+  SearchActive:'magnifier magnifying glass find searching loading',
+  SearchClear:'magnifier magnifying glass cancel reset remove',
+  NotificationBell:'alert notify ring alarm',
+  LoadingRing:'spinner wait progress busy',
+  FilterSliders:'settings adjust preferences',
+  BookmarkRibbon:'favourite favorite read later',
+  ShareLink:'send network sharing',
+  WallEBoot:'wall-e walle boot plant seedling robot',
+  OpenCodeHexWave:'opencode open code hex mascot waving greeting',
+};
 for (const item of icons) {
   const sectionName = controlsOnly ? item.group : item.category;
   if (!groups.has(sectionName)) {
@@ -304,7 +467,6 @@ for (const item of icons) {
     section.append(title, grid);
     el('results').append(section);
     groups.set(sectionName, {section,grid});
-    el('category').add(new Option(sectionName, sectionName));
   }
   const button = document.createElement('button');
   button.type = 'button';
@@ -313,7 +475,9 @@ for (const item of icons) {
   button.innerHTML = '<svg aria-hidden="true"><use href="#mp-' + item.slug + '"></use></svg>';
   button.append(item.label);
   const keys = [item.slug, ...item.aliases];
-  const tags = [];
+  const tags = [synonyms[item.name] || ''];
+  if (item.group==='New York') tags.push('nyc');
+  if (item.group==='Web controls') tags.push('ui website interface');
   if (item.emoji) tags.push(item.emojiLabel, 'food emoji');
   if (item.name.startsWith('ClaudeCode')) tags.push('clawd anthropic coding mascot');
   if (item.group === 'Coffee counter') tags.push('coffee cafe');
@@ -375,7 +539,7 @@ for (const item of icons) {
   if (item.name.endsWith('Spurs')) tags.push('tottenham hotspurs');
   if (/^(TorontoFC|CanadaSoccer).*\d{4}$/.test(item.name)) tags.push('kit jersey shirt');
   const terms = normalize([item.name,item.label,...keys,item.group,item.category,...tags].join(' '));
-  const row = {button,item,sectionName,terms,keys};
+  const row = {button,item,sectionName,terms,keys,stem:item.name.toLowerCase(),label:normalize(item.label)};
   button.onclick = () => {
     show(row);
     if (!embedded && matchMedia('(max-width:780px)').matches) document.querySelector('aside').scrollIntoView({block:'nearest'});
@@ -385,95 +549,218 @@ for (const item of icons) {
 }
 const embedded = window.self !== window.top;
 const params = new URLSearchParams(location.search);
-let family = '';
-function inSet(item, key) {
-  const group = item.group;
+const byName = (a,b) => a.localeCompare(b,'en');
+const topicList = new Map();
+for (const {item,sectionName} of rows) {
+  if (!topicList.has(sectionName)) topicList.set(sectionName,new Map());
+  const topics = topicList.get(sectionName);
+  topics.set(item.group,(topics.get(item.group) || 0)+1);
+}
+for (const name of [...groups.keys()].sort(byName)) {
+  const {grid,section} = groups.get(name);
+  const title = section.querySelector('h2');
+  const miniature = grid.firstChild.firstChild.cloneNode(true);
+  const count = document.createElement('small');
+  title.replaceChildren(miniature,document.createElement('span'));
+  title.append(count);
+  el('category').add(new Option(name+' ('+grid.childElementCount+')',name));
+}
+function inSet({group,name,category,emoji}, key) {
   switch (key) {
-    case 'Food emoji': return Boolean(item.emoji);
+    case 'Food emoji': return Boolean(emoji);
     case 'Proton': return group === 'Proton apps';
-    case 'Coffee': return group === 'Coffee counter' || group === 'Home and coffee' && item.name !== 'BubbleTea';
-    case 'Claude Code': return item.name.startsWith('ClaudeCode');
-    case 'Evie': return item.name.startsWith('Evie');
-    case 'Canada': return group.endsWith(' in Canada');
+    case 'Coffee': return group === 'Coffee counter' || group === 'Home and coffee' && name !== 'BubbleTea' || /Coffee|Starbucks|Cappuccino|TimsCup/.test(name);
+    case 'Claude Code': return name.startsWith('ClaudeCode');
+    case 'Evie': case 'Kimi': return name.startsWith(key);
+    case 'Grok Bot': return name.startsWith('GrokBot') || name==='Grok';
+    case 'Dot': return /^Dot(?:s$|[A-Z])/.test(name);
+    case 'Canada': return /Canada|Canadian|Toronto|Quebec|Ottawa|Montreal|MapleLeaf|TimHortons|TimsCup/.test(name)
+      || group.endsWith(' in Canada') || ['Québec and Ottawa','Toronto','Toronto teams','Canadian trees'].includes(group);
     case 'Reactions': return group.endsWith(' reactions');
     case 'Hobbies': return group.endsWith(' hobbies');
-    case 'Drinks': return group.endsWith(' drinks');
-    case 'Membase':
-    case 'Voxel North': return item.name === key.replace(' ', '') || group === key;
-    case 'Team gear': return group.endsWith(' team gear');
-    case 'Soccer': return group === 'Toronto FC' || group === 'Canada Soccer';
+    case 'Drinks': return group==='Drinks' || group.endsWith(' drinks') || /Beer|Wine|Coffee|BubbleTea|Starbucks|TimsCup/.test(name);
+    case 'Membase': case 'Voxel North': case 'Herdr': case 'Tailscale': return name.startsWith(key.replace(' ', '')) || group === key;
+    case 'Team gear': return group.endsWith(' team gear') || /Jersey|Uniform/.test(name);
+    case 'Soccer': return ['Toronto FC','Canada Soccer','English football','Soccer goalkeeping'].includes(group) || /Soccer|TorontoFC|Spurs|Tottenham/.test(name);
+    case 'Character portraits': return group === key || /^(OpenCodeHex|WallE)/.test(name);
+    case 'Web controls': return group === key;
+    case 'Interface': return category==='Interface controls';
     default: return group === key || group.startsWith(key + ' ');
   }
 }
-const families = ['', 'Evie', 'Claude Code', 'Food emoji', 'Coffee', 'Proton', 'Developer tools', 'Brands and gaming', 'Adventure', 'Lakeside arcade', 'Kimi', 'Grok Bot', 'Dot', 'Reactions', 'Hobbies', 'Drinks',
-                  'Membase', 'Voxel North', 'Team gear', 'Soccer', 'Canada', 'Herdr', 'Tailscale'];
+const families = ['Web controls','New York','Character portraits','Evie','Claude Code','Kimi','Grok Bot','Dot',
+  'Food emoji','Coffee','Proton','Developer tools','Brands and gaming','Adventure','Lakeside arcade','Reactions','Hobbies','Drinks',
+  'Membase','Voxel North','Team gear','Soccer','Canada','Herdr','Tailscale','Interface'];
+const collections = new Map();
 if (embedded) {
   document.documentElement.classList.add('embed');
   el('format').value = 'obsidian';
 }
+const category = el('category'), topic = el('group'), search = el('search'), kind = el('kind');
+topic.hidden = controlsOnly;
 if (!controlsOnly) {
   el('sets').hidden = false;
-  for (const key of families) {
-    const first = icons.find(i=>!key || inSet(i,key));
-    if (!first) continue;
+  for (const key of ['',...families]) {
+    const members = key ? new Set(icons.filter(i=>inSet(i,key))) : null;
+    if (key && !members.size) continue;
+    if (key) collections.set(key,members);
     const chip = document.createElement('button');
     chip.type='button';
     chip.dataset.family=key;
-    if (key) chip.innerHTML = `<svg class="mini" aria-hidden="true"><use href="#mp-${first.slug}"></use></svg>`;
+    if (key) {
+      const first = members.values().next().value;
+      chip.innerHTML = `<svg class="mini" aria-hidden="true"><use href="#mp-${first.slug}"></use></svg>`;
+    }
     chip.append(key || 'All');
     chip.onclick = () => {
-      family=key;
-      el('search').value=el('category').value=el('kind').value='';
+      if (!key) return reset(false);
+      const off = topic.value==='set:'+key;
+      category.value='';
+      buildTopics();
+      topic.value=off ? '' : 'set:'+key;
       filter();
     };
-    el('sets').append(chip);
-    if (key && key.toLowerCase().replaceAll(' ','-')===params.get('set')) family=key;
+    el('quick').append(chip);
   }
   if (embedded) el('sets').append(el('mode'));
 }
-el('search').value=params.get('q') || '';
+// Every topic comes from the same metadata as the tiles, including new additions.
+function buildTopics() {
+  topic.replaceChildren(new Option('All topics',''));
+  if (controlsOnly) return;
+  const addTopics = (label,list,prefix) => {
+    const group = document.createElement('optgroup');
+    group.label = label;
+    for (const [key,count] of list.sort(([a],[b])=>byName(a,b))) {
+      group.append(new Option(key+' ('+count+')',prefix+key));
+    }
+    topic.append(group);
+  };
+  if (!category.value) addTopics('Collections across categories',[...collections].map(([k,m])=>[k,m.size]),'set:');
+  for (const name of [...topicList.keys()].sort(byName)) {
+    if (!category.value || category.value===name) addTopics(name,[...topicList.get(name)],'topic:');
+  }
+}
+function choose(select,key) {
+  if (!key) return;
+  const found = [...select.options].find(opt=>normalize(opt.value)===normalize(key));
+  if (found) select.value=found.value;
+}
+choose(category,params.get('category'));
+buildTopics();
+if (params.has('group')) choose(topic,'topic:'+params.get('group'));
+else if (params.has('set')) choose(topic,'set:'+params.get('set'));
+search.value=params.get('q') || '';
+const matches = document.createElement('div');
+matches.className='grid';
+el('results').prepend(matches);
+function queryFor(input) {
+  const emoji = emojiIndex.get(emojiKey(input));
+  const text = input.match(/class\s*=\s*["']([^"']+)/i)?.[1] || input;
+  const className = text.match(/(?:^|\s)(?:mp|fa)-([a-z0-9-]+)(?=\s|$)/gi)?.map(s=>s.trim().toLowerCase().slice(3))
+    .find(s=>!['solid','regular','brands','light','thin','duotone','animate'].includes(s));
+  const stem = text.match(/\bMaple-([a-z0-9]+)(?:-(?:Motion|Loop))?\.(?:png|svg|gif|webm|mov)\b/i)?.[1];
+  const phrase = normalize(text.replace(/\b(?:fa-(?:solid|regular|brands|light|thin|duotone)|mp-animate|fa[srbltd]?|mp)(?:\s|$)/gi,' ').replace(/\b(?:fa|mp)-/gi,''));
+  const words = phrase.split(' ');
+  const compact = words.join('');
+  const key = words.join('-');
+  return row => {
+    if (!input) return 0;
+    if (emoji) return row.item.name===emoji ? 0 : Infinity;
+    if (stem) return row.item.name.toLowerCase()===stem.toLowerCase() ? 0 : Infinity;
+    if (!phrase) return Infinity;
+    if (className && row.keys.includes(className)) return -1;
+    if (key===row.item.slug || row.stem===compact || row.label===phrase) return 0;
+    if (row.keys.includes(key)) return 1;
+    if (row.label.startsWith(phrase) || row.stem.startsWith(compact)) return 2;
+    if (row.stem.includes(compact) || words.every(v=>row.label.includes(v))) return 3;
+    if (words.every(v=>row.terms.includes(v))) return 4;
+    return Infinity;
+  };
+}
 function filter() {
   el('results').scrollTop=0;
-  for (const chip of el('sets').querySelectorAll('[data-family]')) {
-    chip.setAttribute('aria-pressed', String(chip.dataset.family===family));
+  const memberSet = topic.value.startsWith('set:') ? collections.get(topic.value.slice(4)) : null;
+  const exactGroup = topic.value.startsWith('topic:') ? topic.value.slice(6) : '';
+  for (const chip of el('quick').children) {
+    const pressed = chip.dataset.family ? topic.value==='set:'+chip.dataset.family : !topic.value && !category.value;
+    chip.setAttribute('aria-pressed',String(pressed));
   }
-  const input = el('search').value.trim();
-  const emojiName = emojiIndex.get(emojiKey(input));
-  const text = input.match(/class\s*=\s*["']([^"']+)/i)?.[1] || input;
-  const stem = text.match(/(?:^|\/)Maple-([a-z0-9]+)(?:-Motion)?\.(?:png|svg|gif)$/i)?.[1];
-  const query = normalize(text.replace(/\b(?:fa-(?:solid|regular|brands|light|thin|duotone)|mp-animate|fa[srbltd]?|mp)(?:\s|$)/gi,' ').replace(/\b(?:fa|mp)-/gi,''));
-  const words = query.split(' ');
-  const key = words.join('-');
-  const category = el('category').value, kind = el('kind').value;
-  let n=0, first=null, exact=null, stillVisible=false;
+  const input = search.value.trim();
+  const rank = queryFor(input);
+  const found = [];
+  const counts = new Map();
+  let available=0;
   for (const row of rows) {
-    const {item,button,terms,sectionName,keys} = row;
-    const match = (!family || inSet(item,family)) &&
-      (!category || sectionName===category) &&
-      (!kind || (kind==='motion' ? item.motion : String(item.size)===kind)) &&
-      (emojiName ? item.name === emojiName : stem ? stem.toLowerCase()===item.name.toLowerCase() : words.every(v=>terms.includes(v)));
-    button.hidden = !match;
-    if (match) {
-      n++;
-      first ||= row;
-      if (keys.includes(key)) exact=row;
-      if (row===selected) stillVisible=true;
+    const {item,button,sectionName} = row;
+    const score = rank(row);
+    if (Number.isFinite(score)) available++;
+    const match = Number.isFinite(score) && (!memberSet || memberSet.has(item)) &&
+      (!exactGroup || item.group===exactGroup) &&
+      (!category.value || sectionName===category.value) &&
+      (!kind.value || (kind.value==='motion' ? item.motion : kind.value==='still' ? !item.motion : String(item.size)===kind.value));
+    if (button.hidden===match) button.hidden=!match;
+    if (!match) continue;
+    counts.set(sectionName,(counts.get(sectionName) || 0)+1);
+    found.push({row,score});
+  }
+  // Keep reading and tab order consistent with relevance. Restore catalogue order on clear.
+  if (input) {
+    found.sort((a,b)=>a.score-b.score);
+    matches.append(...found.map(({row})=>row.button));
+  } else if (matches.childElementCount) {
+    for (const {sectionName,button} of rows) groups.get(sectionName).grid.append(button);
+  }
+  matches.hidden=!input;
+  for (const [key,{section}] of groups) {
+    section.hidden=!!input || !counts.has(key);
+    if (!section.hidden) {
+      const first = section.querySelector('button:not([hidden]) use');
+      section.querySelector('h2 use').setAttribute('href',first.getAttribute('href'));
+      section.querySelector('h2 span').textContent = exactGroup || key;
+      section.querySelector('small').textContent=counts.get(key);
     }
   }
-  for (const {section,grid} of groups.values()) section.hidden=!grid.querySelector('button:not([hidden])');
-  el('total').textContent = n ? n + (n===1?' icon':' icons') + ' · Select an icon to copy its code.' : 'No matches. Clear your search or choose another category.';
+  const n=found.length;
+  el('total').textContent = n ? n + (n===1?' icon':' icons') : 'No matching icons';
+  el('global').hidden = !input || available<=n;
+  el('global').textContent = 'Search all ('+available+')';
+  el('reset').hidden = !(input || kind.value || topic.value || category.value);
+  el('empty').hidden=!!n;
   document.querySelector('aside').hidden=!n;
   if (!n) {
     stopLoop();
     selected?.button.setAttribute('aria-pressed','false');
     selected = null;
-  }
-  if (exact || (first && !stillVisible)) show(exact || first);
+  } else if (input || !selected || selected.button.hidden) show(found[0].row);
 }
-el('search').oninput=filter;
-el('category').onchange=()=>{family='';filter();};
-el('kind').onchange=filter;
-el('format').onchange=snippet;
+function reset(clearText=true) {
+  if (clearText) search.value='';
+  category.value=kind.value='';
+  buildTopics();
+  el('quick').scrollLeft=0;
+  filter();
+}
+el('global').onclick=()=>reset(false);
+el('reset').onclick=()=>{reset();search.focus()};
+search.oninput=filter;
+category.onchange=()=>{buildTopics();filter()};
+topic.onchange=filter;
+kind.onchange=filter;
+document.addEventListener('keydown',event=>{
+  if (event.altKey || event.ctrlKey || event.metaKey || event.isComposing) return;
+  if (event.key==='/' && !event.target.matches('input,textarea,select,[contenteditable]')) {
+    event.preventDefault();
+    search.focus();
+    search.select();
+  } else if (event.key==='Escape' && event.target===search) {
+    event.preventDefault();
+    if (search.value) { search.value=''; filter(); }
+    else reset();
+  }
+});
+el('try').onclick=()=>{el('format').value='menu';snippet();el('demo').querySelector('summary').focus()};
+el('format').onchange=()=>{const wasMenu=!el('demo').hidden;snippet();if(wasMenu)autoplay()};
 el('size').onchange=()=>document.documentElement.style.setProperty('--sample',parseInt(el('size').value,10)+'px');
 el('mode').onclick=()=>{
   const light=document.documentElement.classList.toggle('light');

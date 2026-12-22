@@ -2,9 +2,9 @@
 
 # Brand and creative work
 
-**45 icons** · **45 loops**
+**57 icons** · **57 loops**
 
-[Signature and sections](#signature-and-sections) · [Writing and business](#writing-and-business) · [At the desk](#at-the-desk) · [Video and audio](#video-and-audio) · [Retro studio](#retro-studio) · [Lakeside arcade](#lakeside-arcade) · [Design and ideas](#design-and-ideas) · [Signs and signals](#signs-and-signals)
+[Signature and sections](#signature-and-sections) · [Writing and business](#writing-and-business) · [At the desk](#at-the-desk) · [Video and audio](#video-and-audio) · [Retro studio](#retro-studio) · [Lakeside arcade](#lakeside-arcade) · [Design and ideas](#design-and-ideas) · [Signs and signals](#signs-and-signals) · [Web controls](#web-controls)
 
 ## Signature and sections
 
@@ -90,6 +90,23 @@
 | [<img src="../PNG/Maple-StopSign.png" alt="Stop sign" width="64" height="64">](../PNG/Maple-StopSign.png) | Stop sign | [PNG](../PNG/Maple-StopSign.png) · [SVG](../SVG/Maple-StopSign.svg) | [GIF](../Motion/Maple-StopSign-Motion.gif) |
 | [<img src="../PNG/Maple-WarningSign.png" alt="Warning sign" width="64" height="64">](../PNG/Maple-WarningSign.png) | Warning sign | [PNG](../PNG/Maple-WarningSign.png) · [SVG](../SVG/Maple-WarningSign.svg) | [GIF](../Motion/Maple-WarningSign-Motion.gif) |
 | [<img src="../PNG/Maple-GreenCheck.png" alt="Green check mark" width="64" height="64">](../PNG/Maple-GreenCheck.png) | Green check mark | [PNG](../PNG/Maple-GreenCheck.png) · [SVG](../SVG/Maple-GreenCheck.svg) | [GIF](../Motion/Maple-GreenCheck-Motion.gif) |
+
+## Web controls
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-WebMenu.png" alt="Three-line menu" width="64" height="64">](../PNG/Maple-WebMenu.png) | Three-line menu | [PNG](../PNG/Maple-WebMenu.png) · [SVG](../SVG/Maple-WebMenu.svg) | [GIF](../Motion/Maple-WebMenu-Motion.gif) |
+| [<img src="../PNG/Maple-WebMenuClose.png" alt="Close menu" width="64" height="64">](../PNG/Maple-WebMenuClose.png) | Close menu | [PNG](../PNG/Maple-WebMenuClose.png) · [SVG](../SVG/Maple-WebMenuClose.svg) | [GIF](../Motion/Maple-WebMenuClose-Motion.gif) |
+| [<img src="../PNG/Maple-BurgerMenu.png" alt="Hamburger menu" width="64" height="64">](../PNG/Maple-BurgerMenu.png) | Hamburger menu | [PNG](../PNG/Maple-BurgerMenu.png) · [SVG](../SVG/Maple-BurgerMenu.svg) | [GIF](../Motion/Maple-BurgerMenu-Motion.gif) |
+| [<img src="../PNG/Maple-BurgerMenuOpen.png" alt="Open hamburger" width="64" height="64">](../PNG/Maple-BurgerMenuOpen.png) | Open hamburger | [PNG](../PNG/Maple-BurgerMenuOpen.png) · [SVG](../SVG/Maple-BurgerMenuOpen.svg) | [GIF](../Motion/Maple-BurgerMenuOpen-Motion.gif) |
+| [<img src="../PNG/Maple-SearchLens.png" alt="Magnifying glass" width="64" height="64">](../PNG/Maple-SearchLens.png) | Magnifying glass | [PNG](../PNG/Maple-SearchLens.png) · [SVG](../SVG/Maple-SearchLens.svg) | [GIF](../Motion/Maple-SearchLens-Motion.gif) |
+| [<img src="../PNG/Maple-SearchActive.png" alt="Search in progress" width="64" height="64">](../PNG/Maple-SearchActive.png) | Search in progress | [PNG](../PNG/Maple-SearchActive.png) · [SVG](../SVG/Maple-SearchActive.svg) | [GIF](../Motion/Maple-SearchActive-Motion.gif) |
+| [<img src="../PNG/Maple-SearchClear.png" alt="Clear search" width="64" height="64">](../PNG/Maple-SearchClear.png) | Clear search | [PNG](../PNG/Maple-SearchClear.png) · [SVG](../SVG/Maple-SearchClear.svg) | [GIF](../Motion/Maple-SearchClear-Motion.gif) |
+| [<img src="../PNG/Maple-FilterSliders.png" alt="Filter sliders" width="64" height="64">](../PNG/Maple-FilterSliders.png) | Filter sliders | [PNG](../PNG/Maple-FilterSliders.png) · [SVG](../SVG/Maple-FilterSliders.svg) | [GIF](../Motion/Maple-FilterSliders-Motion.gif) |
+| [<img src="../PNG/Maple-NotificationBell.png" alt="Notification bell" width="64" height="64">](../PNG/Maple-NotificationBell.png) | Notification bell | [PNG](../PNG/Maple-NotificationBell.png) · [SVG](../SVG/Maple-NotificationBell.svg) | [GIF](../Motion/Maple-NotificationBell-Motion.gif) |
+| [<img src="../PNG/Maple-LoadingRing.png" alt="Loading ring" width="64" height="64">](../PNG/Maple-LoadingRing.png) | Loading ring | [PNG](../PNG/Maple-LoadingRing.png) · [SVG](../SVG/Maple-LoadingRing.svg) | [GIF](../Motion/Maple-LoadingRing-Motion.gif) |
+| [<img src="../PNG/Maple-BookmarkRibbon.png" alt="Save bookmark" width="64" height="64">](../PNG/Maple-BookmarkRibbon.png) | Save bookmark | [PNG](../PNG/Maple-BookmarkRibbon.png) · [SVG](../SVG/Maple-BookmarkRibbon.svg) | [GIF](../Motion/Maple-BookmarkRibbon-Motion.gif) |
+| [<img src="../PNG/Maple-ShareLink.png" alt="Share link" width="64" height="64">](../PNG/Maple-ShareLink.png) | Share link | [PNG](../PNG/Maple-ShareLink.png) · [SVG](../SVG/Maple-ShareLink.svg) | [GIF](../Motion/Maple-ShareLink-Motion.gif) |
 
 ---
 

@@ -8,13 +8,15 @@
 
 # Maplepreneur icons
 
-**1,236 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
+**1,254 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
 
 [Live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library) · [Watch the motion sampler](Motion/Maplepreneur-Icons-in-Motion.mp4) · [Preview sheets](#preview-sheets) · [File formats](#file-formats)
 
-[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 1,236-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
+[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 1,254-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
 
-Open the included `index.html` to search by filename, label or class. The offline picker includes all 20 categories and links to the 877 available GIFs.
+Open the included `index.html` to search by filename, label or class. The offline picker includes all 20 categories and links to the 893 available GIFs.
+
+[Web controls](https://maplepreneur.github.io/maplepreneur/?set=web-controls) · [New York](https://maplepreneur.github.io/maplepreneur/?set=new-york) · [Character portraits](https://maplepreneur.github.io/maplepreneur/?set=character-portraits)
 
 [Claude Code](https://maplepreneur.github.io/maplepreneur/?set=claude-code) · [Developer tools](https://maplepreneur.github.io/maplepreneur/?set=developer-tools) · [Brands and gaming](https://maplepreneur.github.io/maplepreneur/?set=brands-and-gaming) · [Adventure](https://maplepreneur.github.io/maplepreneur/?set=adventure) · [Proton](https://maplepreneur.github.io/maplepreneur/?set=proton) · [Coffee](https://maplepreneur.github.io/maplepreneur/?set=coffee) · [Food emoji](https://maplepreneur.github.io/maplepreneur/?set=food-emoji)
 
@@ -26,15 +28,15 @@ Open the included `index.html` to search by filename, label or class. The offlin
 
 | Preview | Collection | Icons | Loops |
 | :--- | :--- | ---: | ---: |
-| <img src="PNG/Maple-Leaf.png" alt="" width="32" height="32"> <img src="PNG/Maple-Notebook.png" alt="" width="32" height="32"> <img src="PNG/Maple-Headphones.png" alt="" width="32" height="32"> | **[Brand and creative work](gallery/brand-and-creative-work.md)** | 45 | 45 |
+| <img src="PNG/Maple-Leaf.png" alt="" width="32" height="32"> <img src="PNG/Maple-Notebook.png" alt="" width="32" height="32"> <img src="PNG/Maple-Headphones.png" alt="" width="32" height="32"> | **[Brand and creative work](gallery/brand-and-creative-work.md)** | 57 | 57 |
 | <img src="PNG/Maple-Ruby.png" alt="" width="32" height="32"> <img src="PNG/Maple-Codex.png" alt="" width="32" height="32"> <img src="PNG/Maple-Linux.png" alt="" width="32" height="32"> | **[Code and AI](gallery/code-and-ai.md)** | 245 | 217 |
 | <img src="PNG/Maple-Server.png" alt="" width="32" height="32"> <img src="PNG/Maple-PostgreSQL.png" alt="" width="32" height="32"> <img src="PNG/Maple-Bug.png" alt="" width="32" height="32"> | **[Infrastructure and security](gallery/infrastructure-and-security.md)** | 38 | 38 |
 | <img src="PNG/Maple-Membase.png" alt="" width="32" height="32"> <img src="PNG/Maple-StockChart.png" alt="" width="32" height="32"> <img src="PNG/Maple-Bitcoin.png" alt="" width="32" height="32"> | **[Business and money](gallery/business-and-money.md)** | 47 | 47 |
-| <img src="PNG/Maple-Discord.png" alt="" width="32" height="32"> <img src="PNG/Maple-YouTube.png" alt="" width="32" height="32"> <img src="PNG/Maple-ChessKnight.png" alt="" width="32" height="32"> | **[Social media and games](gallery/social-media-and-games.md)** | 54 | 54 |
+| <img src="PNG/Maple-Discord.png" alt="" width="32" height="32"> <img src="PNG/Maple-YouTube.png" alt="" width="32" height="32"> <img src="PNG/Maple-ChessKnight.png" alt="" width="32" height="32"> | **[Social media and games](gallery/social-media-and-games.md)** | 56 | 54 |
 | <img src="PNG/Maple-JaysCap.png" alt="" width="32" height="32"> <img src="PNG/Maple-Hockey.png" alt="" width="32" height="32"> <img src="PNG/Maple-Spurs.png" alt="" width="32" height="32"> | **[Sports and fitness](gallery/sports-and-fitness.md)** | 47 | 44 |
 | <img src="PNG/Maple-Married.png" alt="" width="32" height="32"> <img src="PNG/Maple-TeddyBear.png" alt="" width="32" height="32"> <img src="PNG/Maple-Evie.png" alt="" width="32" height="32"> | **[Family and celebrations](gallery/family-and-celebrations.md)** | 38 | 38 |
 | <img src="PNG/Maple-TimsCup.png" alt="" width="32" height="32"> <img src="PNG/Maple-Taco.png" alt="" width="32" height="32"> <img src="PNG/Maple-MapleSyrup.png" alt="" width="32" height="32"> | **[Food and drink](gallery/food-and-drink.md)** | 157 | 157 |
-| <img src="PNG/Maple-CNTower.png" alt="" width="32" height="32"> <img src="PNG/Maple-Frontenac.png" alt="" width="32" height="32"> <img src="PNG/Maple-HighlandCastle.png" alt="" width="32" height="32"> | **[Places and travel](gallery/places-and-travel.md)** | 26 | 26 |
+| <img src="PNG/Maple-CNTower.png" alt="" width="32" height="32"> <img src="PNG/Maple-Frontenac.png" alt="" width="32" height="32"> <img src="PNG/Maple-HighlandCastle.png" alt="" width="32" height="32"> | **[Places and travel](gallery/places-and-travel.md)** | 30 | 30 |
 | <img src="PNG/Maple-Canoe.png" alt="" width="32" height="32"> <img src="PNG/Maple-Moose.png" alt="" width="32" height="32"> <img src="PNG/Maple-Loon.png" alt="" width="32" height="32"> | **[Nature and the outdoors](gallery/nature-and-the-outdoors.md)** | 46 | 45 |
 | <img src="PNG/Maple-ChristmasTree.png" alt="" width="32" height="32"> <img src="PNG/Maple-Tulip.png" alt="" width="32" height="32"> <img src="PNG/Maple-Pumpkin.png" alt="" width="32" height="32"> | **[Seasons and holidays](gallery/seasons-and-holidays.md)** | 28 | 27 |
 | <img src="PNG/Maple-Cross.png" alt="" width="32" height="32"> <img src="PNG/Maple-OpenBible.png" alt="" width="32" height="32"> <img src="PNG/Maple-Dove.png" alt="" width="32" height="32"> | **[Christianity](gallery/christianity.md)** | 17 | 17 |
@@ -51,7 +53,7 @@ Open the included `index.html` to search by filename, label or class. The offlin
 
 - [PNG](PNG/) gives you a transparent 256 × 256 px still. Try 32 or 64 px in a note and 16 or 32 px for the desktop controls.
 - [SVG](SVG/) keeps the original pixel grid and solid colours editable. Use whole multiples of the grid size when exporting.
-- [Motion](Motion/) has 877 four-second GIFs at 256 px. Twelve also come in 1024 px for larger layouts. The gallery uses still previews so you can choose which loops to play.
+- [Motion](Motion/) has 893 four-second GIFs at 256 px. Twelve also come in 1024 px for larger layouts. The gallery uses still previews so you can choose which loops to play.
 
 [Rebuild an animation](../tools/icon-motion/README.md) as a website GIF, social GIF, WebM overlay or ProRes 4444 video.
 
@@ -86,6 +88,8 @@ The original sheets group designs by the sets in which they first appeared. The 
 [Table and coast](Sheets/Maplepreneur-Icon-Sheet-43.png) · [Developer tools](Sheets/Maplepreneur-Icon-Sheet-44.png) · [Brands and gaming](Sheets/Maplepreneur-Icon-Sheet-45.png) · [Adventure](Sheets/Maplepreneur-Icon-Sheet-46.png)
 
 [Claude Code reactions](Sheets/Maplepreneur-Icon-Sheet-47.png) · [Claude Code at work](Sheets/Maplepreneur-Icon-Sheet-48.png)
+
+[Web controls](Sheets/Maplepreneur-Icon-Sheet-49.png) · [New York and friends](Sheets/Maplepreneur-Icon-Sheet-50.png)
 
 ## Artwork and permissions
 

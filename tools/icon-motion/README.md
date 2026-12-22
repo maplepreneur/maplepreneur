@@ -1,6 +1,6 @@
 # Maplepreneur motion exports
 
-Rebuild the [877 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
+Rebuild the [893 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
 
 ## Export a loop
 
@@ -51,6 +51,8 @@ uv run tools/icon-motion/motion.py DotHeartEyes KimiCoffeeSip GrokBotBubbleTea M
 ```sh
 uv run tools/icon-motion/motion.py EvieSideEye EvieNap EvieCanoe --formats mov,webm --output ./evie-overlays
 ```
+
+[Web controls](performers/web_controls.py) includes two menu transitions. The web picker uses the same drawings for CSS animation driven by a native HTML disclosure. Rebuild its frame strips with `python tools/icon-motion/performers/web_controls.py` from the repository root with Pillow installed.
 
 ## How the files match
 

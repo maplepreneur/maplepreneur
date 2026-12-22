@@ -2,7 +2,7 @@
 
 [Try it on Obsidian Publish](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [Open full-screen](https://maplepreneur.github.io/maplepreneur/)
 
-[Download all 1,236 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Download just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [Browse the live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library)
+[Download all 1,254 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Download just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [Browse the live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library)
 
 Unzip the kit and open [index.html](index.html) offline. Try `Maple-Evie.png`, `fa-brands fa-github` or `mp-house`. Filter by category or grid size, check a light or dark background, then copy the code or save an SVG. The full kit covers every illustration, file icon, desktop state and control across 20 categories. The smaller kit has the same control names and a lighter stylesheet.
 
@@ -16,7 +16,15 @@ Try [Reactions](https://maplepreneur.github.io/maplepreneur/?set=reactions) for 
 
 The live picker plays the selected loop automatically. Choose **Stop loop** to keep previews still as you browse or **Play loop** to turn them back on. With reduced motion, each animation waits for you to play it. Choose **Obsidian GIF** to copy a moving embed. For example, `![[Maple-KimiLaughCry-Motion.gif|64]]`. Use `![[Maple-KimiLaughCry.png|64]]` for a still.
 
+## Use an animated menu on a website
+
+[Web controls](https://maplepreneur.github.io/maplepreneur/?set=web-controls) · [New York](https://maplepreneur.github.io/maplepreneur/?set=new-york) · [Character portraits](https://maplepreneur.github.io/maplepreneur/?set=character-portraits)
+
+Choose **Three-line menu** or **Hamburger menu**, then **Interactive menu** in the copy menu. Paste the snippet into an HTML page and replace the example links. It works with touch and a keyboard, without an external script or stylesheet. The open and closed states follow the menu. Reduced motion switches states instantly. Use the GIF for a looping preview.
+
 ## Find a subject
+
+Choose a category to narrow the list of groups, or choose a group directly. Search looks at the name, label, aliases, group and category. Press **/** to search. Use **Reset** to start again.
 
 [Claude Code](https://maplepreneur.github.io/maplepreneur/?set=claude-code) · [Developer tools](https://maplepreneur.github.io/maplepreneur/?set=developer-tools) · [Brands and gaming](https://maplepreneur.github.io/maplepreneur/?set=brands-and-gaming) · [Adventure](https://maplepreneur.github.io/maplepreneur/?set=adventure) · [Proton](https://maplepreneur.github.io/maplepreneur/?set=proton) · [Coffee](https://maplepreneur.github.io/maplepreneur/?set=coffee) · [Food emoji](https://maplepreneur.github.io/maplepreneur/?set=food-emoji)
 
@@ -85,9 +93,9 @@ The matching PNGs are transparent 256 px files. In a vault containing the artwor
 
 ## Optional motion and the full collection
 
-The full [index](icons.json) maps 1,236 drawings to 1,629 names including aliases. Each record includes the original filename stem, label, category, group, native size and motion availability. Try `mp mp-evie`, `mp fa-github`, `mp mp-bitcoin` or `mp mp-bar-wifi-4`. A shared name keeps the existing control. For example, `mp-heart` is the button icon and `mp-art-heart` is the illustration. `mp-x` closes a window and `mp-x-twitter` represents X.
+The full [index](icons.json) maps 1,254 drawings to 1,647 names including aliases. Each record includes the original filename stem, label, category, group, native size and motion availability. Try `mp mp-evie`, `mp fa-github`, `mp mp-bitcoin` or `mp mp-bar-wifi-4`. A shared name keeps the existing control. For example, `mp-heart` is the button icon and `mp-art-heart` is the illustration. `mp-x` closes a window and `mp-x-twitter` represents X.
 
-**877 illustrations have loops.** Add [maple-motion.css](maple-motion.css) after the still stylesheet. The public ZIP keeps GIFs separate. Select **With motion** and use **Get GIF** in the picker to download just the files you need. Put them in a folder named `Motion` next to the extracted CSS. In the repository, the stylesheet already points to the sibling `../Motion/` directory. The repository and the complete offline edition can play the selected preview directly.
+**893 illustrations have loops.** Add [maple-motion.css](maple-motion.css) after the still stylesheet. The public ZIP keeps GIFs separate. Select **With motion** and use **Get GIF** in the picker to download just the files you need. Put them in a folder named `Motion` next to the extracted CSS. In the repository, the stylesheet already points to the sibling `../Motion/` directory. The repository and the complete offline edition can play the selected preview directly.
 
 ```html
 <link rel="stylesheet" href="/assets/maple.css">

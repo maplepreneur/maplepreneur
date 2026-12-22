@@ -34,3 +34,7 @@ The public downloads contain PNG and SVG pairs and an offline picker. The full k
 ## Live picker
 
 GitHub Pages serves only `docs/` on the main branch. The [Obsidian picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) embeds that page and links to its full-screen version. Stage the updated `docs/index.html` with each library release. Only the selected preview requests a GIF. Check autoplay on first load and after a selection, **Stop loop** across searches and manual playback when reduced motion is enabled. The embedded view starts with the Obsidian snippet. Test copying in a frame and verify that a still-only icon clears the animation controls.
+
+The topic selector follows every group in the gallery. A curated collection can also span multiple groups. Check deep links such as `?set=web-controls`, `?group=canadian-trees` and `?q=mp-nyc` after a rebuild. The interactive menu snippets use embedded 13-frame PNG strips. Run `python tools/icon-motion/performers/web_controls.py` with Pillow from the repository root to redraw [the strips](menu-strips.json) before packing.
+
+Run `node tools/interface/test-picker.cjs` with Playwright Core available to Node and set `CHROMIUM` to the browser executable if needed. This checks every topic against the index, plus class searches, embedded filenames, filter recovery and both menus with a keyboard, touch and reduced motion.

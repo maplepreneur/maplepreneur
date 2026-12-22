@@ -356,6 +356,7 @@ def render(root, out, controls_only=False, motion_dir='../Motion', art_root=None
     (out/'icons.json').write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')
     leaf=(HERE/'leaf.svg').read_text().replace('<svg ', '<svg aria-hidden="true" width="32" height="32" ', 1)
     picker=(HERE/'picker.html.in').read_text().replace('@@LEAF@@',leaf)
+    picker=picker.replace('@@STRIPS@@', '{}' if controls_only else (HERE/'menu-strips.json').read_text().strip())
     picker=picker.replace('@@SYMBOLS@@',(out/'maple.svg').read_text())
     picker=picker.replace('@@DATA@@',json.dumps(data,ensure_ascii=False).replace('</','<\\/'))
     picker=picker.replace('@@MOTION@@',motion_dir).replace('@@PORTABLE@@',json.dumps(portable))

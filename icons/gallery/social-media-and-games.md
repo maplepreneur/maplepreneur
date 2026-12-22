@@ -2,9 +2,9 @@
 
 # Social media and games
 
-**54 icons** · **54 loops**
+**56 icons** · **54 loops**
 
-[Apps and communities](#apps-and-communities) · [Streaming and desktop apps](#streaming-and-desktop-apps) · [Social and technology](#social-and-technology) · [Games and leagues](#games-and-leagues) · [Cards and boards](#cards-and-boards) · [Chess pieces](#chess-pieces) · [Brands and gaming](#brands-and-gaming)
+[Apps and communities](#apps-and-communities) · [Streaming and desktop apps](#streaming-and-desktop-apps) · [Social and technology](#social-and-technology) · [Games and leagues](#games-and-leagues) · [Cards and boards](#cards-and-boards) · [Chess pieces](#chess-pieces) · [Brands and gaming](#brands-and-gaming) · [Character portraits](#character-portraits)
 
 ## Apps and communities
 
@@ -94,6 +94,13 @@
 | [<img src="../PNG/Maple-BlockInc.png" alt="Block Inc." width="64" height="64">](../PNG/Maple-BlockInc.png) | Block Inc. | [PNG](../PNG/Maple-BlockInc.png) · [SVG](../SVG/Maple-BlockInc.svg) | [GIF](../Motion/Maple-BlockInc-Motion.gif) |
 | [<img src="../PNG/Maple-SquarePayments.png" alt="Square" width="64" height="64">](../PNG/Maple-SquarePayments.png) | Square | [PNG](../PNG/Maple-SquarePayments.png) · [SVG](../SVG/Maple-SquarePayments.svg) | [GIF](../Motion/Maple-SquarePayments-Motion.gif) |
 | [<img src="../PNG/Maple-Coinbase.png" alt="Coinbase" width="64" height="64">](../PNG/Maple-Coinbase.png) | Coinbase | [PNG](../PNG/Maple-Coinbase.png) · [SVG](../SVG/Maple-Coinbase.svg) | [GIF](../Motion/Maple-Coinbase-Motion.gif) |
+
+## Character portraits
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-OpenCodeHexWave.png" alt="Hex · Wave" width="64" height="64">](../PNG/Maple-OpenCodeHexWave.png) | Hex · Wave | [PNG](../PNG/Maple-OpenCodeHexWave.png) · [SVG](../SVG/Maple-OpenCodeHexWave.svg) | Still |
+| [<img src="../PNG/Maple-WallEBoot.png" alt="WALL·E · Sprout" width="64" height="64">](../PNG/Maple-WallEBoot.png) | WALL·E · Sprout | [PNG](../PNG/Maple-WallEBoot.png) · [SVG](../SVG/Maple-WallEBoot.svg) | Still |
 
 ---
 

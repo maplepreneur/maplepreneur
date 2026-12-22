@@ -1,0 +1,99 @@
+// Run after pack.py --pages docs. Tests render the release with no network access.
+const { chromium } = require('playwright-core');
+const assert = require('node:assert/strict');
+const { resolve } = require('node:path');
+const { pathToFileURL } = require('node:url');
+const icons = require('../../icons/web/icons.json');
+const url = pathToFileURL(resolve(__dirname, '../../docs/index.html')).href;
+
+async function check(browser) {
+  const errors = [];
+  const page = await browser.newPage({ viewport:{ width:1320, height:860 }, reducedMotion:'reduce' });
+  page.setDefaultTimeout(5000);
+  page.on('pageerror', e => errors.push(e.message));
+  await page.route('https://**', route => route.abort());
+  await page.goto(url);
+  const covered = await page.evaluate(() => {
+    const select = document.querySelector('#group');
+    const found = {};
+    for (const opt of Array.from(select.options)) {
+      if (!opt.value.startsWith('topic:')) continue;
+      select.value = opt.value;
+      select.dispatchEvent(new Event('change'));
+      found[opt.value.slice(6)] = Array.from(document.querySelectorAll('.grid button:not([hidden])'),b=>b.title);
+    }
+    return found;
+  });
+  const expected = {};
+  for (const icon of icons) (expected[icon.group] ||= []).push('mp-'+icon.slug);
+  assert.deepEqual(covered,expected);
+  console.log('Every drawing appears in its topic across',Object.keys(covered).length,'topics');
+  await page.click('#reset');
+  await page.keyboard.press('/');
+  assert.equal(await page.evaluate(()=>document.activeElement.id),'search');
+  const search = page.locator('#search');
+  const id = page.locator('#id');
+  for (const [term,slug] of Object.entries({
+    'nyt':'new-york-times', 'NYC taxi':'nyc-taxi', 'new york city':'nyc', 'wall-e':'wall-e',
+    'hex wave':'open-code-hex-wave', '3 lines':'web-menu','hamburger menu':'burger-menu',
+    'magnifying glass':'search-lens','<i class="fa-solid fa-magnifying-glass"></i>':'search',
+    '![[Maple-BurgerMenuOpen-Motion.gif|64]]':'burger-menu-open','mp mp-bars':'bars'
+  })) {
+    await search.fill(term);
+    assert.equal(await id.textContent(),'mp-'+slug,term);
+  }
+  await search.fill('nyc');
+  await page.selectOption('#kind','motion');
+  await page.selectOption('#category','Code and AI');
+  assert(await page.isVisible('#empty'));
+  assert.equal(await search.inputValue(),'nyc');
+  assert.equal(await page.inputValue('#kind'),'motion');
+  await page.click('#global');
+  assert.equal(await id.textContent(),'mp-nyc');
+  assert.equal(await search.inputValue(),'nyc');
+  await page.click('#reset');
+  assert.equal(await page.locator('.grid button:visible').count(),icons.length);
+
+  for (const [slug,cls] of [['web-menu','maple-bars'],['burger-menu','maple-burger']]) {
+    await page.goto(url+'?set=web-controls&q=mp-'+slug);
+    await page.click('#try');
+    const snippet = await page.inputValue('#snippet');
+    assert(snippet.includes('data:image/png;base64,'));
+    assert(snippet.includes('class="'+cls+'"'));
+    const details = page.locator('#demo details');
+    await page.keyboard.press('Enter');
+    assert(await details.evaluate(d=>d.open));
+    await details.locator('summary').click();
+    assert(!(await details.evaluate(d=>d.open)));
+    const mobile = await browser.newPage({ viewport:{ width:320, height:640 },hasTouch:true,javaScriptEnabled:false });
+    await mobile.setContent(snippet);
+    const toggle = mobile.locator('summary');
+    const state = () => toggle.evaluate(s=>getComputedStyle(s,'::before').backgroundPositionX);
+    // Animation frames in the document cannot run page scripts in this context.
+    const settled = async x => {
+      for (let i=0;i<40;i++) {
+        if (parseFloat(await state())===x) return;
+        await new Promise(done=>setTimeout(done,25));
+      }
+      assert.equal(parseFloat(await state()),x);
+    };
+    assert.equal(parseFloat(await state()),0);
+    await toggle.tap();
+    await settled(100);
+    assert(await mobile.isVisible('nav'));
+    await toggle.tap();
+    await settled(0);
+    assert(!(await mobile.isVisible('nav')));
+    await mobile.emulateMedia({reducedMotion:'reduce'});
+    await toggle.tap();
+    assert.equal(await state(),'100%');
+    await mobile.close();
+  }
+  assert.deepEqual(errors,[]);
+  console.log('Search, filter recovery, keyboard, touch, copyable menus and reduced motion passed');
+}
+
+(async () => {
+  const browser = await chromium.launch({ executablePath:process.env.CHROMIUM });
+  try { await check(browser); } finally { await browser.close(); }
+})().catch(e=>{ console.error(e); process.exitCode=1; });

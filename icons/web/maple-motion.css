@@ -45,6 +45,18 @@
   .mp.mp-stop-sign.mp-animate, .mp.fa-stop-sign.mp-animate { background-image: url("../Motion/Maple-StopSign-Motion.gif"); }
   .mp.mp-warning-sign.mp-animate, .mp.fa-warning-sign.mp-animate { background-image: url("../Motion/Maple-WarningSign-Motion.gif"); }
   .mp.mp-green-check.mp-animate, .mp.fa-green-check.mp-animate { background-image: url("../Motion/Maple-GreenCheck-Motion.gif"); }
+  .mp.mp-web-menu.mp-animate, .mp.fa-web-menu.mp-animate { background-image: url("../Motion/Maple-WebMenu-Motion.gif"); }
+  .mp.mp-web-menu-close.mp-animate, .mp.fa-web-menu-close.mp-animate { background-image: url("../Motion/Maple-WebMenuClose-Motion.gif"); }
+  .mp.mp-burger-menu.mp-animate, .mp.fa-burger-menu.mp-animate { background-image: url("../Motion/Maple-BurgerMenu-Motion.gif"); }
+  .mp.mp-burger-menu-open.mp-animate, .mp.fa-burger-menu-open.mp-animate { background-image: url("../Motion/Maple-BurgerMenuOpen-Motion.gif"); }
+  .mp.mp-search-lens.mp-animate, .mp.fa-search-lens.mp-animate { background-image: url("../Motion/Maple-SearchLens-Motion.gif"); }
+  .mp.mp-search-active.mp-animate, .mp.fa-search-active.mp-animate { background-image: url("../Motion/Maple-SearchActive-Motion.gif"); }
+  .mp.mp-search-clear.mp-animate, .mp.fa-search-clear.mp-animate { background-image: url("../Motion/Maple-SearchClear-Motion.gif"); }
+  .mp.mp-filter-sliders.mp-animate, .mp.fa-filter-sliders.mp-animate { background-image: url("../Motion/Maple-FilterSliders-Motion.gif"); }
+  .mp.mp-notification-bell.mp-animate, .mp.fa-notification-bell.mp-animate { background-image: url("../Motion/Maple-NotificationBell-Motion.gif"); }
+  .mp.mp-loading-ring.mp-animate, .mp.fa-loading-ring.mp-animate { background-image: url("../Motion/Maple-LoadingRing-Motion.gif"); }
+  .mp.mp-bookmark-ribbon.mp-animate, .mp.fa-bookmark-ribbon.mp-animate { background-image: url("../Motion/Maple-BookmarkRibbon-Motion.gif"); }
+  .mp.mp-share-link.mp-animate, .mp.fa-share-link.mp-animate { background-image: url("../Motion/Maple-ShareLink-Motion.gif"); }
   .mp.mp-ai.mp-animate, .mp.fa-ai.mp-animate { background-image: url("../Motion/Maple-AI-Motion.gif"); }
   .mp.mp-chatgpt.mp-animate, .mp.fa-chatgpt.mp-animate, .mp.mp-chat-gpt.mp-animate, .mp.fa-chat-gpt.mp-animate, .mp.mp-openai.mp-animate, .mp.fa-openai.mp-animate, .mp.mp-open-ai.mp-animate, .mp.fa-open-ai.mp-animate { background-image: url("../Motion/Maple-ChatGPT-Motion.gif"); }
   .mp.mp-dots.mp-animate, .mp.fa-dots.mp-animate, .mp.mp-chatgpt-dots.mp-animate, .mp.fa-chatgpt-dots.mp-animate { background-image: url("../Motion/Maple-Dots-Motion.gif"); }
@@ -666,6 +678,10 @@
   .mp.mp-highland-castle.mp-animate, .mp.fa-highland-castle.mp-animate { background-image: url("../Motion/Maple-HighlandCastle-Motion.gif"); }
   .mp.mp-florida.mp-animate, .mp.fa-florida.mp-animate { background-image: url("../Motion/Maple-Florida-Motion.gif"); }
   .mp.mp-palm-tree.mp-animate, .mp.fa-palm-tree.mp-animate { background-image: url("../Motion/Maple-PalmTree-Motion.gif"); }
+  .mp.mp-new-york-times.mp-animate, .mp.fa-new-york-times.mp-animate { background-image: url("../Motion/Maple-NewYorkTimes-Motion.gif"); }
+  .mp.mp-nyc.mp-animate, .mp.fa-nyc.mp-animate { background-image: url("../Motion/Maple-NYC-Motion.gif"); }
+  .mp.mp-statue-of-liberty.mp-animate, .mp.fa-statue-of-liberty.mp-animate { background-image: url("../Motion/Maple-StatueOfLiberty-Motion.gif"); }
+  .mp.mp-nyc-taxi.mp-animate, .mp.fa-nyc-taxi.mp-animate { background-image: url("../Motion/Maple-NYCTaxi-Motion.gif"); }
   .mp.mp-cabin.mp-animate, .mp.fa-cabin.mp-animate { background-image: url("../Motion/Maple-Cabin-Motion.gif"); }
   .mp.mp-canoe.mp-animate, .mp.fa-canoe.mp-animate { background-image: url("../Motion/Maple-Canoe-Motion.gif"); }
   .mp.mp-campfire.mp-animate, .mp.fa-campfire.mp-animate { background-image: url("../Motion/Maple-Campfire-Motion.gif"); }

@@ -463,6 +463,126 @@
     "size": 32
   },
   {
+    "name": "WebMenu",
+    "label": "Three-line menu",
+    "group": "Web controls",
+    "slug": "web-menu",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "WebMenuClose",
+    "label": "Close menu",
+    "group": "Web controls",
+    "slug": "web-menu-close",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BurgerMenu",
+    "label": "Hamburger menu",
+    "group": "Web controls",
+    "slug": "burger-menu",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BurgerMenuOpen",
+    "label": "Open hamburger",
+    "group": "Web controls",
+    "slug": "burger-menu-open",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SearchLens",
+    "label": "Magnifying glass",
+    "group": "Web controls",
+    "slug": "search-lens",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SearchActive",
+    "label": "Search in progress",
+    "group": "Web controls",
+    "slug": "search-active",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SearchClear",
+    "label": "Clear search",
+    "group": "Web controls",
+    "slug": "search-clear",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "FilterSliders",
+    "label": "Filter sliders",
+    "group": "Web controls",
+    "slug": "filter-sliders",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "NotificationBell",
+    "label": "Notification bell",
+    "group": "Web controls",
+    "slug": "notification-bell",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "LoadingRing",
+    "label": "Loading ring",
+    "group": "Web controls",
+    "slug": "loading-ring",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BookmarkRibbon",
+    "label": "Save bookmark",
+    "group": "Web controls",
+    "slug": "bookmark-ribbon",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "ShareLink",
+    "label": "Share link",
+    "group": "Web controls",
+    "slug": "share-link",
+    "aliases": [],
+    "category": "Brand and creative work",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "AI",
     "label": "AI",
     "group": "AI assistants",
@@ -4442,6 +4562,26 @@
     "size": 32
   },
   {
+    "name": "OpenCodeHexWave",
+    "label": "Hex · Wave",
+    "group": "Character portraits",
+    "slug": "open-code-hex-wave",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": false,
+    "size": 32
+  },
+  {
+    "name": "WallEBoot",
+    "label": "WALL·E · Sprout",
+    "group": "Character portraits",
+    "slug": "wall-e-boot",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": false,
+    "size": 32
+  },
+  {
     "name": "BlueJays",
     "label": "Toronto Blue Jays",
     "group": "Toronto teams",
@@ -7423,6 +7563,46 @@
     "label": "Palm tree",
     "group": "Florida",
     "slug": "palm-tree",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "NewYorkTimes",
+    "label": "The New York Times",
+    "group": "New York",
+    "slug": "new-york-times",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "NYC",
+    "label": "New York City",
+    "group": "New York",
+    "slug": "nyc",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "StatueOfLiberty",
+    "label": "Statue of Liberty",
+    "group": "New York",
+    "slug": "statue-of-liberty",
+    "aliases": [],
+    "category": "Places and travel",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "NYCTaxi",
+    "label": "New York taxi",
+    "group": "New York",
+    "slug": "nyc-taxi",
     "aliases": [],
     "category": "Places and travel",
     "motion": true,
