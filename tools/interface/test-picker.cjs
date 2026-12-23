@@ -35,6 +35,8 @@ async function check(browser) {
   const id = page.locator('#id');
   for (const [term,slug] of Object.entries({
     'mp-lab-deepseek':'lab-deepseek', 'mp-go-glm-5-3-flash':'go-glm-5-3-flash',
+    'Kimi sunglasses':'go-kimi-k3-1-pro', 'Kimi Highspeed':'go-kimi-k3-1-pro-fast',
+    'Kimi money eyes':'go-kimi-k3-1-pro-fast', 'Kimi lightning':'go-kimi-k3-2-flash',
     'Maple-UiZenBigPickle.png':'zen-big-pickle', 'mp-zen-claude-opus':'zen-claude-opus',
     'mp-sidebar-right':'panel-right', 'mp-bottom-dock':'panel-bottom', 'new session':'new-session',
     'fa-puzzle-piece':'extensions', 'Maple-UiFileTree.svg':'file-tree', 'mp-worktree':'worktree',
@@ -55,6 +57,8 @@ async function check(browser) {
     assert.equal(await id.textContent(),'mp-'+slug,term);
   }
   await search.fill('');
+  await page.click('[data-family="Kimi"]');
+  assert.equal(await page.locator('.grid button[title^="mp-go-kimi-"]:visible').count(),4);
   await page.click('[data-family="Code files"]');
   assert.equal(await page.locator('.grid button:visible').count(),216);
   const mapping = require('../../icons/editor/files.json');

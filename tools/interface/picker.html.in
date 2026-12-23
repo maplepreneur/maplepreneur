@@ -521,6 +521,9 @@ const synonyms = {
   ShareLink:'send network sharing',
   WallEBoot:'wall-e walle boot plant seedling robot',
   OpenCodeHexWave:'opencode open code hex mascot waving greeting',
+  UiGoKimiK31Pro:'mascot sunglasses shades',
+  UiGoKimiK31ProFast:'mascot highspeed high speed money eyes dollar signs',
+  UiGoKimiK32Flash:'mascot lightning bolt',
 };
 for (const item of icons) {
   const sectionName = controlsOnly ? item.group : item.category;
@@ -641,7 +644,8 @@ function inSet({group,name,category,emoji}, key) {
     case 'Proton': return group === 'Proton apps';
     case 'Coffee': return group === 'Coffee counter' || group === 'Home and coffee' && name !== 'BubbleTea' || /Coffee|Starbucks|Cappuccino|TimsCup/.test(name);
     case 'Claude Code': return name.startsWith('ClaudeCode');
-    case 'Evie': case 'Kimi': return name.startsWith(key);
+    case 'Evie': return name.startsWith(key);
+    case 'Kimi': return name.startsWith('Kimi') || name.startsWith('UiGoKimi');
     case 'Grok Bot': return name.startsWith('GrokBot') || name==='Grok';
     case 'Dot': return /^Dot(?:s$|[A-Z])/.test(name);
     case 'Canada': return /Canada|Canadian|Toronto|Quebec|Ottawa|Montreal|MapleLeaf|TimHortons|TimsCup/.test(name)

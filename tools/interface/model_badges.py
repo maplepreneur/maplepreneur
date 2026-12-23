@@ -1,7 +1,7 @@
 """Native 16 px lab marks and model badges for the model selector.
 
-Keep each silhouette inside the 12-cell drawing area. Ink, lighting and
-transparent padding come from grid.Icon, shared with the other controls.
+Most designs use the 12-cell drawing area and the shared grid.Icon light
+and contour. The Kimi expressions include their own contour and highlights.
 """
 from grid import Icon
 from catalog import MODEL_SHEETS
@@ -651,7 +651,88 @@ DETAILS = {
     'smile': '....yy ....yy ...yy. yyyyy. .yyy..',
 }
 
+# Kimi's blue mascot needs its own highlights. Drawing the expressive faces
+# directly keeps the eyes, reflections and lightning legible at toolbar size.
+KIMI_INKS = {
+    'k': '1B1524', 'w': 'FCFCFA', 'h': 'FFF7D9', 'a': 'C7FFEF', 'l': '80DEFF',
+    'b': '429CFF', 'B': '2588FF', 's': '2375F0', 'd': '2351BC', 'n': '202F80',
+    'g': 'A9DC76', 'G': 'CCF68F', 'y': 'FFD866', 'o': 'FC9867', 'r': 'FF6188',
+}
+KIMI_FACES = {
+    'pro': """
+.....kkkk.....
+...kkhaalkk...
+..kallbbbBBk..
+.kalbbbbBBBsk.
+kkkkkkkkkkkkkk
+kknnwnkknnwnkk
+kknlnnkknlnnkk
+kbknnkBBknnksk
+kbBkkBBBBkksdk
+.ksBBBBBkssdk.
+.ksBBkkkssddk.
+..kdsssssdnk..
+...kkddnnkk...
+.....kkkk.....
+""",
+    'fastPro': """
+.....kkkk.....
+...kkhaalkk...
+..kallbbbBBk..
+.kakGkbbkGksk.
+.kkGGGkkGGGkk.
+klkgkkkkgkkkdk
+klkGggkkGggkdk
+kbkkkgkkkkgkdk
+kbkgggkkgggkdk
+.kskgkBBkgkdk.
+.ksBBkkkksddk.
+..kdskrrkdnk..
+...kkddnnkk...
+.....kkkk.....
+""",
+    'flash': """
+.....kkkk..kk.
+...kkhaalkkhyk
+..kallbbbkhyyk
+.kalbbbbBkyyk.
+.klbbbBBkhykk.
+klwwBBwwyyyyyk
+klwwBBwwkkyyok
+kbwwBBwwBkyok.
+kbaaBBaakyokdk
+.ksBBBBkyokdk.
+.ksBBBkyokddk.
+..kdskokddnk..
+...kkddnnkk...
+.....kkkk.....
+""",
+}
+
+
+class KimiFace(Icon):
+    def __init__(self, name, detail):
+        super().__init__(name)
+        self.detail = detail
+
+    def image(self):
+        from PIL import Image, ImageColor
+
+        rows = KIMI_FACES[self.detail].split()
+        assert len(rows) == 14 and all(len(row) == 14 for row in rows)
+        palette = {key: ImageColor.getrgb('#' + value) + (255,) for key, value in KIMI_INKS.items()}
+        image = Image.new('RGBA', (16, 16))
+        for y, row in enumerate(rows, 1):
+            for x, key in enumerate(row, 1):
+                if key != '.':
+                    image.putpixel((x, y), palette[key])
+        return image
+
+
 def draw_badge(stem, family, detail):
+    if family == "kimi" and detail in KIMI_FACES:
+        KimiFace(stem, detail)
+        return
     a = Icon(stem)
     rows = FAMILIES[family].split()
     assert len(rows) <= 10 and all(len(r) == 10 for r in rows), family

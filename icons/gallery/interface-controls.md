@@ -344,6 +344,8 @@ These 292 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px 
 
 [Preview sheet](../Sheets/Maplepreneur-Icon-Sheet-78.png) · [Open in the picker](https://maplepreneur.github.io/maplepreneur/?group=go-reasoning-models)
 
+The Kimi mascot wears sunglasses for Pro, has green dollar signs for eyes on Pro Fast (Highspeed) and carries a lightning bolt for Flash.
+
 | Preview | Control | CSS classes | Files |
 | :---: | :--- | :--- | :--- |
 | [<img src="../PNG/Maple-UiGoDeepSeekV41Flash.png" alt="" width="32" height="32">](../PNG/Maple-UiGoDeepSeekV41Flash.png) | DeepSeek V4.1 Flash | `mp mp-go-deepseek-v4-1-flash` | [PNG](../PNG/Maple-UiGoDeepSeekV41Flash.png) · [SVG](../SVG/Maple-UiGoDeepSeekV41Flash.svg) |
