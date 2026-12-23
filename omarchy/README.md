@@ -40,7 +40,7 @@ git sparse-checkout set omarchy icons/SVG brand/lakeside
 
 - `~/.config/omarchy/themes/maplepreneur/` contains the palette, Neovim and VS Code theme selections, wallpaper files, pixel sources and switching scripts.
 - `~/.config/omarchy/plugins/maplepreneur.*` contains the leaf menu, workspace, network, agent, monitor and background plugins. The leaf opens the menu on a left click and a terminal on a right click.
-- The [icon map](icon-map.json) expands to 568 launcher aliases in `~/.config/omarchy/icons/maplepreneur/` and 1,399 desktop aliases in `~/.local/share/icons/Maplepreneur/` or the equivalent XDG data directory. This keeps the SVG artwork in one place in Git. RubyMine’s local Toolbox name is discovered at runtime.
+- The [icon map](icon-map.json) expands to 568 launcher aliases in `~/.config/omarchy/icons/maplepreneur/` and 1,399 desktop aliases in `~/.local/share/icons/Maplepreneur/` or the equivalent XDG data directory. This keeps the SVG artwork in one place in Git. The `hex` and `anomaly.hex` aliases use the [Hex dictation mark](../icons/SVG/Maple-Hex.svg). RubyMine’s local Toolbox name is discovered at runtime.
 - `~/.config/omarchy/hooks/theme-set.d/20-maplepreneur-icons` applies or restores the bar, wallpaper service and icon selections as the theme changes. A pre-existing custom wallpaper service is left in place.
 - The pre-install shell configuration, optional font backups and file inventory are stored per user under `~/.local/state/omarchy/maplepreneur-install/`. The current bar and icon choices are kept separately in `~/.local/state/omarchy/maplepreneur-icons/` while active. Neither folder belongs in Git.
 

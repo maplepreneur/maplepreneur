@@ -431,6 +431,10 @@
     "Maple-Herdr": [
       "herdr-app.svg"
     ],
+    "Maple-Hex": [
+      "anomaly.hex.svg",
+      "hex.svg"
+    ],
     "Maple-Idea": [
       "omarchy-agent-amp-logo.svg",
       "omarchy-agent-amp.svg"
@@ -509,8 +513,6 @@
       "microsoft-outlook.svg"
     ],
     "Maple-Microphone": [
-      "anomaly.hex.svg",
-      "hex.svg",
       "superwhisper.svg",
       "voxtype.svg"
     ],
@@ -2081,6 +2083,10 @@
     "Maple-Herdr": [
       "scalable/apps/herdr-app.svg"
     ],
+    "Maple-Hex": [
+      "scalable/apps/anomaly.hex.svg",
+      "scalable/apps/hex.svg"
+    ],
     "Maple-Idea": [
       "scalable/apps/omarchy-agent-amp-logo.svg",
       "scalable/apps/omarchy-agent-amp.svg"
@@ -2187,8 +2193,6 @@
       "scalable/mimetypes/message-rfc822.svg"
     ],
     "Maple-Microphone": [
-      "scalable/apps/anomaly.hex.svg",
-      "scalable/apps/hex.svg",
       "scalable/apps/superwhisper.svg",
       "scalable/apps/voxtype.svg",
       "scalable/places/audio-input-microphone-symbolic.svg",

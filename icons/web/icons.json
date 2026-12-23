@@ -11977,6 +11977,16 @@
     "size": 32
   },
   {
+    "name": "Hex",
+    "label": "Hex dictation",
+    "group": "Browsers and communication",
+    "slug": "hex",
+    "aliases": [],
+    "category": "Desktop apps",
+    "motion": false,
+    "size": 32
+  },
+  {
     "name": "Docker",
     "label": "Docker",
     "group": "Developer apps",

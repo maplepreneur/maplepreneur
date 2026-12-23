@@ -8,11 +8,11 @@
 
 # Maplepreneur icons
 
-**1,634 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
+**1,635 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
 
 [Live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library) · [Watch the motion sampler](Motion/Maplepreneur-Icons-in-Motion.mp4) · [Preview sheets](#preview-sheets) · [File formats](#file-formats)
 
-[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 1,634-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 292 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
+[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 1,635-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 292 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
 
 Open the included `index.html` to search by filename, label or class. The offline picker includes all 20 categories and links to the 1,173 available GIFs.
 
@@ -49,7 +49,7 @@ Open the included `index.html` to search by filename, label or class. The offlin
 | <img src="PNG/Maple-StoicBust.png" alt="" width="32" height="32"> <img src="PNG/Maple-StoicScales.png" alt="" width="32" height="32"> <img src="PNG/Maple-AmorFati.png" alt="" width="32" height="32"> | **[Stoicism](gallery/stoicism.md)** | 6 | 6 |
 | <img src="PNG/Maple-FloorballStick.png" alt="" width="32" height="32"> <img src="PNG/Maple-GoalieMask.png" alt="" width="32" height="32"> <img src="PNG/Maple-KeeperGloves.png" alt="" width="32" height="32"> | **[Floorball and goalkeeping](gallery/floorball-and-goalkeeping.md)** | 18 | 18 |
 | <img src="PNG/Maple-FolderOpen.png" alt="" width="32" height="32"> <img src="PNG/Maple-FileCode.png" alt="" width="32" height="32"> <img src="PNG/Maple-FlashDrive.png" alt="" width="32" height="32"> | **[Files and folders](gallery/files-and-folders.md)** | 252 | 252 |
-| <img src="PNG/Maple-Signal.png" alt="" width="32" height="32"> <img src="PNG/Maple-Neovim.png" alt="" width="32" height="32"> <img src="PNG/Maple-OBSStudio.png" alt="" width="32" height="32"> | **[Desktop apps](gallery/desktop-apps.md)** | 44 | 44 |
+| <img src="PNG/Maple-Signal.png" alt="" width="32" height="32"> <img src="PNG/Maple-Neovim.png" alt="" width="32" height="32"> <img src="PNG/Maple-OBSStudio.png" alt="" width="32" height="32"> | **[Desktop apps](gallery/desktop-apps.md)** | 45 | 44 |
 | <img src="PNG/Maple-GoogleMaps.png" alt="" width="32" height="32"> <img src="PNG/Maple-TaskList.png" alt="" width="32" height="32"> <img src="PNG/Maple-Kanban.png" alt="" width="32" height="32"> | **[Google and vault tools](gallery/google-and-vault-tools.md)** | 22 | 22 |
 | <img src="PNG/Maple-BrushTeeth.png" alt="" width="32" height="32"> <img src="PNG/Maple-DrinkWater.png" alt="" width="32" height="32"> <img src="PNG/Maple-RevealFile.png" alt="" width="32" height="32"> | **[Habits and file controls](gallery/habits-and-file-controls.md)** | 12 | — |
 | <img src="PNG/Maple-BarWifi4.png" alt="" width="32" height="32"> <img src="PNG/Maple-BarVolume3.png" alt="" width="32" height="32"> <img src="PNG/Maple-BarCharge6.png" alt="" width="32" height="32"> | **[Omarchy status icons](gallery/omarchy-status-icons.md)** | 122 | — |

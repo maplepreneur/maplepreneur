@@ -520,6 +520,7 @@ const synonyms = {
   BookmarkRibbon:'favourite favorite read later',
   ShareLink:'send network sharing',
   WallEBoot:'wall-e walle boot plant seedling robot',
+  Hex:'voice speech to text transcription hexagons',
   OpenCodeHexWave:'opencode open code hex mascot waving greeting',
   UiGoKimiK31Pro:'mascot sunglasses shades',
   UiGoKimiK31ProFast:'mascot highspeed high speed money eyes dollar signs',

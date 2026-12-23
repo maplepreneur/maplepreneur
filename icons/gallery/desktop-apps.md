@@ -2,7 +2,7 @@
 
 # Desktop apps
 
-**44 icons** · **44 loops**
+**45 icons** · **44 loops**
 
 [Browsers and communication](#browsers-and-communication) · [Developer apps](#developer-apps) · [Studio and games](#studio-and-games) · [Productivity and AI](#productivity-and-ai) · [Support and planning](#support-and-planning) · [Proton apps](#proton-apps)
 
@@ -17,6 +17,7 @@
 | [<img src="../PNG/Maple-WhatsApp.png" alt="WhatsApp" width="64" height="64">](../PNG/Maple-WhatsApp.png) | WhatsApp | [PNG](../PNG/Maple-WhatsApp.png) · [SVG](../SVG/Maple-WhatsApp.svg) | [GIF](../Motion/Maple-WhatsApp-Motion.gif) |
 | [<img src="../PNG/Maple-Zoom.png" alt="Zoom" width="64" height="64">](../PNG/Maple-Zoom.png) | Zoom | [PNG](../PNG/Maple-Zoom.png) · [SVG](../SVG/Maple-Zoom.svg) | [GIF](../Motion/Maple-Zoom-Motion.gif) |
 | [<img src="../PNG/Maple-LocalSend.png" alt="LocalSend" width="64" height="64">](../PNG/Maple-LocalSend.png) | LocalSend | [PNG](../PNG/Maple-LocalSend.png) · [SVG](../SVG/Maple-LocalSend.svg) | [GIF](../Motion/Maple-LocalSend-Motion.gif) |
+| [<img src="../PNG/Maple-Hex.png" alt="Hex dictation" width="64" height="64">](../PNG/Maple-Hex.png) | Hex dictation | [PNG](../PNG/Maple-Hex.png) · [SVG](../SVG/Maple-Hex.svg) | Still |
 
 ## Developer apps
 

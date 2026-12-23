@@ -49,6 +49,8 @@ async function check(browser) {
     'git cherry-pick':'git-cherry-pick', 'PR':'art-git-pull-request', 'CI/CD':'github-actions',
     'git checkout':'art-git-branch', 'mp-git-branch':'code-branch', 'mp-art-git-branch':'art-git-branch',
     'nyt':'new-york-times', 'NYC taxi':'nyc-taxi', 'new york city':'nyc', 'wall-e':'wall-e',
+    'Hex':'hex', 'voice dictation':'hex', 'Maple-Hex.png':'hex',
+    'Hex OpenCode mascot':'open-code-hex', 'firmware.hex':'file-binary',
     'hex wave':'open-code-hex-wave', '3 lines':'web-menu','hamburger menu':'burger-menu',
     'magnifying glass':'search-lens','<i class="fa-solid fa-magnifying-glass"></i>':'search',
     '![[Maple-BurgerMenuOpen-Motion.gif|64]]':'burger-menu-open','mp mp-bars':'bars'
