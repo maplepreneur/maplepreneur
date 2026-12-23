@@ -5,7 +5,7 @@ from pathlib import Path
 from library import render
 import shutil
 from xml.sax.saxutils import escape
-import controls, editor, social
+import controls, editor, social, model_badges
 from grid import ICONS, Image
 from catalog import items
 

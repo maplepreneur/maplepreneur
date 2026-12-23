@@ -34,6 +34,8 @@ async function check(browser) {
   const search = page.locator('#search');
   const id = page.locator('#id');
   for (const [term,slug] of Object.entries({
+    'mp-lab-deepseek':'lab-deepseek', 'mp-go-glm-5-3-flash':'go-glm-5-3-flash',
+    'Maple-UiZenBigPickle.png':'zen-big-pickle', 'mp-zen-claude-opus':'zen-claude-opus',
     'mp-sidebar-right':'panel-right', 'mp-bottom-dock':'panel-bottom', 'new session':'new-session',
     'fa-puzzle-piece':'extensions', 'Maple-UiFileTree.svg':'file-tree', 'mp-worktree':'worktree',
     'mp-jira':'jira', 'fa-brands fa-zendesk':'zendesk', 'Maple-Atlassian.png':'atlassian',

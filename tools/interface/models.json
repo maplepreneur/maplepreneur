@@ -1,0 +1,138 @@
+[
+  {
+    "number": 76,
+    "group": "AI labs A to N",
+    "badges": [
+      {"name": "UiLabAlibaba", "label": "Alibaba", "slug": "lab-alibaba"},
+      {"name": "UiLabAmazon", "label": "Amazon", "slug": "lab-amazon"},
+      {"name": "UiLabAnthropic", "label": "Anthropic", "slug": "lab-anthropic"},
+      {"name": "UiLabDeepSeek", "label": "DeepSeek", "slug": "lab-deepseek"},
+      {"name": "UiLabGoogle", "label": "Google", "slug": "lab-google"},
+      {"name": "UiLabMeituan", "label": "Meituan", "slug": "lab-meituan"},
+      {"name": "UiLabMeta", "label": "Meta", "slug": "lab-meta"},
+      {"name": "UiLabMiniMax", "label": "MiniMax", "slug": "lab-minimax"},
+      {"name": "UiLabMistral", "label": "Mistral", "slug": "lab-mistral"},
+      {"name": "UiLabMoonshotAI", "label": "Moonshot AI", "slug": "lab-moonshotai"},
+      {"name": "UiLabNVIDIA", "label": "NVIDIA", "slug": "lab-nvidia"}
+    ]
+  },
+  {
+    "number": 77,
+    "group": "AI labs O to Z",
+    "badges": [
+      {"name": "UiLabOpenAI", "label": "OpenAI", "slug": "lab-openai"},
+      {"name": "UiLabRecursive", "label": "Recursive", "slug": "lab-recursive"},
+      {"name": "UiLabReflection", "label": "Reflection", "slug": "lab-reflection"},
+      {"name": "UiLabStepFun", "label": "StepFun", "slug": "lab-stepfun"},
+      {"name": "UiLabSubquadratic", "label": "Subquadratic", "slug": "lab-subquadratic"},
+      {"name": "UiLabTencent", "label": "Tencent", "slug": "lab-tencent"},
+      {"name": "UiLabTypesafe", "label": "Typesafe", "slug": "lab-typesafe"},
+      {"name": "UiLabxAI", "label": "xAI", "slug": "lab-xai"},
+      {"name": "UiLabXiaomi", "label": "Xiaomi", "slug": "lab-xiaomi"},
+      {"name": "UiLabZhipuAI", "label": "Zhipu AI", "slug": "lab-zhipuai"}
+    ]
+  },
+  {
+    "number": 78,
+    "group": "Go reasoning models",
+    "badges": [
+      {"name": "UiGoDeepSeekV41Flash", "label": "DeepSeek V4.1 Flash", "slug": "go-deepseek-v4-1-flash", "family": "whale", "detail": "flash"},
+      {"name": "UiGoDeepSeekV41FlashFast", "label": "DeepSeek V4.1 Flash Fast", "slug": "go-deepseek-v4-1-flash-fast", "family": "whale", "detail": "fast"},
+      {"name": "UiGoDeepSeekV4Pro", "label": "DeepSeek V4 Pro", "slug": "go-deepseek-v4-pro", "family": "whale", "detail": "pro"},
+      {"name": "UiGoGLM53", "label": "GLM 5.3", "slug": "go-glm-5-3", "family": "glm", "detail": "three"},
+      {"name": "UiGoGLM53Fast", "label": "GLM 5.3 Fast", "slug": "go-glm-5-3-fast", "family": "glm", "detail": "fast"},
+      {"name": "UiGoGLM53Flash", "label": "GLM 5.3 Flash", "slug": "go-glm-5-3-flash", "family": "glm", "detail": "flash"},
+      {"name": "UiGoGLM54", "label": "GLM 5.4", "slug": "go-glm-5-4", "family": "glm", "detail": "four"},
+      {"name": "UiGoMiniMaxM3", "label": "MiniMax M3", "slug": "go-minimax-m3", "family": "wave", "detail": "three"},
+      {"name": "UiGoMiniMaxM31Flash", "label": "MiniMax M3.1 Flash", "slug": "go-minimax-m3-1-flash", "family": "wave", "detail": "flash"},
+      {"name": "UiGoMiniMaxM4", "label": "MiniMax M4", "slug": "go-minimax-m4", "family": "wave", "detail": "four"},
+      {"name": "UiGoKimiK3", "label": "Kimi K3", "slug": "go-kimi-k3", "family": "kimi", "detail": "three"},
+      {"name": "UiGoKimiK31Pro", "label": "Kimi K3.1 Pro", "slug": "go-kimi-k3-1-pro", "family": "kimi", "detail": "pro"},
+      {"name": "UiGoKimiK31ProFast", "label": "Kimi K3.1 Pro Fast", "slug": "go-kimi-k3-1-pro-fast", "family": "kimi", "detail": "fastPro"},
+      {"name": "UiGoKimiK32Flash", "label": "Kimi K3.2 Flash", "slug": "go-kimi-k3-2-flash", "family": "kimi", "detail": "flash"}
+    ]
+  },
+  {
+    "number": 79,
+    "group": "Go chat models",
+    "badges": [
+      {"name": "UiGoGPT56Luna", "label": "GPT-5.6 Luna", "slug": "go-gpt-5-6-luna", "family": "gpt", "detail": "moon"},
+      {"name": "UiGoGPT6Luna", "label": "GPT-6 Luna", "slug": "go-gpt-6-luna", "family": "gpt", "detail": "luna"},
+      {"name": "UiGoGrok47", "label": "Grok 4.7", "slug": "go-grok-4-7", "family": "grok", "detail": "star"},
+      {"name": "UiGoClaudeHaiku55", "label": "Claude Haiku 5.5", "slug": "go-claude-haiku-5-5", "family": "claude", "detail": "quill"},
+      {"name": "UiGoGemini4Argon", "label": "Gemini 4 Argon", "slug": "go-gemini-4-argon", "family": "gemini", "detail": "planet"},
+      {"name": "UiGoMiMoV26Flash", "label": "MiMo V2.6 Flash", "slug": "go-mimo-v2-6-flash", "family": "mimo", "detail": "flash"},
+      {"name": "UiGoMiMoV26Pro", "label": "MiMo V2.6 Pro", "slug": "go-mimo-v2-6-pro", "family": "mimo", "detail": "pro"},
+      {"name": "UiGoQwen38Max", "label": "Qwen3.8 Max", "slug": "go-qwen3-8-max", "family": "qwen", "detail": "max"},
+      {"name": "UiGoQwen38Flash", "label": "Qwen3.8 Flash", "slug": "go-qwen3-8-flash", "family": "qwen", "detail": "flash"},
+      {"name": "UiGoQwen37Plus", "label": "Qwen3.7 Plus", "slug": "go-qwen3-7-plus", "family": "qwen", "detail": "plus"},
+      {"name": "UiGoQwen4Max", "label": "Qwen4 Max", "slug": "go-qwen4-max", "family": "qwen", "detail": "star"},
+      {"name": "UiGoHy4", "label": "Hy4", "slug": "go-hy4", "family": "hy", "detail": "four"},
+      {"name": "UiGoHy4Flash", "label": "Hy4 Flash", "slug": "go-hy4-flash", "family": "hy", "detail": "flash"},
+      {"name": "UiGoLongCat25", "label": "LongCat 2.5", "slug": "go-longcat-2-5", "family": "cat", "detail": "dot"},
+      {"name": "UiGoStep5", "label": "Step 5", "slug": "go-step-5", "family": "step", "detail": "vector"},
+      {"name": "UiGoMuseEmber11", "label": "Muse Ember 1.1", "slug": "go-muse-ember-1-1", "family": "ember", "detail": "spark"}
+    ]
+  },
+  {
+    "number": 80,
+    "group": "Go specialist models",
+    "badges": [
+      {"name": "UiGoIcemanContributorFree", "label": "Iceman Contributor Free", "slug": "go-iceman-contributor-free", "family": "ice", "detail": "free"},
+      {"name": "UiGoBeamContributor", "label": "Beam Contributor", "slug": "go-beam-contributor", "family": "beam", "detail": "spark"},
+      {"name": "UiGoSubQSavant14Free", "label": "SubQ Savant 1.4 Free", "slug": "go-subq-savant-1-4-free", "family": "subq", "detail": "free"},
+      {"name": "UiGoJev114", "label": "Jev 1.14", "slug": "go-jev-1-14", "family": "jev", "detail": "four"},
+      {"name": "UiGoJev116", "label": "Jev 1.16", "slug": "go-jev-1-16", "family": "jev", "detail": "six"},
+      {"name": "UiGoGeminiDecision1", "label": "Gemini Decision 1", "slug": "go-gemini-decision-1", "family": "gemini", "detail": "left"},
+      {"name": "UiGoGeminiDecision2", "label": "Gemini Decision 2", "slug": "go-gemini-decision-2", "family": "gemini", "detail": "right"},
+      {"name": "UiGoGPT6LunaDecision", "label": "GPT-6 Luna Decision", "slug": "go-gpt-6-luna-decision", "family": "gpt", "detail": "choice"},
+      {"name": "UiGoTextEmbedding3Small", "label": "Text Embedding 3 Small", "slug": "go-text-embedding-3-small", "family": "gpt", "detail": "grid"},
+      {"name": "UiGoQwen3Embedding8B", "label": "Qwen3 Embedding 8B", "slug": "go-qwen3-embedding-8b", "family": "qwen", "detail": "grid"},
+      {"name": "UiGoGeminiEmbedding2", "label": "Gemini Embedding 2", "slug": "go-gemini-embedding-2", "family": "gemini", "detail": "grid"}
+    ]
+  },
+  {
+    "number": 81,
+    "group": "Zen model families",
+    "badges": [
+      {"name": "UiZenClaudeFable", "label": "Claude Fable", "slug": "zen-claude-fable", "family": "claude", "detail": "book"},
+      {"name": "UiZenClaudeOpus", "label": "Claude Opus", "slug": "zen-claude-opus", "family": "claude", "detail": "note"},
+      {"name": "UiZenClaudeSonnet", "label": "Claude Sonnet", "slug": "zen-claude-sonnet", "family": "claude", "detail": "leaf"},
+      {"name": "UiZenGeminiFlash", "label": "Gemini Flash", "slug": "zen-gemini-flash", "family": "gemini", "detail": "flash"},
+      {"name": "UiZenGeminiFlashLite", "label": "Gemini Flash Lite", "slug": "zen-gemini-flash-lite", "family": "gemini", "detail": "lite"},
+      {"name": "UiZenGPT", "label": "GPT", "slug": "zen-gpt", "family": "gpt", "detail": "dot"},
+      {"name": "UiZenGPTMini", "label": "GPT Mini", "slug": "zen-gpt-mini", "family": "gpt", "detail": "mini"},
+      {"name": "UiZenGPTNano", "label": "GPT Nano", "slug": "zen-gpt-nano", "family": "gpt", "detail": "nano"},
+      {"name": "UiZenGPTPro", "label": "GPT Pro", "slug": "zen-gpt-pro", "family": "gpt", "detail": "pro"},
+      {"name": "UiZenGPTAstra", "label": "GPT Astra", "slug": "zen-gpt-astra", "family": "gpt", "detail": "night"},
+      {"name": "UiZenGPTSol", "label": "GPT Sol", "slug": "zen-gpt-sol", "family": "gpt", "detail": "sun"},
+      {"name": "UiZenGPTTerra", "label": "GPT Terra", "slug": "zen-gpt-terra", "family": "gpt", "detail": "earth"},
+      {"name": "UiZenGPTCodex", "label": "GPT Codex", "slug": "zen-gpt-codex", "family": "codex", "detail": "code"},
+      {"name": "UiZenGPTCodexMini", "label": "GPT Codex Mini", "slug": "zen-gpt-codex-mini", "family": "codex", "detail": "mini"},
+      {"name": "UiZenGPTCodexSpark", "label": "GPT Codex Spark", "slug": "zen-gpt-codex-spark", "family": "codex", "detail": "spark"},
+      {"name": "UiZenGrokBuild", "label": "Grok Build", "slug": "zen-grok-build", "family": "grok", "detail": "build"}
+    ]
+  },
+  {
+    "number": 82,
+    "group": "Zen model variants",
+    "badges": [
+      {"name": "UiZenBigPickle", "label": "Big Pickle", "slug": "zen-big-pickle", "family": "pickle", "detail": "dill"},
+      {"name": "UiZenDeepSeekFlashFree", "label": "DeepSeek Flash Free", "slug": "zen-deepseek-flash-free", "family": "whale", "detail": "free"},
+      {"name": "UiZenDeepSeekFlashUltraFast", "label": "DeepSeek Flash Ultra Fast", "slug": "zen-deepseek-flash-ultra-fast", "family": "whale", "detail": "ultra"},
+      {"name": "UiZenAmazonErgo", "label": "Amazon Ergo", "slug": "zen-ergo", "family": "ergo", "detail": "smile"},
+      {"name": "UiZenFlintFree", "label": "Flint Free", "slug": "zen-flint-free", "family": "flint", "detail": "free"},
+      {"name": "UiZenHy4FlashFree", "label": "Hy4 Flash Free", "slug": "zen-hy-flash-free", "family": "hy", "detail": "free"},
+      {"name": "UiZenIcemanFree", "label": "Iceman Free", "slug": "zen-iceman", "family": "ice", "detail": "leaf"},
+      {"name": "UiZenMiMoFlashFree", "label": "MiMo Flash Free", "slug": "zen-mimo-flash-free", "family": "mimo", "detail": "free"},
+      {"name": "UiZenMistralLarge", "label": "Mistral Large", "slug": "zen-mistral-large", "family": "mistral", "detail": "star"},
+      {"name": "UiZenMuseEmberFree", "label": "Muse Ember Free", "slug": "zen-muse-ember-free", "family": "ember", "detail": "free"},
+      {"name": "UiZenMuseSpark", "label": "Muse Spark", "slug": "zen-muse-spark", "family": "meta", "detail": "spark"},
+      {"name": "UiZenMuseWonder", "label": "Muse Wonder", "slug": "zen-muse-wonder", "family": "meta", "detail": "planet"},
+      {"name": "UiZenNemotronLightningFree", "label": "Nemotron Lightning Free", "slug": "zen-nemotron-lightning-free", "family": "nemotron", "detail": "flash"},
+      {"name": "UiZenNemotronSuperVL", "label": "Nemotron Super VL", "slug": "zen-nemotron-super", "family": "nemotron", "detail": "eye"},
+      {"name": "UiZenNemotronSuperVLFree", "label": "Nemotron Super VL Free", "slug": "zen-nemotron-super-free", "family": "nemotron", "detail": "leaf"},
+      {"name": "UiZenQwenOmniFlash", "label": "Qwen Omni Flash", "slug": "zen-qwen-omni-flash", "family": "qwen", "detail": "coral"}
+    ]
+  }
+]

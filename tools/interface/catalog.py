@@ -1,6 +1,7 @@
 """Build the index of pixel controls and common migration aliases."""
 from pathlib import Path
 import re,json
+MODEL_SHEETS = json.loads(Path(__file__).with_name('models.json').read_text())
 GROUPS={
 'Navigation': 'Home Menu Search Grid ArrowLeft ArrowRight ArrowUp ArrowDown ChevronLeft ChevronRight ChevronUp ChevronDown ExternalLink Refresh More MoreVertical',
 'Common actions':'Plus Minus Close Check Filter Sliders Gear Download Upload Star Bookmark Heart Clock Calendar Undo Redo',
@@ -62,6 +63,12 @@ def items():
             assert not taken.intersection(names),stem
             taken.update(names)
             result.append(dict(name='Ui'+stem, label=LABEL.get(stem,pretty),group=title,slug=names[0],aliases=names[1:]))
+    for sheet in MODEL_SHEETS:
+        for badge in sheet['badges']:
+            assert badge['slug'] not in taken, badge['slug']
+            taken.add(badge['slug'])
+            result.append(dict(name=badge['name'], label=badge['label'], group=sheet['group'],
+                               slug=badge['slug'], aliases=[]))
     return result
 if __name__=='__main__':
     out=items()

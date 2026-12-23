@@ -3,8 +3,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 from functools import lru_cache
 from argparse import ArgumentParser
-from catalog import items
-import controls,social,editor
+from catalog import items, MODEL_SHEETS
+import controls,social,editor,model_badges
 from grid import ICONS
 
 parser=ArgumentParser(description=__doc__)
@@ -69,3 +69,23 @@ for pos, entry in enumerate(desktop):
     paste(ICONS[entry['name']].image(), x + 96, y + 32, 192)
     label(x + 192, y + 272, entry['label'], white, 30, anchor='mm')
 sheet.save(args.output/'Maplepreneur-Icon-Sheet-75.png', optimize=True)
+
+
+# Lab and model contact sheets share a four-column grid. Keep model names
+# intact, including the version and tier, even when the caption runs long.
+for series in MODEL_SHEETS:
+    badges = series['badges']
+    rows = (len(badges) + 3) // 4
+    sheet = Image.new('RGB', (1724, 248 + 348 * rows), paper)
+    d = ImageDraw.Draw(sheet)
+    number = series['number']
+    label(64, 52, f'MAPLEPRENEUR    /    ICON LIBRARY     +     {number}', palette[0], 22)
+    label(62, 119, series['group'], white, 52)
+    label(1660, 121, f'{len(badges)} badges   ·   16 × 16 px', muted, 22, anchor='rm')
+    d.line((64, 180, 1660, 180), rule, 2)
+    for pos, entry in enumerate(badges):
+        x, y = 64 + (pos % 4) * 404, 212 + (pos // 4) * 348
+        d.rounded_rectangle((x, y, x + 384, y + 328), 14, '#2D2A2E')
+        paste(ICONS[entry['name']].image(), x + 96, y + 32, 192)
+        label(x + 192, y + 272, entry['label'], white, 30, anchor='mm', maxw=344)
+    sheet.save(args.output/f'Maplepreneur-Icon-Sheet-{number}.png', optimize=True)

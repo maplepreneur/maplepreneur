@@ -16364,5 +16364,945 @@
     "category": "Interface controls",
     "motion": false,
     "size": 16
+  },
+  {
+    "name": "UiLabAlibaba",
+    "label": "Alibaba",
+    "group": "AI labs A to N",
+    "slug": "lab-alibaba",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabAmazon",
+    "label": "Amazon",
+    "group": "AI labs A to N",
+    "slug": "lab-amazon",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabAnthropic",
+    "label": "Anthropic",
+    "group": "AI labs A to N",
+    "slug": "lab-anthropic",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabDeepSeek",
+    "label": "DeepSeek",
+    "group": "AI labs A to N",
+    "slug": "lab-deepseek",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabGoogle",
+    "label": "Google",
+    "group": "AI labs A to N",
+    "slug": "lab-google",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabMeituan",
+    "label": "Meituan",
+    "group": "AI labs A to N",
+    "slug": "lab-meituan",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabMeta",
+    "label": "Meta",
+    "group": "AI labs A to N",
+    "slug": "lab-meta",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabMiniMax",
+    "label": "MiniMax",
+    "group": "AI labs A to N",
+    "slug": "lab-minimax",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabMistral",
+    "label": "Mistral",
+    "group": "AI labs A to N",
+    "slug": "lab-mistral",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabMoonshotAI",
+    "label": "Moonshot AI",
+    "group": "AI labs A to N",
+    "slug": "lab-moonshotai",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabNVIDIA",
+    "label": "NVIDIA",
+    "group": "AI labs A to N",
+    "slug": "lab-nvidia",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabOpenAI",
+    "label": "OpenAI",
+    "group": "AI labs O to Z",
+    "slug": "lab-openai",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabRecursive",
+    "label": "Recursive",
+    "group": "AI labs O to Z",
+    "slug": "lab-recursive",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabReflection",
+    "label": "Reflection",
+    "group": "AI labs O to Z",
+    "slug": "lab-reflection",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabStepFun",
+    "label": "StepFun",
+    "group": "AI labs O to Z",
+    "slug": "lab-stepfun",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabSubquadratic",
+    "label": "Subquadratic",
+    "group": "AI labs O to Z",
+    "slug": "lab-subquadratic",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabTencent",
+    "label": "Tencent",
+    "group": "AI labs O to Z",
+    "slug": "lab-tencent",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabTypesafe",
+    "label": "Typesafe",
+    "group": "AI labs O to Z",
+    "slug": "lab-typesafe",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabxAI",
+    "label": "xAI",
+    "group": "AI labs O to Z",
+    "slug": "lab-xai",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabXiaomi",
+    "label": "Xiaomi",
+    "group": "AI labs O to Z",
+    "slug": "lab-xiaomi",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiLabZhipuAI",
+    "label": "Zhipu AI",
+    "group": "AI labs O to Z",
+    "slug": "lab-zhipuai",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoDeepSeekV41Flash",
+    "label": "DeepSeek V4.1 Flash",
+    "group": "Go reasoning models",
+    "slug": "go-deepseek-v4-1-flash",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoDeepSeekV41FlashFast",
+    "label": "DeepSeek V4.1 Flash Fast",
+    "group": "Go reasoning models",
+    "slug": "go-deepseek-v4-1-flash-fast",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoDeepSeekV4Pro",
+    "label": "DeepSeek V4 Pro",
+    "group": "Go reasoning models",
+    "slug": "go-deepseek-v4-pro",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGLM53",
+    "label": "GLM 5.3",
+    "group": "Go reasoning models",
+    "slug": "go-glm-5-3",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGLM53Fast",
+    "label": "GLM 5.3 Fast",
+    "group": "Go reasoning models",
+    "slug": "go-glm-5-3-fast",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGLM53Flash",
+    "label": "GLM 5.3 Flash",
+    "group": "Go reasoning models",
+    "slug": "go-glm-5-3-flash",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGLM54",
+    "label": "GLM 5.4",
+    "group": "Go reasoning models",
+    "slug": "go-glm-5-4",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoMiniMaxM3",
+    "label": "MiniMax M3",
+    "group": "Go reasoning models",
+    "slug": "go-minimax-m3",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoMiniMaxM31Flash",
+    "label": "MiniMax M3.1 Flash",
+    "group": "Go reasoning models",
+    "slug": "go-minimax-m3-1-flash",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoMiniMaxM4",
+    "label": "MiniMax M4",
+    "group": "Go reasoning models",
+    "slug": "go-minimax-m4",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoKimiK3",
+    "label": "Kimi K3",
+    "group": "Go reasoning models",
+    "slug": "go-kimi-k3",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoKimiK31Pro",
+    "label": "Kimi K3.1 Pro",
+    "group": "Go reasoning models",
+    "slug": "go-kimi-k3-1-pro",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoKimiK31ProFast",
+    "label": "Kimi K3.1 Pro Fast",
+    "group": "Go reasoning models",
+    "slug": "go-kimi-k3-1-pro-fast",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoKimiK32Flash",
+    "label": "Kimi K3.2 Flash",
+    "group": "Go reasoning models",
+    "slug": "go-kimi-k3-2-flash",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGPT56Luna",
+    "label": "GPT-5.6 Luna",
+    "group": "Go chat models",
+    "slug": "go-gpt-5-6-luna",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGPT6Luna",
+    "label": "GPT-6 Luna",
+    "group": "Go chat models",
+    "slug": "go-gpt-6-luna",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGrok47",
+    "label": "Grok 4.7",
+    "group": "Go chat models",
+    "slug": "go-grok-4-7",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoClaudeHaiku55",
+    "label": "Claude Haiku 5.5",
+    "group": "Go chat models",
+    "slug": "go-claude-haiku-5-5",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGemini4Argon",
+    "label": "Gemini 4 Argon",
+    "group": "Go chat models",
+    "slug": "go-gemini-4-argon",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoMiMoV26Flash",
+    "label": "MiMo V2.6 Flash",
+    "group": "Go chat models",
+    "slug": "go-mimo-v2-6-flash",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoMiMoV26Pro",
+    "label": "MiMo V2.6 Pro",
+    "group": "Go chat models",
+    "slug": "go-mimo-v2-6-pro",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoQwen38Max",
+    "label": "Qwen3.8 Max",
+    "group": "Go chat models",
+    "slug": "go-qwen3-8-max",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoQwen38Flash",
+    "label": "Qwen3.8 Flash",
+    "group": "Go chat models",
+    "slug": "go-qwen3-8-flash",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoQwen37Plus",
+    "label": "Qwen3.7 Plus",
+    "group": "Go chat models",
+    "slug": "go-qwen3-7-plus",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoQwen4Max",
+    "label": "Qwen4 Max",
+    "group": "Go chat models",
+    "slug": "go-qwen4-max",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoHy4",
+    "label": "Hy4",
+    "group": "Go chat models",
+    "slug": "go-hy4",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoHy4Flash",
+    "label": "Hy4 Flash",
+    "group": "Go chat models",
+    "slug": "go-hy4-flash",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoLongCat25",
+    "label": "LongCat 2.5",
+    "group": "Go chat models",
+    "slug": "go-longcat-2-5",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoStep5",
+    "label": "Step 5",
+    "group": "Go chat models",
+    "slug": "go-step-5",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoMuseEmber11",
+    "label": "Muse Ember 1.1",
+    "group": "Go chat models",
+    "slug": "go-muse-ember-1-1",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoIcemanContributorFree",
+    "label": "Iceman Contributor Free",
+    "group": "Go specialist models",
+    "slug": "go-iceman-contributor-free",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoBeamContributor",
+    "label": "Beam Contributor",
+    "group": "Go specialist models",
+    "slug": "go-beam-contributor",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoSubQSavant14Free",
+    "label": "SubQ Savant 1.4 Free",
+    "group": "Go specialist models",
+    "slug": "go-subq-savant-1-4-free",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoJev114",
+    "label": "Jev 1.14",
+    "group": "Go specialist models",
+    "slug": "go-jev-1-14",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoJev116",
+    "label": "Jev 1.16",
+    "group": "Go specialist models",
+    "slug": "go-jev-1-16",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGeminiDecision1",
+    "label": "Gemini Decision 1",
+    "group": "Go specialist models",
+    "slug": "go-gemini-decision-1",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGeminiDecision2",
+    "label": "Gemini Decision 2",
+    "group": "Go specialist models",
+    "slug": "go-gemini-decision-2",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGPT6LunaDecision",
+    "label": "GPT-6 Luna Decision",
+    "group": "Go specialist models",
+    "slug": "go-gpt-6-luna-decision",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoTextEmbedding3Small",
+    "label": "Text Embedding 3 Small",
+    "group": "Go specialist models",
+    "slug": "go-text-embedding-3-small",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoQwen3Embedding8B",
+    "label": "Qwen3 Embedding 8B",
+    "group": "Go specialist models",
+    "slug": "go-qwen3-embedding-8b",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiGoGeminiEmbedding2",
+    "label": "Gemini Embedding 2",
+    "group": "Go specialist models",
+    "slug": "go-gemini-embedding-2",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenClaudeFable",
+    "label": "Claude Fable",
+    "group": "Zen model families",
+    "slug": "zen-claude-fable",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenClaudeOpus",
+    "label": "Claude Opus",
+    "group": "Zen model families",
+    "slug": "zen-claude-opus",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenClaudeSonnet",
+    "label": "Claude Sonnet",
+    "group": "Zen model families",
+    "slug": "zen-claude-sonnet",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGeminiFlash",
+    "label": "Gemini Flash",
+    "group": "Zen model families",
+    "slug": "zen-gemini-flash",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGeminiFlashLite",
+    "label": "Gemini Flash Lite",
+    "group": "Zen model families",
+    "slug": "zen-gemini-flash-lite",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGPT",
+    "label": "GPT",
+    "group": "Zen model families",
+    "slug": "zen-gpt",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGPTMini",
+    "label": "GPT Mini",
+    "group": "Zen model families",
+    "slug": "zen-gpt-mini",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGPTNano",
+    "label": "GPT Nano",
+    "group": "Zen model families",
+    "slug": "zen-gpt-nano",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGPTPro",
+    "label": "GPT Pro",
+    "group": "Zen model families",
+    "slug": "zen-gpt-pro",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGPTAstra",
+    "label": "GPT Astra",
+    "group": "Zen model families",
+    "slug": "zen-gpt-astra",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGPTSol",
+    "label": "GPT Sol",
+    "group": "Zen model families",
+    "slug": "zen-gpt-sol",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGPTTerra",
+    "label": "GPT Terra",
+    "group": "Zen model families",
+    "slug": "zen-gpt-terra",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGPTCodex",
+    "label": "GPT Codex",
+    "group": "Zen model families",
+    "slug": "zen-gpt-codex",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGPTCodexMini",
+    "label": "GPT Codex Mini",
+    "group": "Zen model families",
+    "slug": "zen-gpt-codex-mini",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGPTCodexSpark",
+    "label": "GPT Codex Spark",
+    "group": "Zen model families",
+    "slug": "zen-gpt-codex-spark",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenGrokBuild",
+    "label": "Grok Build",
+    "group": "Zen model families",
+    "slug": "zen-grok-build",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenBigPickle",
+    "label": "Big Pickle",
+    "group": "Zen model variants",
+    "slug": "zen-big-pickle",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenDeepSeekFlashFree",
+    "label": "DeepSeek Flash Free",
+    "group": "Zen model variants",
+    "slug": "zen-deepseek-flash-free",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenDeepSeekFlashUltraFast",
+    "label": "DeepSeek Flash Ultra Fast",
+    "group": "Zen model variants",
+    "slug": "zen-deepseek-flash-ultra-fast",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenAmazonErgo",
+    "label": "Amazon Ergo",
+    "group": "Zen model variants",
+    "slug": "zen-ergo",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenFlintFree",
+    "label": "Flint Free",
+    "group": "Zen model variants",
+    "slug": "zen-flint-free",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenHy4FlashFree",
+    "label": "Hy4 Flash Free",
+    "group": "Zen model variants",
+    "slug": "zen-hy-flash-free",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenIcemanFree",
+    "label": "Iceman Free",
+    "group": "Zen model variants",
+    "slug": "zen-iceman",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenMiMoFlashFree",
+    "label": "MiMo Flash Free",
+    "group": "Zen model variants",
+    "slug": "zen-mimo-flash-free",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenMistralLarge",
+    "label": "Mistral Large",
+    "group": "Zen model variants",
+    "slug": "zen-mistral-large",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenMuseEmberFree",
+    "label": "Muse Ember Free",
+    "group": "Zen model variants",
+    "slug": "zen-muse-ember-free",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenMuseSpark",
+    "label": "Muse Spark",
+    "group": "Zen model variants",
+    "slug": "zen-muse-spark",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenMuseWonder",
+    "label": "Muse Wonder",
+    "group": "Zen model variants",
+    "slug": "zen-muse-wonder",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenNemotronLightningFree",
+    "label": "Nemotron Lightning Free",
+    "group": "Zen model variants",
+    "slug": "zen-nemotron-lightning-free",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenNemotronSuperVL",
+    "label": "Nemotron Super VL",
+    "group": "Zen model variants",
+    "slug": "zen-nemotron-super",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenNemotronSuperVLFree",
+    "label": "Nemotron Super VL Free",
+    "group": "Zen model variants",
+    "slug": "zen-nemotron-super-free",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiZenQwenOmniFlash",
+    "label": "Qwen Omni Flash",
+    "group": "Zen model variants",
+    "slug": "zen-qwen-omni-flash",
+    "aliases": [],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   }
 ]

@@ -29,6 +29,20 @@ class WebKitTest(unittest.TestCase):
             self.assertEqual(entry['size'], 16)
             self.assertFalse(entry['motion'])
 
+    def test_model_badges(self):
+        sheets = json.loads((Path(__file__).with_name('models.json')).read_text())
+        artwork = set()
+        for sheet in sheets:
+            preview = ROOT / 'Sheets' / f"Maplepreneur-Icon-Sheet-{sheet['number']}.png"
+            self.assertTrue(preview.is_file())
+            for badge in sheet['badges']:
+                entry = self.by_name[badge['name']]
+                self.assertEqual(entry['group'], sheet['group'])
+                source = (ROOT / 'SVG' / f"Maple-{entry['name']}.svg").read_text()
+                pixels = source.split('</title>')[1]
+                self.assertNotIn(pixels, artwork, entry['name'])
+                artwork.add(pixels)
+
     def test_coverage(self):
         stems = set(self.by_name)
         self.assertEqual(len(stems), len(self.icons))

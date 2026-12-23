@@ -2,11 +2,13 @@
 
 # Interface controls
 
-These 198 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px or a note at 32 px. Use the larger illustrations when you need more detail.
+These 292 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px or a note at 32 px. Use the larger illustrations when you need more detail.
 
-[Download all 1,540 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 198 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS and SVG examples](https://github.com/maplepreneur/maplepreneur/tree/main/icons/web)
+[Download all 1,634 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 292 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS and SVG examples](https://github.com/maplepreneur/maplepreneur/tree/main/icons/web)
 
 [Navigation](#navigation) · [Common actions](#common-actions) · [Forms and selection](#forms-and-selection) · [Status and help](#status-and-help) · [Media controls](#media-controls) · [Dashboards and tools](#dashboards-and-tools) · [People and access](#people-and-access) · [Messages and activity](#messages-and-activity) · [Shopping and places](#shopping-and-places) · [Editing and files](#editing-and-files) · [Type and layout](#type-and-layout) · [Building and sharing](#building-and-sharing) · [OpenCode Desktop](#opencode-desktop)
+
+[AI labs A to N](#ai-labs-a-to-n) · [AI labs O to Z](#ai-labs-o-to-z) · [Go reasoning models](#go-reasoning-models) · [Go chat models](#go-chat-models) · [Go specialist models](#go-specialist-models) · [Zen model families](#zen-model-families) · [Zen model variants](#zen-model-variants)
 
 ## Navigation
 
@@ -296,6 +298,163 @@ These 198 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px 
 | [<img src="../PNG/Maple-UiExtensions.png" alt="" width="32" height="32">](../PNG/Maple-UiExtensions.png) | Extensions | `mp mp-extensions` | [PNG](../PNG/Maple-UiExtensions.png) · [SVG](../SVG/Maple-UiExtensions.svg) |
 | [<img src="../PNG/Maple-UiFileTree.png" alt="" width="32" height="32">](../PNG/Maple-UiFileTree.png) | File tree | `mp mp-file-tree` | [PNG](../PNG/Maple-UiFileTree.png) · [SVG](../SVG/Maple-UiFileTree.svg) |
 | [<img src="../PNG/Maple-UiWorktree.png" alt="" width="32" height="32">](../PNG/Maple-UiWorktree.png) | Worktree | `mp mp-worktree` | [PNG](../PNG/Maple-UiWorktree.png) · [SVG](../SVG/Maple-UiWorktree.svg) |
+
+[↑ Interface controls](#interface-controls)
+
+## AI labs A to N
+
+[Preview sheet](../Sheets/Maplepreneur-Icon-Sheet-76.png) · [Open in the picker](https://maplepreneur.github.io/maplepreneur/?group=ai-labs-a-to-n)
+
+| Preview | Control | CSS classes | Files |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-UiLabAlibaba.png" alt="" width="32" height="32">](../PNG/Maple-UiLabAlibaba.png) | Alibaba | `mp mp-lab-alibaba` | [PNG](../PNG/Maple-UiLabAlibaba.png) · [SVG](../SVG/Maple-UiLabAlibaba.svg) |
+| [<img src="../PNG/Maple-UiLabAmazon.png" alt="" width="32" height="32">](../PNG/Maple-UiLabAmazon.png) | Amazon | `mp mp-lab-amazon` | [PNG](../PNG/Maple-UiLabAmazon.png) · [SVG](../SVG/Maple-UiLabAmazon.svg) |
+| [<img src="../PNG/Maple-UiLabAnthropic.png" alt="" width="32" height="32">](../PNG/Maple-UiLabAnthropic.png) | Anthropic | `mp mp-lab-anthropic` | [PNG](../PNG/Maple-UiLabAnthropic.png) · [SVG](../SVG/Maple-UiLabAnthropic.svg) |
+| [<img src="../PNG/Maple-UiLabDeepSeek.png" alt="" width="32" height="32">](../PNG/Maple-UiLabDeepSeek.png) | DeepSeek | `mp mp-lab-deepseek` | [PNG](../PNG/Maple-UiLabDeepSeek.png) · [SVG](../SVG/Maple-UiLabDeepSeek.svg) |
+| [<img src="../PNG/Maple-UiLabGoogle.png" alt="" width="32" height="32">](../PNG/Maple-UiLabGoogle.png) | Google | `mp mp-lab-google` | [PNG](../PNG/Maple-UiLabGoogle.png) · [SVG](../SVG/Maple-UiLabGoogle.svg) |
+| [<img src="../PNG/Maple-UiLabMeituan.png" alt="" width="32" height="32">](../PNG/Maple-UiLabMeituan.png) | Meituan | `mp mp-lab-meituan` | [PNG](../PNG/Maple-UiLabMeituan.png) · [SVG](../SVG/Maple-UiLabMeituan.svg) |
+| [<img src="../PNG/Maple-UiLabMeta.png" alt="" width="32" height="32">](../PNG/Maple-UiLabMeta.png) | Meta | `mp mp-lab-meta` | [PNG](../PNG/Maple-UiLabMeta.png) · [SVG](../SVG/Maple-UiLabMeta.svg) |
+| [<img src="../PNG/Maple-UiLabMiniMax.png" alt="" width="32" height="32">](../PNG/Maple-UiLabMiniMax.png) | MiniMax | `mp mp-lab-minimax` | [PNG](../PNG/Maple-UiLabMiniMax.png) · [SVG](../SVG/Maple-UiLabMiniMax.svg) |
+| [<img src="../PNG/Maple-UiLabMistral.png" alt="" width="32" height="32">](../PNG/Maple-UiLabMistral.png) | Mistral | `mp mp-lab-mistral` | [PNG](../PNG/Maple-UiLabMistral.png) · [SVG](../SVG/Maple-UiLabMistral.svg) |
+| [<img src="../PNG/Maple-UiLabMoonshotAI.png" alt="" width="32" height="32">](../PNG/Maple-UiLabMoonshotAI.png) | Moonshot AI | `mp mp-lab-moonshotai` | [PNG](../PNG/Maple-UiLabMoonshotAI.png) · [SVG](../SVG/Maple-UiLabMoonshotAI.svg) |
+| [<img src="../PNG/Maple-UiLabNVIDIA.png" alt="" width="32" height="32">](../PNG/Maple-UiLabNVIDIA.png) | NVIDIA | `mp mp-lab-nvidia` | [PNG](../PNG/Maple-UiLabNVIDIA.png) · [SVG](../SVG/Maple-UiLabNVIDIA.svg) |
+
+[↑ Interface controls](#interface-controls)
+
+## AI labs O to Z
+
+[Preview sheet](../Sheets/Maplepreneur-Icon-Sheet-77.png) · [Open in the picker](https://maplepreneur.github.io/maplepreneur/?group=ai-labs-o-to-z)
+
+| Preview | Control | CSS classes | Files |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-UiLabOpenAI.png" alt="" width="32" height="32">](../PNG/Maple-UiLabOpenAI.png) | OpenAI | `mp mp-lab-openai` | [PNG](../PNG/Maple-UiLabOpenAI.png) · [SVG](../SVG/Maple-UiLabOpenAI.svg) |
+| [<img src="../PNG/Maple-UiLabRecursive.png" alt="" width="32" height="32">](../PNG/Maple-UiLabRecursive.png) | Recursive | `mp mp-lab-recursive` | [PNG](../PNG/Maple-UiLabRecursive.png) · [SVG](../SVG/Maple-UiLabRecursive.svg) |
+| [<img src="../PNG/Maple-UiLabReflection.png" alt="" width="32" height="32">](../PNG/Maple-UiLabReflection.png) | Reflection | `mp mp-lab-reflection` | [PNG](../PNG/Maple-UiLabReflection.png) · [SVG](../SVG/Maple-UiLabReflection.svg) |
+| [<img src="../PNG/Maple-UiLabStepFun.png" alt="" width="32" height="32">](../PNG/Maple-UiLabStepFun.png) | StepFun | `mp mp-lab-stepfun` | [PNG](../PNG/Maple-UiLabStepFun.png) · [SVG](../SVG/Maple-UiLabStepFun.svg) |
+| [<img src="../PNG/Maple-UiLabSubquadratic.png" alt="" width="32" height="32">](../PNG/Maple-UiLabSubquadratic.png) | Subquadratic | `mp mp-lab-subquadratic` | [PNG](../PNG/Maple-UiLabSubquadratic.png) · [SVG](../SVG/Maple-UiLabSubquadratic.svg) |
+| [<img src="../PNG/Maple-UiLabTencent.png" alt="" width="32" height="32">](../PNG/Maple-UiLabTencent.png) | Tencent | `mp mp-lab-tencent` | [PNG](../PNG/Maple-UiLabTencent.png) · [SVG](../SVG/Maple-UiLabTencent.svg) |
+| [<img src="../PNG/Maple-UiLabTypesafe.png" alt="" width="32" height="32">](../PNG/Maple-UiLabTypesafe.png) | Typesafe | `mp mp-lab-typesafe` | [PNG](../PNG/Maple-UiLabTypesafe.png) · [SVG](../SVG/Maple-UiLabTypesafe.svg) |
+| [<img src="../PNG/Maple-UiLabxAI.png" alt="" width="32" height="32">](../PNG/Maple-UiLabxAI.png) | xAI | `mp mp-lab-xai` | [PNG](../PNG/Maple-UiLabxAI.png) · [SVG](../SVG/Maple-UiLabxAI.svg) |
+| [<img src="../PNG/Maple-UiLabXiaomi.png" alt="" width="32" height="32">](../PNG/Maple-UiLabXiaomi.png) | Xiaomi | `mp mp-lab-xiaomi` | [PNG](../PNG/Maple-UiLabXiaomi.png) · [SVG](../SVG/Maple-UiLabXiaomi.svg) |
+| [<img src="../PNG/Maple-UiLabZhipuAI.png" alt="" width="32" height="32">](../PNG/Maple-UiLabZhipuAI.png) | Zhipu AI | `mp mp-lab-zhipuai` | [PNG](../PNG/Maple-UiLabZhipuAI.png) · [SVG](../SVG/Maple-UiLabZhipuAI.svg) |
+
+[↑ Interface controls](#interface-controls)
+
+## Go reasoning models
+
+[Preview sheet](../Sheets/Maplepreneur-Icon-Sheet-78.png) · [Open in the picker](https://maplepreneur.github.io/maplepreneur/?group=go-reasoning-models)
+
+| Preview | Control | CSS classes | Files |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-UiGoDeepSeekV41Flash.png" alt="" width="32" height="32">](../PNG/Maple-UiGoDeepSeekV41Flash.png) | DeepSeek V4.1 Flash | `mp mp-go-deepseek-v4-1-flash` | [PNG](../PNG/Maple-UiGoDeepSeekV41Flash.png) · [SVG](../SVG/Maple-UiGoDeepSeekV41Flash.svg) |
+| [<img src="../PNG/Maple-UiGoDeepSeekV41FlashFast.png" alt="" width="32" height="32">](../PNG/Maple-UiGoDeepSeekV41FlashFast.png) | DeepSeek V4.1 Flash Fast | `mp mp-go-deepseek-v4-1-flash-fast` | [PNG](../PNG/Maple-UiGoDeepSeekV41FlashFast.png) · [SVG](../SVG/Maple-UiGoDeepSeekV41FlashFast.svg) |
+| [<img src="../PNG/Maple-UiGoDeepSeekV4Pro.png" alt="" width="32" height="32">](../PNG/Maple-UiGoDeepSeekV4Pro.png) | DeepSeek V4 Pro | `mp mp-go-deepseek-v4-pro` | [PNG](../PNG/Maple-UiGoDeepSeekV4Pro.png) · [SVG](../SVG/Maple-UiGoDeepSeekV4Pro.svg) |
+| [<img src="../PNG/Maple-UiGoGLM53.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGLM53.png) | GLM 5.3 | `mp mp-go-glm-5-3` | [PNG](../PNG/Maple-UiGoGLM53.png) · [SVG](../SVG/Maple-UiGoGLM53.svg) |
+| [<img src="../PNG/Maple-UiGoGLM53Fast.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGLM53Fast.png) | GLM 5.3 Fast | `mp mp-go-glm-5-3-fast` | [PNG](../PNG/Maple-UiGoGLM53Fast.png) · [SVG](../SVG/Maple-UiGoGLM53Fast.svg) |
+| [<img src="../PNG/Maple-UiGoGLM53Flash.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGLM53Flash.png) | GLM 5.3 Flash | `mp mp-go-glm-5-3-flash` | [PNG](../PNG/Maple-UiGoGLM53Flash.png) · [SVG](../SVG/Maple-UiGoGLM53Flash.svg) |
+| [<img src="../PNG/Maple-UiGoGLM54.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGLM54.png) | GLM 5.4 | `mp mp-go-glm-5-4` | [PNG](../PNG/Maple-UiGoGLM54.png) · [SVG](../SVG/Maple-UiGoGLM54.svg) |
+| [<img src="../PNG/Maple-UiGoMiniMaxM3.png" alt="" width="32" height="32">](../PNG/Maple-UiGoMiniMaxM3.png) | MiniMax M3 | `mp mp-go-minimax-m3` | [PNG](../PNG/Maple-UiGoMiniMaxM3.png) · [SVG](../SVG/Maple-UiGoMiniMaxM3.svg) |
+| [<img src="../PNG/Maple-UiGoMiniMaxM31Flash.png" alt="" width="32" height="32">](../PNG/Maple-UiGoMiniMaxM31Flash.png) | MiniMax M3.1 Flash | `mp mp-go-minimax-m3-1-flash` | [PNG](../PNG/Maple-UiGoMiniMaxM31Flash.png) · [SVG](../SVG/Maple-UiGoMiniMaxM31Flash.svg) |
+| [<img src="../PNG/Maple-UiGoMiniMaxM4.png" alt="" width="32" height="32">](../PNG/Maple-UiGoMiniMaxM4.png) | MiniMax M4 | `mp mp-go-minimax-m4` | [PNG](../PNG/Maple-UiGoMiniMaxM4.png) · [SVG](../SVG/Maple-UiGoMiniMaxM4.svg) |
+| [<img src="../PNG/Maple-UiGoKimiK3.png" alt="" width="32" height="32">](../PNG/Maple-UiGoKimiK3.png) | Kimi K3 | `mp mp-go-kimi-k3` | [PNG](../PNG/Maple-UiGoKimiK3.png) · [SVG](../SVG/Maple-UiGoKimiK3.svg) |
+| [<img src="../PNG/Maple-UiGoKimiK31Pro.png" alt="" width="32" height="32">](../PNG/Maple-UiGoKimiK31Pro.png) | Kimi K3.1 Pro | `mp mp-go-kimi-k3-1-pro` | [PNG](../PNG/Maple-UiGoKimiK31Pro.png) · [SVG](../SVG/Maple-UiGoKimiK31Pro.svg) |
+| [<img src="../PNG/Maple-UiGoKimiK31ProFast.png" alt="" width="32" height="32">](../PNG/Maple-UiGoKimiK31ProFast.png) | Kimi K3.1 Pro Fast | `mp mp-go-kimi-k3-1-pro-fast` | [PNG](../PNG/Maple-UiGoKimiK31ProFast.png) · [SVG](../SVG/Maple-UiGoKimiK31ProFast.svg) |
+| [<img src="../PNG/Maple-UiGoKimiK32Flash.png" alt="" width="32" height="32">](../PNG/Maple-UiGoKimiK32Flash.png) | Kimi K3.2 Flash | `mp mp-go-kimi-k3-2-flash` | [PNG](../PNG/Maple-UiGoKimiK32Flash.png) · [SVG](../SVG/Maple-UiGoKimiK32Flash.svg) |
+
+[↑ Interface controls](#interface-controls)
+
+## Go chat models
+
+[Preview sheet](../Sheets/Maplepreneur-Icon-Sheet-79.png) · [Open in the picker](https://maplepreneur.github.io/maplepreneur/?group=go-chat-models)
+
+| Preview | Control | CSS classes | Files |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-UiGoGPT56Luna.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGPT56Luna.png) | GPT-5.6 Luna | `mp mp-go-gpt-5-6-luna` | [PNG](../PNG/Maple-UiGoGPT56Luna.png) · [SVG](../SVG/Maple-UiGoGPT56Luna.svg) |
+| [<img src="../PNG/Maple-UiGoGPT6Luna.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGPT6Luna.png) | GPT-6 Luna | `mp mp-go-gpt-6-luna` | [PNG](../PNG/Maple-UiGoGPT6Luna.png) · [SVG](../SVG/Maple-UiGoGPT6Luna.svg) |
+| [<img src="../PNG/Maple-UiGoGrok47.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGrok47.png) | Grok 4.7 | `mp mp-go-grok-4-7` | [PNG](../PNG/Maple-UiGoGrok47.png) · [SVG](../SVG/Maple-UiGoGrok47.svg) |
+| [<img src="../PNG/Maple-UiGoClaudeHaiku55.png" alt="" width="32" height="32">](../PNG/Maple-UiGoClaudeHaiku55.png) | Claude Haiku 5.5 | `mp mp-go-claude-haiku-5-5` | [PNG](../PNG/Maple-UiGoClaudeHaiku55.png) · [SVG](../SVG/Maple-UiGoClaudeHaiku55.svg) |
+| [<img src="../PNG/Maple-UiGoGemini4Argon.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGemini4Argon.png) | Gemini 4 Argon | `mp mp-go-gemini-4-argon` | [PNG](../PNG/Maple-UiGoGemini4Argon.png) · [SVG](../SVG/Maple-UiGoGemini4Argon.svg) |
+| [<img src="../PNG/Maple-UiGoMiMoV26Flash.png" alt="" width="32" height="32">](../PNG/Maple-UiGoMiMoV26Flash.png) | MiMo V2.6 Flash | `mp mp-go-mimo-v2-6-flash` | [PNG](../PNG/Maple-UiGoMiMoV26Flash.png) · [SVG](../SVG/Maple-UiGoMiMoV26Flash.svg) |
+| [<img src="../PNG/Maple-UiGoMiMoV26Pro.png" alt="" width="32" height="32">](../PNG/Maple-UiGoMiMoV26Pro.png) | MiMo V2.6 Pro | `mp mp-go-mimo-v2-6-pro` | [PNG](../PNG/Maple-UiGoMiMoV26Pro.png) · [SVG](../SVG/Maple-UiGoMiMoV26Pro.svg) |
+| [<img src="../PNG/Maple-UiGoQwen38Max.png" alt="" width="32" height="32">](../PNG/Maple-UiGoQwen38Max.png) | Qwen3.8 Max | `mp mp-go-qwen3-8-max` | [PNG](../PNG/Maple-UiGoQwen38Max.png) · [SVG](../SVG/Maple-UiGoQwen38Max.svg) |
+| [<img src="../PNG/Maple-UiGoQwen38Flash.png" alt="" width="32" height="32">](../PNG/Maple-UiGoQwen38Flash.png) | Qwen3.8 Flash | `mp mp-go-qwen3-8-flash` | [PNG](../PNG/Maple-UiGoQwen38Flash.png) · [SVG](../SVG/Maple-UiGoQwen38Flash.svg) |
+| [<img src="../PNG/Maple-UiGoQwen37Plus.png" alt="" width="32" height="32">](../PNG/Maple-UiGoQwen37Plus.png) | Qwen3.7 Plus | `mp mp-go-qwen3-7-plus` | [PNG](../PNG/Maple-UiGoQwen37Plus.png) · [SVG](../SVG/Maple-UiGoQwen37Plus.svg) |
+| [<img src="../PNG/Maple-UiGoQwen4Max.png" alt="" width="32" height="32">](../PNG/Maple-UiGoQwen4Max.png) | Qwen4 Max | `mp mp-go-qwen4-max` | [PNG](../PNG/Maple-UiGoQwen4Max.png) · [SVG](../SVG/Maple-UiGoQwen4Max.svg) |
+| [<img src="../PNG/Maple-UiGoHy4.png" alt="" width="32" height="32">](../PNG/Maple-UiGoHy4.png) | Hy4 | `mp mp-go-hy4` | [PNG](../PNG/Maple-UiGoHy4.png) · [SVG](../SVG/Maple-UiGoHy4.svg) |
+| [<img src="../PNG/Maple-UiGoHy4Flash.png" alt="" width="32" height="32">](../PNG/Maple-UiGoHy4Flash.png) | Hy4 Flash | `mp mp-go-hy4-flash` | [PNG](../PNG/Maple-UiGoHy4Flash.png) · [SVG](../SVG/Maple-UiGoHy4Flash.svg) |
+| [<img src="../PNG/Maple-UiGoLongCat25.png" alt="" width="32" height="32">](../PNG/Maple-UiGoLongCat25.png) | LongCat 2.5 | `mp mp-go-longcat-2-5` | [PNG](../PNG/Maple-UiGoLongCat25.png) · [SVG](../SVG/Maple-UiGoLongCat25.svg) |
+| [<img src="../PNG/Maple-UiGoStep5.png" alt="" width="32" height="32">](../PNG/Maple-UiGoStep5.png) | Step 5 | `mp mp-go-step-5` | [PNG](../PNG/Maple-UiGoStep5.png) · [SVG](../SVG/Maple-UiGoStep5.svg) |
+| [<img src="../PNG/Maple-UiGoMuseEmber11.png" alt="" width="32" height="32">](../PNG/Maple-UiGoMuseEmber11.png) | Muse Ember 1.1 | `mp mp-go-muse-ember-1-1` | [PNG](../PNG/Maple-UiGoMuseEmber11.png) · [SVG](../SVG/Maple-UiGoMuseEmber11.svg) |
+
+[↑ Interface controls](#interface-controls)
+
+## Go specialist models
+
+[Preview sheet](../Sheets/Maplepreneur-Icon-Sheet-80.png) · [Open in the picker](https://maplepreneur.github.io/maplepreneur/?group=go-specialist-models)
+
+| Preview | Control | CSS classes | Files |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-UiGoIcemanContributorFree.png" alt="" width="32" height="32">](../PNG/Maple-UiGoIcemanContributorFree.png) | Iceman Contributor Free | `mp mp-go-iceman-contributor-free` | [PNG](../PNG/Maple-UiGoIcemanContributorFree.png) · [SVG](../SVG/Maple-UiGoIcemanContributorFree.svg) |
+| [<img src="../PNG/Maple-UiGoBeamContributor.png" alt="" width="32" height="32">](../PNG/Maple-UiGoBeamContributor.png) | Beam Contributor | `mp mp-go-beam-contributor` | [PNG](../PNG/Maple-UiGoBeamContributor.png) · [SVG](../SVG/Maple-UiGoBeamContributor.svg) |
+| [<img src="../PNG/Maple-UiGoSubQSavant14Free.png" alt="" width="32" height="32">](../PNG/Maple-UiGoSubQSavant14Free.png) | SubQ Savant 1.4 Free | `mp mp-go-subq-savant-1-4-free` | [PNG](../PNG/Maple-UiGoSubQSavant14Free.png) · [SVG](../SVG/Maple-UiGoSubQSavant14Free.svg) |
+| [<img src="../PNG/Maple-UiGoJev114.png" alt="" width="32" height="32">](../PNG/Maple-UiGoJev114.png) | Jev 1.14 | `mp mp-go-jev-1-14` | [PNG](../PNG/Maple-UiGoJev114.png) · [SVG](../SVG/Maple-UiGoJev114.svg) |
+| [<img src="../PNG/Maple-UiGoJev116.png" alt="" width="32" height="32">](../PNG/Maple-UiGoJev116.png) | Jev 1.16 | `mp mp-go-jev-1-16` | [PNG](../PNG/Maple-UiGoJev116.png) · [SVG](../SVG/Maple-UiGoJev116.svg) |
+| [<img src="../PNG/Maple-UiGoGeminiDecision1.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGeminiDecision1.png) | Gemini Decision 1 | `mp mp-go-gemini-decision-1` | [PNG](../PNG/Maple-UiGoGeminiDecision1.png) · [SVG](../SVG/Maple-UiGoGeminiDecision1.svg) |
+| [<img src="../PNG/Maple-UiGoGeminiDecision2.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGeminiDecision2.png) | Gemini Decision 2 | `mp mp-go-gemini-decision-2` | [PNG](../PNG/Maple-UiGoGeminiDecision2.png) · [SVG](../SVG/Maple-UiGoGeminiDecision2.svg) |
+| [<img src="../PNG/Maple-UiGoGPT6LunaDecision.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGPT6LunaDecision.png) | GPT-6 Luna Decision | `mp mp-go-gpt-6-luna-decision` | [PNG](../PNG/Maple-UiGoGPT6LunaDecision.png) · [SVG](../SVG/Maple-UiGoGPT6LunaDecision.svg) |
+| [<img src="../PNG/Maple-UiGoTextEmbedding3Small.png" alt="" width="32" height="32">](../PNG/Maple-UiGoTextEmbedding3Small.png) | Text Embedding 3 Small | `mp mp-go-text-embedding-3-small` | [PNG](../PNG/Maple-UiGoTextEmbedding3Small.png) · [SVG](../SVG/Maple-UiGoTextEmbedding3Small.svg) |
+| [<img src="../PNG/Maple-UiGoQwen3Embedding8B.png" alt="" width="32" height="32">](../PNG/Maple-UiGoQwen3Embedding8B.png) | Qwen3 Embedding 8B | `mp mp-go-qwen3-embedding-8b` | [PNG](../PNG/Maple-UiGoQwen3Embedding8B.png) · [SVG](../SVG/Maple-UiGoQwen3Embedding8B.svg) |
+| [<img src="../PNG/Maple-UiGoGeminiEmbedding2.png" alt="" width="32" height="32">](../PNG/Maple-UiGoGeminiEmbedding2.png) | Gemini Embedding 2 | `mp mp-go-gemini-embedding-2` | [PNG](../PNG/Maple-UiGoGeminiEmbedding2.png) · [SVG](../SVG/Maple-UiGoGeminiEmbedding2.svg) |
+
+[↑ Interface controls](#interface-controls)
+
+## Zen model families
+
+[Preview sheet](../Sheets/Maplepreneur-Icon-Sheet-81.png) · [Open in the picker](https://maplepreneur.github.io/maplepreneur/?group=zen-model-families)
+
+| Preview | Control | CSS classes | Files |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-UiZenClaudeFable.png" alt="" width="32" height="32">](../PNG/Maple-UiZenClaudeFable.png) | Claude Fable | `mp mp-zen-claude-fable` | [PNG](../PNG/Maple-UiZenClaudeFable.png) · [SVG](../SVG/Maple-UiZenClaudeFable.svg) |
+| [<img src="../PNG/Maple-UiZenClaudeOpus.png" alt="" width="32" height="32">](../PNG/Maple-UiZenClaudeOpus.png) | Claude Opus | `mp mp-zen-claude-opus` | [PNG](../PNG/Maple-UiZenClaudeOpus.png) · [SVG](../SVG/Maple-UiZenClaudeOpus.svg) |
+| [<img src="../PNG/Maple-UiZenClaudeSonnet.png" alt="" width="32" height="32">](../PNG/Maple-UiZenClaudeSonnet.png) | Claude Sonnet | `mp mp-zen-claude-sonnet` | [PNG](../PNG/Maple-UiZenClaudeSonnet.png) · [SVG](../SVG/Maple-UiZenClaudeSonnet.svg) |
+| [<img src="../PNG/Maple-UiZenGeminiFlash.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGeminiFlash.png) | Gemini Flash | `mp mp-zen-gemini-flash` | [PNG](../PNG/Maple-UiZenGeminiFlash.png) · [SVG](../SVG/Maple-UiZenGeminiFlash.svg) |
+| [<img src="../PNG/Maple-UiZenGeminiFlashLite.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGeminiFlashLite.png) | Gemini Flash Lite | `mp mp-zen-gemini-flash-lite` | [PNG](../PNG/Maple-UiZenGeminiFlashLite.png) · [SVG](../SVG/Maple-UiZenGeminiFlashLite.svg) |
+| [<img src="../PNG/Maple-UiZenGPT.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGPT.png) | GPT | `mp mp-zen-gpt` | [PNG](../PNG/Maple-UiZenGPT.png) · [SVG](../SVG/Maple-UiZenGPT.svg) |
+| [<img src="../PNG/Maple-UiZenGPTMini.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGPTMini.png) | GPT Mini | `mp mp-zen-gpt-mini` | [PNG](../PNG/Maple-UiZenGPTMini.png) · [SVG](../SVG/Maple-UiZenGPTMini.svg) |
+| [<img src="../PNG/Maple-UiZenGPTNano.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGPTNano.png) | GPT Nano | `mp mp-zen-gpt-nano` | [PNG](../PNG/Maple-UiZenGPTNano.png) · [SVG](../SVG/Maple-UiZenGPTNano.svg) |
+| [<img src="../PNG/Maple-UiZenGPTPro.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGPTPro.png) | GPT Pro | `mp mp-zen-gpt-pro` | [PNG](../PNG/Maple-UiZenGPTPro.png) · [SVG](../SVG/Maple-UiZenGPTPro.svg) |
+| [<img src="../PNG/Maple-UiZenGPTAstra.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGPTAstra.png) | GPT Astra | `mp mp-zen-gpt-astra` | [PNG](../PNG/Maple-UiZenGPTAstra.png) · [SVG](../SVG/Maple-UiZenGPTAstra.svg) |
+| [<img src="../PNG/Maple-UiZenGPTSol.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGPTSol.png) | GPT Sol | `mp mp-zen-gpt-sol` | [PNG](../PNG/Maple-UiZenGPTSol.png) · [SVG](../SVG/Maple-UiZenGPTSol.svg) |
+| [<img src="../PNG/Maple-UiZenGPTTerra.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGPTTerra.png) | GPT Terra | `mp mp-zen-gpt-terra` | [PNG](../PNG/Maple-UiZenGPTTerra.png) · [SVG](../SVG/Maple-UiZenGPTTerra.svg) |
+| [<img src="../PNG/Maple-UiZenGPTCodex.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGPTCodex.png) | GPT Codex | `mp mp-zen-gpt-codex` | [PNG](../PNG/Maple-UiZenGPTCodex.png) · [SVG](../SVG/Maple-UiZenGPTCodex.svg) |
+| [<img src="../PNG/Maple-UiZenGPTCodexMini.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGPTCodexMini.png) | GPT Codex Mini | `mp mp-zen-gpt-codex-mini` | [PNG](../PNG/Maple-UiZenGPTCodexMini.png) · [SVG](../SVG/Maple-UiZenGPTCodexMini.svg) |
+| [<img src="../PNG/Maple-UiZenGPTCodexSpark.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGPTCodexSpark.png) | GPT Codex Spark | `mp mp-zen-gpt-codex-spark` | [PNG](../PNG/Maple-UiZenGPTCodexSpark.png) · [SVG](../SVG/Maple-UiZenGPTCodexSpark.svg) |
+| [<img src="../PNG/Maple-UiZenGrokBuild.png" alt="" width="32" height="32">](../PNG/Maple-UiZenGrokBuild.png) | Grok Build | `mp mp-zen-grok-build` | [PNG](../PNG/Maple-UiZenGrokBuild.png) · [SVG](../SVG/Maple-UiZenGrokBuild.svg) |
+
+[↑ Interface controls](#interface-controls)
+
+## Zen model variants
+
+[Preview sheet](../Sheets/Maplepreneur-Icon-Sheet-82.png) · [Open in the picker](https://maplepreneur.github.io/maplepreneur/?group=zen-model-variants)
+
+| Preview | Control | CSS classes | Files |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-UiZenBigPickle.png" alt="" width="32" height="32">](../PNG/Maple-UiZenBigPickle.png) | Big Pickle | `mp mp-zen-big-pickle` | [PNG](../PNG/Maple-UiZenBigPickle.png) · [SVG](../SVG/Maple-UiZenBigPickle.svg) |
+| [<img src="../PNG/Maple-UiZenDeepSeekFlashFree.png" alt="" width="32" height="32">](../PNG/Maple-UiZenDeepSeekFlashFree.png) | DeepSeek Flash Free | `mp mp-zen-deepseek-flash-free` | [PNG](../PNG/Maple-UiZenDeepSeekFlashFree.png) · [SVG](../SVG/Maple-UiZenDeepSeekFlashFree.svg) |
+| [<img src="../PNG/Maple-UiZenDeepSeekFlashUltraFast.png" alt="" width="32" height="32">](../PNG/Maple-UiZenDeepSeekFlashUltraFast.png) | DeepSeek Flash Ultra Fast | `mp mp-zen-deepseek-flash-ultra-fast` | [PNG](../PNG/Maple-UiZenDeepSeekFlashUltraFast.png) · [SVG](../SVG/Maple-UiZenDeepSeekFlashUltraFast.svg) |
+| [<img src="../PNG/Maple-UiZenAmazonErgo.png" alt="" width="32" height="32">](../PNG/Maple-UiZenAmazonErgo.png) | Amazon Ergo | `mp mp-zen-ergo` | [PNG](../PNG/Maple-UiZenAmazonErgo.png) · [SVG](../SVG/Maple-UiZenAmazonErgo.svg) |
+| [<img src="../PNG/Maple-UiZenFlintFree.png" alt="" width="32" height="32">](../PNG/Maple-UiZenFlintFree.png) | Flint Free | `mp mp-zen-flint-free` | [PNG](../PNG/Maple-UiZenFlintFree.png) · [SVG](../SVG/Maple-UiZenFlintFree.svg) |
+| [<img src="../PNG/Maple-UiZenHy4FlashFree.png" alt="" width="32" height="32">](../PNG/Maple-UiZenHy4FlashFree.png) | Hy4 Flash Free | `mp mp-zen-hy-flash-free` | [PNG](../PNG/Maple-UiZenHy4FlashFree.png) · [SVG](../SVG/Maple-UiZenHy4FlashFree.svg) |
+| [<img src="../PNG/Maple-UiZenIcemanFree.png" alt="" width="32" height="32">](../PNG/Maple-UiZenIcemanFree.png) | Iceman Free | `mp mp-zen-iceman` | [PNG](../PNG/Maple-UiZenIcemanFree.png) · [SVG](../SVG/Maple-UiZenIcemanFree.svg) |
+| [<img src="../PNG/Maple-UiZenMiMoFlashFree.png" alt="" width="32" height="32">](../PNG/Maple-UiZenMiMoFlashFree.png) | MiMo Flash Free | `mp mp-zen-mimo-flash-free` | [PNG](../PNG/Maple-UiZenMiMoFlashFree.png) · [SVG](../SVG/Maple-UiZenMiMoFlashFree.svg) |
+| [<img src="../PNG/Maple-UiZenMistralLarge.png" alt="" width="32" height="32">](../PNG/Maple-UiZenMistralLarge.png) | Mistral Large | `mp mp-zen-mistral-large` | [PNG](../PNG/Maple-UiZenMistralLarge.png) · [SVG](../SVG/Maple-UiZenMistralLarge.svg) |
+| [<img src="../PNG/Maple-UiZenMuseEmberFree.png" alt="" width="32" height="32">](../PNG/Maple-UiZenMuseEmberFree.png) | Muse Ember Free | `mp mp-zen-muse-ember-free` | [PNG](../PNG/Maple-UiZenMuseEmberFree.png) · [SVG](../SVG/Maple-UiZenMuseEmberFree.svg) |
+| [<img src="../PNG/Maple-UiZenMuseSpark.png" alt="" width="32" height="32">](../PNG/Maple-UiZenMuseSpark.png) | Muse Spark | `mp mp-zen-muse-spark` | [PNG](../PNG/Maple-UiZenMuseSpark.png) · [SVG](../SVG/Maple-UiZenMuseSpark.svg) |
+| [<img src="../PNG/Maple-UiZenMuseWonder.png" alt="" width="32" height="32">](../PNG/Maple-UiZenMuseWonder.png) | Muse Wonder | `mp mp-zen-muse-wonder` | [PNG](../PNG/Maple-UiZenMuseWonder.png) · [SVG](../SVG/Maple-UiZenMuseWonder.svg) |
+| [<img src="../PNG/Maple-UiZenNemotronLightningFree.png" alt="" width="32" height="32">](../PNG/Maple-UiZenNemotronLightningFree.png) | Nemotron Lightning Free | `mp mp-zen-nemotron-lightning-free` | [PNG](../PNG/Maple-UiZenNemotronLightningFree.png) · [SVG](../SVG/Maple-UiZenNemotronLightningFree.svg) |
+| [<img src="../PNG/Maple-UiZenNemotronSuperVL.png" alt="" width="32" height="32">](../PNG/Maple-UiZenNemotronSuperVL.png) | Nemotron Super VL | `mp mp-zen-nemotron-super` | [PNG](../PNG/Maple-UiZenNemotronSuperVL.png) · [SVG](../SVG/Maple-UiZenNemotronSuperVL.svg) |
+| [<img src="../PNG/Maple-UiZenNemotronSuperVLFree.png" alt="" width="32" height="32">](../PNG/Maple-UiZenNemotronSuperVLFree.png) | Nemotron Super VL Free | `mp mp-zen-nemotron-super-free` | [PNG](../PNG/Maple-UiZenNemotronSuperVLFree.png) · [SVG](../SVG/Maple-UiZenNemotronSuperVLFree.svg) |
+| [<img src="../PNG/Maple-UiZenQwenOmniFlash.png" alt="" width="32" height="32">](../PNG/Maple-UiZenQwenOmniFlash.png) | Qwen Omni Flash | `mp mp-zen-qwen-omni-flash` | [PNG](../PNG/Maple-UiZenQwenOmniFlash.png) · [SVG](../SVG/Maple-UiZenQwenOmniFlash.svg) |
 
 [↑ Interface controls](#interface-controls)
 

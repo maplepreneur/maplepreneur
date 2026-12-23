@@ -1,6 +1,6 @@
 # Build the Maplepreneur web kit
 
-The [web kit](../../icons/web/) includes every entry in the [gallery](../../icons/). The 198 [interface controls](../../icons/gallery/interface-controls.md) also have drawing sources here. Run these commands from this directory in a full checkout with Python 3.11 or later and Pillow.
+The [web kit](../../icons/web/) includes every entry in the [gallery](../../icons/). The 292 [interface controls](../../icons/gallery/interface-controls.md) also have drawing sources here. Run these commands from this directory in a full checkout with Python 3.11 or later and Pillow.
 
 ```sh
 uv run --with pillow python build.py ./output --full
@@ -18,9 +18,11 @@ Update the [filename map](../../icons/editor/files.json) when adding a file type
 
 ## Draw a control
 
-[grid.py](grid.py) draws the contour and steps between the face, upper-left edge and lower-right shadow. The masks live in [controls.py](controls.py), [social.py](social.py) and [editor.py](editor.py). Add the same stem to [catalog.py](catalog.py) and the matching gallery table. Choose one primary class, check aliases and leave a one-pixel transparent margin.
+[grid.py](grid.py) draws the contour and steps between the face, upper-left edge and lower-right shadow. The masks live in [controls.py](controls.py), [social.py](social.py), [editor.py](editor.py) and [model_badges.py](model_badges.py). Add the same stem to [catalog.py](catalog.py) and the matching gallery table. Choose one primary class, check aliases and leave a one-pixel transparent margin.
 
-For a proof, run `python grid.py controls social editor` with Pillow installed. Review native, double-size and enlarged drawings. The [sheet renderer](sheets.py) uses your licensed Dank Mono installation. It takes a font directory, a leaf PNG and an output directory.
+Model controls use [models.json](models.json) for their stable names, CSS slugs, captions, contact sheets and choice of glyph. Reuse a family drawing for a related model. Check the corner detail at 16 px beside the other variants before adding the corresponding gallery row.
+
+For a proof, run `python grid.py controls social editor model_badges` with Pillow installed. Review native, double-size and enlarged drawings. The [sheet renderer](sheets.py) uses your licensed Dank Mono installation. It takes a font directory, a leaf PNG and an output directory.
 
 ## Package and verify
 
