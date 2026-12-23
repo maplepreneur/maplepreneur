@@ -14,8 +14,11 @@ GROUPS={
 'Editing and files':'Pencil Eraser Scissors Copy Paste Save Trash Archive File FilePlus Folder FolderPlus Paperclip Link Unlink Print',
 'Type and layout':'Bold Italic Underline Strikethrough Heading AlignLeft AlignCenter AlignRight Justify List ListOrdered Indent Outdent Table Columns Sidebar',
 'Building and sharing':'Code Braces Terminal Branch Merge Commit PullRequest Database Server Cloud CloudUpload CloudDownload Share QrCode Image Camera',
+'OpenCode Desktop':'PanelRight PanelBottom NewSession Extensions FileTree Worktree',
 }
 ALIASES={
+'PanelRight':'panel-right sidebar-right','PanelBottom':'panel-bottom bottom-dock','NewSession':'new-session new-chat',
+'Extensions':'extensions puzzle-piece','FileTree':'file-tree folder-tree','Worktree':'worktree branch-workspace',
 'Home':'house home house-chimney','Menu':'bars menu navicon hamburger','Search':'search magnifying-glass','Grid':'grid table-cells-large th-large',
 'ExternalLink':'external-link up-right-from-square arrow-up-right-from-square external-link-alt','Refresh':'refresh rotate sync arrows-rotate sync-alt',
 'More':'ellipsis more ellipsis-h','MoreVertical':'ellipsis-vertical more-vertical ellipsis-v','Plus':'plus add','Minus':'minus subtract',
@@ -47,12 +50,12 @@ ALIASES={
 'CloudUpload':'cloud-arrow-up cloud-upload cloud-upload-alt','CloudDownload':'cloud-arrow-down cloud-download cloud-download-alt','Share':'share-nodes share-alt share',
 'QrCode':'qrcode qr-code','Image':'image picture photo','Camera':'camera camera-alt',
 }
-LABEL={'Home':'Home','Menu':'Menu','More':'More actions','MoreVertical':'More vertical','Square':'Checkbox','SquareCheck':'Checked','SquareMinus':'Indeterminate','Circle':'Radio off','CircleDot':'Radio on','Grip':'Drag handle','Drag':'Move','PinNote':'Thumbtack','Pin':'Location pin','QrCode':'QR code','IdCard':'ID card','Lifebuoy':'Life ring','SignIn':'Sign in','SignOut':'Sign out','ExternalLink':'External link','MessageDots':'Typing','Volume':'Volume low','List':'Bullet list','ListOrdered':'Numbered list','BellSlash':'Alerts off','EyeSlash':'Hide','Gear':'Settings','Lightbulb':'Light bulb','ForwardMail':'Forward mail','PhoneSlash':'Phone off'}
+LABEL={'PanelRight':'Right panel','PanelBottom':'Bottom panel','Home':'Home','Menu':'Menu','More':'More actions','MoreVertical':'More vertical','Square':'Checkbox','SquareCheck':'Checked','SquareMinus':'Indeterminate','Circle':'Radio off','CircleDot':'Radio on','Grip':'Drag handle','Drag':'Move','PinNote':'Thumbtack','Pin':'Location pin','QrCode':'QR code','IdCard':'ID card','Lifebuoy':'Life ring','SignIn':'Sign in','SignOut':'Sign out','ExternalLink':'External link','MessageDots':'Typing','Volume':'Volume low','List':'Bullet list','ListOrdered':'Numbered list','BellSlash':'Alerts off','EyeSlash':'Hide','Gear':'Settings','Lightbulb':'Light bulb','ForwardMail':'Forward mail','PhoneSlash':'Phone off'}
 def items():
     result=[]
     taken=set()
     for title,stems in GROUPS.items():
-        assert len(stems.split())==16
+        assert 1 <= len(stems.split()) <= 16
         for stem in stems.split():
             pretty=re.sub('([a-z])([A-Z])',r'\1 \2',stem).capitalize()
             names=ALIASES.get(stem,pretty.lower().replace(' ','-')).split()

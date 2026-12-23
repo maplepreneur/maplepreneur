@@ -1,6 +1,6 @@
 # Maplepreneur brand guide
 
-[Illustrated PDF · 55 pages](Maplepreneur-Brand-Guide.pdf) · [Palette JSON](Colours.json) · [Icon library](../../icons/README.md) · [Live guide](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide)
+[Illustrated PDF · 109 pages](Maplepreneur-Brand-Guide.pdf) · [Palette JSON](Colours.json) · [Icon library](../../icons/README.md) · [Live guide](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide)
 
 ![A gold sun sinks behind violet mountains. A red canoe floats by the dock of a cabin lit from within.](../lakeside/maplepreneur-dusk.webp)
 
@@ -72,7 +72,7 @@ Write in the first person. Use Canadian spelling, ordinary verbs and details a r
 
 ## Icons
 
-[1,534 designs in 20 categories](../../icons/README.md) · [Transparent PNGs](../../icons/PNG/) · [Editable SVGs](../../icons/SVG/) · [1,173 animated designs](../../icons/Motion/)
+[1,540 designs in 20 categories](../../icons/README.md) · [Transparent PNGs](../../icons/PNG/) · [Editable SVGs](../../icons/SVG/) · [1,173 animated designs](../../icons/Motion/)
 
 | <img src="../../icons/PNG/Maple-Books.png" width="64" alt="Books"> | <img src="../../icons/PNG/Maple-Notebook.png" width="64" alt="Notebook"> | <img src="../../icons/PNG/Maple-Toolbox.png" width="64" alt="Toolbox"> | <img src="../../icons/PNG/Maple-Cabin.png" width="64" alt="Cabin"> |
 | --- | --- | --- | --- |
@@ -83,11 +83,11 @@ Think of the inventory in a pixel-art adventure. At a glance, the object should 
 
 ### Interface controls
 
-These 192 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px or a note at 32 px. Use the larger illustrations when you need more detail.
+These 198 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px or a note at 32 px. Use the larger illustrations when you need more detail.
 
 [Browse the controls](../../icons/gallery/interface-controls.md) · [Web setup](../../icons/web/) · [Full kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Controls only](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip)
 
-[Try the live picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) or use the offline kit. The picker covers all 1,534 icons. Search for `fa-brands fa-github` or `Maple-Evie.png` and copy the HTML, CSS classes, SVG or Obsidian embed. The controls keep their original names. For example, `mp-heart` is the small heart and `mp-art-heart` is the larger illustration.
+[Try the live picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) or use the offline kit. The picker covers all 1,540 icons. Search for `fa-brands fa-github` or `Maple-Evie.png` and copy the HTML, CSS classes, SVG or Obsidian embed. The controls keep their original names. For example, `mp-heart` is the small heart and `mp-art-heart` is the larger illustration.
 
 For one of the 1,173 loops, add `maple-motion.css` after `maple.css`, save the matching GIF in the kit’s `Motion` folder and add `mp-animate` to the icon. The stylesheet keeps the still for readers who prefer reduced motion.
 

@@ -16292,5 +16292,77 @@
     "category": "Interface controls",
     "motion": false,
     "size": 16
+  },
+  {
+    "name": "UiPanelRight",
+    "label": "Right panel",
+    "group": "OpenCode Desktop",
+    "slug": "panel-right",
+    "aliases": [
+      "sidebar-right"
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiPanelBottom",
+    "label": "Bottom panel",
+    "group": "OpenCode Desktop",
+    "slug": "panel-bottom",
+    "aliases": [
+      "bottom-dock"
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiNewSession",
+    "label": "New session",
+    "group": "OpenCode Desktop",
+    "slug": "new-session",
+    "aliases": [
+      "new-chat"
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiExtensions",
+    "label": "Extensions",
+    "group": "OpenCode Desktop",
+    "slug": "extensions",
+    "aliases": [
+      "puzzle-piece"
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiFileTree",
+    "label": "File tree",
+    "group": "OpenCode Desktop",
+    "slug": "file-tree",
+    "aliases": [
+      "folder-tree"
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
+  },
+  {
+    "name": "UiWorktree",
+    "label": "Worktree",
+    "group": "OpenCode Desktop",
+    "slug": "worktree",
+    "aliases": [
+      "branch-workspace"
+    ],
+    "category": "Interface controls",
+    "motion": false,
+    "size": 16
   }
 ]

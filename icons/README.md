@@ -8,11 +8,11 @@
 
 # Maplepreneur icons
 
-**1,534 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
+**1,540 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
 
 [Live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library) · [Watch the motion sampler](Motion/Maplepreneur-Icons-in-Motion.mp4) · [Preview sheets](#preview-sheets) · [File formats](#file-formats)
 
-[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 1,534-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
+[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 1,540-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 198 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
 
 Open the included `index.html` to search by filename, label or class. The offline picker includes all 20 categories and links to the 1,173 available GIFs.
 
@@ -53,7 +53,7 @@ Open the included `index.html` to search by filename, label or class. The offlin
 | <img src="PNG/Maple-GoogleMaps.png" alt="" width="32" height="32"> <img src="PNG/Maple-TaskList.png" alt="" width="32" height="32"> <img src="PNG/Maple-Kanban.png" alt="" width="32" height="32"> | **[Google and vault tools](gallery/google-and-vault-tools.md)** | 22 | 22 |
 | <img src="PNG/Maple-BrushTeeth.png" alt="" width="32" height="32"> <img src="PNG/Maple-DrinkWater.png" alt="" width="32" height="32"> <img src="PNG/Maple-RevealFile.png" alt="" width="32" height="32"> | **[Habits and file controls](gallery/habits-and-file-controls.md)** | 12 | — |
 | <img src="PNG/Maple-BarWifi4.png" alt="" width="32" height="32"> <img src="PNG/Maple-BarVolume3.png" alt="" width="32" height="32"> <img src="PNG/Maple-BarCharge6.png" alt="" width="32" height="32"> | **[Omarchy status icons](gallery/omarchy-status-icons.md)** | 122 | — |
-| <img src="PNG/Maple-UiHome.png" alt="" width="32" height="32"> <img src="PNG/Maple-UiSearch.png" alt="" width="32" height="32"> <img src="PNG/Maple-UiSave.png" alt="" width="32" height="32"> | **[Interface controls](gallery/interface-controls.md)** | 192 | — |
+| <img src="PNG/Maple-UiHome.png" alt="" width="32" height="32"> <img src="PNG/Maple-UiSearch.png" alt="" width="32" height="32"> <img src="PNG/Maple-UiSave.png" alt="" width="32" height="32"> | **[Interface controls](gallery/interface-controls.md)** | 198 | — |
 
 ## File formats
 
@@ -101,7 +101,7 @@ The original sheets group designs by the sets in which they first appeared. The 
 
 [Web source](Sheets/Maplepreneur-Icon-Sheet-56.png) · [Styles and templates](Sheets/Maplepreneur-Icon-Sheet-57.png) · [Server languages](Sheets/Maplepreneur-Icon-Sheet-58.png) · [Native code](Sheets/Maplepreneur-Icon-Sheet-59.png) · [Functional and scripting](Sheets/Maplepreneur-Icon-Sheet-60.png) · [Shell and bytecode](Sheets/Maplepreneur-Icon-Sheet-61.png) · [Data and notebooks](Sheets/Maplepreneur-Icon-Sheet-62.png) · [Databases and APIs](Sheets/Maplepreneur-Icon-Sheet-63.png) · [Writing and docs](Sheets/Maplepreneur-Icon-Sheet-64.png) · [Build tools](Sheets/Maplepreneur-Icon-Sheet-65.png) · [Package files](Sheets/Maplepreneur-Icon-Sheet-66.png) · [Cloud and containers](Sheets/Maplepreneur-Icon-Sheet-67.png) · [Repository settings](Sheets/Maplepreneur-Icon-Sheet-68.png) · [Tests and editors](Sheets/Maplepreneur-Icon-Sheet-69.png) · [AI and project files](Sheets/Maplepreneur-Icon-Sheet-70.png) · [Image and media files](Sheets/Maplepreneur-Icon-Sheet-71.png) · [More frameworks](Sheets/Maplepreneur-Icon-Sheet-72.png) · [Workspace files](Sheets/Maplepreneur-Icon-Sheet-73.png)
 
-[Support and planning](Sheets/Maplepreneur-Icon-Sheet-74.png)
+[Support and planning](Sheets/Maplepreneur-Icon-Sheet-74.png) · [OpenCode Desktop](Sheets/Maplepreneur-Icon-Sheet-75.png)
 
 ## Artwork and permissions
 

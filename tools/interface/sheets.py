@@ -1,4 +1,4 @@
-"""Draw three overview sheets from the 16 px sources and a local licensed font."""
+"""Draw interface overview sheets from the 16 px sources and a local licensed font."""
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 from functools import lru_cache
@@ -53,3 +53,19 @@ for n in range(3):
     label(left,1940,'@Maplepreneur',muted,29)
     label(right,1940,'16 × 16 px    /    SVG + PNG    /    CSS',muted,29,anchor='rm')
     sheet.save(args.output/f'Maplepreneur-Icon-Sheet-{19+n}.png',optimize=True)
+
+# Match the three-column contact sheets that follow the original control set.
+desktop = [entry for entry in items() if entry['group'] == 'OpenCode Desktop']
+rows = (len(desktop) + 2) // 3
+sheet = Image.new('RGB', (1320, 248 + 348 * rows), paper)
+d = ImageDraw.Draw(sheet)
+label(64, 52, 'MAPLEPRENEUR    /    ICON LIBRARY     +     75', palette[0], 22)
+label(62, 119, 'OpenCode Desktop', white, 52)
+label(1256, 121, f'{len(desktop)} controls   ·   16 × 16 px', muted, 22, anchor='rm')
+d.line((64, 180, 1256, 180), rule, 2)
+for pos, entry in enumerate(desktop):
+    x, y = 64 + (pos % 3) * 404, 212 + (pos // 3) * 348
+    d.rounded_rectangle((x, y, x + 384, y + 328), 14, '#2D2A2E')
+    paste(ICONS[entry['name']].image(), x + 96, y + 32, 192)
+    label(x + 192, y + 272, entry['label'], white, 30, anchor='mm')
+sheet.save(args.output/'Maplepreneur-Icon-Sheet-75.png', optimize=True)

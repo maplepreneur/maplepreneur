@@ -2,11 +2,11 @@
 
 # Interface controls
 
-These 192 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px or a note at 32 px. Use the larger illustrations when you need more detail.
+These 198 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px or a note at 32 px. Use the larger illustrations when you need more detail.
 
-[Download all 1,534 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 192 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS and SVG examples](https://github.com/maplepreneur/maplepreneur/tree/main/icons/web)
+[Download all 1,540 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 198 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS and SVG examples](https://github.com/maplepreneur/maplepreneur/tree/main/icons/web)
 
-[Navigation](#navigation) · [Common actions](#common-actions) · [Forms and selection](#forms-and-selection) · [Status and help](#status-and-help) · [Media controls](#media-controls) · [Dashboards and tools](#dashboards-and-tools) · [People and access](#people-and-access) · [Messages and activity](#messages-and-activity) · [Shopping and places](#shopping-and-places) · [Editing and files](#editing-and-files) · [Type and layout](#type-and-layout) · [Building and sharing](#building-and-sharing)
+[Navigation](#navigation) · [Common actions](#common-actions) · [Forms and selection](#forms-and-selection) · [Status and help](#status-and-help) · [Media controls](#media-controls) · [Dashboards and tools](#dashboards-and-tools) · [People and access](#people-and-access) · [Messages and activity](#messages-and-activity) · [Shopping and places](#shopping-and-places) · [Editing and files](#editing-and-files) · [Type and layout](#type-and-layout) · [Building and sharing](#building-and-sharing) · [OpenCode Desktop](#opencode-desktop)
 
 ## Navigation
 
@@ -281,6 +281,21 @@ These 192 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px 
 | [<img src="../PNG/Maple-UiQrCode.png" alt="" width="32" height="32">](../PNG/Maple-UiQrCode.png) | QR code | `mp mp-qrcode` | [PNG](../PNG/Maple-UiQrCode.png) · [SVG](../SVG/Maple-UiQrCode.svg) |
 | [<img src="../PNG/Maple-UiImage.png" alt="" width="32" height="32">](../PNG/Maple-UiImage.png) | Image | `mp mp-image` | [PNG](../PNG/Maple-UiImage.png) · [SVG](../SVG/Maple-UiImage.svg) |
 | [<img src="../PNG/Maple-UiCamera.png" alt="" width="32" height="32">](../PNG/Maple-UiCamera.png) | Camera | `mp mp-camera` | [PNG](../PNG/Maple-UiCamera.png) · [SVG](../SVG/Maple-UiCamera.svg) |
+
+[↑ Interface controls](#interface-controls)
+
+## OpenCode Desktop
+
+[Preview sheet](../Sheets/Maplepreneur-Icon-Sheet-75.png) · [Open in the picker](https://maplepreneur.github.io/maplepreneur/?group=opencode-desktop)
+
+| Preview | Control | CSS classes | Files |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-UiPanelRight.png" alt="" width="32" height="32">](../PNG/Maple-UiPanelRight.png) | Right panel | `mp mp-panel-right` | [PNG](../PNG/Maple-UiPanelRight.png) · [SVG](../SVG/Maple-UiPanelRight.svg) |
+| [<img src="../PNG/Maple-UiPanelBottom.png" alt="" width="32" height="32">](../PNG/Maple-UiPanelBottom.png) | Bottom panel | `mp mp-panel-bottom` | [PNG](../PNG/Maple-UiPanelBottom.png) · [SVG](../SVG/Maple-UiPanelBottom.svg) |
+| [<img src="../PNG/Maple-UiNewSession.png" alt="" width="32" height="32">](../PNG/Maple-UiNewSession.png) | New session | `mp mp-new-session` | [PNG](../PNG/Maple-UiNewSession.png) · [SVG](../SVG/Maple-UiNewSession.svg) |
+| [<img src="../PNG/Maple-UiExtensions.png" alt="" width="32" height="32">](../PNG/Maple-UiExtensions.png) | Extensions | `mp mp-extensions` | [PNG](../PNG/Maple-UiExtensions.png) · [SVG](../SVG/Maple-UiExtensions.svg) |
+| [<img src="../PNG/Maple-UiFileTree.png" alt="" width="32" height="32">](../PNG/Maple-UiFileTree.png) | File tree | `mp mp-file-tree` | [PNG](../PNG/Maple-UiFileTree.png) · [SVG](../SVG/Maple-UiFileTree.svg) |
+| [<img src="../PNG/Maple-UiWorktree.png" alt="" width="32" height="32">](../PNG/Maple-UiWorktree.png) | Worktree | `mp mp-worktree` | [PNG](../PNG/Maple-UiWorktree.png) · [SVG](../SVG/Maple-UiWorktree.svg) |
 
 [↑ Interface controls](#interface-controls)
 

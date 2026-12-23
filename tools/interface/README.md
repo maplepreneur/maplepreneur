@@ -1,6 +1,6 @@
 # Build the Maplepreneur web kit
 
-The [web kit](../../icons/web/) includes every entry in the [gallery](../../icons/). The 192 [interface controls](../../icons/gallery/interface-controls.md) also have drawing sources here. Run these commands from this directory in a full checkout with Python 3.11 or later and Pillow.
+The [web kit](../../icons/web/) includes every entry in the [gallery](../../icons/). The 198 [interface controls](../../icons/gallery/interface-controls.md) also have drawing sources here. Run these commands from this directory in a full checkout with Python 3.11 or later and Pillow.
 
 ```sh
 uv run --with pillow python build.py ./output --full
