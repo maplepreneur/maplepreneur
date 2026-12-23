@@ -48,7 +48,7 @@ git sparse-checkout set omarchy icons/SVG brand/lakeside
 
 ![Selected Wi-Fi, power, volume, Bluetooth, microphone and weather states](top-bar.png)
 
-The bar uses 122 small [status sprites](../icons/gallery/omarchy-status-icons.md) and 55 app images. Ten built-in widget sources retain their service IDs. Dedicated plugins handle the menu, workspace, monitor, network and agent views. The agents panel uses Omarchy’s installed usage updater. The tray distinguishes a ChatGPT item from a normal Chrome item.
+The bar uses 122 small [status sprites](../icons/gallery/omarchy-status-icons.md) and 56 app images. Ten built-in widget sources retain their service IDs. Dedicated plugins handle the menu, workspace, monitor, network and agent views. The agents panel uses Omarchy’s installed usage updater. The tray uses the launcher’s nested hexagons for Hex dictation and distinguishes a ChatGPT item from a normal Chrome item.
 
 If the [Windscribe plugin](https://github.com/maplepreneur/omarchy-windscribe) is installed and enabled, the Maplepreneur layout includes its status button. Its bar artwork loads from the theme. The VPN service, accounts and configuration are separate.
 
