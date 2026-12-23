@@ -2,7 +2,7 @@
 
 ![The lake, the cabin and the canoe at sunset](../brand/lakeside/maplepreneur-dusk.webp)
 
-[Watch the loop](../brand/lakeside/animation/Lakeside-Preview.gif) · [Desktop movie](../brand/lakeside/animation/Lakeside-Loop-3840x2160.mp4) · [Portrait movie](../brand/lakeside/animation/Lakeside-Loop-2160x3840.mp4) · [Icon gallery](../icons/) · [Restore](#restore)
+[Watch the loop](../brand/lakeside/animation/Lakeside-Preview.gif) · [Desktop movie](../brand/lakeside/animation/Lakeside-Loop-3840x2160.mp4) · [Portrait movie](../brand/lakeside/animation/Lakeside-Loop-2160x3840.mp4) · [Icon gallery](../icons/) · [Cursors](cursors/) · [Restore](#restore)
 
 A Monokai desktop with a maple leaf menu, pixel art in the launcher and top bar, and two silent 4K backgrounds. The landscape loop follows the Omarchy wallpaper engine. Portrait screens use a separate cabin crop. Both views follow the same pause state.
 
@@ -43,6 +43,10 @@ git sparse-checkout set omarchy icons/SVG brand/lakeside
 - The [icon map](icon-map.json) expands to 568 launcher aliases in `~/.config/omarchy/icons/maplepreneur/` and 1,399 desktop aliases in `~/.local/share/icons/Maplepreneur/` or the equivalent XDG data directory. This keeps the SVG artwork in one place in Git. The `hex` and `anomaly.hex` aliases use the [Hex dictation mark](../icons/SVG/Maple-Hex.svg). RubyMine’s local Toolbox name is discovered at runtime.
 - `~/.config/omarchy/hooks/theme-set.d/20-maplepreneur-icons` applies or restores the bar, wallpaper service and icon selections as the theme changes. A pre-existing custom wallpaper service is left in place.
 - The pre-install shell configuration, optional font backups and file inventory are stored per user under `~/.local/state/omarchy/maplepreneur-install/`. The current bar and icon choices are kept separately in `~/.local/state/omarchy/maplepreneur-icons/` while active. Neither folder belongs in Git.
+
+## Optional cursors
+
+[Maplepreneur Noir, Voxel North and Maplepreneur Dusk](cursors/) share the same click points and size settings. Run `python3 omarchy/cursors/install.py noir` from the repository root to install all three and select Noir. Use `maple-cursor voxel` for the notched arrow, `maple-cursor dusk` for the original coral pointer or `maple-cursor restore` to return to your previous cursor.
 
 ## The bar
 

@@ -1,0 +1,4 @@
+packs/*/cursors/* binary
+packs/*/hyprcursors/*.hlc binary
+maple-cursor text eol=lf
+21-maplepreneur-cursor text eol=lf

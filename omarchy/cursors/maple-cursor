@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+# Save the user's preference independently of the Omarchy theme and login session.
+set -euo pipefail
+state="$HOME/.local/state/omarchy/maplepreneur-cursor"
+current="$HOME/.local/state/omarchy/current/theme.name"
+icons="$HOME/.local/share/icons"
+legacy="$HOME/.icons/default"
+schema=org.gnome.desktop.interface
+mkdir -p "$state"
+exec 8>"$state/lock"
+flock 8
+
+ours() {
+    case "$1" in
+        Maplepreneur-Cursors|Voxel-North|Maplepreneur-Noir) return 0 ;;
+        *) return 1 ;;
+    esac
+}
+managed_link() {
+    [[ -L "$legacy" ]] || return 1
+    local dest
+    dest=$(readlink "$legacy")
+    [[ $dest == "$icons/"*/fallback ]] || return 1
+    dest=${dest#"$icons/"}
+    ours "${dest%/fallback}"
+}
+choice=Maplepreneur-Cursors
+if [[ -f $state/theme ]]; then choice=$(<"$state/theme"); fi
+case "${1:-status}" in
+    dusk) choice=Maplepreneur-Cursors ;;
+    voxel|voxel-north) choice=Voxel-North ;;
+    noir) choice=Maplepreneur-Noir ;;
+    restore) choice=off ;;
+    sync) ;;
+    status)
+        printf 'Saved  %s\nActive %s\n' "$choice" "$(gsettings get "$schema" cursor-theme)"
+        exit 0 ;;
+    *) echo 'Usage  maple-cursor [noir|voxel|dusk|restore|status]' >&2; exit 2 ;;
+esac
+if [[ $choice != off ]]; then
+    if ! ours "$choice" || [[ ! -s $icons/$choice/hyprcursors/left_ptr.hlc || ! -s $icons/$choice/cursors/left_ptr ]]; then
+        echo 'Missing cursor pack. Run the cursor installer again.' >&2
+        exit 1
+    fi
+fi
+if [[ $1 != sync ]]; then
+    printf '%s\n' "$choice" > "$state/theme.new"
+    mv -T "$state/theme.new" "$state/theme"
+fi
+
+live() {
+    if [[ -n ${HYPRLAND_INSTANCE_SIGNATURE:-} ]]; then
+        hyprctl setcursor "$1" "$(gsettings get "$schema" cursor-size)"
+    fi
+}
+gtk=$(gsettings get "$schema" cursor-theme)
+if [[ $choice != off && -f $current && $(<"$current") == maplepreneur ]]; then
+    if [[ ! -f $state/gtk ]]; then
+        systemctl --user show-environment | sed -n -E '/^(HYPR|X)CURSOR_THEME=/p' > "$state/environment"
+        printf '%s\n' "$gtk" > "$state/gtk"
+    fi
+    if managed_link || [[ ! -L $legacy && ! -e $legacy ]]; then
+        ln -sfnT "$icons/$choice/fallback" "$legacy"
+    fi
+    gsettings set "$schema" cursor-theme "$choice"
+    systemctl --user set-environment "XCURSOR_THEME=$choice" "HYPRCURSOR_THEME=$choice"
+    live "$choice"
+elif [[ -f $state/gtk ]]; then
+    if managed_link; then unlink "$legacy"; fi
+    if ours "${gtk//\'/}"; then
+        gsettings set "$schema" cursor-theme "$(<"$state/gtk")"
+    fi
+    for var in XCURSOR_THEME HYPRCURSOR_THEME; do
+        line=$(grep "^$var=" "$state/environment" || :)
+        if [[ -n $line ]] && ! ours "${line#*=}"; then
+            systemctl --user set-environment "$line"
+        else
+            systemctl --user unset-environment "$var"
+        fi
+    done
+    target=$(gsettings get "$schema" cursor-theme)
+    live "${target//\'/}"
+    rm -f -- "$state/gtk" "$state/environment"
+fi
