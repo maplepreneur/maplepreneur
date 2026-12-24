@@ -146,6 +146,8 @@ A full cycle takes 20 seconds. The video has 480 frames at 24 fps. The web panor
 
 ### Five seasons at the lake
 
+[Seasonal field guide](../seasons/Maplepreneur-Seasons.pdf) · [Social templates](../seasons/Social/)
+
 Use the [seasonal collection](../seasons/) for campaigns. Keep the dock and cabin in view and choose one accent to match the leaf. Christmas uses coral and gold lights, winter uses ice blue, spring uses lilac, summer uses green and autumn uses orange. Give profile photos a dark background and room for a circular crop. Use the [matching overlays](../seasons/Creator/) for video.
 
 ### Brief for another season
