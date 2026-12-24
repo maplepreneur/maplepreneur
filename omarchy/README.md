@@ -44,6 +44,17 @@ git sparse-checkout set omarchy icons/SVG brand/lakeside
 - `~/.config/omarchy/hooks/theme-set.d/20-maplepreneur-icons` applies or restores the bar, wallpaper service and icon selections as the theme changes. A pre-existing custom wallpaper service is left in place.
 - The pre-install shell configuration, optional font backups and file inventory are stored per user under `~/.local/state/omarchy/maplepreneur-install/`. The current bar and icon choices are kept separately in `~/.local/state/omarchy/maplepreneur-icons/` while active. Neither folder belongs in Git.
 
+## Seasonal artwork
+
+[The seasonal selector](seasons/) changes the menu leaf, desktop and portrait wallpaper, and both animation loops together. The original lakeside theme remains the default. Install the selector after the base theme, with [the seasonal artwork](../brand/seasons/) available in the checkout.
+
+```bash
+python3 omarchy/seasons/season.py install
+maplepreneur-season christmas
+```
+
+Choose `winter`, `spring`, `summer` or `autumn` for another look. `fall` also works. Use `maplepreneur-season original` to restore the lakeside artwork. All five seasons also appear in Omarchy’s wallpaper picker, `omarchy theme bg-switcher`. Omarchy remembers your choice when you leave Maplepreneur and return. Run `maplepreneur-season uninstall` before updating or removing the base theme.
+
 ## Optional cursors
 
 [Maplepreneur Noir, Voxel North and Maplepreneur Dusk](cursors/) share the same click points and size settings. Run `python3 omarchy/cursors/install.py noir` from the repository root to install all three and select Noir. Use `maple-cursor voxel` for the notched arrow, `maple-cursor dusk` for the original coral pointer or `maple-cursor restore` to return to your previous cursor.
@@ -96,6 +107,7 @@ From the repository root, run the installer smoke tests with Python and the stat
 
 ```bash
 python3 omarchy/tests/smoke.py
+python3 omarchy/tests/seasons.py
 node omarchy/tests/test-states.cjs omarchy/theme/bar
 (cd omarchy && sha256sum -c --quiet SHA256SUMS)
 ```
