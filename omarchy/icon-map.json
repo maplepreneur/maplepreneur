@@ -515,7 +515,6 @@
       "microsoft-outlook.svg"
     ],
     "Maple-Microphone": [
-      "superwhisper.svg",
       "voxtype.svg"
     ],
     "Maple-Mixer": [
@@ -711,6 +710,9 @@
       "subl.svg",
       "sublime-text.svg",
       "sublime_text.svg"
+    ],
+    "Maple-Superwhisper": [
+      "superwhisper.svg"
     ],
     "Maple-Sushi": [
       "rawmakase.svg"
@@ -2197,7 +2199,6 @@
       "scalable/mimetypes/message-rfc822.svg"
     ],
     "Maple-Microphone": [
-      "scalable/apps/superwhisper.svg",
       "scalable/apps/voxtype.svg",
       "scalable/places/audio-input-microphone-symbolic.svg",
       "scalable/places/audio-input-microphone.svg"
@@ -2431,6 +2432,9 @@
       "scalable/apps/subl.svg",
       "scalable/apps/sublime-text.svg",
       "scalable/apps/sublime_text.svg"
+    ],
+    "Maple-Superwhisper": [
+      "scalable/apps/superwhisper.svg"
     ],
     "Maple-Sushi": [
       "scalable/apps/rawmakase.svg"
