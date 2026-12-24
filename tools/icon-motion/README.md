@@ -1,6 +1,6 @@
 # Maplepreneur motion exports
 
-Rebuild the [1,173 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
+Rebuild the [1,222 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
 
 The 60 Git and coding loops include [Git operations](performers/git_ops.py), [reviews and Actions](performers/git_actions.py) and [the coding workbench](performers/git_work.py). Run `uv run tools/icon-motion/motion.py GitCherryPick GitJobPassed CodeDebug --formats site` to render three examples.
 
@@ -36,6 +36,14 @@ To rebuild the full library, allow about 5 GB of free space. The exporter proces
 
 ```sh
 uv run tools/icon-motion/motion.py --all --output "$HOME/Maplepreneur-Loops"
+```
+
+## Grok Bot workflows
+
+The [48 drawings](../../icons/gallery/code-and-ai.md#grok-bot-avatars) share a [32 × 32 renderer](performers/grok_lab.py). Use `GrokBotHandoff` for delegation, `GrokBotReview` for a code check or `GrokBotLatency` for response time. For the [Grok Build app](../../icons/PNG/Maple-GrokBuild.png), use `GrokBuild`. The 16 px Zen model badge stays still.
+
+```sh
+uv run tools/icon-motion/motion.py GrokBotHandoff GrokBotReview GrokBotLatency GrokBuild --formats site --output ./grok-loops
 ```
 
 ## Reactions and action poses

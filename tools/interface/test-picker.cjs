@@ -40,6 +40,10 @@ async function check(browser) {
     'Maple-UiZenBigPickle.png':'zen-big-pickle', 'mp-zen-claude-opus':'zen-claude-opus',
     'mp-sidebar-right':'panel-right', 'mp-bottom-dock':'panel-bottom', 'new session':'new-session',
     'fa-puzzle-piece':'extensions', 'Maple-UiFileTree.svg':'file-tree', 'mp-worktree':'worktree',
+    'Grok flower':'grok-bot-bloom', 'Grok delegation':'grok-bot-handoff',
+    'Grok Build':'grok-build', 'folded cube':'grok-build', 'Zen Grok Build':'zen-grok-build',
+    'Grok token budget':'grok-bot-budget', 'Grok A/B test':'grok-bot-experiment',
+    'fa-grok-bot-review':'grok-bot-review', 'Maple-GrokBotOrchestrator-Motion.gif':'grok-bot-orchestrator',
     'mp-jira':'jira', 'fa-brands fa-zendesk':'zendesk', 'Maple-Atlassian.png':'atlassian',
     '.tsx':'file-tsx', 'Gemfile':'file-gemfile', 'src/App.vue':'file-vue',
     'Dockerfile':'file-docker', 'foo.test.tsx':'file-test', '.gitignore':'file-git-ignore',
@@ -100,6 +104,17 @@ async function check(browser) {
   assert.equal(await search.inputValue(),'nyc');
   await page.click('#reset');
   assert.equal(await page.locator('.grid button:visible').count(),icons.length);
+
+  await page.goto(url+'?set=grok-workflows');
+  const grokTopics = ['Grok Bot avatars','Grok Bot teams','Grok Bot at work','Grok Bot optimization'];
+  const workflows = icons.filter(i=>grokTopics.includes(i.group));
+  assert.equal(workflows.length,48);
+  assert(workflows.every(i=>i.motion && i.size===32));
+  const visibleTiles = page.locator('.grid button:visible');
+  assert.deepEqual(await visibleTiles.evaluateAll(bs=>bs.map(b=>b.title)), workflows.map(i=>'mp-'+i.slug));
+  await page.click('[data-family="Grok Bot"]');
+  const grok = icons.filter(i=>/^(?:Grok|UiGoGrok|UiZenGrok)/.test(i.name));
+  assert.deepEqual(await visibleTiles.evaluateAll(bs=>bs.map(b=>b.title)), grok.map(i=>'mp-'+i.slug));
 
   await page.goto(url+'?group=opencode-desktop');
   assert.deepEqual(await page.locator('.grid button:visible').evaluateAll(bs=>bs.map(b=>b.title)),

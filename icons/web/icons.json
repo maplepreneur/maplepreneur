@@ -671,6 +671,16 @@
     "size": 32
   },
   {
+    "name": "GrokBuild",
+    "label": "Grok Build app",
+    "group": "AI assistants",
+    "slug": "grok-build",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "Kimi",
     "label": "Kimi AI",
     "group": "AI assistants",
@@ -891,6 +901,486 @@
     "label": "Grok Bot · Bug report",
     "group": "Grok Bot automation",
     "slug": "grok-bot-bug",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotOrbit",
+    "label": "Grok Bot · Orbit",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-orbit",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotPuff",
+    "label": "Grok Bot · Puff",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-puff",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTilt",
+    "label": "Grok Bot · Tilt",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-tilt",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSpark",
+    "label": "Grok Bot · Spark",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-spark",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotClover",
+    "label": "Grok Bot · Clover",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-clover",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotPebble",
+    "label": "Grok Bot · Pebble",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-pebble",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotBloom",
+    "label": "Grok Bot · Bloom",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-bloom",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotDroplet",
+    "label": "Grok Bot · Droplet",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-droplet",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotCapsule",
+    "label": "Grok Bot · Capsule",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-capsule",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotWedge",
+    "label": "Grok Bot · Wedge",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-wedge",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotGem",
+    "label": "Grok Bot · Gem",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-gem",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotNova",
+    "label": "Grok Bot · Nova",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-nova",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotHexagon",
+    "label": "Grok Bot · Hexagon",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-hexagon",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotFrost",
+    "label": "Grok Bot · Frost",
+    "group": "Grok Bot avatars",
+    "slug": "grok-bot-frost",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotDuo",
+    "label": "Grok Bot · Bot pair",
+    "group": "Grok Bot teams",
+    "slug": "grok-bot-duo",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTrio",
+    "label": "Grok Bot · Three bots",
+    "group": "Grok Bot teams",
+    "slug": "grok-bot-trio",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSwarm",
+    "label": "Grok Bot · Swarm",
+    "group": "Grok Bot teams",
+    "slug": "grok-bot-swarm",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotHuddle",
+    "label": "Grok Bot · Team huddle",
+    "group": "Grok Bot teams",
+    "slug": "grok-bot-huddle",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotHandoff",
+    "label": "Grok Bot · Task handoff",
+    "group": "Grok Bot teams",
+    "slug": "grok-bot-handoff",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotRelay",
+    "label": "Grok Bot · Relay",
+    "group": "Grok Bot teams",
+    "slug": "grok-bot-relay",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotDebate",
+    "label": "Grok Bot · Debate",
+    "group": "Grok Bot teams",
+    "slug": "grok-bot-debate",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotConsensus",
+    "label": "Grok Bot · Consensus",
+    "group": "Grok Bot teams",
+    "slug": "grok-bot-consensus",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotOrchestrator",
+    "label": "Grok Bot · Orchestrator",
+    "group": "Grok Bot teams",
+    "slug": "grok-bot-orchestrator",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotPairing",
+    "label": "Grok Bot · Pair programming",
+    "group": "Grok Bot teams",
+    "slug": "grok-bot-pairing",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotPrompt",
+    "label": "Grok Bot · Prompt editor",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-prompt",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotResearch",
+    "label": "Grok Bot · Reading sources",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-research",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotNotebook",
+    "label": "Grok Bot · Taking notes",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-notebook",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotPlanner",
+    "label": "Grok Bot · Planning board",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-planner",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotAnalyst",
+    "label": "Grok Bot · Data analysis",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-analyst",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotSorter",
+    "label": "Grok Bot · Sorting files",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-sorter",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTranslate",
+    "label": "Grok Bot · Translation",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-translate",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTranscribe",
+    "label": "Grok Bot · Transcription",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-transcribe",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotIllustrate",
+    "label": "Grok Bot · Illustration",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-illustrate",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTerminal",
+    "label": "Grok Bot · Terminal",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-terminal",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotConnect",
+    "label": "Grok Bot · Tool calls",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-connect",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotReview",
+    "label": "Grok Bot · Code review",
+    "group": "Grok Bot at work",
+    "slug": "grok-bot-review",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotTune",
+    "label": "Grok Bot · Fine-tuning",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-tune",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotBenchmark",
+    "label": "Grok Bot · Benchmark",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-benchmark",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotLatency",
+    "label": "Grok Bot · Latency",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-latency",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotBudget",
+    "label": "Grok Bot · Token budget",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-budget",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotContext",
+    "label": "Grok Bot · Context window",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-context",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotMemory",
+    "label": "Grok Bot · Memory",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-memory",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotCache",
+    "label": "Grok Bot · Cache hit",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-cache",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotExperiment",
+    "label": "Grok Bot · A/B test",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-experiment",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotParallel",
+    "label": "Grok Bot · Parallel runs",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-parallel",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotRetry",
+    "label": "Grok Bot · Retry loop",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-retry",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotEval",
+    "label": "Grok Bot · Evaluation",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-eval",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotDistill",
+    "label": "Grok Bot · Summarize",
+    "group": "Grok Bot optimization",
+    "slug": "grok-bot-distill",
     "aliases": [],
     "category": "Code and AI",
     "motion": true,

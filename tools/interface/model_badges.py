@@ -729,7 +729,40 @@ class KimiFace(Icon):
         return image
 
 
+class BuildCube(Icon):
+    """Grok Build has its own folded cube, separate from the Grok chat mark."""
+    def image(self):
+        from PIL import Image, ImageColor
+        rows = [
+            '......kk......',
+            '....kkhlkk....',
+            '..kkhlvvvlkk..',
+            'kkhlvvvvvvvlkk',
+            'klwwwwwwwwwwck',
+            'kpllhwwwwwwtck',
+            'kpsslvhwwwtdck',
+            'kpsssskwwtddck',
+            'kpsssskwtdddck',
+            'kpsssskwddddck',
+            'kkvssskcdddtkk',
+            '..kkvskcdtkk..',
+            '....kkctkk....',
+            '......kk......',
+        ]
+        inks = dict(k='1B1524', h='FFF7D9', l='D7CCFF', v='8475D1', w='FCFCFA',
+                    c='78DCE8', p='AB9DF2', s='393150', t='3688A3', d='221D34')
+        image = Image.new('RGBA', (16, 16))
+        for y, row in enumerate(rows, 1):
+            for x, key in enumerate(row, 1):
+                if key != '.':
+                    image.putpixel((x, y), ImageColor.getrgb('#' + inks[key]) + (255,))
+        return image
+
+
 def draw_badge(stem, family, detail):
+    if stem == "UiZenGrokBuild":
+        BuildCube(stem)
+        return
     if family == "kimi" and detail in KIMI_FACES:
         KimiFace(stem, detail)
         return

@@ -468,7 +468,58 @@ const emojiKey = value => value.replace(/[\uFE0E\uFE0F]/g, '');
 const emojiIndex = new Map(icons.filter(item => item.emoji).map(item => [emojiKey(item.emoji),item.name]));
 const normalize = str => str.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const gitTopics = new Set(['Git essentials','Git history and remotes','Code collaboration','GitHub Actions','Coding workbench']);
+const grokTopics = new Set(['Grok Bot avatars','Grok Bot teams','Grok Bot at work','Grok Bot optimization']);
 const synonyms = {
+  GrokBuild:'folded cube xai coding agent app',
+  UiZenGrokBuild:'folded cube xai zen model badge',
+  GrokBotOrbit:'round circle white default profile',
+  GrokBotPuff:'cloud teal fluffy',
+  GrokBotTilt:'square coral diamond',
+  GrokBotSpark:'four point star yellow sparkle',
+  GrokBotClover:'four petals green',
+  GrokBotPebble:'stone brown bean',
+  GrokBotBloom:'white flower six petals default',
+  GrokBotDroplet:'blue water drop',
+  GrokBotCapsule:'pink pill oval',
+  GrokBotWedge:'triangle orange',
+  GrokBotGem:'purple pentagon',
+  GrokBotNova:'burst sun red',
+  GrokBotHexagon:'yellow honeycomb',
+  GrokBotFrost:'snowflake winter ice',
+  GrokBotDuo:'two bots pair copilots team',
+  GrokBotTrio:'group team agents trio',
+  GrokBotSwarm:'four parallel multi agent group',
+  GrokBotHuddle:'planning standup meeting',
+  GrokBotHandoff:'delegation pass message envelope',
+  GrokBotRelay:'workflow pipeline sequence baton',
+  GrokBotDebate:'chat conversation compare answers',
+  GrokBotConsensus:'voting agreement validation team',
+  GrokBotOrchestrator:'delegate lead assign coordinator routing',
+  GrokBotPairing:'coding collaboration laptop',
+  GrokBotPrompt:'instructions edit rewrite',
+  GrokBotResearch:'read open book sources',
+  GrokBotNotebook:'capture journal knowledge',
+  GrokBotPlanner:'kanban project management',
+  GrokBotAnalyst:'analytics metrics bars graph',
+  GrokBotSorter:'documents organize folder',
+  GrokBotTranslate:'languages multilingual',
+  GrokBotTranscribe:'audio waveform dictation',
+  GrokBotIllustrate:'design art draw paint palette',
+  GrokBotTerminal:'shell coding cli command',
+  GrokBotConnect:'plugin connector integration API',
+  GrokBotReview:'pull request diff check',
+  GrokBotTune:'adjust sliders settings parameters optimization',
+  GrokBotBenchmark:'performance gauge speed optimization',
+  GrokBotLatency:'time timer stopwatch response speed',
+  GrokBotBudget:'cost price coins savings',
+  GrokBotContext:'tokens text length expand',
+  GrokBotMemory:'chip recall memory storage',
+  GrokBotCache:'fast database speed storage',
+  GrokBotExperiment:'experiments comparison variants',
+  GrokBotParallel:'concurrent parallelism batches',
+  GrokBotRetry:'iteration rerun cycle fallback',
+  GrokBotEval:'quality target accuracy score',
+  GrokBotDistill:'compress reduce funnel summary',
   OneSec:'hold on wait a second raised finger interruption pause',
   Git:'source control vcs version control',
   GitRepository:'repo origin remote source control',
@@ -546,6 +597,10 @@ for (const item of icons) {
   button.append(item.label);
   const keys = [item.slug, ...item.aliases];
   const tags = [synonyms[item.name] || ''];
+  if (grokTopics.has(item.group)) tags.push('grok bots xai workflows studio');
+  if (item.group==='Grok Bot teams') tags.push('groups collaboration multi agent multiagent teamwork');
+  if (item.group==='Grok Bot at work') tags.push('working tasks');
+  if (item.group==='Grok Bot optimization') tags.push('optimisation optimize optimise optimizing optimising performance tuning');
   if (item.group==='New York') tags.push('nyc');
   if (gitTopics.has(item.group)) tags.push('git programming developer coding');
   if (item.group==='GitHub Actions') tags.push('ci cd cicd github actions continuous integration delivery automation pipeline');
@@ -647,7 +702,8 @@ function inSet({group,name,category,emoji}, key) {
     case 'Claude Code': return name.startsWith('ClaudeCode');
     case 'Evie': return name.startsWith(key);
     case 'Kimi': return name.startsWith('Kimi') || name.startsWith('UiGoKimi');
-    case 'Grok Bot': return name.startsWith('GrokBot') || name==='Grok';
+    case 'Grok workflows': return grokTopics.has(group);
+    case 'Grok Bot': return name.startsWith('GrokBot') || ['Grok','GrokBuild','UiGoGrok47','UiZenGrokBuild'].includes(name);
     case 'Dot': return /^Dot(?:s$|[A-Z])/.test(name);
     case 'Canada': return /Canada|Canadian|Toronto|Quebec|Ottawa|Montreal|MapleLeaf|TimHortons|TimsCup/.test(name)
       || group.endsWith(' in Canada') || ['Québec and Ottawa','Toronto','Toronto teams','Canadian trees'].includes(group);
@@ -664,7 +720,7 @@ function inSet({group,name,category,emoji}, key) {
     default: return group === key || group.startsWith(key + ' ');
   }
 }
-const families = ['Code files','Git','GitHub Actions','Coding workbench','Web controls','New York','Character portraits','Evie','Claude Code','Kimi','Grok Bot','Dot',
+const families = ['Code files','Git','GitHub Actions','Coding workbench','Web controls','New York','Character portraits','Evie','Claude Code','Kimi','Grok Bot','Grok workflows','Dot',
   'Food emoji','Coffee','Proton','Developer tools','Brands and gaming','Adventure','Lakeside arcade','Reactions','Hobbies','Drinks',
   'Membase','Voxel North','Team gear','Soccer','Canada','Herdr','Tailscale','Interface'];
 const collections = new Map();

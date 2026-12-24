@@ -65,6 +65,7 @@
   .mp.mp-gemini.mp-animate, .mp.fa-gemini.mp-animate { background-image: url("../Motion/Maple-Gemini-Motion.gif"); }
   .mp.mp-grok.mp-animate, .mp.fa-grok.mp-animate { background-image: url("../Motion/Maple-Grok-Motion.gif"); }
   .mp.mp-grok-bot.mp-animate, .mp.fa-grok-bot.mp-animate, .mp.mp-grokbot.mp-animate, .mp.fa-grokbot.mp-animate { background-image: url("../Motion/Maple-GrokBot-Motion.gif"); }
+  .mp.mp-grok-build.mp-animate, .mp.fa-grok-build.mp-animate { background-image: url("../Motion/Maple-GrokBuild-Motion.gif"); }
   .mp.mp-kimi.mp-animate, .mp.fa-kimi.mp-animate, .mp.mp-kimi-ai.mp-animate, .mp.fa-kimi-ai.mp-animate { background-image: url("../Motion/Maple-Kimi-Motion.gif"); }
   .mp.mp-moonshot.mp-animate, .mp.fa-moonshot.mp-animate, .mp.mp-moonshot-ai.mp-animate, .mp.fa-moonshot-ai.mp-animate { background-image: url("../Motion/Maple-Moonshot-Motion.gif"); }
   .mp.mp-grok-bot-morning.mp-animate, .mp.fa-grok-bot-morning.mp-animate { background-image: url("../Motion/Maple-GrokBotMorning-Motion.gif"); }
@@ -87,6 +88,54 @@
   .mp.mp-grok-bot-travel.mp-animate, .mp.fa-grok-bot-travel.mp-animate { background-image: url("../Motion/Maple-GrokBotTravel-Motion.gif"); }
   .mp.mp-grok-bot-success.mp-animate, .mp.fa-grok-bot-success.mp-animate { background-image: url("../Motion/Maple-GrokBotSuccess-Motion.gif"); }
   .mp.mp-grok-bot-bug.mp-animate, .mp.fa-grok-bot-bug.mp-animate { background-image: url("../Motion/Maple-GrokBotBug-Motion.gif"); }
+  .mp.mp-grok-bot-orbit.mp-animate, .mp.fa-grok-bot-orbit.mp-animate { background-image: url("../Motion/Maple-GrokBotOrbit-Motion.gif"); }
+  .mp.mp-grok-bot-puff.mp-animate, .mp.fa-grok-bot-puff.mp-animate { background-image: url("../Motion/Maple-GrokBotPuff-Motion.gif"); }
+  .mp.mp-grok-bot-tilt.mp-animate, .mp.fa-grok-bot-tilt.mp-animate { background-image: url("../Motion/Maple-GrokBotTilt-Motion.gif"); }
+  .mp.mp-grok-bot-spark.mp-animate, .mp.fa-grok-bot-spark.mp-animate { background-image: url("../Motion/Maple-GrokBotSpark-Motion.gif"); }
+  .mp.mp-grok-bot-clover.mp-animate, .mp.fa-grok-bot-clover.mp-animate { background-image: url("../Motion/Maple-GrokBotClover-Motion.gif"); }
+  .mp.mp-grok-bot-pebble.mp-animate, .mp.fa-grok-bot-pebble.mp-animate { background-image: url("../Motion/Maple-GrokBotPebble-Motion.gif"); }
+  .mp.mp-grok-bot-bloom.mp-animate, .mp.fa-grok-bot-bloom.mp-animate { background-image: url("../Motion/Maple-GrokBotBloom-Motion.gif"); }
+  .mp.mp-grok-bot-droplet.mp-animate, .mp.fa-grok-bot-droplet.mp-animate { background-image: url("../Motion/Maple-GrokBotDroplet-Motion.gif"); }
+  .mp.mp-grok-bot-capsule.mp-animate, .mp.fa-grok-bot-capsule.mp-animate { background-image: url("../Motion/Maple-GrokBotCapsule-Motion.gif"); }
+  .mp.mp-grok-bot-wedge.mp-animate, .mp.fa-grok-bot-wedge.mp-animate { background-image: url("../Motion/Maple-GrokBotWedge-Motion.gif"); }
+  .mp.mp-grok-bot-gem.mp-animate, .mp.fa-grok-bot-gem.mp-animate { background-image: url("../Motion/Maple-GrokBotGem-Motion.gif"); }
+  .mp.mp-grok-bot-nova.mp-animate, .mp.fa-grok-bot-nova.mp-animate { background-image: url("../Motion/Maple-GrokBotNova-Motion.gif"); }
+  .mp.mp-grok-bot-hexagon.mp-animate, .mp.fa-grok-bot-hexagon.mp-animate { background-image: url("../Motion/Maple-GrokBotHexagon-Motion.gif"); }
+  .mp.mp-grok-bot-frost.mp-animate, .mp.fa-grok-bot-frost.mp-animate { background-image: url("../Motion/Maple-GrokBotFrost-Motion.gif"); }
+  .mp.mp-grok-bot-duo.mp-animate, .mp.fa-grok-bot-duo.mp-animate { background-image: url("../Motion/Maple-GrokBotDuo-Motion.gif"); }
+  .mp.mp-grok-bot-trio.mp-animate, .mp.fa-grok-bot-trio.mp-animate { background-image: url("../Motion/Maple-GrokBotTrio-Motion.gif"); }
+  .mp.mp-grok-bot-swarm.mp-animate, .mp.fa-grok-bot-swarm.mp-animate { background-image: url("../Motion/Maple-GrokBotSwarm-Motion.gif"); }
+  .mp.mp-grok-bot-huddle.mp-animate, .mp.fa-grok-bot-huddle.mp-animate { background-image: url("../Motion/Maple-GrokBotHuddle-Motion.gif"); }
+  .mp.mp-grok-bot-handoff.mp-animate, .mp.fa-grok-bot-handoff.mp-animate { background-image: url("../Motion/Maple-GrokBotHandoff-Motion.gif"); }
+  .mp.mp-grok-bot-relay.mp-animate, .mp.fa-grok-bot-relay.mp-animate { background-image: url("../Motion/Maple-GrokBotRelay-Motion.gif"); }
+  .mp.mp-grok-bot-debate.mp-animate, .mp.fa-grok-bot-debate.mp-animate { background-image: url("../Motion/Maple-GrokBotDebate-Motion.gif"); }
+  .mp.mp-grok-bot-consensus.mp-animate, .mp.fa-grok-bot-consensus.mp-animate { background-image: url("../Motion/Maple-GrokBotConsensus-Motion.gif"); }
+  .mp.mp-grok-bot-orchestrator.mp-animate, .mp.fa-grok-bot-orchestrator.mp-animate { background-image: url("../Motion/Maple-GrokBotOrchestrator-Motion.gif"); }
+  .mp.mp-grok-bot-pairing.mp-animate, .mp.fa-grok-bot-pairing.mp-animate { background-image: url("../Motion/Maple-GrokBotPairing-Motion.gif"); }
+  .mp.mp-grok-bot-prompt.mp-animate, .mp.fa-grok-bot-prompt.mp-animate { background-image: url("../Motion/Maple-GrokBotPrompt-Motion.gif"); }
+  .mp.mp-grok-bot-research.mp-animate, .mp.fa-grok-bot-research.mp-animate { background-image: url("../Motion/Maple-GrokBotResearch-Motion.gif"); }
+  .mp.mp-grok-bot-notebook.mp-animate, .mp.fa-grok-bot-notebook.mp-animate { background-image: url("../Motion/Maple-GrokBotNotebook-Motion.gif"); }
+  .mp.mp-grok-bot-planner.mp-animate, .mp.fa-grok-bot-planner.mp-animate { background-image: url("../Motion/Maple-GrokBotPlanner-Motion.gif"); }
+  .mp.mp-grok-bot-analyst.mp-animate, .mp.fa-grok-bot-analyst.mp-animate { background-image: url("../Motion/Maple-GrokBotAnalyst-Motion.gif"); }
+  .mp.mp-grok-bot-sorter.mp-animate, .mp.fa-grok-bot-sorter.mp-animate { background-image: url("../Motion/Maple-GrokBotSorter-Motion.gif"); }
+  .mp.mp-grok-bot-translate.mp-animate, .mp.fa-grok-bot-translate.mp-animate { background-image: url("../Motion/Maple-GrokBotTranslate-Motion.gif"); }
+  .mp.mp-grok-bot-transcribe.mp-animate, .mp.fa-grok-bot-transcribe.mp-animate { background-image: url("../Motion/Maple-GrokBotTranscribe-Motion.gif"); }
+  .mp.mp-grok-bot-illustrate.mp-animate, .mp.fa-grok-bot-illustrate.mp-animate { background-image: url("../Motion/Maple-GrokBotIllustrate-Motion.gif"); }
+  .mp.mp-grok-bot-terminal.mp-animate, .mp.fa-grok-bot-terminal.mp-animate { background-image: url("../Motion/Maple-GrokBotTerminal-Motion.gif"); }
+  .mp.mp-grok-bot-connect.mp-animate, .mp.fa-grok-bot-connect.mp-animate { background-image: url("../Motion/Maple-GrokBotConnect-Motion.gif"); }
+  .mp.mp-grok-bot-review.mp-animate, .mp.fa-grok-bot-review.mp-animate { background-image: url("../Motion/Maple-GrokBotReview-Motion.gif"); }
+  .mp.mp-grok-bot-tune.mp-animate, .mp.fa-grok-bot-tune.mp-animate { background-image: url("../Motion/Maple-GrokBotTune-Motion.gif"); }
+  .mp.mp-grok-bot-benchmark.mp-animate, .mp.fa-grok-bot-benchmark.mp-animate { background-image: url("../Motion/Maple-GrokBotBenchmark-Motion.gif"); }
+  .mp.mp-grok-bot-latency.mp-animate, .mp.fa-grok-bot-latency.mp-animate { background-image: url("../Motion/Maple-GrokBotLatency-Motion.gif"); }
+  .mp.mp-grok-bot-budget.mp-animate, .mp.fa-grok-bot-budget.mp-animate { background-image: url("../Motion/Maple-GrokBotBudget-Motion.gif"); }
+  .mp.mp-grok-bot-context.mp-animate, .mp.fa-grok-bot-context.mp-animate { background-image: url("../Motion/Maple-GrokBotContext-Motion.gif"); }
+  .mp.mp-grok-bot-memory.mp-animate, .mp.fa-grok-bot-memory.mp-animate { background-image: url("../Motion/Maple-GrokBotMemory-Motion.gif"); }
+  .mp.mp-grok-bot-cache.mp-animate, .mp.fa-grok-bot-cache.mp-animate { background-image: url("../Motion/Maple-GrokBotCache-Motion.gif"); }
+  .mp.mp-grok-bot-experiment.mp-animate, .mp.fa-grok-bot-experiment.mp-animate { background-image: url("../Motion/Maple-GrokBotExperiment-Motion.gif"); }
+  .mp.mp-grok-bot-parallel.mp-animate, .mp.fa-grok-bot-parallel.mp-animate { background-image: url("../Motion/Maple-GrokBotParallel-Motion.gif"); }
+  .mp.mp-grok-bot-retry.mp-animate, .mp.fa-grok-bot-retry.mp-animate { background-image: url("../Motion/Maple-GrokBotRetry-Motion.gif"); }
+  .mp.mp-grok-bot-eval.mp-animate, .mp.fa-grok-bot-eval.mp-animate { background-image: url("../Motion/Maple-GrokBotEval-Motion.gif"); }
+  .mp.mp-grok-bot-distill.mp-animate, .mp.fa-grok-bot-distill.mp-animate { background-image: url("../Motion/Maple-GrokBotDistill-Motion.gif"); }
   .mp.mp-kimi-ai-mark.mp-animate, .mp.fa-kimi-ai-mark.mp-animate, .mp.mp-kimi-logo.mp-animate, .mp.fa-kimi-logo.mp-animate { background-image: url("../Motion/Maple-KimiAI-Motion.gif"); }
   .mp.mp-kimi-code.mp-animate, .mp.fa-kimi-code.mp-animate { background-image: url("../Motion/Maple-KimiCode-Motion.gif"); }
   .mp.mp-kimi-research.mp-animate, .mp.fa-kimi-research.mp-animate, .mp.mp-kimi-deep-research.mp-animate, .mp.fa-kimi-deep-research.mp-animate { background-image: url("../Motion/Maple-KimiResearch-Motion.gif"); }
