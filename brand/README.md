@@ -10,6 +10,7 @@
 | A website or app | [1,700 icons with CSS, SVG and an offline picker](../icons/web/) · [292 interface controls](../icons/gallery/interface-controls.md) |
 | A profile | [GitHub banner](profile.png), [vector layout](profile.svg) and [unlettered X header](lakeside/Lakeside-X-Header-1500x500.png) |
 | A background | [Lakeside artwork](lakeside/), with stills and 20-second loops in both screen orientations |
+| A change of season | [Five lake scenes](seasons/) with 4K stills, animated wallpapers, profiles and [video overlays](seasons/Creator/) |
 | A post, stream or video | [Creator kit](creator/), [examples](examples/) and [animation exporter](../tools/icon-motion/) |
 | An Obsidian site | [Publish stylesheet](website/publish.css) and the [live guide](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide) |
 

@@ -144,6 +144,10 @@ Frame the near shore with dark branches. Place the canoe, dock and cabin in the 
 
 A full cycle takes 20 seconds. The video has 480 frames at 24 fps. The web panorama has 240 frames at 12 fps. End one frame before the first pose repeats. Watch twice, checking the water between the dock posts. Use a still poster for reduced motion and keep the soundtrack separate.
 
+### Five seasons at the lake
+
+Use the [seasonal collection](../seasons/) for campaigns. Keep the dock and cabin in view and choose one accent to match the leaf. Christmas uses coral and gold lights, winter uses ice blue, spring uses lilac, summer uses green and autumn uses orange. Give profile photos a dark background and room for a circular crop. Use the [matching overlays](../seasons/Creator/) for video.
+
 ### Brief for another season
 
 > Paint a wide 3:1 pixel-art scene for Maplepreneur on a Canadian lake after the first snowfall. Leave the left 40% in quiet plum shadow. Place a small timber cabin on the right, with gold windows and a red canoe pulled up on shore. Layer distant violet mountains, a coral dusk sky and broken horizontal reflections. Frame the upper edge with a few maple leaves. Use deliberate stepped clusters, gentle atmospheric depth and a still viewpoint. Leave out text, logos, people and lens effects.

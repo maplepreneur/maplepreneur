@@ -28,6 +28,8 @@ I logged 30,446 tool calls over a week and estimated a 9.3% drop in token use. I
 
 ## <img src="icons/PNG/Maple-Omarchy.png" width="32" alt=""> The cabin on my desktop
 
+[See the cabin change through five seasons](brand/seasons/), from the first blossoms to Christmas lights.
+
 The sunset above follows me from my notes to my Linux desktop. Smoke drifts from the chimney, the canoe rocks on the water, and the maple leaf opens the Omarchy menu.
 
 <p>

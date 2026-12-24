@@ -4,6 +4,8 @@
 
 ![Starting Soon scene with the lakeside cabin](Stream%20Scenes/01%20-%20Starting%20Soon.png)
 
+[Seasonal video kits](../seasons/Creator/) cover Christmas, winter, spring, summer and autumn, with a matching leaf, thumbnail, stream overlays, silent loops and lower thirds.
+
 ## Build a scene
 
 1. Start with a **1920 × 1080** canvas. Add a [stream scene](Stream%20Scenes/) or a [4K lakeside loop](../lakeside/animation/Lakeside-Loop-3840x2160.mp4) as a looping media source.
