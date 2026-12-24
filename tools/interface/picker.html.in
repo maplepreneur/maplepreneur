@@ -498,6 +498,10 @@ const synonyms = {
   GrokBotMembaseCare:'coral pink red heart customer service help desk support headset care',
   GrokBotClientDesk:'orange triangle tie vn client desk briefcase communication accounts',
   GrokBotChiefOfStaff:'coordinator delegate leader team lead manager white pearl sphere round orb eyes blink',
+  GrokBotCanoe:'cottage red canoe paddling teamwork team collaboration paddle pals outdoors Canada',
+  GrokBotBugFishing:'catch debugging hook code rod fix troubleshooting fish',
+  GrokBotMarshmallow:"campfire smores s'mores toasted camping fire break cabin snack",
+  GrokBotMapleCup:'1700 1,700 milestone champion victory trophy gold maple leaf chief of staff confetti celebration win achievement',
   GrokBotDuo:'two bots pair copilots team',
   GrokBotTrio:'group team agents trio',
   GrokBotSwarm:'four parallel multi agent group',
@@ -610,6 +614,7 @@ for (const item of icons) {
   const keys = [item.slug, ...item.aliases];
   const tags = [synonyms[item.name] || ''];
   if (grokTopics.has(item.group)) tags.push('grok bots xai workflows', item.group==='Grok Bot roles' ? 'avatar portrait' : 'studio');
+  if (item.group==='Grok Bot at the lake') tags.push('grok bots xai lakeside hobbies');
   if (item.group==='Grok Bot teams') tags.push('groups collaboration multi agent multiagent teamwork');
   if (item.group==='Grok Bot at work') tags.push('working tasks');
   if (item.group==='Grok Bot optimization') tags.push('optimisation optimize optimise optimizing optimising performance tuning');
@@ -720,7 +725,7 @@ function inSet({group,name,category,emoji}, key) {
     case 'Canada': return /Canada|Canadian|Toronto|Quebec|Ottawa|Montreal|MapleLeaf|TimHortons|TimsCup/.test(name)
       || group.endsWith(' in Canada') || ['Québec and Ottawa','Toronto','Toronto teams','Canadian trees'].includes(group);
     case 'Reactions': return group.endsWith(' reactions');
-    case 'Hobbies': return group.endsWith(' hobbies');
+    case 'Hobbies': return group.endsWith(' hobbies') || group==='Grok Bot at the lake';
     case 'Drinks': return group==='Drinks' || group.endsWith(' drinks') || /Beer|Wine|Coffee|BubbleTea|Starbucks|TimsCup/.test(name);
     case 'Membase': return name.startsWith('Membase') || group===key || name==='GrokBotMembaseCare';
     case 'Voxel North': return name.startsWith('VoxelNorth') || group===key || name==='GrokBotVoxelStudio' || name==='GrokBotClientDesk';

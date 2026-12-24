@@ -1167,6 +1167,46 @@
     "size": 32
   },
   {
+    "name": "GrokBotCanoe",
+    "label": "Grok Bot · Canoe crew",
+    "group": "Grok Bot at the lake",
+    "slug": "grok-bot-canoe",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotBugFishing",
+    "label": "Grok Bot · Bug fishing",
+    "group": "Grok Bot at the lake",
+    "slug": "grok-bot-bug-fishing",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotMarshmallow",
+    "label": "Grok Bot · Marshmallow roast",
+    "group": "Grok Bot at the lake",
+    "slug": "grok-bot-marshmallow",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotMapleCup",
+    "label": "Grok Bot · Maple Cup",
+    "group": "Grok Bot at the lake",
+    "slug": "grok-bot-maple-cup",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "GrokBotDuo",
     "label": "Grok Bot · Bot pair",
     "group": "Grok Bot teams",

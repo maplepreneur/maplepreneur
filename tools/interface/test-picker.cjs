@@ -49,6 +49,9 @@ async function check(browser) {
     'Grok white sphere':'grok-bot-chief-of-staff',
     'Chief of Staff':'grok-bot-chief-of-staff', 'Grok team lead':'grok-bot-chief-of-staff',
     'VN Client Desk':'grok-bot-client-desk', 'Grok headset':'grok-bot-membase-care',
+    'paddle pals':'grok-bot-canoe', 'Grok debugging':'grok-bot-bug-fishing',
+    'Grok s’mores':'grok-bot-marshmallow', '1700':'grok-bot-maple-cup',
+    '1,700':'grok-bot-maple-cup', 'fa-grok-bot-maple-cup':'grok-bot-maple-cup',
     'Grok flower':'grok-bot-bloom', 'Grok delegation':'grok-bot-handoff',
     'Grok Build':'grok-build', 'folded cube':'grok-build', 'Zen Grok Build':'zen-grok-build',
     'Grok token budget':'grok-bot-budget', 'Grok A/B test':'grok-bot-experiment',
@@ -135,6 +138,15 @@ async function check(browser) {
     const tiles = await visibleTiles.evaluateAll(bs=>bs.map(b=>b.title));
     assert.deepEqual(tiles.filter(t=>t.startsWith('mp-grok-bot-')), projectRoles.map(i=>'mp-'+i.slug));
   }
+
+  await page.goto(url+'?group=grok-bot-at-the-lake');
+  const lake = icons.filter(i=>i.group==='Grok Bot at the lake');
+  assert.equal(lake.length,4);
+  assert(lake.every(i=>i.category==='Code and AI' && i.motion && i.size===32));
+  assert.deepEqual(await visibleTiles.evaluateAll(bs=>bs.map(b=>b.title)), lake.map(i=>'mp-'+i.slug));
+  await page.click('[data-family="Hobbies"]');
+  const hobbies = await visibleTiles.evaluateAll(bs=>bs.map(b=>b.title));
+  assert(lake.every(i=>hobbies.includes('mp-'+i.slug)));
 
   await page.goto(url+'?group=superwhisper');
   const dictation = icons.filter(i=>i.group==='Superwhisper');

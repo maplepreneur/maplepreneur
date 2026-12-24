@@ -2,7 +2,7 @@
 import numpy as np
 from . import arcade, business, evie_faces, evie_cozy, evie_outdoor, dots, drinks, fun, pastimes, reactions, web_controls
 from . import code_files, git_ops, git_actions, git_work
-from . import grok_lab, superwhisper, grok_roles
+from . import grok_lab, superwhisper, grok_roles, grok_lake
 
 # Use the artists' catalogues directly so adding a new drawing does not
 # require another list of names in the GIF and video exporters.
@@ -15,6 +15,7 @@ for module, items in (
     (grok_lab, grok_lab.ITEMS),
     (superwhisper, superwhisper.ITEMS),
     (grok_roles, grok_roles.ITEMS),
+    (grok_lake, grok_lake.ITEMS),
     (git_ops, git_ops.ITEMS),
     (git_actions, git_actions.ITEMS),
     (git_work, git_work.ITEMS),

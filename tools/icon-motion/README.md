@@ -1,6 +1,6 @@
 # Maplepreneur motion exports
 
-Rebuild the [1,234 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
+Rebuild the [1,238 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
 
 The 60 Git and coding loops include [Git operations](performers/git_ops.py), [reviews and Actions](performers/git_actions.py) and [the coding workbench](performers/git_work.py). Run `uv run tools/icon-motion/motion.py GitCherryPick GitJobPassed CodeDebug --formats site` to render three examples.
 
@@ -58,6 +58,14 @@ The [six role portraits](../../icons/gallery/code-and-ai.md#grok-bot-roles) use 
 
 ```sh
 uv run tools/icon-motion/motion.py GrokBotBusinessAdmin GrokBotVoxelStudio GrokBotMapleEditor GrokBotMembaseCare GrokBotClientDesk GrokBotChiefOfStaff --formats site --output ./grok-roles
+```
+
+## Grok Bot at the lake
+
+The [four lakeside scenes](../../icons/gallery/code-and-ai.md#grok-bot-at-the-lake) share a [renderer](performers/grok_lake.py). Export all four website loops with the following command.
+
+```sh
+uv run tools/icon-motion/motion.py GrokBotCanoe GrokBotBugFishing GrokBotMarshmallow GrokBotMapleCup --formats site --output ./grok-lake
 ```
 
 ## Reactions and action poses
