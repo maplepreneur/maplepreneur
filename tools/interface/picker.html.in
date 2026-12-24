@@ -470,6 +470,12 @@ const normalize = str => str.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').to
 const gitTopics = new Set(['Git essentials','Git history and remotes','Code collaboration','GitHub Actions','Coding workbench']);
 const grokTopics = new Set(['Grok Bot avatars','Grok Bot teams','Grok Bot at work','Grok Bot optimization']);
 const synonyms = {
+  Superwhisper:'logo dictation speech to text super whisper',
+  SuperwhisperRecord:'microphone mic speak recording voice capture',
+  SuperwhisperWave:'sound audio listening levels voice',
+  SuperwhisperTranscript:'transcription speech to text notes captions',
+  SuperwhisperShortcut:'hotkey keyboard shortcut hold to talk',
+  SuperwhisperLocal:'offline privacy local laptop',
   GrokBuild:'folded cube xai coding agent app',
   UiZenGrokBuild:'folded cube xai zen model badge',
   GrokBotOrbit:'round circle white default profile',

@@ -68,6 +68,12 @@
   .mp.mp-grok-build.mp-animate, .mp.fa-grok-build.mp-animate { background-image: url("../Motion/Maple-GrokBuild-Motion.gif"); }
   .mp.mp-kimi.mp-animate, .mp.fa-kimi.mp-animate, .mp.mp-kimi-ai.mp-animate, .mp.fa-kimi-ai.mp-animate { background-image: url("../Motion/Maple-Kimi-Motion.gif"); }
   .mp.mp-moonshot.mp-animate, .mp.fa-moonshot.mp-animate, .mp.mp-moonshot-ai.mp-animate, .mp.fa-moonshot-ai.mp-animate { background-image: url("../Motion/Maple-Moonshot-Motion.gif"); }
+  .mp.mp-superwhisper.mp-animate, .mp.fa-superwhisper.mp-animate { background-image: url("../Motion/Maple-Superwhisper-Motion.gif"); }
+  .mp.mp-superwhisper-record.mp-animate, .mp.fa-superwhisper-record.mp-animate { background-image: url("../Motion/Maple-SuperwhisperRecord-Motion.gif"); }
+  .mp.mp-superwhisper-wave.mp-animate, .mp.fa-superwhisper-wave.mp-animate { background-image: url("../Motion/Maple-SuperwhisperWave-Motion.gif"); }
+  .mp.mp-superwhisper-transcript.mp-animate, .mp.fa-superwhisper-transcript.mp-animate { background-image: url("../Motion/Maple-SuperwhisperTranscript-Motion.gif"); }
+  .mp.mp-superwhisper-shortcut.mp-animate, .mp.fa-superwhisper-shortcut.mp-animate { background-image: url("../Motion/Maple-SuperwhisperShortcut-Motion.gif"); }
+  .mp.mp-superwhisper-local.mp-animate, .mp.fa-superwhisper-local.mp-animate { background-image: url("../Motion/Maple-SuperwhisperLocal-Motion.gif"); }
   .mp.mp-grok-bot-morning.mp-animate, .mp.fa-grok-bot-morning.mp-animate { background-image: url("../Motion/Maple-GrokBotMorning-Motion.gif"); }
   .mp.mp-grok-bot-night.mp-animate, .mp.fa-grok-bot-night.mp-animate { background-image: url("../Motion/Maple-GrokBotNight-Motion.gif"); }
   .mp.mp-grok-bot-inbox.mp-animate, .mp.fa-grok-bot-inbox.mp-animate { background-image: url("../Motion/Maple-GrokBotInbox-Motion.gif"); }

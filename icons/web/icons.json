@@ -705,6 +705,66 @@
     "size": 32
   },
   {
+    "name": "Superwhisper",
+    "label": "Superwhisper",
+    "group": "Superwhisper",
+    "slug": "superwhisper",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SuperwhisperRecord",
+    "label": "Superwhisper · Record",
+    "group": "Superwhisper",
+    "slug": "superwhisper-record",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SuperwhisperWave",
+    "label": "Superwhisper · Waveform",
+    "group": "Superwhisper",
+    "slug": "superwhisper-wave",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SuperwhisperTranscript",
+    "label": "Superwhisper · Transcript",
+    "group": "Superwhisper",
+    "slug": "superwhisper-transcript",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SuperwhisperShortcut",
+    "label": "Superwhisper · Push to talk",
+    "group": "Superwhisper",
+    "slug": "superwhisper-shortcut",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "SuperwhisperLocal",
+    "label": "Superwhisper · On device",
+    "group": "Superwhisper",
+    "slug": "superwhisper-local",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "GrokBotMorning",
     "label": "Grok Bot · Morning digest",
     "group": "Grok Bot automation",

@@ -2,9 +2,9 @@
 
 # Code and AI
 
-**354 icons** · **326 loops**
+**360 icons** · **332 loops**
 
-[AI assistants](#ai-assistants) · [Grok Bot automation](#grok-bot-automation) · [Grok Bot avatars](#grok-bot-avatars) · [Grok Bot teams](#grok-bot-teams) · [Grok Bot at work](#grok-bot-at-work) · [Grok Bot optimization](#grok-bot-optimization) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools) · [Developer tools](#developer-tools) · [Claude Code reactions](#claude-code-reactions) · [Claude Code at work](#claude-code-at-work) · [Git essentials](#git-essentials) · [Git history and remotes](#git-history-and-remotes) · [Code collaboration](#code-collaboration) · [GitHub Actions](#github-actions) · [Coding workbench](#coding-workbench)
+[AI assistants](#ai-assistants) · [Superwhisper](#superwhisper) · [Grok Bot automation](#grok-bot-automation) · [Grok Bot avatars](#grok-bot-avatars) · [Grok Bot teams](#grok-bot-teams) · [Grok Bot at work](#grok-bot-at-work) · [Grok Bot optimization](#grok-bot-optimization) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools) · [Developer tools](#developer-tools) · [Claude Code reactions](#claude-code-reactions) · [Claude Code at work](#claude-code-at-work) · [Git essentials](#git-essentials) · [Git history and remotes](#git-history-and-remotes) · [Code collaboration](#code-collaboration) · [GitHub Actions](#github-actions) · [Coding workbench](#coding-workbench)
 
 ## AI assistants
 
@@ -21,6 +21,17 @@
 | [<img src="../PNG/Maple-GrokBuild.png" alt="Grok Build app" width="64" height="64">](../PNG/Maple-GrokBuild.png) | Grok Build app | [PNG](../PNG/Maple-GrokBuild.png) · [SVG](../SVG/Maple-GrokBuild.svg) | [GIF](../Motion/Maple-GrokBuild-Motion.gif) |
 | [<img src="../PNG/Maple-Kimi.png" alt="Kimi AI" width="64" height="64">](../PNG/Maple-Kimi.png) | Kimi AI | [PNG](../PNG/Maple-Kimi.png) · [SVG](../SVG/Maple-Kimi.svg) | [GIF](../Motion/Maple-Kimi-Motion.gif) |
 | [<img src="../PNG/Maple-Moonshot.png" alt="Moonshot AI" width="64" height="64">](../PNG/Maple-Moonshot.png) | Moonshot AI | [PNG](../PNG/Maple-Moonshot.png) · [SVG](../SVG/Maple-Moonshot.svg) | [GIF](../Motion/Maple-Moonshot-Motion.gif) |
+
+## Superwhisper
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-Superwhisper.png" alt="Superwhisper" width="64" height="64">](../PNG/Maple-Superwhisper.png) | Superwhisper | [PNG](../PNG/Maple-Superwhisper.png) · [SVG](../SVG/Maple-Superwhisper.svg) | [GIF](../Motion/Maple-Superwhisper-Motion.gif) |
+| [<img src="../PNG/Maple-SuperwhisperRecord.png" alt="Superwhisper · Record" width="64" height="64">](../PNG/Maple-SuperwhisperRecord.png) | Superwhisper · Record | [PNG](../PNG/Maple-SuperwhisperRecord.png) · [SVG](../SVG/Maple-SuperwhisperRecord.svg) | [GIF](../Motion/Maple-SuperwhisperRecord-Motion.gif) |
+| [<img src="../PNG/Maple-SuperwhisperWave.png" alt="Superwhisper · Waveform" width="64" height="64">](../PNG/Maple-SuperwhisperWave.png) | Superwhisper · Waveform | [PNG](../PNG/Maple-SuperwhisperWave.png) · [SVG](../SVG/Maple-SuperwhisperWave.svg) | [GIF](../Motion/Maple-SuperwhisperWave-Motion.gif) |
+| [<img src="../PNG/Maple-SuperwhisperTranscript.png" alt="Superwhisper · Transcript" width="64" height="64">](../PNG/Maple-SuperwhisperTranscript.png) | Superwhisper · Transcript | [PNG](../PNG/Maple-SuperwhisperTranscript.png) · [SVG](../SVG/Maple-SuperwhisperTranscript.svg) | [GIF](../Motion/Maple-SuperwhisperTranscript-Motion.gif) |
+| [<img src="../PNG/Maple-SuperwhisperShortcut.png" alt="Superwhisper · Push to talk" width="64" height="64">](../PNG/Maple-SuperwhisperShortcut.png) | Superwhisper · Push to talk | [PNG](../PNG/Maple-SuperwhisperShortcut.png) · [SVG](../SVG/Maple-SuperwhisperShortcut.svg) | [GIF](../Motion/Maple-SuperwhisperShortcut-Motion.gif) |
+| [<img src="../PNG/Maple-SuperwhisperLocal.png" alt="Superwhisper · On device" width="64" height="64">](../PNG/Maple-SuperwhisperLocal.png) | Superwhisper · On device | [PNG](../PNG/Maple-SuperwhisperLocal.png) · [SVG](../SVG/Maple-SuperwhisperLocal.svg) | [GIF](../Motion/Maple-SuperwhisperLocal-Motion.gif) |
 
 ## Grok Bot automation
 

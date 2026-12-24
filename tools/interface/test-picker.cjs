@@ -40,6 +40,9 @@ async function check(browser) {
     'Maple-UiZenBigPickle.png':'zen-big-pickle', 'mp-zen-claude-opus':'zen-claude-opus',
     'mp-sidebar-right':'panel-right', 'mp-bottom-dock':'panel-bottom', 'new session':'new-session',
     'fa-puzzle-piece':'extensions', 'Maple-UiFileTree.svg':'file-tree', 'mp-worktree':'worktree',
+    'super whisper':'superwhisper', 'Superwhisper microphone':'superwhisper-record',
+    'Superwhisper listening':'superwhisper-wave', 'Superwhisper captions':'superwhisper-transcript',
+    'fa-superwhisper-shortcut':'superwhisper-shortcut', 'Superwhisper offline':'superwhisper-local',
     'Grok flower':'grok-bot-bloom', 'Grok delegation':'grok-bot-handoff',
     'Grok Build':'grok-build', 'folded cube':'grok-build', 'Zen Grok Build':'zen-grok-build',
     'Grok token budget':'grok-bot-budget', 'Grok A/B test':'grok-bot-experiment',
@@ -115,6 +118,12 @@ async function check(browser) {
   await page.click('[data-family="Grok Bot"]');
   const grok = icons.filter(i=>/^(?:Grok|UiGoGrok|UiZenGrok)/.test(i.name));
   assert.deepEqual(await visibleTiles.evaluateAll(bs=>bs.map(b=>b.title)), grok.map(i=>'mp-'+i.slug));
+
+  await page.goto(url+'?group=superwhisper');
+  const dictation = icons.filter(i=>i.group==='Superwhisper');
+  assert.equal(dictation.length,6);
+  assert(dictation.every(i=>i.category==='Code and AI' && i.motion && i.size===32));
+  assert.deepEqual(await visibleTiles.evaluateAll(bs=>bs.map(b=>b.title)), dictation.map(i=>'mp-'+i.slug));
 
   await page.goto(url+'?group=opencode-desktop');
   assert.deepEqual(await page.locator('.grid button:visible').evaluateAll(bs=>bs.map(b=>b.title)),
