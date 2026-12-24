@@ -22,7 +22,6 @@ Panel {
   readonly property color foreground: bar ? bar.foreground : Commons.Color.foreground
   readonly property color urgent: bar ? bar.urgent : Commons.Color.urgent
   readonly property color dim: Qt.darker(foreground, 1.55)
-  readonly property color surface: Commons.Color.popups.background
   readonly property color track: Style.selectedFillFor(foreground, Commons.Color.accent)
   readonly property string fontFamily: bar ? bar.fontFamily : Style.font.family
 
@@ -347,9 +346,9 @@ Panel {
 
   // A few ways into making Omarchy your own, handed to the default agent.
   readonly property var starterPrompts: [
-    { glyph: "󰏘", label: Commons.I18n.t("agents.theme"), prompt: "Make me a new Omarchy theme. Ask me what look or inspiration I have in mind, then build it following the Omarchy skill's theming guide and switch to it." },
-    { glyph: "󰐱", label: Commons.I18n.t("agents.plugin"), prompt: "Make me a new Omarchy shell plugin. Ask me what I'd like it to do, then build it following the Omarchy skill's plugin guide and enable it." },
-    { glyph: "󰣆", label: Commons.I18n.t("agents.app"), prompt: "Make me a new app for my Omarchy desktop. Ask me what it should do, then build it following the omarchy-app skill and install it so it shows up in the app launcher." }
+    { art: "UiPalette", label: Commons.I18n.t("agents.theme"), prompt: "Make me a new Omarchy theme. Ask me what look or inspiration I have in mind, then build it following the Omarchy skill's theming guide and switch to it." },
+    { art: "UiExtensions", label: Commons.I18n.t("agents.plugin"), prompt: "Make me a new Omarchy shell plugin. Ask me what I'd like it to do, then build it following the Omarchy skill's plugin guide and enable it." },
+    { art: "UiGrid", label: Commons.I18n.t("agents.app"), prompt: "Make me a new app for my Omarchy desktop. Ask me what it should do, then build it following the omarchy-app skill and install it so it shows up in the app launcher." }
   ]
 
   function startPrompt(prompt) {
@@ -818,31 +817,35 @@ Panel {
     return ""
   }
 
-  // Agents that ship a white mark carry an `assets/<id>-light.svg` twin for
-  // light surfaces; marks that work on both (Claude's brand-orange) ship one
-  // file. The luminance check decides which candidate to try first.
-  function colorChannelLuminance(value) {
-    var channel = Number(value)
-    if (!isFinite(channel)) return 0
-    return channel <= 0.03928 ? channel / 12.92 : Math.pow((channel + 0.055) / 1.055, 2.4)
-  }
-
-  function colorLuminance(color) {
-    return 0.2126 * colorChannelLuminance(color.r)
-      + 0.7152 * colorChannelLuminance(color.g)
-      + 0.0722 * colorChannelLuminance(color.b)
-  }
-
-  // Marks resolve by convention, so a new agent's data file needs nothing
-  // from this panel: assets/<id>.svg if it ships one, the module's bar glyph
-  // if it doesn't.
-  function iconCandidatesForProvider(p, surfaceColor) {
-    if (!p) return []
-    var candidates = []
-    if (colorLuminance(surfaceColor || Commons.Color.background) >= 0.5)
-      candidates.push(Qt.resolvedUrl("assets/" + p.providerId + "-light.svg"))
-    candidates.push(Qt.resolvedUrl("assets/" + p.providerId + ".svg"))
-    return candidates
+  // Provider IDs come from usage records. Only the bundled art names below
+  // can become paths. A new provider gets the same robot as the bar.
+  function providerArt(id) {
+    switch (id) {
+    case "claude": return "ClaudeCode"
+    case "codex": return "Codex"
+    case "grok": return "GrokBuild"
+    case "kimi": return "Kimi"
+    case "cursor": return "Cursor"
+    case "grokbot": return "GrokBot"
+    case "copilot": return "Copilot"
+    case "muse": return "MuseCode"
+    case "agy": return "Antigravity"
+    case "kimchi": return "HotPepper"
+    case "hermes": return "StoicBust"
+    case "devin": return "Developer"
+    case "vibe": return "UiLabMistral"
+    case "qwen": return "Qwen"
+    case "opencode": return "OpenCode"
+    case "zai": return "UiLabZhipuAI"
+    case "ollama": return "AI"
+    case "minimax": return "UiLabMiniMax"
+    case "openrouter": return "Router"
+    case "deepseek": return "UiLabDeepSeek"
+    case "fireworks": return "Rocket"
+    case "synthetic": return "UiLayers"
+    case "local": return "Server"
+    default: return "BarAgent"
+    }
   }
 
   // Always in the bar: on a machine with no agent yet, the panel is where you
@@ -1083,12 +1086,9 @@ Panel {
             fontFamily: root.fontFamily
 
             iconComponent: Component {
-              Text {
-                textFormat: Text.PlainText
-                text: button.text
-                color: root.foreground
-                font.family: root.fontFamily
-                font.pixelSize: Style.font.display
+              PixelMark {
+                art: root.alarming ? "BarAgentAlert" : "BarAgent"
+                size: Style.space(32)
               }
             }
 
@@ -1102,7 +1102,7 @@ Panel {
                   hasCursor: root.hasKey("add")
                   onHovered: root.pointAt("add")
                   readonly property bool adding: root.addStage !== ""
-                  glyph: adding ? "󰅖" : "󰐕"
+                  art: adding ? "UiClose" : "UiPlus"
                   tooltip: adding ? Commons.I18n.t("agents.backToLimits") : Commons.I18n.t("agents.addSubscription")
                   onClicked: adding ? root.cancelAdd() : root.addAccount()
                 }
@@ -1111,7 +1111,7 @@ Panel {
                   visible: root.addStage === ""
                   hasCursor: root.hasKey("launch")
                   onHovered: root.pointAt("launch")
-                  glyph: "󰞷"
+                  art: "UiTerminal"
                   tooltip: Commons.I18n.t("agents.startDefaultAgent")
                   onClicked: root.launchAgent()
                 }
@@ -1168,7 +1168,7 @@ Panel {
                   hasCursor: root.hasKey("starter", index)
                   onHovered: root.pointAt("starter", index)
                   width: (tileRow.width - tileRow.spacing * 2) / 3
-                  glyph: modelData.glyph
+                  art: modelData.art
                   title: modelData.label
                   onClicked: root.startPrompt(modelData.prompt)
                 }
@@ -1609,50 +1609,35 @@ Panel {
     }
   }
 
-  // A provider's mark, falling back to the bar glyph when it ships none.
-  component ProviderIcon: Item {
-    id: mark
-    property var provider: null
-    property var candidates: root.iconCandidatesForProvider(provider, root.surface)
-    property string candidatesKey: candidates.join("\n")
-    property int candidateIndex: 0
-    onCandidatesKeyChanged: candidateIndex = 0
-    property real size: Style.font.heading
-
-    width: size
-    height: size
+  // A stable box keeps the drag handle, account note and hero aligned
+  // while the artwork changes. Use nearest-neighbour sampling at all DPIs.
+  component PixelMark: Item {
+    id: icon
+    required property string art
+    property int size: Style.space(16)
+    implicitWidth: size
+    implicitHeight: size
 
     Image {
-      id: markImage
       anchors.fill: parent
-      source: mark.candidateIndex < mark.candidates.length ? mark.candidates[mark.candidateIndex] : ""
-      sourceSize.width: mark.size * 2
-      sourceSize.height: mark.size * 2
+      source: Qt.resolvedUrl("marks/Maple-" + icon.art + ".png")
       fillMode: Image.PreserveAspectFit
-      // Advancing source from inside its own status change trips the
-      // binding-loop detector; defer the step one tick.
-      onStatusChanged: if (status === Image.Error && mark.candidateIndex < mark.candidates.length)
-        Qt.callLater(function() { mark.candidateIndex++ })
-    }
-
-    Text {
-      anchors.centerIn: parent
-      visible: markImage.status !== Image.Ready
-      textFormat: Text.PlainText
-      text: button.text
-      color: root.foreground
-      font.family: root.fontFamily
-      font.pixelSize: mark.size
+      smooth: false
     }
   }
 
-  // A starter: its glyph and what it makes, on a soft tile that warms to the
-  // accent on hover.
+  component ProviderIcon: PixelMark {
+    property var provider: null
+    art: root.providerArt(provider ? provider.providerId : "")
+    size: Style.space(24)
+  }
+
+  // Starter tiles keep the existing keyboard, pointer and tooltip targets.
   component StarterTile: Rectangle {
     id: tile
     signal clicked()
     signal hovered()
-    property string glyph: ""
+    required property string art
     property string title: ""
     property bool hasCursor: false
     implicitHeight: tileBody.implicitHeight + Style.space(20)
@@ -1665,13 +1650,9 @@ Panel {
       anchors.centerIn: parent
       spacing: Style.space(8)
 
-      Text {
+      PixelMark {
         anchors.verticalCenter: parent.verticalCenter
-        textFormat: Text.PlainText
-        text: tile.glyph
-        color: Commons.Color.accent
-        font.family: root.fontFamily
-        font.pixelSize: Style.font.heading
+        art: tile.art
       }
 
       Text {
@@ -1705,7 +1686,7 @@ Panel {
     id: heroButton
     signal clicked()
     signal hovered()
-    property string glyph: ""
+    required property string art
     property string tooltip: ""
     property bool hasCursor: false
     implicitWidth: Style.space(34)
@@ -1717,13 +1698,9 @@ Panel {
     border.color: Commons.Color.accent
     onHasCursorChanged: if (hasCursor) root.revealItem(heroButton)
 
-    Text {
+    PixelMark {
       anchors.centerIn: parent
-      textFormat: Text.PlainText
-      text: heroButton.glyph
-      color: Commons.Color.accent
-      font.family: root.fontFamily
-      font.pixelSize: Style.font.heading
+      art: heroButton.art
     }
 
     MouseArea {
@@ -1982,16 +1959,12 @@ Panel {
 
   // A mark beside the name when the numbers aren't current, with why and
   // what to do on hover.
-  component UsageNote: Text {
+  component UsageNote: PixelMark {
     id: noteMark
     property var record: null
     readonly property string message: root.usageNote(record)
     visible: message !== ""
-    text: "󰋽"
-    textFormat: Text.PlainText
-    color: root.dim
-    font.family: root.fontFamily
-    font.pixelSize: Style.font.caption
+    art: "UiInfo"
 
     HoverHandler { id: noteHover }
 

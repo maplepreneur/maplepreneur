@@ -2,6 +2,7 @@
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -125,6 +126,24 @@ class InstallTest(unittest.TestCase):
         self.assertEqual(result.returncode == 0, not fails,
                          f"{cmd}: {result.returncode}\n{result.stdout}\n{result.stderr}")
 
+    def check_agent_art(self):
+        plugin = self.cfg / "plugins/maplepreneur.agents"
+        providers = json.loads((plugin / "manifest.json").read_text())["barWidget"]["defaults"]["providers"]
+        panel = (plugin / "Panel.qml").read_text()
+        mapping = dict(re.findall(r'case "([^"]+)": return "([A-Za-z0-9]+)"', panel))
+        self.assertEqual(set(mapping), set(providers))
+        self.assertEqual(mapping["grok"], "GrokBuild")
+        self.assertEqual(mapping["grokbot"], "GrokBot")
+        self.assertEqual(mapping["kimi"], "Kimi")
+        self.assertEqual(mapping["opencode"], "OpenCode")
+        controls = {"BarAgent", "BarAgentAlert", "UiClose", "UiPlus", "UiTerminal",
+                    "UiPalette", "UiExtensions", "UiGrid", "UiInfo"}
+        files = {p.name for p in (plugin / "marks").glob("*.png")}
+        self.assertEqual(files, {f"Maple-{art}.png" for art in controls.union(mapping.values())})
+        for name in files:
+            self.assertEqual((plugin / "marks" / name).read_bytes(),
+                             (ROOT.parent / "icons/PNG" / name).read_bytes(), name)
+
     def test_stock_install_repeat_switch_and_remove(self):
         before = tree(self.home)
         self.execute(INSTALL, "--check")
@@ -134,6 +153,7 @@ class InstallTest(unittest.TestCase):
         items = {v["id"]: v for group in config["bar"]["layout"].values() for v in group}
         self.assertEqual(config["dock"], STOCK["dock"])
         self.assertIn({"id": "maplepreneur.background"}, config["plugins"])
+        self.check_agent_art()
         self.assertIn("omarchy.background", config["disabledPlugins"])
         self.assertNotIn("io.github.maplepreneur.omarchy-windscribe", items)
         self.assertTrue(os.access(self.hook, os.X_OK))
@@ -164,7 +184,8 @@ class InstallTest(unittest.TestCase):
         self.assertFalse((self.current / "gtk").exists())
         self.assertEqual(json.loads(self.qt.read_text())["theme"], {"iconTheme": "Breeze", "custom": True})
         self.execute(INSTALL, "--uninstall")
-        for path in (self.theme, self.hook, self.launcher, self.desktop, self.cfg / "plugins/maplepreneur.logo"):
+        for path in (self.theme, self.hook, self.launcher, self.desktop, self.cfg / "plugins/maplepreneur.logo",
+                     self.cfg / "plugins/maplepreneur.agents"):
             self.assertFalse(path.exists(), path)
         self.assertEqual(json.loads(self.shell.read_text()), STOCK)
 

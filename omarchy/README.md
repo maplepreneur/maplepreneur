@@ -54,6 +54,8 @@ git sparse-checkout set omarchy icons/SVG brand/lakeside
 
 The bar uses 122 small [status sprites](../icons/gallery/omarchy-status-icons.md) and 58 app images. Ten built-in widget sources retain their service IDs. Dedicated plugins handle the menu, workspace, monitor, network and agent views. The agents panel uses Omarchy’s installed usage updater. The tray uses the launcher’s nested hexagons for Hex dictation and distinguishes a ChatGPT item from a normal Chrome item.
 
+The [Agents panel](plugins/maplepreneur.agents/Panel.qml) uses [bundled pixel art](plugins/maplepreneur.agents/marks/) for all 23 providers and its controls. The header follows the bar’s normal and low-quota robot states. Kimi and OpenCode use the [K](plugins/maplepreneur.agents/marks/Maple-Kimi.png) and [O](plugins/maplepreneur.agents/marks/Maple-OpenCode.png) app icons. Grok Build uses the folded cube. Unknown providers use the robot until a matching icon is added.
+
 If the [Windscribe plugin](https://github.com/maplepreneur/omarchy-windscribe) is installed and enabled, the Maplepreneur layout includes its status button. Its bar artwork loads from the theme. The VPN service, accounts and configuration are separate.
 
 ## Wallpaper checks
