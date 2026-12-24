@@ -421,7 +421,9 @@
       "grok.svg"
     ],
     "Maple-GrokBot": [
-      "grok-bot.svg",
+      "grok-bot.svg"
+    ],
+    "Maple-GrokBuild": [
       "omarchy-agent-grok-logo.svg",
       "omarchy-agent-grok.svg"
     ],
@@ -2065,7 +2067,9 @@
       "scalable/apps/grok.svg"
     ],
     "Maple-GrokBot": [
-      "scalable/apps/grok-bot.svg",
+      "scalable/apps/grok-bot.svg"
+    ],
+    "Maple-GrokBuild": [
       "scalable/apps/omarchy-agent-grok-logo.svg",
       "scalable/apps/omarchy-agent-grok.svg"
     ],

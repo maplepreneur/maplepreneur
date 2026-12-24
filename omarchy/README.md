@@ -40,7 +40,7 @@ git sparse-checkout set omarchy icons/SVG brand/lakeside
 
 - `~/.config/omarchy/themes/maplepreneur/` contains the palette, Neovim and VS Code theme selections, wallpaper files, pixel sources and switching scripts.
 - `~/.config/omarchy/plugins/maplepreneur.*` contains the leaf menu, workspace, network, agent, monitor and background plugins. The leaf opens the menu on a left click and a terminal on a right click.
-- The [icon map](icon-map.json) expands to 568 launcher aliases in `~/.config/omarchy/icons/maplepreneur/` and 1,399 desktop aliases in `~/.local/share/icons/Maplepreneur/` or the equivalent XDG data directory. This keeps the SVG artwork in one place in Git. The `hex` and `anomaly.hex` aliases use the [Hex dictation mark](../icons/SVG/Maple-Hex.svg). RubyMine’s local Toolbox name is discovered at runtime.
+- The [icon map](icon-map.json) expands to 568 launcher aliases in `~/.config/omarchy/icons/maplepreneur/` and 1,399 desktop aliases in `~/.local/share/icons/Maplepreneur/` or the equivalent XDG data directory. This keeps the SVG artwork in one place in Git. The `hex` and `anomaly.hex` aliases use the [Hex dictation mark](../icons/SVG/Maple-Hex.svg). Grok Build uses the [folded cube](../icons/SVG/Maple-GrokBuild.svg) in the launcher, terminal title bar and agent panel. Grok Bot and the Grok website keep separate icons. RubyMine’s local Toolbox name is discovered at runtime.
 - `~/.config/omarchy/hooks/theme-set.d/20-maplepreneur-icons` applies or restores the bar, wallpaper service and icon selections as the theme changes. A pre-existing custom wallpaper service is left in place.
 - The pre-install shell configuration, optional font backups and file inventory are stored per user under `~/.local/state/omarchy/maplepreneur-install/`. The current bar and icon choices are kept separately in `~/.local/state/omarchy/maplepreneur-icons/` while active. Neither folder belongs in Git.
 
@@ -52,7 +52,7 @@ git sparse-checkout set omarchy icons/SVG brand/lakeside
 
 ![Selected Wi-Fi, power, volume, Bluetooth, microphone and weather states](top-bar.png)
 
-The bar uses 122 small [status sprites](../icons/gallery/omarchy-status-icons.md) and 56 app images. Ten built-in widget sources retain their service IDs. Dedicated plugins handle the menu, workspace, monitor, network and agent views. The agents panel uses Omarchy’s installed usage updater. The tray uses the launcher’s nested hexagons for Hex dictation and distinguishes a ChatGPT item from a normal Chrome item.
+The bar uses 122 small [status sprites](../icons/gallery/omarchy-status-icons.md) and 58 app images. Ten built-in widget sources retain their service IDs. Dedicated plugins handle the menu, workspace, monitor, network and agent views. The agents panel uses Omarchy’s installed usage updater. The tray uses the launcher’s nested hexagons for Hex dictation and distinguishes a ChatGPT item from a normal Chrome item.
 
 If the [Windscribe plugin](https://github.com/maplepreneur/omarchy-windscribe) is installed and enabled, the Maplepreneur layout includes its status button. Its bar artwork loads from the theme. The VPN service, accounts and configuration are separate.
 

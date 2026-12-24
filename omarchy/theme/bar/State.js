@@ -54,6 +54,9 @@ function tray(id, title, hint) {
   }
   const key = name.replace(/_status_icon_[0-9]+$/, "").replace(/[-_][0-9]+$/, "")
   if (key === "hex" || key === "anomaly.hex") return "app-Hex"
+  if (key === "org.omarchy.grok" || key === "omarchy-agent-grok" || key === "grok-build" ||
+      (key === "grok" && label.trim() === "grok build")) return "app-GrokBuild"
+  if (key === "grok-bot" || (key === "grok" && label.trim() === "grok bot")) return "app-GrokBot"
   // Chrome-hosted web apps share the browser ID. Use the tray label to
   // distinguish OpenAI's app without changing ordinary browser items.
   if (key === "chrome" || key === "google-chrome" || key === "chromium") {
