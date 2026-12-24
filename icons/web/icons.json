@@ -1107,6 +1107,66 @@
     "size": 32
   },
   {
+    "name": "GrokBotBusinessAdmin",
+    "label": "Grok Bot · Business admin",
+    "group": "Grok Bot roles",
+    "slug": "grok-bot-business-admin",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotVoxelStudio",
+    "label": "Grok Bot · Voxel North studio",
+    "group": "Grok Bot roles",
+    "slug": "grok-bot-voxel-studio",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotMapleEditor",
+    "label": "Grok Bot · Maplepreneur editor",
+    "group": "Grok Bot roles",
+    "slug": "grok-bot-maple-editor",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotMembaseCare",
+    "label": "Grok Bot · Membase customer success",
+    "group": "Grok Bot roles",
+    "slug": "grok-bot-membase-care",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotClientDesk",
+    "label": "Grok Bot · Voxel North client desk",
+    "group": "Grok Bot roles",
+    "slug": "grok-bot-client-desk",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotChiefOfStaff",
+    "label": "Grok Bot · Chief of staff",
+    "group": "Grok Bot roles",
+    "slug": "grok-bot-chief-of-staff",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "GrokBotDuo",
     "label": "Grok Bot · Bot pair",
     "group": "Grok Bot teams",

@@ -1,6 +1,6 @@
 # Maplepreneur brand guide
 
-[Illustrated PDF · 121 pages](Maplepreneur-Brand-Guide.pdf) · [Palette JSON](Colours.json) · [Icon library](../../icons/README.md) · [Live guide](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide)
+[Illustrated PDF · 122 pages](Maplepreneur-Brand-Guide.pdf) · [Palette JSON](Colours.json) · [Icon library](../../icons/README.md) · [Live guide](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide)
 
 ![A gold sun sinks behind violet mountains. A red canoe floats by the dock of a cabin lit from within.](../lakeside/maplepreneur-dusk.webp)
 
@@ -72,7 +72,7 @@ Write in the first person. Use Canadian spelling, ordinary verbs and details a r
 
 ## Icons
 
-[1,690 designs in 20 categories](../../icons/README.md) · [Transparent PNGs](../../icons/PNG/) · [Editable SVGs](../../icons/SVG/) · [1,228 animated designs](../../icons/Motion/)
+[1,696 designs in 20 categories](../../icons/README.md) · [Transparent PNGs](../../icons/PNG/) · [Editable SVGs](../../icons/SVG/) · [1,234 animated designs](../../icons/Motion/)
 
 | <img src="../../icons/PNG/Maple-Books.png" width="64" alt="Books"> | <img src="../../icons/PNG/Maple-Notebook.png" width="64" alt="Notebook"> | <img src="../../icons/PNG/Maple-Toolbox.png" width="64" alt="Toolbox"> | <img src="../../icons/PNG/Maple-Cabin.png" width="64" alt="Cabin"> |
 | --- | --- | --- | --- |
@@ -83,7 +83,9 @@ Think of the inventory in a pixel-art adventure. At a glance, the object should 
 
 ### Grok Bot articles
 
-The 48 illustrations in [Grok workflows](https://maplepreneur.github.io/maplepreneur/?set=grok-workflows) cover avatars, teams, work and optimization on pages 117–120. Pick one silhouette for each role in a post. For example, [Bloom](../../icons/PNG/Maple-GrokBotBloom.png) can write a draft and [Puff](../../icons/PNG/Maple-GrokBotPuff.png) can check the sources. Use the [handoff](../../icons/Motion/Maple-GrokBotHandoff-Motion.gif) between steps. Keep the other icons in that section still.
+The [Grok workflows](https://maplepreneur.github.io/maplepreneur/?set=grok-workflows) collection includes 48 avatars, teams, work and optimization scenes on pages 117–120 and six role portraits on page 122. Pick one silhouette for each role in a post. For example, [Bloom](../../icons/PNG/Maple-GrokBotBloom.png) can write a draft and [Puff](../../icons/PNG/Maple-GrokBotPuff.png) can check the sources. Use the [handoff](../../icons/Motion/Maple-GrokBotHandoff-Motion.gif) between steps. Keep the other icons in that section still.
+
+The [role portraits](https://maplepreneur.github.io/maplepreneur/?group=grok-bot-roles) work well beside a name in a sidebar or at the start of a reply. Use the simple white [Chief of Staff](../../icons/PNG/Maple-GrokBotChiefOfStaff.png) sphere at the top of a team update. The [loop](../../icons/Motion/Maple-GrokBotChiefOfStaff-Motion.gif) adds a single blink. The [studio bot](../../icons/PNG/Maple-GrokBotVoxelStudio.png) has a storefront and the [client desk bot](../../icons/PNG/Maple-GrokBotClientDesk.png) carries a briefcase. Use the [editor](../../icons/PNG/Maple-GrokBotMapleEditor.png) and pencil for revisions, the [customer success](../../icons/PNG/Maple-GrokBotMembaseCare.png) headset for replies and the [business admin](../../icons/PNG/Maple-GrokBotBusinessAdmin.png) calculator for invoices.
 
 ### Superwhisper
 
@@ -95,9 +97,9 @@ These 292 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px 
 
 [Browse the controls](../../icons/gallery/interface-controls.md) · [Web setup](../../icons/web/) · [Full kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Controls only](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip)
 
-[Try the live picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) or use the offline kit. The picker covers all 1,690 icons. Search for `fa-brands fa-github` or `Maple-Evie.png` and copy the HTML, CSS classes, SVG or Obsidian embed. The controls keep their original names. For example, `mp-heart` is the small heart and `mp-art-heart` is the larger illustration.
+[Try the live picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) or use the offline kit. The picker covers all 1,696 icons. Search for `fa-brands fa-github` or `Maple-Evie.png` and copy the HTML, CSS classes, SVG or Obsidian embed. The controls keep their original names. For example, `mp-heart` is the small heart and `mp-art-heart` is the larger illustration.
 
-For one of the 1,228 loops, add `maple-motion.css` after `maple.css`, save the matching GIF in the kit’s `Motion` folder and add `mp-animate` to the icon. The stylesheet keeps the still for readers who prefer reduced motion.
+For one of the 1,234 loops, add `maple-motion.css` after `maple.css`, save the matching GIF in the kit’s `Motion` folder and add `mp-animate` to the icon. The stylesheet keeps the still for readers who prefer reduced motion.
 
 For a search button, load `maple.css` once and put `<span class="mp mp-search" aria-hidden="true"></span>` beside the visible word “Search”. For an icon-only control, give the button an accessible name.
 

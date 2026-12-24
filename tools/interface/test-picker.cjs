@@ -43,6 +43,12 @@ async function check(browser) {
     'super whisper':'superwhisper', 'Superwhisper microphone':'superwhisper-record',
     'Superwhisper listening':'superwhisper-wave', 'Superwhisper captions':'superwhisper-transcript',
     'fa-superwhisper-shortcut':'superwhisper-shortcut', 'Superwhisper offline':'superwhisper-local',
+    'Business Admin':'grok-bot-business-admin', 'VN Studio':'grok-bot-voxel-studio',
+    'Grok storefront':'grok-bot-voxel-studio', 'Grok Shopify':'grok-bot-voxel-studio',
+    'Maplepreneur Editor':'grok-bot-maple-editor', 'Membase Customer Success':'grok-bot-membase-care',
+    'Grok white sphere':'grok-bot-chief-of-staff',
+    'Chief of Staff':'grok-bot-chief-of-staff', 'Grok team lead':'grok-bot-chief-of-staff',
+    'VN Client Desk':'grok-bot-client-desk', 'Grok headset':'grok-bot-membase-care',
     'Grok flower':'grok-bot-bloom', 'Grok delegation':'grok-bot-handoff',
     'Grok Build':'grok-build', 'folded cube':'grok-build', 'Zen Grok Build':'zen-grok-build',
     'Grok token budget':'grok-bot-budget', 'Grok A/B test':'grok-bot-experiment',
@@ -109,15 +115,26 @@ async function check(browser) {
   assert.equal(await page.locator('.grid button:visible').count(),icons.length);
 
   await page.goto(url+'?set=grok-workflows');
-  const grokTopics = ['Grok Bot avatars','Grok Bot teams','Grok Bot at work','Grok Bot optimization'];
+  const grokTopics = ['Grok Bot avatars','Grok Bot roles','Grok Bot teams','Grok Bot at work','Grok Bot optimization'];
   const workflows = icons.filter(i=>grokTopics.includes(i.group));
-  assert.equal(workflows.length,48);
+  assert.equal(workflows.length,54);
   assert(workflows.every(i=>i.motion && i.size===32));
   const visibleTiles = page.locator('.grid button:visible');
   assert.deepEqual(await visibleTiles.evaluateAll(bs=>bs.map(b=>b.title)), workflows.map(i=>'mp-'+i.slug));
   await page.click('[data-family="Grok Bot"]');
   const grok = icons.filter(i=>/^(?:Grok|UiGoGrok|UiZenGrok)/.test(i.name));
   assert.deepEqual(await visibleTiles.evaluateAll(bs=>bs.map(b=>b.title)), grok.map(i=>'mp-'+i.slug));
+
+  await page.goto(url+'?group=grok-bot-roles');
+  const roles = icons.filter(i=>i.group==='Grok Bot roles');
+  assert.equal(roles.length,6);
+  assert.deepEqual(await visibleTiles.evaluateAll(bs=>bs.map(b=>b.title)), roles.map(i=>'mp-'+i.slug));
+  for (const project of ['Membase','Voxel North']) {
+    await page.click(`[data-family="${project}"]`);
+    const projectRoles = roles.filter(i=>i.label.includes(project));
+    const tiles = await visibleTiles.evaluateAll(bs=>bs.map(b=>b.title));
+    assert.deepEqual(tiles.filter(t=>t.startsWith('mp-grok-bot-')), projectRoles.map(i=>'mp-'+i.slug));
+  }
 
   await page.goto(url+'?group=superwhisper');
   const dictation = icons.filter(i=>i.group==='Superwhisper');

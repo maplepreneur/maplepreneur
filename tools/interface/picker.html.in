@@ -468,7 +468,7 @@ const emojiKey = value => value.replace(/[\uFE0E\uFE0F]/g, '');
 const emojiIndex = new Map(icons.filter(item => item.emoji).map(item => [emojiKey(item.emoji),item.name]));
 const normalize = str => str.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const gitTopics = new Set(['Git essentials','Git history and remotes','Code collaboration','GitHub Actions','Coding workbench']);
-const grokTopics = new Set(['Grok Bot avatars','Grok Bot teams','Grok Bot at work','Grok Bot optimization']);
+const grokTopics = new Set(['Grok Bot avatars','Grok Bot roles','Grok Bot teams','Grok Bot at work','Grok Bot optimization']);
 const synonyms = {
   Superwhisper:'logo dictation speech to text super whisper',
   SuperwhisperRecord:'microphone mic speak recording voice capture',
@@ -492,6 +492,12 @@ const synonyms = {
   GrokBotNova:'burst sun red',
   GrokBotHexagon:'yellow honeycomb',
   GrokBotFrost:'snowflake winter ice',
+  GrokBotBusinessAdmin:'green tilted square coin ledger calculator finance operations bookkeeping',
+  GrokBotVoxelStudio:'blue capsule vn studio design code build creative web development website browser storefront store shop shopify webflow cursor',
+  GrokBotMapleEditor:'purple hexagon editorial writing edit pencil maple leaf blog',
+  GrokBotMembaseCare:'coral pink red heart customer service help desk support headset care',
+  GrokBotClientDesk:'orange triangle tie vn client desk briefcase communication accounts',
+  GrokBotChiefOfStaff:'coordinator delegate leader team lead manager white pearl sphere round orb eyes blink',
   GrokBotDuo:'two bots pair copilots team',
   GrokBotTrio:'group team agents trio',
   GrokBotSwarm:'four parallel multi agent group',
@@ -603,7 +609,7 @@ for (const item of icons) {
   button.append(item.label);
   const keys = [item.slug, ...item.aliases];
   const tags = [synonyms[item.name] || ''];
-  if (grokTopics.has(item.group)) tags.push('grok bots xai workflows studio');
+  if (grokTopics.has(item.group)) tags.push('grok bots xai workflows', item.group==='Grok Bot roles' ? 'avatar portrait' : 'studio');
   if (item.group==='Grok Bot teams') tags.push('groups collaboration multi agent multiagent teamwork');
   if (item.group==='Grok Bot at work') tags.push('working tasks');
   if (item.group==='Grok Bot optimization') tags.push('optimisation optimize optimise optimizing optimising performance tuning');
@@ -716,7 +722,9 @@ function inSet({group,name,category,emoji}, key) {
     case 'Reactions': return group.endsWith(' reactions');
     case 'Hobbies': return group.endsWith(' hobbies');
     case 'Drinks': return group==='Drinks' || group.endsWith(' drinks') || /Beer|Wine|Coffee|BubbleTea|Starbucks|TimsCup/.test(name);
-    case 'Membase': case 'Voxel North': case 'Herdr': case 'Tailscale': return name.startsWith(key.replace(' ', '')) || group === key;
+    case 'Membase': return name.startsWith('Membase') || group===key || name==='GrokBotMembaseCare';
+    case 'Voxel North': return name.startsWith('VoxelNorth') || group===key || name==='GrokBotVoxelStudio' || name==='GrokBotClientDesk';
+    case 'Herdr': case 'Tailscale': return name.startsWith(key.replace(' ', '')) || group === key;
     case 'Team gear': return group.endsWith(' team gear') || /Jersey|Uniform/.test(name);
     case 'Soccer': return ['Toronto FC','Canada Soccer','English football','Soccer goalkeeping'].includes(group) || /Soccer|TorontoFC|Spurs|Tottenham/.test(name);
     case 'Character portraits': return group === key || /^(OpenCodeHex|WallE)/.test(name);

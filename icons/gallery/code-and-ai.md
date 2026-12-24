@@ -2,9 +2,9 @@
 
 # Code and AI
 
-**360 icons** · **332 loops**
+**366 icons** · **338 loops**
 
-[AI assistants](#ai-assistants) · [Superwhisper](#superwhisper) · [Grok Bot automation](#grok-bot-automation) · [Grok Bot avatars](#grok-bot-avatars) · [Grok Bot teams](#grok-bot-teams) · [Grok Bot at work](#grok-bot-at-work) · [Grok Bot optimization](#grok-bot-optimization) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools) · [Developer tools](#developer-tools) · [Claude Code reactions](#claude-code-reactions) · [Claude Code at work](#claude-code-at-work) · [Git essentials](#git-essentials) · [Git history and remotes](#git-history-and-remotes) · [Code collaboration](#code-collaboration) · [GitHub Actions](#github-actions) · [Coding workbench](#coding-workbench)
+[AI assistants](#ai-assistants) · [Superwhisper](#superwhisper) · [Grok Bot automation](#grok-bot-automation) · [Grok Bot avatars](#grok-bot-avatars) · [Grok Bot roles](#grok-bot-roles) · [Grok Bot teams](#grok-bot-teams) · [Grok Bot at work](#grok-bot-at-work) · [Grok Bot optimization](#grok-bot-optimization) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools) · [Developer tools](#developer-tools) · [Claude Code reactions](#claude-code-reactions) · [Claude Code at work](#claude-code-at-work) · [Git essentials](#git-essentials) · [Git history and remotes](#git-history-and-remotes) · [Code collaboration](#code-collaboration) · [GitHub Actions](#github-actions) · [Coding workbench](#coding-workbench)
 
 ## AI assistants
 
@@ -76,6 +76,17 @@
 | [<img src="../PNG/Maple-GrokBotNova.png" alt="Grok Bot · Nova" width="64" height="64">](../PNG/Maple-GrokBotNova.png) | Grok Bot · Nova | [PNG](../PNG/Maple-GrokBotNova.png) · [SVG](../SVG/Maple-GrokBotNova.svg) | [GIF](../Motion/Maple-GrokBotNova-Motion.gif) |
 | [<img src="../PNG/Maple-GrokBotHexagon.png" alt="Grok Bot · Hexagon" width="64" height="64">](../PNG/Maple-GrokBotHexagon.png) | Grok Bot · Hexagon | [PNG](../PNG/Maple-GrokBotHexagon.png) · [SVG](../SVG/Maple-GrokBotHexagon.svg) | [GIF](../Motion/Maple-GrokBotHexagon-Motion.gif) |
 | [<img src="../PNG/Maple-GrokBotFrost.png" alt="Grok Bot · Frost" width="64" height="64">](../PNG/Maple-GrokBotFrost.png) | Grok Bot · Frost | [PNG](../PNG/Maple-GrokBotFrost.png) · [SVG](../SVG/Maple-GrokBotFrost.svg) | [GIF](../Motion/Maple-GrokBotFrost-Motion.gif) |
+
+## Grok Bot roles
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-GrokBotBusinessAdmin.png" alt="Grok Bot · Business admin" width="64" height="64">](../PNG/Maple-GrokBotBusinessAdmin.png) | Grok Bot · Business admin | [PNG](../PNG/Maple-GrokBotBusinessAdmin.png) · [SVG](../SVG/Maple-GrokBotBusinessAdmin.svg) | [GIF](../Motion/Maple-GrokBotBusinessAdmin-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotVoxelStudio.png" alt="Grok Bot · Voxel North studio" width="64" height="64">](../PNG/Maple-GrokBotVoxelStudio.png) | Grok Bot · Voxel North studio | [PNG](../PNG/Maple-GrokBotVoxelStudio.png) · [SVG](../SVG/Maple-GrokBotVoxelStudio.svg) | [GIF](../Motion/Maple-GrokBotVoxelStudio-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotMapleEditor.png" alt="Grok Bot · Maplepreneur editor" width="64" height="64">](../PNG/Maple-GrokBotMapleEditor.png) | Grok Bot · Maplepreneur editor | [PNG](../PNG/Maple-GrokBotMapleEditor.png) · [SVG](../SVG/Maple-GrokBotMapleEditor.svg) | [GIF](../Motion/Maple-GrokBotMapleEditor-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotMembaseCare.png" alt="Grok Bot · Membase customer success" width="64" height="64">](../PNG/Maple-GrokBotMembaseCare.png) | Grok Bot · Membase customer success | [PNG](../PNG/Maple-GrokBotMembaseCare.png) · [SVG](../SVG/Maple-GrokBotMembaseCare.svg) | [GIF](../Motion/Maple-GrokBotMembaseCare-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotClientDesk.png" alt="Grok Bot · Voxel North client desk" width="64" height="64">](../PNG/Maple-GrokBotClientDesk.png) | Grok Bot · Voxel North client desk | [PNG](../PNG/Maple-GrokBotClientDesk.png) · [SVG](../SVG/Maple-GrokBotClientDesk.svg) | [GIF](../Motion/Maple-GrokBotClientDesk-Motion.gif) |
+| [<img src="../PNG/Maple-GrokBotChiefOfStaff.png" alt="Grok Bot · Chief of staff" width="64" height="64">](../PNG/Maple-GrokBotChiefOfStaff.png) | Grok Bot · Chief of staff | [PNG](../PNG/Maple-GrokBotChiefOfStaff.png) · [SVG](../SVG/Maple-GrokBotChiefOfStaff.svg) | [GIF](../Motion/Maple-GrokBotChiefOfStaff-Motion.gif) |
 
 ## Grok Bot teams
 
