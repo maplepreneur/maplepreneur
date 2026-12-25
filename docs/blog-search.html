@@ -45,8 +45,9 @@
     a:focus-visible { outline-offset: -2px; }
     a:is(:hover, :focus-visible), button:enabled:hover { color: #ffd866; }
     a:is(:hover, :focus-visible) strong { text-decoration: underline; }
-    time, span { display: block; margin-top: 4px; }
-    span { color: #fcfcfa; }
+    .featured { color: #ffd866; }
+    time, .description { display: block; margin-top: 4px; }
+    .description { color: #fcfcfa; }
   </style>
 </head>
 <body>
@@ -83,13 +84,14 @@
 
       const headings = metadata.headings ?? [];
       const title = headings.find(item => item.level === 1)?.heading || path.split("/").pop().slice(0, -3);
+      const featured = fields.featured === true || fields.featured === "true";
       const description = String(fields.description ?? "");
       const date = /^\d{4}-\d{2}-\d{2}$/.test(fields.date) && Number.isFinite(Date.parse(fields.date)) ? fields.date : "";
       const displayDate = date ? formatDate.format(new Date(date)) : "";
       const address = /^blog\/[a-z0-9_-]+$/i.test(fields.permalink) ? fields.permalink : path.slice(0, -3);
       const url = site + address.split("/").map(encodeURIComponent).join("/");
       const text = normalize([title, description, date, displayDate, ...tags, ...headings.map(item => item.heading)].join(" "));
-      posts.push({ title, date, displayDate, description, url, text });
+      posts.push({ title, featured, date, displayDate, description, url, text });
     }
 
     function resultItem(post) {
@@ -98,6 +100,15 @@
       link.href = post.url;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
+      if (post.featured) {
+        const star = document.createElement("span");
+        star.className = "featured";
+        star.setAttribute("role", "img");
+        star.setAttribute("aria-label", "Featured");
+        star.title = "Featured";
+        star.textContent = "★";
+        link.append(star, "\u00a0");
+      }
       const title = document.createElement("strong");
       title.textContent = post.title;
       link.append(title);
@@ -109,6 +120,7 @@
       }
       if (post.description) {
         const description = document.createElement("span");
+        description.className = "description";
         description.textContent = post.description;
         link.append(description);
       }
@@ -135,7 +147,11 @@
         const cache = await response.json();
         posts.length = 0;
         for (const [path, metadata] of Object.entries(cache)) readPost(path, metadata);
-        posts.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, "en-CA"));
+        posts.sort((a, b) =>
+          Number(b.featured) - Number(a.featured) ||
+          b.date.localeCompare(a.date) ||
+          a.title.localeCompare(b.title, "en-CA")
+        );
         if (!posts.length) {
           statusLine.textContent = "No published posts with this tag yet.";
           return;
