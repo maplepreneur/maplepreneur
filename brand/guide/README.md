@@ -1,5 +1,7 @@
 # Maplepreneur brand guide
 
+[Blog headers](../blog-headers/) · [Motion and stills](../blog-headers/README.md)
+
 [Illustrated PDF · 123 pages](Maplepreneur-Brand-Guide.pdf) · [Palette JSON](Colours.json) · [Icon library](../../icons/README.md) · [Live guide](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide)
 
 ![A gold sun sinks behind violet mountains. A red canoe floats by the dock of a cabin lit from within.](../lakeside/maplepreneur-dusk.webp)

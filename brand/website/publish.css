@@ -34,7 +34,7 @@ body.theme-light {
 }
 
 body:is(.theme-dark, .theme-light) {
-  /* The kit calls its web faces "dm". Add your own licensed kit separately. */
+  /* The kit calls its web faces "dm". Keep them first for every visitor. */
   --font-text: "dm", "Dank Mono", ui-monospace, Menlo, Consolas, monospace;
   --font-interface: var(--font-text);
   --font-monospace: var(--font-text);
@@ -275,6 +275,207 @@ body:is(.theme-dark, .theme-light) {
   .nav-view .tree-item-children > .tree-item:not(:hover, :focus-within) > .tree-item-children {
     visibility: hidden;
   }
+}
+
+/* Featured tag navigation, shared icons, filters and post motion. Second Brain Kit refreshes this section. */
+/* blog-tag-nav:start */
+.nav-view [data-path="Public/Blog"] + .tree-item-children > .tree-item:not(:has(a:is([href$="/blog/tags/ai"], [href$="/blog/tags/grok-bot"], [href$="/blog/tags/personal-life"]))) {
+  display: none !important;
+}
+
+:is(.maple-3d-printing, a[href$="/blog/tags/3d-printing"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Printer.png");
+}
+
+:is(.maple-ai, a[href$="/blog/tags/ai"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-AI.png");
+}
+
+:is(.maple-allison-health, a[href$="/blog/tags/allison-health"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Heart.png");
+}
+
+:is(.maple-anthropic, a[href$="/blog/tags/anthropic"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Anthropic.png");
+}
+
+:is(.maple-chatgpt, a[href$="/blog/tags/chatgpt"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-ChatGPT.png");
+}
+
+:is(.maple-chess, a[href$="/blog/tags/chess"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-ChessKnight.png");
+}
+
+:is(.maple-cooking, a[href$="/blog/tags/cooking"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Skillet.png");
+}
+
+:is(.maple-digitalocean, a[href$="/blog/tags/digitalocean"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-DigitalOcean.png");
+}
+
+:is(.maple-entrepreneurship, a[href$="/blog/tags/entrepreneurship"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Briefcase.png");
+}
+
+:is(.maple-grok-bot, a[href$="/blog/tags/grok-bot"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-GrokBotOrbit.png");
+}
+
+:is(.maple-hatchbox, a[href$="/blog/tags/hatchbox"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Hatchbox.png");
+}
+
+:is(.maple-hearthstone, a[href$="/blog/tags/hearthstone"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Hearthstone.png");
+}
+
+:is(.maple-hobbies, a[href$="/blog/tags/hobbies"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Gamepad.png");
+}
+
+:is(.maple-jetbrains, a[href$="/blog/tags/jetbrains"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-JetBrains.png");
+}
+
+:is(.maple-kimi, a[href$="/blog/tags/kimi"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Kimi.png");
+}
+
+:is(.maple-membase, a[href$="/blog/tags/membase"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Membase.png");
+}
+
+:is(.maple-obsidian, a[href$="/blog/tags/obsidian"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Obsidian.png");
+}
+
+:is(.maple-opencode, a[href$="/blog/tags/opencode"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-OpenCode.png");
+}
+
+:is(.maple-personal-life, a[href$="/blog/tags/personal-life"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Camera.png");
+}
+
+:is(.maple-poker, a[href$="/blog/tags/poker"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Poker.png");
+}
+
+:is(.maple-ruby, a[href$="/blog/tags/ruby"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Ruby.png");
+}
+
+:is(.maple-ruby-on-rails, a[href$="/blog/tags/ruby-on-rails"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Rails.png");
+}
+
+:is(.maple-shopify, a[href$="/blog/tags/shopify"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Shopify.png");
+}
+
+:is(.maple-software-factory, a[href$="/blog/tags/software-factory"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-CodeBuild.png");
+}
+
+:is(.maple-starcraft, a[href$="/blog/tags/starcraft"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Rocket.png");
+}
+
+:is(.maple-t3-code, a[href$="/blog/tags/t3-code"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-T3Code.png");
+}
+
+:is(.maple-tracecat, a[href$="/blog/tags/tracecat"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Tracecat.png");
+}
+
+:is(.maple-voxel-north, a[href$="/blog/tags/voxel-north"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-VoxelNorth.png");
+}
+
+:is(.maple-webflow, a[href$="/blog/tags/webflow"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Webflow.png");
+}
+
+.maple-tag:has(option[value="3d-printing"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/3d-printing"])),
+.maple-tag:has(option[value="ai"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/ai"])),
+.maple-tag:has(option[value="allison-health"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/allison-health"])),
+.maple-tag:has(option[value="anthropic"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/anthropic"])),
+.maple-tag:has(option[value="chatgpt"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/chatgpt"])),
+.maple-tag:has(option[value="chess"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/chess"])),
+.maple-tag:has(option[value="cooking"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/cooking"])),
+.maple-tag:has(option[value="digitalocean"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/digitalocean"])),
+.maple-tag:has(option[value="entrepreneurship"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/entrepreneurship"])),
+.maple-tag:has(option[value="grok-bot"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/grok-bot"])),
+.maple-tag:has(option[value="hatchbox"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/hatchbox"])),
+.maple-tag:has(option[value="hearthstone"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/hearthstone"])),
+.maple-tag:has(option[value="hobbies"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/hobbies"])),
+.maple-tag:has(option[value="jetbrains"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/jetbrains"])),
+.maple-tag:has(option[value="kimi"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/kimi"])),
+.maple-tag:has(option[value="membase"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/membase"])),
+.maple-tag:has(option[value="obsidian"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/obsidian"])),
+.maple-tag:has(option[value="opencode"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/opencode"])),
+.maple-tag:has(option[value="personal-life"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/personal-life"])),
+.maple-tag:has(option[value="poker"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/poker"])),
+.maple-tag:has(option[value="ruby"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/ruby"])),
+.maple-tag:has(option[value="ruby-on-rails"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/ruby-on-rails"])),
+.maple-tag:has(option[value="shopify"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/shopify"])),
+.maple-tag:has(option[value="software-factory"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/software-factory"])),
+.maple-tag:has(option[value="starcraft"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/starcraft"])),
+.maple-tag:has(option[value="t3-code"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/t3-code"])),
+.maple-tag:has(option[value="tracecat"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/tracecat"])),
+.maple-tag:has(option[value="voxel-north"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/voxel-north"])),
+.maple-tag:has(option[value="webflow"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/webflow"])) {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .el-p:has(.mp-post-cover[data-motion="Public/Assets/Brand/Blog/Maple-Post-JetBrains-Loop.avif"]) .image-embed::after {
+    content: "";
+    background-image: url("Public/Assets/Brand/Blog/Maple-Post-JetBrains-Loop.avif");
+  }
+}
+/* blog-tag-nav:end */
+
+.nav-view .tree-item-children .tree-item-children a[href*="/blog/tags/"],
+.markdown-rendered .mp-tags a.internal-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+:is(.nav-view, .mp-tags) a[href*="/blog/tags/"]::before,
+.maple-tag .el-h1 h1::before {
+  content: "";
+  flex: none;
+  width: var(--mp-tag-size, 24px);
+  height: var(--mp-tag-size, 24px);
+  background: var(--tag-art, url("Public/Assets/Icons/Maple-UiTag.png")) center / contain no-repeat;
+  image-rendering: pixelated;
+}
+
+.mp-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.markdown-rendered .mp-tags a.internal-link {
+  font-size: 16px;
+  line-height: 1.4;
+  padding: 7px 12px;
+  color: var(--mp-ink);
+  background: var(--mp-panel);
+  border: 1px solid var(--mp-rule);
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.markdown-rendered .mp-tags a.internal-link:is(:hover, :focus-visible) {
+  border-color: var(--mp-cyan);
+  color: var(--mp-cyan);
 }
 
 /* The public notes and templates include their own H1. Leave the empty
@@ -528,6 +729,28 @@ body:is(.theme-dark, .theme-light) {
   text-decoration: none;
 }
 
+.post-list li > .mp-featured {
+  float: left;
+  width: 24px;
+  height: 24px;
+  margin: 5px 10px 0 0;
+  background: url("Public/Assets/Icons/Maple-UiStar.png") center / contain no-repeat;
+  image-rendering: pixelated;
+  color: transparent;
+}
+
+.post-list li > .mp-featured + .internal-link {
+  padding-inline-start: 34px;
+}
+
+@media (forced-colors: active) {
+  .post-list li > .mp-featured {
+    background: none;
+    color: CanvasText;
+    line-height: 24px;
+  }
+}
+
 .post-list .el-ul:not(:has([data-href="Public/Blog/Blog"])) li > .internal-link {
   display: block;
   line-height: 1.35;
@@ -668,7 +891,8 @@ body:is(.theme-dark, .theme-light) {
 
 /* The collection links cover their full tiles. A standard Publish hover
    preview here would cover the navigation and headline on mouseover. */
-body:has(.publish-renderer > .maple-home) .popover.hover-popover:has(.post-list) {
+body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popover:has(.post-list),
+.popover.hover-popover:has(.maple-tag) {
   display: none;
 }
 
@@ -803,7 +1027,7 @@ body:has(.publish-renderer > .maple-home) .popover.hover-popover:has(.post-list)
   position: relative;
 }
 
-.post-list:not(.maple-home) .el-h1::after {
+.post-list:not(.maple-home, .maple-tag) .el-h1::after {
   content: "";
   position: absolute;
   right: 0;
@@ -819,20 +1043,381 @@ body:has(.publish-renderer > .maple-home) .popover.hover-popover:has(.post-list)
   margin-bottom: 6px;
 }
 
-.post-list:not(.maple-home) .el-h1 + .el-p p {
+.post-list:not(.maple-home, .maple-tag) .el-h1 + .el-p p {
   color: var(--mp-muted);
   margin: 0 130px 0 0;
   font-size: 1.2em;
   line-height: 1.5;
 }
 
-.post-list:not(.maple-home) .el-h1 + .el-p {
+.post-list:not(.maple-home, .maple-tag) .el-h1 + .el-p {
   padding-bottom: 42px;
   border-bottom: 1px solid var(--mp-rule);
 }
 
 .post-list .backlinks {
   display: none;
+}
+
+/* The static blog index is usable while the optional GitHub Pages search loads. */
+.post-list:has(.mp-tag-directory) .el-h2:has([data-heading="Browse tags"]) {
+  padding-right: 150px;
+  margin-block-start: 30px;
+}
+.post-list:has(.mp-tag-directory) .el-h2 h2 {
+  margin-block: 0 18px;
+}
+.post-list:has(.mp-tag-directory) .el-h2:has([data-heading="All posts"]) {
+  margin-block-start: 32px;
+}
+.post-list .mp-tag-search {
+  position: relative;
+  margin: -57px 0 18px;
+}
+.post-list .mp-tag-search summary {
+  min-height: 40px;
+}
+.post-list:has(.mp-tag-search[open]) .el-p:has(.mp-tag-directory) {
+  display: none;
+}
+.mp-tags.mp-tag-directory {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 228px), 1fr));
+  gap: 9px;
+}
+.markdown-rendered .mp-tag-directory a.internal-link {
+  min-height: 48px;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+@media (max-width: 520px) {
+  .post-list:has(.mp-tag-directory) .el-h2:has([data-heading="Browse tags"]) {
+    padding-right: 0;
+  }
+  .post-list .mp-tag-search { margin: -10px 0 14px; }
+  .post-list .mp-tag-search summary { margin-inline: 0 auto; }
+  .mp-tags.mp-tag-directory { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px; }
+  .markdown-rendered .mp-tag-directory a.internal-link {
+    --mp-tag-size: 20px;
+    padding: 8px 6px;
+    gap: 6px;
+    font-size: clamp(14px,3.7vw,16px);
+    overflow-wrap: anywhere;
+  }
+}
+
+/* A post can have a quiet still or a matching loop. Keep its real H1 available to assistive technology. */
+.el-p:has(.mp-post-cover) .image-embed {
+  position: relative;
+  display: block;
+  border-radius: 12px;
+  border: 1px solid var(--mp-rule);
+  overflow: hidden;
+}
+.markdown-rendered .el-p:has(.mp-post-cover) .image-embed img {
+  width: 100%;
+  height: auto;
+  display: block;
+  image-rendering: auto;
+}
+.el-p:has(.mp-post-cover) .image-embed::after {
+  position: absolute;
+  inset: 0;
+  background: center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+.el-p:has(.mp-art-title):has(.image-embed img) ~ .el-h1 h1 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* Only the current tag loads its animation. Keep the same crop on both layers. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .maple-tag .image-embed[src*="Maple-Tag-"]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: 72% 50% / cover no-repeat;
+    image-rendering: pixelated;
+    pointer-events: none;
+  }
+  .maple-tag .image-embed[src$="Maple-Tag-AI.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-AI-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-SoftwareFactory.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-SoftwareFactory-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-3DPrinting.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-3DPrinting-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-GrokBot.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-GrokBot-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Kimi.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Kimi-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-T3Code.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-T3Code-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-OpenCode.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-OpenCode-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Ruby.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Ruby-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-RubyOnRails.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-RubyOnRails-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Webflow.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Webflow-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Shopify.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Shopify-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Entrepreneurship.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Entrepreneurship-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Hobbies.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Hobbies-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-PersonalLife.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-PersonalLife-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-ChatGPT.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-ChatGPT-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Anthropic.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Anthropic-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-JetBrains.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-JetBrains-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-DigitalOcean.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-DigitalOcean-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Hatchbox.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Hatchbox-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Obsidian.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Obsidian-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Tracecat.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Tracecat-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Membase.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Membase-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-AllisonHealth.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-AllisonHealth-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-VoxelNorth.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-VoxelNorth-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Cooking.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Cooking-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Hearthstone.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Hearthstone-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Chess.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Chess-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Poker.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Poker-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-StarCraft.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-StarCraft-Loop.avif"); }
+}
+
+/* Custom scene and live heading. */
+.maple-tag > .markdown-preview-sizer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  --tag-inset: clamp(24px, 4vw, 48px);
+}
+
+.maple-tag > .markdown-preview-sizer > * {
+  grid-column: 1 / -1;
+}
+
+.maple-tag .el-p:has(.image-embed) {
+  grid-row: 1 / 3;
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  min-height: clamp(240px, 24vw, 300px);
+  background: #201b25;
+}
+
+.maple-tag .image-embed img,
+.maple-tag .el-p:has(.image-embed)::after {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 72% 50%;
+}
+
+.maple-tag .el-p:has(.image-embed)::after {
+  content: "";
+  background: linear-gradient(90deg, #19151ef5, #19151ecc 37%, transparent 70%);
+}
+
+.maple-tag .el-h1 {
+  grid-row: 1;
+  align-self: end;
+  padding: var(--tag-inset) var(--tag-inset) 0;
+}
+
+.published-container .maple-tag.post-list .el-h1 h1 {
+  --mp-tag-size: 64px;
+  margin: 0;
+  font-size: clamp(32px, 4vw, 50px);
+  color: #fff7d9;
+  text-shadow: 0 2px 8px #19151eb0;
+}
+
+.maple-tag .el-h1 h1::before {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.maple-tag .el-p:has(> p:empty) {
+  display: none;
+}
+
+.maple-tag .el-h1 + .el-p {
+  grid-row: 2;
+  position: relative;
+  padding: 0 var(--tag-inset) var(--tag-inset);
+}
+
+.maple-tag .el-h1 + .el-p p {
+  max-width: min(42ch, 60%);
+  margin: 10px 0 0;
+  line-height: 1.45;
+  color: #fcfcfa;
+  text-shadow: 0 1px 6px #19151e;
+}
+
+.maple-tag .el-p:has(a[data-href="Public/Blog/Blog"]) {
+  grid-area: 3 / 1;
+  align-self: start;
+  width: fit-content;
+  z-index: 1;
+}
+
+.maple-tag a[data-href="Public/Blog/Blog"]::before {
+  content: "← ";
+}
+
+.maple-tag .el-div:has(.mp-filter) {
+  grid-area: 3 / 2;
+  align-self: center;
+  margin-right: 24px;
+}
+
+.maple-tag .el-details:has(.mp-search) {
+  grid-area: 3 / 3;
+  align-self: center;
+}
+
+.mp-search summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin-left: auto;
+  font-size: 16px;
+  color: var(--mp-cyan);
+  cursor: pointer;
+  padding: 8px 0;
+  list-style: none;
+}
+
+.mp-search summary::-webkit-details-marker {
+  display: none;
+}
+
+.mp-search summary::before {
+  content: "";
+  width: 24px;
+  height: 24px;
+  background: url("Public/Assets/Icons/Maple-UiSearch.png") center / contain no-repeat;
+  image-rendering: pixelated;
+}
+
+.mp-search summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  margin: 0 4px 4px;
+}
+
+.mp-search[open] summary::after {
+  transform: rotate(225deg);
+  margin-top: 6px;
+}
+
+.maple-tag .el-details:has(.mp-search[open]) {
+  grid-column: 1 / -1;
+  padding-top: 14px;
+}
+
+.mp-search iframe {
+  box-sizing: border-box;
+  background: #2d2a2e;
+  margin: 14px 0;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.maple-tag:has(.mp-search[open]) :is(.el-div:has(.mp-filter), .el-ul) {
+  display: none;
+}
+
+.mp-filter label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  color: var(--mp-muted);
+}
+
+.mp-filter select {
+  color: var(--mp-ink);
+  font: inherit;
+  background: var(--mp-panel);
+  padding: 9px;
+  border: 1px solid var(--mp-rule);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.mp-filter select:focus-visible {
+  outline: 2px solid var(--mp-cyan);
+}
+
+.maple-tag .el-ul {
+  border-top: 1px solid var(--mp-rule);
+}
+
+.maple-tag li > .mp-tags {
+  margin-top: 12px;
+  position: relative;
+  z-index: 1;
+  width: fit-content;
+}
+
+.post-list li > .internal-link + br {
+  display: none;
+}
+
+@media screen and (max-width: 750px) {
+  .maple-tag .el-p:has(.image-embed) {
+    --art-height: clamp(174px, 54vw, 240px);
+    background: #1e1926;
+    min-height: 305px;
+  }
+
+  .maple-tag .image-embed img,
+  .maple-tag .image-embed[src*="Maple-Tag-"]::after {
+    height: var(--art-height);
+    object-position: 96% center;
+    background-position: 96% center;
+  }
+
+  .maple-tag .el-p:has(.image-embed)::after {
+    height: calc(var(--art-height) + 1px);
+    background: linear-gradient(0deg, #1e1926 0%, transparent 28%);
+  }
+
+  .maple-tag .el-h1 {
+    padding-top: calc(clamp(174px, 54vw, 240px) - 28px);
+  }
+
+  .maple-tag .el-h1 + .el-p p {
+    max-width: 42ch;
+  }
+
+  .published-container .maple-tag.post-list .el-h1 h1 {
+    --mp-tag-size: 44px;
+    font-size: clamp(24px, 6.8vw, 36px);
+    overflow-wrap: anywhere;
+  }
+
+  .maple-tag .el-div:has(.mp-filter) {
+    grid-area: 4 / 1 / 5 / -1;
+    margin: 0 0 18px;
+  }
+
+  .mp-filter select {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .published-container .maple-tag ul > li {
+    padding-right: 0;
+  }
+
+  .maple-tag li > .internal-link::after {
+    content: none;
+  }
 }
 
 @media screen and (max-width: 940px) {
@@ -940,12 +1525,12 @@ body:has(.publish-renderer > .maple-home) .popover.hover-popover:has(.post-list)
     height: 68px;
   }
 
-  .post-list:not(.maple-home) .el-h1 + .el-p p {
+  .post-list:not(.maple-home, .maple-tag) .el-h1 + .el-p p {
     margin-right: 80px;
     font-size: 1.05em;
   }
 
-  .post-list:not(.maple-home) .el-h1 + .el-p {
+  .post-list:not(.maple-home, .maple-tag) .el-h1 + .el-p {
     padding-bottom: 24px;
   }
 
