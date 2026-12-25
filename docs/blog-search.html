@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search Maplepreneur posts</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      color-scheme: dark;
+      margin: 0;
+      background: #2d2a2e;
+      color: #fcfcfa;
+      font: 16px/1.5 "Dank Mono", ui-monospace, Menlo, Consolas, monospace;
+      overflow-wrap: anywhere;
+    }
+    main {
+      height: 100vh;
+      padding: 4px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto auto minmax(0, 1fr);
+    }
+    h1 { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+    search { display: flex; gap: 8px; }
+    input, button {
+      font: inherit;
+      border: 1px solid #a9a5ac;
+      border-radius: 8px;
+      background: #221f22;
+      padding: 9px 12px;
+    }
+    input { min-width: 0; flex: 1; color: inherit; }
+    input::placeholder { color: #c1c0c0; }
+    input::-webkit-search-cancel-button { display: none; }
+    button { color: #78dce8; cursor: pointer; }
+    button:disabled { color: #a9a5ac; cursor: default; border-color: #676369; }
+    :focus-visible { outline: 2px solid #78dce8; outline-offset: 2px; }
+    #status, time { color: #c1c0c0; font-size: .9rem; }
+    #status { margin: 10px 0; }
+    #status button { margin-inline-start: .75rem; }
+    ul { list-style: none; margin: 0; padding: 0; overflow: auto; }
+    li { border-top: 1px solid #565157; }
+    a { display: block; color: #78dce8; text-decoration: none; padding: 12px 4px; }
+    a:focus-visible { outline-offset: -2px; }
+    a:is(:hover, :focus-visible), button:enabled:hover { color: #ffd866; }
+    a:is(:hover, :focus-visible) strong { text-decoration: underline; }
+    time, span { display: block; margin-top: 4px; }
+    span { color: #fcfcfa; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Search Maplepreneur posts</h1>
+    <search>
+      <input type="search" aria-label="Search posts" placeholder="Search posts" autocomplete="off" disabled>
+      <button type="button" id="clear" disabled>Clear</button>
+    </search>
+    <p id="status" role="status">Loading posts…</p>
+    <ul aria-label="Search results"></ul>
+  </main>
+  <script>
+    const tag = new URLSearchParams(location.search).get("tag");
+    const cacheURL = "https://publish-01.obsidian.md/cache/3b01ff4ef9e62898e32f62a4a8e4170a";
+    const site = "https://publish.obsidian.md/maplepreneur/";
+    const search = document.querySelector("input");
+    const clear = document.querySelector("#clear");
+    const statusLine = document.querySelector("#status");
+    const results = document.querySelector("ul");
+    const formatDate = new Intl.DateTimeFormat("en-CA", { dateStyle: "long", timeZone: "UTC" });
+    const posts = [];
+
+    function normalize(text) {
+      return text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+    }
+
+    function readPost(path, metadata) {
+      const fields = metadata?.frontmatter;
+      if (fields?.type !== "post" || !path.startsWith("Public/Blog/") || !path.endsWith(".md")) return;
+      if (fields.publish === false || fields.publish === "false") return;
+      const tags = Array.isArray(fields.tags) ? fields.tags : String(fields.tags ?? "").split(/[,\s]+/);
+      if (!tags.some(value => String(value).trim().replace(/^#/, "").toLowerCase() === tag)) return;
+
+      const headings = metadata.headings ?? [];
+      const title = headings.find(item => item.level === 1)?.heading || path.split("/").pop().slice(0, -3);
+      const description = String(fields.description ?? "");
+      const date = /^\d{4}-\d{2}-\d{2}$/.test(fields.date) && Number.isFinite(Date.parse(fields.date)) ? fields.date : "";
+      const displayDate = date ? formatDate.format(new Date(date)) : "";
+      const address = /^blog\/[a-z0-9_-]+$/i.test(fields.permalink) ? fields.permalink : path.slice(0, -3);
+      const url = site + address.split("/").map(encodeURIComponent).join("/");
+      const text = normalize([title, description, date, displayDate, ...tags, ...headings.map(item => item.heading)].join(" "));
+      posts.push({ title, date, displayDate, description, url, text });
+    }
+
+    function resultItem(post) {
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = post.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      const title = document.createElement("strong");
+      title.textContent = post.title;
+      link.append(title);
+      if (post.date) {
+        const date = document.createElement("time");
+        date.dateTime = post.date;
+        date.textContent = post.displayDate;
+        link.append(date);
+      }
+      if (post.description) {
+        const description = document.createElement("span");
+        description.textContent = post.description;
+        link.append(description);
+      }
+      item.append(link);
+      return item;
+    }
+
+    function render() {
+      const words = normalize(search.value).split(/\s+/).filter(Boolean);
+      const matches = posts.filter(post => words.every(word => post.text.includes(word)));
+      const count = posts.length === 1 ? "1 post" : posts.length + " posts";
+      statusLine.textContent = words.length ? matches.length + " of " + count : count;
+      if (!matches.length) statusLine.textContent = "No matches. Try fewer words or clear your search.";
+      clear.disabled = !search.value;
+      results.replaceChildren(...matches.map(resultItem));
+      results.scrollTop = 0;
+    }
+
+    async function load() {
+      statusLine.textContent = "Loading posts…";
+      try {
+        const response = await fetch(cacheURL, { cache: "no-cache", signal: AbortSignal.timeout(12000) });
+        if (!response.ok) throw new Error("The post index is unavailable.");
+        const cache = await response.json();
+        posts.length = 0;
+        for (const [path, metadata] of Object.entries(cache)) readPost(path, metadata);
+        posts.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, "en-CA"));
+        if (!posts.length) {
+          statusLine.textContent = "No published posts with this tag yet.";
+          return;
+        }
+        search.disabled = false;
+        render();
+      } catch {
+        const retry = document.createElement("button");
+        retry.textContent = "Retry";
+        retry.addEventListener("click", load);
+        statusLine.replaceChildren("Couldn’t load posts.", retry);
+      }
+    }
+
+    search.addEventListener("input", render);
+    clear.addEventListener("click", () => {
+      search.value = "";
+      render();
+      search.focus();
+    });
+    if (/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(tag ?? "")) {
+      load();
+    } else {
+      statusLine.textContent = "Choose a tag on the Maplepreneur blog to search its posts.";
+    }
+  </script>
+</body>
+</html>
