@@ -48,6 +48,8 @@ Keep the title on the left and one pixel icon on the right. Use charcoal for the
 
 ## Rebuild
 
+Run `node Source/render.mjs opencode` for the OpenCode terminal. The eight-second illustration uses the [OpenCode wordmark](https://opencode.ai/brand) and shows a sample [Build agent](https://opencode.ai/docs/agents/) session. The commands and results are drawn as pixels. Rendering the scene never executes them.
+
 In a working copy, use Node.js 22 or later, ImageMagick 7, rsvg-convert and FFmpeg with libaom and libx264. The source drawings reference the included Maplepreneur SVGs. Run `node Source/render.mjs gem` to render Ruby or `node Source/render.mjs` to render all 29. Each row of `Source/tags.json` contains the title, icon name, scene key, description and alt text. Preserve row order because it determines each scene’s decoration seed. Run `node Source/index.mjs` to refresh the contact sheet.
 
 For article headers, edit `Posts/Source/post.json` and run `node render.mjs` inside `Posts/Source` with the matching Maple PNG and four-second motion GIF. The article and contact sheet use Dank Mono when installed. Obtain your own font licence. This collection includes no font files.

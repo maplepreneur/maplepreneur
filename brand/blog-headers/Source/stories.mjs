@@ -1,4 +1,4 @@
-// 16 little rooms and other worlds. All time-varying marks use periodic paths.
+// Little rooms and other worlds. All time-varying marks use periodic paths.
 import { W, H, mix } from './grid.mjs'
 const ink = '#171321',
   plum = '#281f34',
@@ -23,7 +23,6 @@ export function story(g, k, t) {
     printer: ['#241d32', '#875164', peach],
     coffee: ['#18152f', '#634472', lilac],
     screens: ['#151323', '#694070', pink],
-    hex: ['#0e171f', '#376365', green],
     gem: ['#1f1124', '#732849', pink],
     web: ['#161731', '#4957ac', lake],
     arcade: ['#140e2a', '#683970', pink],
@@ -259,10 +258,10 @@ export function story(g, k, t) {
     r(bx - 5, 60, 10, 4, gold)
     r(bx - 1, 64, 3, 6, peach)
     glint(bx, 69, t, peach)
-  } else if (k === 'screens' || k === 'web' || k === 'editor' || k === 'hex') {
+  } else if (k === 'screens' || k === 'web' || k === 'editor') {
     const coder = k === 'screens',
       dev = k === 'editor'
-    desk(122, k === 'hex' ? [navy, steel, ink] : undefined)
+    desk(122)
     if (coder) {
       for (let i = 0; i < 3; i++) {
         const x = 230 + i * 79,
@@ -284,7 +283,7 @@ export function story(g, k, t) {
       r(312, 72, 77, 1, pink)
       I('RubyMine', 392, 62 + bob(0, 1), 64)
       I('CodeSearch', 225, 68, 64)
-    } else if (k === 'web') {
+    } else {
       for (let i = 0; i < 19; i++) for (let j = 0; j < 9; j++) dot(179 + i * 16, 6 + j * 14, lake)
       screens(273, 15, 148, 99, lake)
       r(282, 30, 128, 73, '#c3e3f4')
@@ -311,15 +310,10 @@ export function story(g, k, t) {
         ink,
       )
       I('Webflow', 389, 70, 64)
-    } else {
-      stars(60, 476, 128)
-      screens(247, 33, 123, 81, green)
-      code(256, 55, 104, 10, 0.2)
-      I('OpenCode', 364, 23 + bob(0, 2), 96)
     }
     I('Keyboard', 314, 99, 64)
     if (coder) I('Mug', 244, 100, 32)
-    else if (!dev) I('Coffee', k === 'hex' ? 283 : 267, 99, 32)
+    else if (!dev) I('Coffee', 267, 99, 32)
   } else if (k === 'coffee' || k === 'claude' || k === 'home') {
     // Bookshelves, a reading light, family photographs and a cat at the desk.
     const personal = k === 'home'

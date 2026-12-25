@@ -1,5 +1,6 @@
 import { pastimes } from './pastimes.mjs'
 import { office } from './office.mjs'
+import { openCode } from './opencode.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -12,7 +13,8 @@ const output = path.dirname(here)
 const tags = JSON.parse(fs.readFileSync(path.join(here, 'tags.json')))
 const sprites = path.resolve(process.env.MAPLE_SVG || path.join(here, 'SVG'))
 const crafted = ['factory', 'rails', 'market', 'library', 'clinic', 'hatch', 'lighthouse', 'launch']
-const selected = process.argv.slice(2)
+// Accept the original OpenCode scene key in existing build commands.
+const selected = process.argv.slice(2).map((key) => (key === 'hex' ? 'opencode' : key))
 for (const dir of ['PNG', 'WebP', 'SVG', 'Desktop', 'Loops', 'Wallpapers', 'Motion'])
   fs.mkdirSync(path.join(output, dir), { recursive: true })
 for (const [i, [title, , kind, , alt]] of tags.entries()) {
@@ -23,6 +25,7 @@ for (const [i, [title, , kind, , alt]] of tags.entries()) {
     const g = grid(228 + i * 611, sprites)
     if (['hearthstone', 'cooking', 'chess', 'poker', 'starcraft'].includes(kind)) pastimes(g, kind, t)
     else if (kind === 'bots') office(g, t)
+    else if (kind === 'opencode') openCode(g, t)
     else if (crafted.includes(kind)) workshop(g, kind, t)
     else story(g, kind, t)
     return g
