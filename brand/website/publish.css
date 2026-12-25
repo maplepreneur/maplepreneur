@@ -1,9 +1,27 @@
 /* Maplepreneur · Obsidian Publish
    The palette follows the vault's Monokai Pro theme. Icons are inline. Licensed webfonts are omitted. The landscape is a regular embed in Public/Home. */
 
+:root {
+  --mp-paper-dark: #221f22;
+  --mp-paper-light: #fcfaf6;
+}
+
+/* Publish uses contain: strict on body, so its background stops at the body edge. */
+@media screen {
+  html:has(> body.theme-dark) {
+    background-color: var(--mp-paper-dark);
+    color-scheme: dark;
+  }
+
+  html:has(> body.theme-light) {
+    background-color: var(--mp-paper-light);
+    color-scheme: light;
+  }
+}
+
 body.theme-dark {
   --mp-ink: #fcfcfa;
-  --mp-paper: #221f22;
+  --mp-paper: var(--mp-paper-dark);
   --mp-panel: #2d2a2e;
   --mp-recess: #19181a;
   --mp-rule: #454146;
@@ -19,7 +37,7 @@ body.theme-dark {
 
 body.theme-light {
   --mp-ink: #302b30;
-  --mp-paper: #fcfaf6;
+  --mp-paper: var(--mp-paper-light);
   --mp-panel: #f5f1ee;
   --mp-recess: #f0ebea;
   --mp-rule: #d9d2d6;
