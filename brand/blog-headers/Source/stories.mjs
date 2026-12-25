@@ -315,11 +315,11 @@ export function story(g, k, t) {
       stars(60, 476, 128)
       screens(247, 33, 123, 81, green)
       code(256, 55, 104, 10, 0.2)
-      I('OpenCodeHexWave', 351, 33 + bob(0, 2), 96)
+      I('OpenCode', 364, 23 + bob(0, 2), 96)
     }
     I('Keyboard', 314, 99, 64)
     if (coder) I('Mug', 244, 100, 32)
-    else if (!dev) I('Coffee', 267, 99, 32)
+    else if (!dev) I('Coffee', k === 'hex' ? 283 : 267, 99, 32)
   } else if (k === 'coffee' || k === 'claude' || k === 'home') {
     // Bookshelves, a reading light, family photographs and a cat at the desk.
     const personal = k === 'home'
