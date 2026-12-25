@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search Maplepreneur tags</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      color-scheme: dark;
+      margin: 0;
+      background: #2d2a2e;
+      color: #fcfcfa;
+      font: 16px/1.5 "Dank Mono", ui-monospace, Menlo, Consolas, monospace;
+      overflow-wrap: anywhere;
+    }
+    main {
+      height: 100vh;
+      padding: 4px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto auto minmax(0, 1fr);
+    }
+    h1, .visually-hidden { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+    search { display: flex; gap: 8px; }
+    input, button {
+      font: inherit;
+      border: 1px solid #a9a5ac;
+      border-radius: 8px;
+      background: #221f22;
+      padding: 9px 12px;
+    }
+    input { min-width: 0; flex: 1; color: inherit; }
+    input::placeholder { color: #c1c0c0; }
+    input::-webkit-search-cancel-button { display: none; }
+    button { color: #78dce8; cursor: pointer; }
+    button:disabled { color: #a9a5ac; cursor: default; border-color: #676369; }
+    button:enabled:hover { color: #ffd866; }
+    :focus-visible { outline: 2px solid #78dce8; outline-offset: 2px; }
+    #status { margin: 8px 0; color: #c1c0c0; font-size: .9rem; }
+    #status button { margin-inline-start: .75rem; }
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      overflow: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+      gap: 6px;
+      align-content: start;
+    }
+    a {
+      display: flex;
+      gap: 7px;
+      align-items: center;
+      height: 100%;
+      min-height: 40px;
+      background: #221f22;
+      border: 1px solid #565157;
+      border-radius: 8px;
+      padding: 6px 9px;
+      color: #fcfcfa;
+      font-size: .9rem;
+      text-decoration: none;
+    }
+    a:focus-visible { outline-offset: -2px; }
+    a:is(:hover, :focus-visible) { color: #ffd866; border-color: currentColor; }
+    img { flex: none; image-rendering: pixelated; }
+    .count {
+      margin-inline-start: auto;
+      background: #39353b;
+      color: #78dce8;
+      min-width: 22px;
+      padding: 0 5px;
+      border-radius: 6px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Search Maplepreneur tags</h1>
+    <search>
+      <input type="search" aria-label="Search tags" placeholder="Search tags" autocomplete="off" disabled>
+      <button type="button" id="clear" disabled>Clear</button>
+    </search>
+    <p id="status" role="status">Loading tags…</p>
+    <ul aria-label="Tags and post counts"></ul>
+  </main>
+  <script>
+    const publish = "https://publish-01.obsidian.md";
+    const siteId = "3b01ff4ef9e62898e32f62a4a8e4170a";
+    const site = "https://publish.obsidian.md/maplepreneur/";
+    const search = document.querySelector("input");
+    const clear = document.querySelector("#clear");
+    const statusLine = document.querySelector("#status");
+    const results = document.querySelector("ul");
+    let tags = [];
+
+    function normalize(text) {
+      return text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/[#\s_-]+/g, " ").trim();
+    }
+
+    function readDirectory(cache) {
+      const counts = new Map();
+      const pages = [];
+      for (const [path, metadata] of Object.entries(cache)) {
+        const fields = metadata?.frontmatter;
+        if (!fields || !path.startsWith("Public/Blog/") || !path.endsWith(".md")) continue;
+        if (fields.publish === false || fields.publish === "false") continue;
+        if (fields.type === "post") {
+          const labels = Array.isArray(fields.tags) ? fields.tags : [fields.tags];
+          const slugs = labels.join(" ").toLowerCase().split(/[,\s]+/).map(value => value.replace(/^#/, ""));
+          for (const slug of new Set(slugs)) counts.set(slug, (counts.get(slug) ?? 0) + 1);
+        } else if (fields.type === "blog-tag") {
+          const slug = /^blog\/tags\/([a-z0-9]+(?:-[a-z0-9]+)*)$/.exec(fields.permalink)?.[1];
+          if (!slug) continue;
+          const title = path.split("/").pop().slice(0, -3);
+          pages.push({ title, slug, icon: fields.icon, text: normalize(title + " " + slug) });
+        }
+      }
+      for (const page of pages) page.item = tagItem(page, counts.get(page.slug) ?? 0);
+      return pages.sort((a, b) => a.title.localeCompare(b.title, "en-CA"));
+    }
+
+    function tagItem({ title, slug, icon }, count) {
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = site + "blog/tags/" + slug;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      if (/^Maple-[A-Za-z0-9]+$/.test(icon)) {
+        const image = new Image(22, 22);
+        image.alt = "";
+        image.addEventListener("error", () => image.remove());
+        image.src = publish + "/access/" + siteId + "/Public/Assets/Icons/" + icon + ".png";
+        link.append(image);
+      }
+      const badge = document.createElement("span");
+      badge.className = "count";
+      const unit = document.createElement("span");
+      unit.className = "visually-hidden";
+      unit.textContent = count === 1 ? " post" : " posts";
+      badge.append(String(count), unit);
+      link.append(title, badge);
+      item.append(link);
+      return item;
+    }
+
+    function render() {
+      const query = normalize(search.value);
+      const words = query.split(" ");
+      const matches = tags.filter(tag => words.every(word => tag.text.includes(word)));
+      // Keep prefix matches such as AI ahead of partial matches such as Rails.
+      if (query) matches.sort((a, b) => Number(b.text.startsWith(query)) - Number(a.text.startsWith(query)));
+      const total = tags.length + (tags.length === 1 ? " tag" : " tags");
+      statusLine.textContent = query ? matches.length + " of " + total : total;
+      if (!matches.length) statusLine.textContent = "No matches. Try fewer words or clear your search.";
+      clear.disabled = !search.value;
+      results.replaceChildren(...matches.map(tag => tag.item));
+      results.scrollTop = 0;
+    }
+
+    async function load() {
+      statusLine.textContent = "Loading tags…";
+      try {
+        const response = await fetch(publish + "/cache/" + siteId, {
+          cache: "no-cache", signal: AbortSignal.timeout(12000)
+        });
+        if (!response.ok) throw new Error("The tag index is unavailable.");
+        tags = readDirectory(await response.json());
+        if (!tags.length) {
+          statusLine.textContent = "No published tags yet.";
+          return;
+        }
+        search.disabled = false;
+        render();
+      } catch {
+        const retry = document.createElement("button");
+        retry.textContent = "Retry";
+        retry.addEventListener("click", load);
+        statusLine.replaceChildren("Couldn’t load tags.", retry);
+      }
+    }
+
+    search.addEventListener("input", render);
+    clear.addEventListener("click", () => {
+      search.value = "";
+      render();
+      search.focus();
+    });
+    load();
+  </script>
+</body>
+</html>
