@@ -103,24 +103,26 @@
 
     function readDirectory(cache) {
       const counts = new Map();
-      const pages = [];
+      const pages = new Map();
       for (const [path, metadata] of Object.entries(cache)) {
         const fields = metadata?.frontmatter;
-        if (!fields || !path.startsWith("Public/Blog/") || !path.endsWith(".md")) continue;
+        if (!fields || !path.endsWith(".md")) continue;
         if (fields.publish === false || fields.publish === "false") continue;
-        if (fields.type === "post") {
+        const inBlog = path.startsWith("Public/Blog/");
+        if (fields.type === "post" && inBlog) {
           const labels = Array.isArray(fields.tags) ? fields.tags : [fields.tags];
           const slugs = labels.join(" ").toLowerCase().split(/[,\s]+/).map(value => value.replace(/^#/, ""));
           for (const slug of new Set(slugs)) counts.set(slug, (counts.get(slug) ?? 0) + 1);
-        } else if (fields.type === "blog-tag") {
+        } else if (fields.type === "blog-tag" && (path.startsWith("Public/Blog Tags/") || inBlog)) {
+          // A move can temporarily leave two published paths for the same permalink.
           const slug = /^blog\/tags\/([a-z0-9]+(?:-[a-z0-9]+)*)$/.exec(fields.permalink)?.[1];
           if (!slug) continue;
           const title = path.split("/").pop().slice(0, -3);
-          pages.push({ title, slug, icon: fields.icon, text: normalize(title + " " + slug) });
+          pages.set(slug, { title, slug, icon: fields.icon, text: normalize(title + " " + slug) });
         }
       }
-      for (const page of pages) page.item = tagItem(page, counts.get(page.slug) ?? 0);
-      return pages.sort((a, b) => a.title.localeCompare(b.title, "en-CA"));
+      for (const page of pages.values()) page.item = tagItem(page, counts.get(page.slug) ?? 0);
+      return [...pages.values()].sort((a, b) => a.title.localeCompare(b.title, "en-CA"));
     }
 
     function tagItem({ title, slug, icon }, count) {

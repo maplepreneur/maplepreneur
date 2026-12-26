@@ -166,6 +166,31 @@ body:is(.theme-dark, .theme-light) {
   max-height: min(65vh, 500px);
 }
 
+/* Blog links to the post index. The adjacent arrow opens only featured tags. */
+.nav-view .tree-item:has(> [data-path="Public/Blog"]) {
+  display: none !important;
+}
+
+.nav-view .tree-item:has(> [data-path="Public/Home.md"]) {
+  order: -3;
+}
+
+.nav-view .tree-item:has(> [data-path="Public/Blog.md"]) {
+  order: -2;
+}
+
+.nav-view .tree-item:has(> [data-path="Public/Blog Tags"]) {
+  order: -1;
+}
+
+.nav-view [data-path="Public/Blog Tags"] .tree-item-inner {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 /* Publish's desktop file tree doubles as the site menu.
    Keep the native search, toggle, folder actions and mobile drawer. */
 @media screen and (min-width: 751px) {
@@ -221,7 +246,8 @@ body:is(.theme-dark, .theme-light) {
 
   .nav-view > .tree-item > .tree-item-children {
     display: flex;
-    gap: clamp(16px, 2.2vw, 32px);
+    --mp-nav-gap: clamp(16px, 2.2vw, 32px);
+    gap: var(--mp-nav-gap);
     padding: 0;
   }
 
@@ -229,8 +255,14 @@ body:is(.theme-dark, .theme-light) {
     position: relative;
   }
 
-  .nav-view .tree-item:has(> [data-path="Public/Home.md"]) {
-    order: -1;
+  .nav-view .tree-item:has(> [data-path="Public/Blog Tags"]) {
+    margin-left: calc(-1 * var(--mp-nav-gap));
+  }
+
+  .nav-view-outer .nav-view [data-path="Public/Blog Tags"] {
+    justify-content: center;
+    min-width: 28px;
+    height: 100%;
   }
 
   .nav-view-outer .nav-view > .tree-item > .tree-item-children > .tree-item > .tree-item-self {
@@ -297,7 +329,7 @@ body:is(.theme-dark, .theme-light) {
 
 /* Featured tag navigation, shared icons, filters and post motion. Second Brain Kit refreshes this section. */
 /* blog-tag-nav:start */
-.nav-view [data-path="Public/Blog"] + .tree-item-children > .tree-item:not(:has(a:is([href$="/blog/tags/ai"], [href$="/blog/tags/grok-bot"], [href$="/blog/tags/personal-life"]))) {
+.nav-view [data-path="Public/Blog Tags"] + .tree-item-children > .tree-item:not(:has(a:is([href$="/blog/tags/ai"], [href$="/blog/tags/grok-bot"], [href$="/blog/tags/personal-life"]))) {
   display: none !important;
 }
 
@@ -769,7 +801,7 @@ body:is(.theme-dark, .theme-light) {
   }
 }
 
-.post-list .el-ul:not(:has([data-href="Public/Blog/Blog"])) li > .internal-link {
+.post-list .el-ul:not(:has([data-href="Public/Blog"])) li > .internal-link {
   display: block;
   line-height: 1.35;
   margin: .15em 0;
@@ -914,14 +946,14 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
   display: none;
 }
 
-.maple-home .el-ul:has([data-href="Public/Blog/Blog"]) ul {
+.maple-home .el-ul:has([data-href="Public/Blog"]) ul {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
   margin-top: 24px;
 }
 
-.published-container .maple-home .el-ul:has([data-href="Public/Blog/Blog"]) li {
+.published-container .maple-home .el-ul:has([data-href="Public/Blog"]) li {
   --accent: var(--mp-red);
   --art: var(--mp-books);
   --art-size: 64px;
@@ -935,12 +967,12 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
   transition: border-color .18s ease, background-color .18s ease;
 }
 
-.published-container .maple-home .el-ul:has([data-href="Public/Blog/Blog"]) li + li {
+.published-container .maple-home .el-ul:has([data-href="Public/Blog"]) li + li {
   --accent: var(--mp-cyan);
   --art: var(--mp-notebook);
 }
 
-.maple-home .el-ul:has([data-href="Public/Blog/Blog"]) li::before {
+.maple-home .el-ul:has([data-href="Public/Blog"]) li::before {
   content: "";
   position: absolute;
   width: var(--art-size);
@@ -951,21 +983,21 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
   background: var(--art) center / contain no-repeat;
 }
 
-.maple-home .el-ul:has([data-href="Public/Blog/Blog"]) .internal-link {
+.maple-home .el-ul:has([data-href="Public/Blog"]) .internal-link {
   display: block;
   margin-bottom: 4px;
   font-size: 26px;
   color: var(--accent);
 }
 
-.maple-home .el-ul:has([data-href="Public/Blog/Blog"]) .internal-link::after {
+.maple-home .el-ul:has([data-href="Public/Blog"]) .internal-link::after {
   padding-right: 26px;
   color: var(--accent);
   font-weight: 400;
   font-size: 1.42em;
 }
 
-.published-container .maple-home .el-ul:has([data-href="Public/Blog/Blog"]) li:is(:hover, :focus-within) {
+.published-container .maple-home .el-ul:has([data-href="Public/Blog"]) li:is(:hover, :focus-within) {
   border-color: var(--accent);
   background-color: color-mix(in srgb, var(--accent) 5%, var(--mp-panel));
 }
@@ -1270,14 +1302,14 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
   text-shadow: 0 1px 6px #19151e;
 }
 
-.maple-tag .el-p:has(a[data-href="Public/Blog/Blog"]) {
+.maple-tag .el-p:has(a[data-href="Public/Blog"]) {
   grid-area: 3 / 1;
   align-self: start;
   width: fit-content;
   z-index: 1;
 }
 
-.maple-tag a[data-href="Public/Blog/Blog"]::before {
+.maple-tag a[data-href="Public/Blog"]::before {
   content: "← ";
 }
 
@@ -1463,14 +1495,14 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
 }
 
 @media screen and (max-width: 940px) {
-  .published-container .maple-home .el-ul:has([data-href="Public/Blog/Blog"]) li {
+  .published-container .maple-home .el-ul:has([data-href="Public/Blog"]) li {
     --art-size: 56px;
     padding: 20px 48px 20px 92px;
   }
-  .maple-home .el-ul:has([data-href="Public/Blog/Blog"]) li::before {
+  .maple-home .el-ul:has([data-href="Public/Blog"]) li::before {
     left: 18px;
   }
-  .maple-home .el-ul:has([data-href="Public/Blog/Blog"]) .internal-link::after {
+  .maple-home .el-ul:has([data-href="Public/Blog"]) .internal-link::after {
     padding-right: 16px;
   }
 }
@@ -1501,12 +1533,34 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
   }
 
   .nav-view > .tree-item > .tree-item-children {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: max-content 1fr;
     gap: 4px;
   }
 
-  .nav-view .tree-item:has(> [data-path="Public/Home.md"]) {
+  .nav-view > :where(.tree-item) > :where(.tree-item-children) > .tree-item {
+    grid-column: 1 / -1;
+  }
+
+  .nav-view .tree-item:has(> [data-path="Public/Blog.md"]) {
+    grid-column: 1;
+  }
+
+  .nav-view .tree-item:has(> [data-path="Public/Blog Tags"]) {
+    display: contents;
+  }
+
+  .nav-view [data-path="Public/Blog Tags"] {
+    grid-column: 2;
+    order: -1;
+  }
+
+  .nav-view [data-path="Public/Blog Tags"] .tree-item-icon {
+    margin-left: 0;
+  }
+
+  .nav-view [data-path="Public/Blog Tags"] + .tree-item-children {
+    grid-column: 1 / -1;
     order: -1;
   }
 
@@ -1537,18 +1591,18 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
     max-width: 29ch;
   }
 
-  .maple-home .el-ul:has([data-href="Public/Blog/Blog"]) ul {
+  .maple-home .el-ul:has([data-href="Public/Blog"]) ul {
     grid-template-columns: minmax(0, 1fr);
     gap: 14px;
     margin-top: 16px;
   }
 
-  .published-container .maple-home .el-ul:has([data-href="Public/Blog/Blog"]) li {
+  .published-container .maple-home .el-ul:has([data-href="Public/Blog"]) li {
     font-size: 16px;
     padding-block: 16px;
   }
 
-  .maple-home .el-ul:has([data-href="Public/Blog/Blog"]) .internal-link {
+  .maple-home .el-ul:has([data-href="Public/Blog"]) .internal-link {
     font-size: 23px;
     margin: 0;
   }
