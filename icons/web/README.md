@@ -2,11 +2,15 @@
 
 [Try it on Obsidian Publish](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [Open full-screen](https://maplepreneur.github.io/maplepreneur/)
 
-[Download all 1,712 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Download just the 292 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [Browse the live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library)
+[Download all 1,718 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Download just the 292 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [Browse the live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library)
 
 Unzip the kit and open [index.html](index.html) offline. Try `Maple-Evie.png`, `fa-brands fa-github` or `mp-house`. Filter by category or grid size, check a light or dark background, then copy the code or save an SVG. The full kit covers every illustration, file icon, desktop state and control across 20 categories. The smaller kit has the same control names and a lighter stylesheet.
 
 [OpenCode Desktop](https://maplepreneur.github.io/maplepreneur/?group=opencode-desktop) has six static controls. Try `mp-new-session` for the pencil, `mp-file-tree` for the folder hierarchy or `mp-panel-right` for the right sidebar.
+
+## Blood and Anomaly
+
+[Browse all six icons](https://maplepreneur.github.io/maplepreneur/?group=blood-and-anomaly). Search for `Blood` to get the language mark or `main.blood` to get the source file. Pair `mp mp-blood-cli` with a command and `mp mp-blood-test` with its result. Use `mp mp-anomaly` for the team behind OpenCode and `mp mp-anomaly-lab` for an experiment.
 
 ## Superwhisper
 
@@ -46,7 +50,7 @@ Use `mp-jira` for the issue, `mp-zendesk` for the support request and `mp-atlass
 
 [Code files](https://maplepreneur.github.io/maplepreneur/?set=code-files) · [VS Code theme and file map](https://github.com/maplepreneur/maplepreneur/tree/main/icons/editor)
 
-Try `.tsx`, `Gemfile`, `src/App.vue` or `index.html.erb`. The picker prefers an exact filename, then the longest matching extension. Browse **Code files** for all 216 designs. Use a still in a directory listing and reserve motion for the file being discussed.
+Try `main.blood`, `.tsx`, `Gemfile`, `src/App.vue` or `index.html.erb`. The picker prefers an exact filename, then the longest matching extension. Browse **Code files** for all 217 designs. Use a still in a directory listing and reserve motion for the file being discussed.
 
 ```html
 <span class="mp mp-file-tsx" aria-hidden="true"></span> App.tsx
@@ -145,9 +149,9 @@ The matching PNGs are transparent 256 px files. In a vault containing the artwor
 
 ## Optional motion and the full collection
 
-The full [index](icons.json) maps 1,712 drawings to 2,112 names including aliases. Each record includes the original filename stem, label, category, group, native size and motion availability. Try `mp mp-evie`, `mp fa-github`, `mp mp-bitcoin` or `mp mp-bar-wifi-4`. A shared name keeps the existing control. For example, `mp-heart` is the button icon and `mp-art-heart` is the illustration. `mp-x` closes a window and `mp-x-twitter` represents X.
+The full [index](icons.json) maps 1,718 drawings to 2,118 names including aliases. Each record includes the original filename stem, label, category, group, native size and motion availability. Try `mp mp-evie`, `mp fa-github`, `mp mp-bitcoin` or `mp mp-bar-wifi-4`. A shared name keeps the existing control. For example, `mp-heart` is the button icon and `mp-art-heart` is the illustration. `mp-x` closes a window and `mp-x-twitter` represents X.
 
-**1,250 illustrations have loops.** Add [maple-motion.css](maple-motion.css) after the still stylesheet. The public ZIP keeps GIFs separate. Select **With motion** and use **Get GIF** in the picker to download just the files you need. Put them in a folder named `Motion` next to the extracted CSS. In the repository, the stylesheet already points to the sibling `../Motion/` directory. The repository and the complete offline edition can play the selected preview directly.
+**1,256 illustrations have loops.** Add [maple-motion.css](maple-motion.css) after the still stylesheet. The public ZIP keeps GIFs separate. Select **With motion** and use **Get GIF** in the picker to download just the files you need. Put them in a folder named `Motion` next to the extracted CSS. In the repository, the stylesheet already points to the sibling `../Motion/` directory. The repository and the complete offline edition can play the selected preview directly.
 
 ```html
 <link rel="stylesheet" href="/assets/maple.css">

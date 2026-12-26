@@ -268,6 +268,9 @@ const codeTopics = new Set([
   'Image and media files', 'More frameworks', 'Workspace files',
 ]);
 
+// The Blood source file lives alongside its project icons in the gallery.
+const isCodeFile = ({group, name}) => codeTopics.has(group) || name==='BloodFile';
+
 // Bare words like "ruby" must still find the original illustration.
 // Names and extensions use the same map as the editor package.
 function fileMatch(value, language = '') {
@@ -446,7 +449,7 @@ function show(row) {
   el('name').textContent = label;
   el('native').textContent = size + ' × ' + size + ' · ' + group;
   const tags = [slug, ...aliases].map(n => 'fa-' + n);
-  if (codeTopics.has(active.group)) {
+  if (isCodeFile(active)) {
     tags.push(...[...suffixes].filter(([,name]) => name===active.name)
       .map(([ext])=>'.'+ext).sort((a,b)=>a.length-b.length).slice(0,3));
   }
@@ -470,6 +473,12 @@ const normalize = str => str.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').to
 const gitTopics = new Set(['Git essentials','Git history and remotes','Code collaboration','GitHub Actions','Coding workbench']);
 const grokTopics = new Set(['Grok Bot avatars','Grok Bot roles','Grok Bot teams','Grok Bot at work','Grok Bot optimization']);
 const synonyms = {
+  Blood:'bloodlang blood lang systems programming language compiler',
+  BloodFile:'main.blood source code extension',
+  BloodCLI:'terminal command line shell',
+  BloodTest:'tests testing verification',
+  Anomaly:'anomalyco opencode team',
+  AnomalyLab:'laboratory experiments workbench',
   Superwhisper:'logo dictation speech to text super whisper',
   SuperwhisperRecord:'microphone mic speak recording voice capture',
   SuperwhisperWave:'sound audio listening levels voice',
@@ -713,7 +722,7 @@ for (const name of [...groups.keys()].sort(byName)) {
 }
 function inSet({group,name,category,emoji}, key) {
   switch (key) {
-    case 'Code files': return codeTopics.has(group);
+    case 'Code files': return isCodeFile({group, name});
     case 'Food emoji': return Boolean(emoji);
     case 'Proton': return group === 'Proton apps';
     case 'Coffee': return group === 'Coffee counter' || group === 'Home and coffee' && name !== 'BubbleTea' || /Coffee|Starbucks|Cappuccino|TimsCup/.test(name);

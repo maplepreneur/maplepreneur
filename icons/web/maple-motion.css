@@ -315,6 +315,12 @@
   .mp.mp-vue.mp-animate, .mp.fa-vue.mp-animate, .mp.mp-vuejs.mp-animate, .mp.fa-vuejs.mp-animate, .mp.mp-vue-js.mp-animate, .mp.fa-vue-js.mp-animate { background-image: url("../Motion/Maple-Vue-Motion.gif"); }
   .mp.mp-astro.mp-animate, .mp.fa-astro.mp-animate, .mp.mp-astro-js.mp-animate, .mp.fa-astro-js.mp-animate { background-image: url("../Motion/Maple-Astro-Motion.gif"); }
   .mp.mp-vite-plus.mp-animate, .mp.fa-vite-plus.mp-animate, .mp.mp-viteplus.mp-animate, .mp.fa-viteplus.mp-animate, .mp.mp-vite.mp-animate, .mp.fa-vite.mp-animate { background-image: url("../Motion/Maple-VitePlus-Motion.gif"); }
+  .mp.mp-blood.mp-animate, .mp.fa-blood.mp-animate { background-image: url("../Motion/Maple-Blood-Motion.gif"); }
+  .mp.mp-blood-file.mp-animate, .mp.fa-blood-file.mp-animate { background-image: url("../Motion/Maple-BloodFile-Motion.gif"); }
+  .mp.mp-blood-cli.mp-animate, .mp.fa-blood-cli.mp-animate { background-image: url("../Motion/Maple-BloodCLI-Motion.gif"); }
+  .mp.mp-blood-test.mp-animate, .mp.fa-blood-test.mp-animate { background-image: url("../Motion/Maple-BloodTest-Motion.gif"); }
+  .mp.mp-anomaly.mp-animate, .mp.fa-anomaly.mp-animate { background-image: url("../Motion/Maple-Anomaly-Motion.gif"); }
+  .mp.mp-anomaly-lab.mp-animate, .mp.fa-anomaly-lab.mp-animate { background-image: url("../Motion/Maple-AnomalyLab-Motion.gif"); }
   .mp.mp-omarchy.mp-animate, .mp.fa-omarchy.mp-animate { background-image: url("../Motion/Maple-Omarchy-Motion.gif"); }
   .mp.mp-linux.mp-animate, .mp.fa-linux.mp-animate, .mp.mp-tux.mp-animate, .mp.fa-tux.mp-animate { background-image: url("../Motion/Maple-Linux-Motion.gif"); }
   .mp.mp-zorin.mp-animate, .mp.fa-zorin.mp-animate, .mp.mp-zorin-os.mp-animate, .mp.fa-zorin-os.mp-animate { background-image: url("../Motion/Maple-Zorin-Motion.gif"); }

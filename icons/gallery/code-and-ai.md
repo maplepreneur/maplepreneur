@@ -2,9 +2,9 @@
 
 # Code and AI
 
-**370 icons** · **342 loops**
+**376 icons** · **348 loops**
 
-[AI assistants](#ai-assistants) · [Superwhisper](#superwhisper) · [Grok Bot automation](#grok-bot-automation) · [Grok Bot avatars](#grok-bot-avatars) · [Grok Bot roles](#grok-bot-roles) · [Grok Bot at the lake](#grok-bot-at-the-lake) · [Grok Bot teams](#grok-bot-teams) · [Grok Bot at work](#grok-bot-at-work) · [Grok Bot optimization](#grok-bot-optimization) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools) · [Developer tools](#developer-tools) · [Claude Code reactions](#claude-code-reactions) · [Claude Code at work](#claude-code-at-work) · [Git essentials](#git-essentials) · [Git history and remotes](#git-history-and-remotes) · [Code collaboration](#code-collaboration) · [GitHub Actions](#github-actions) · [Coding workbench](#coding-workbench)
+[AI assistants](#ai-assistants) · [Superwhisper](#superwhisper) · [Grok Bot automation](#grok-bot-automation) · [Grok Bot avatars](#grok-bot-avatars) · [Grok Bot roles](#grok-bot-roles) · [Grok Bot at the lake](#grok-bot-at-the-lake) · [Grok Bot teams](#grok-bot-teams) · [Grok Bot at work](#grok-bot-at-work) · [Grok Bot optimization](#grok-bot-optimization) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Blood and Anomaly](#blood-and-anomaly) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools) · [Developer tools](#developer-tools) · [Claude Code reactions](#claude-code-reactions) · [Claude Code at work](#claude-code-at-work) · [Git essentials](#git-essentials) · [Git history and remotes](#git-history-and-remotes) · [Code collaboration](#code-collaboration) · [GitHub Actions](#github-actions) · [Coding workbench](#coding-workbench)
 
 ## AI assistants
 
@@ -412,6 +412,17 @@
 | [<img src="../PNG/Maple-Vue.png" alt="Vue" width="64" height="64">](../PNG/Maple-Vue.png) | Vue | [PNG](../PNG/Maple-Vue.png) · [SVG](../SVG/Maple-Vue.svg) | [GIF](../Motion/Maple-Vue-Motion.gif) |
 | [<img src="../PNG/Maple-Astro.png" alt="Astro.js" width="64" height="64">](../PNG/Maple-Astro.png) | Astro.js | [PNG](../PNG/Maple-Astro.png) · [SVG](../SVG/Maple-Astro.svg) | [GIF](../Motion/Maple-Astro-Motion.gif) |
 | [<img src="../PNG/Maple-VitePlus.png" alt="Vite+" width="64" height="64">](../PNG/Maple-VitePlus.png) | Vite+ | [PNG](../PNG/Maple-VitePlus.png) · [SVG](../SVG/Maple-VitePlus.svg) | [GIF](../Motion/Maple-VitePlus-Motion.gif) |
+
+## Blood and Anomaly
+
+| Preview | Design | Stills | Motion |
+| :---: | :--- | :--- | :--- |
+| [<img src="../PNG/Maple-Blood.png" alt="Blood" width="64" height="64">](../PNG/Maple-Blood.png) | Blood | [PNG](../PNG/Maple-Blood.png) · [SVG](../SVG/Maple-Blood.svg) | [GIF](../Motion/Maple-Blood-Motion.gif) |
+| [<img src="../PNG/Maple-BloodFile.png" alt="Blood · Source file" width="64" height="64">](../PNG/Maple-BloodFile.png) | Blood · Source file | [PNG](../PNG/Maple-BloodFile.png) · [SVG](../SVG/Maple-BloodFile.svg) | [GIF](../Motion/Maple-BloodFile-Motion.gif) |
+| [<img src="../PNG/Maple-BloodCLI.png" alt="Blood · Command line" width="64" height="64">](../PNG/Maple-BloodCLI.png) | Blood · Command line | [PNG](../PNG/Maple-BloodCLI.png) · [SVG](../SVG/Maple-BloodCLI.svg) | [GIF](../Motion/Maple-BloodCLI-Motion.gif) |
+| [<img src="../PNG/Maple-BloodTest.png" alt="Blood · Test" width="64" height="64">](../PNG/Maple-BloodTest.png) | Blood · Test | [PNG](../PNG/Maple-BloodTest.png) · [SVG](../SVG/Maple-BloodTest.svg) | [GIF](../Motion/Maple-BloodTest-Motion.gif) |
+| [<img src="../PNG/Maple-Anomaly.png" alt="Anomaly" width="64" height="64">](../PNG/Maple-Anomaly.png) | Anomaly | [PNG](../PNG/Maple-Anomaly.png) · [SVG](../SVG/Maple-Anomaly.svg) | [GIF](../Motion/Maple-Anomaly-Motion.gif) |
+| [<img src="../PNG/Maple-AnomalyLab.png" alt="Anomaly · Lab" width="64" height="64">](../PNG/Maple-AnomalyLab.png) | Anomaly · Lab | [PNG](../PNG/Maple-AnomalyLab.png) · [SVG](../SVG/Maple-AnomalyLab.svg) | [GIF](../Motion/Maple-AnomalyLab-Motion.gif) |
 
 ## Desktops and tools
 

@@ -46,7 +46,7 @@ place('Source/SVG/Maple-Leaf.svg', 46, 20, 2)
 text(126, 66, 40, 'Maplepreneur')
 text(458, 65, 35, '//', '#FFD866')
 text(518, 65, 35, 'Blog headers')
-text(1552, 63, 24, '29 tags', '#C1C0C0', 'normal', 'end')
+text(1552, 63, 24, entries.length + ' tags', '#C1C0C0', 'normal', 'end')
 rect(48, 99, 1504, 2, '#454146')
 for (const [i, [name, icon]] of entries.entries()) {
   const x = 48 + (i % 3) * 512,

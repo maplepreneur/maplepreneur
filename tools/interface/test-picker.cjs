@@ -58,6 +58,9 @@ async function check(browser) {
     'Grok token budget':'grok-bot-budget', 'Grok A/B test':'grok-bot-experiment',
     'fa-grok-bot-review':'grok-bot-review', 'Maple-GrokBotOrchestrator-Motion.gif':'grok-bot-orchestrator',
     'mp-jira':'jira', 'fa-brands fa-zendesk':'zendesk', 'Maple-Atlassian.png':'atlassian',
+    'Blood':'blood', '.blood':'blood-file', 'src/main.blood':'blood-file', 'bloodlang':'blood',
+    'blood terminal':'blood-cli', 'blood verification':'blood-test',
+    'anomalyco':'anomaly', 'Anomaly workbench':'anomaly-lab',
     '.tsx':'file-tsx', 'Gemfile':'file-gemfile', 'src/App.vue':'file-vue',
     'Dockerfile':'file-docker', 'foo.test.tsx':'file-test', '.gitignore':'file-git-ignore',
     'C:\\app\\index.html.erb':'file-erb', 'One Sec':'one-sec', 'mp-file-ruby':'file-ruby',
@@ -79,7 +82,10 @@ async function check(browser) {
   await page.click('[data-family="Kimi"]');
   assert.equal(await page.locator('.grid button[title^="mp-go-kimi-"]:visible').count(),4);
   await page.click('[data-family="Code files"]');
-  assert.equal(await page.locator('.grid button:visible').count(),216);
+  assert.equal(await page.locator('.grid button:visible').count(),217);
+  await search.fill('blood');
+  assert.equal(await id.textContent(),'mp-blood-file');
+  assert.match(await page.locator('#tags').textContent(),/\.blood/);
   const mapping = require('../../icons/editor/files.json');
   const misses = await page.evaluate(({fileExtensions,fileNames,languageIds}) => {
     const wrong = [];
@@ -117,6 +123,10 @@ async function check(browser) {
   assert.equal(await search.inputValue(),'nyc');
   await page.click('#reset');
   assert.equal(await page.locator('.grid button:visible').count(),icons.length);
+
+  await page.goto(url+'?group=blood-and-anomaly');
+  assert.deepEqual(await page.locator('.grid button:visible').evaluateAll(bs=>bs.map(b=>b.title)),
+    ['mp-blood','mp-blood-file','mp-blood-cli','mp-blood-test','mp-anomaly','mp-anomaly-lab']);
 
   await page.goto(url+'?set=grok-workflows');
   const grokTopics = ['Grok Bot avatars','Grok Bot roles','Grok Bot teams','Grok Bot at work','Grok Bot optimization'];

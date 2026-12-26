@@ -50,6 +50,7 @@ def verify(path, package=None, artwork=None):
     for key, icon in language.items():
         assert lookup('untitled', key) == icon, key
     cases = {
+        'src/main.blood': 'BloodFile',
         'config/.env.production.local': 'FileEnv', '.gitignore': 'FileGitIgnore',
         'Gemfile.lock': 'FileGemfile', 'Rakefile': 'FileRuby', 'lib/book.rb': 'FileRuby',
         'views/header.html.erb': 'FileERB', 'app.exs': 'FileElixir', 'index.html.heex': 'FileElixir',

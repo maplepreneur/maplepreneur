@@ -1,6 +1,6 @@
 # Maplepreneur Files
 
-[Download for Sublime Text](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/editor/Maplepreneur%20Files.sublime-package) · [Download for VS Code](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/editor/Maplepreneur-Files.vsix) · [Browse 216 designs](https://maplepreneur.github.io/maplepreneur/?set=code-files) · [Coverage](coverage.md) · [JSON associations](files.json)
+[Download for Sublime Text](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/editor/Maplepreneur%20Files.sublime-package) · [Download for VS Code](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/editor/Maplepreneur-Files.vsix) · [Browse 217 designs](https://maplepreneur.github.io/maplepreneur/?set=code-files) · [Coverage](coverage.md) · [JSON associations](files.json)
 
 ![A selection of web source file icons](../Sheets/Maplepreneur-Icon-Sheet-56.png)
 
@@ -21,7 +21,7 @@ This package contains only PNGs and filename associations. It includes 16, 32 an
 
 1. Download the VSIX above. In the Command Palette, run **Extensions: Install from VSIX…** and choose the downloaded file.
 2. Run **Preferences: File Icon Theme** and choose **Maplepreneur Files**.
-3. Open a project containing files like `package.json`, `app.tsx` and `routes.rb`. Use the same command to restore your previous file icon theme.
+3. Open a project containing files like `package.json`, `app.tsx`, `main.blood` and `routes.rb`. Use the same command to restore your previous file icon theme.
 
 The extension contributes a [file icon theme](https://code.visualstudio.com/api/extension-guides/file-icon-theme) using static SVGs. It contains no executable extension code. It leaves syntax colours, fonts and settings alone. VS Code exposes four folder states. Two additional selected-folder illustrations are available in the map for other clients.
 

@@ -1,6 +1,6 @@
 # File icon coverage
 
-Maplepreneur recognizes 2,556 filename suffixes, including 391 compound suffixes, 1,570 exact filenames and 458 language IDs. The map uses 216 new illustrations and 36 existing ones across files and six folder states.
+Maplepreneur recognizes 2,557 filename suffixes, including 391 compound suffixes, 1,570 exact filenames and 459 language IDs. The map uses 217 coding illustrations and 36 existing ones across files and six folder states.
 
 ## Which icon wins?
 

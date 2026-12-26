@@ -2,9 +2,9 @@
 
 [Browse the blog](https://publish.obsidian.md/maplepreneur/blog) · [Header index](Header-Index.png) · [Article header](Posts/Maple-Post-JetBrains.png) · [Social card](Posts/Maple-Post-JetBrains-Social.png)
 
-Dot takes a coffee break between keystrokes. Two robots check code on a conveyor. Rubies glint in a mine cart. Each of the 29 tag scenes tells a small story in an eight-second loop. The left side stays quiet for live titles. The mobile crop follows the action on the right.
+Dot takes a coffee break between keystrokes. Two robots check code on a conveyor. Rubies glint in a mine cart. Each of the 30 tag scenes tells a small story in an eight-second loop. The left side stays quiet for live titles. The mobile crop follows the action on the right.
 
-![All 29 tag scenes with their matching icons](Header-Index.png)
+![All 30 tag scenes with their matching icons](Header-Index.png)
 
 ## Choose an export
 
@@ -16,6 +16,7 @@ Use the 1920 × 640 PNG or silent MP4 as a wide header. For a website, pair the 
 | [AI](https://publish.obsidian.md/maplepreneur/blog/tags/ai) | [PNG](PNG/Maple-Tag-AI.png) · [MP4](Loops/Maple-Tag-AI-Loop.mp4) | [Still](WebP/Maple-Tag-AI.webp) · [Loop](Motion/Maple-Tag-AI-Loop.avif) | [PNG](Desktop/Maple-Tag-AI-Desktop.png) · [MP4](Wallpapers/Maple-Tag-AI-Desktop.mp4) |
 | [Allison Health](https://publish.obsidian.md/maplepreneur/blog/tags/allison-health) | [PNG](PNG/Maple-Tag-AllisonHealth.png) · [MP4](Loops/Maple-Tag-AllisonHealth-Loop.mp4) | [Still](WebP/Maple-Tag-AllisonHealth.webp) · [Loop](Motion/Maple-Tag-AllisonHealth-Loop.avif) | [PNG](Desktop/Maple-Tag-AllisonHealth-Desktop.png) · [MP4](Wallpapers/Maple-Tag-AllisonHealth-Desktop.mp4) |
 | [Anthropic](https://publish.obsidian.md/maplepreneur/blog/tags/anthropic) | [PNG](PNG/Maple-Tag-Anthropic.png) · [MP4](Loops/Maple-Tag-Anthropic-Loop.mp4) | [Still](WebP/Maple-Tag-Anthropic.webp) · [Loop](Motion/Maple-Tag-Anthropic-Loop.avif) | [PNG](Desktop/Maple-Tag-Anthropic-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Anthropic-Desktop.mp4) |
+| [Blood](https://publish.obsidian.md/maplepreneur/blog/tags/blood) | [PNG](PNG/Maple-Tag-Blood.png) · [MP4](Loops/Maple-Tag-Blood-Loop.mp4) | [Still](WebP/Maple-Tag-Blood.webp) · [Loop](Motion/Maple-Tag-Blood-Loop.avif) | [PNG](Desktop/Maple-Tag-Blood-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Blood-Desktop.mp4) |
 | [ChatGPT](https://publish.obsidian.md/maplepreneur/blog/tags/chatgpt) | [PNG](PNG/Maple-Tag-ChatGPT.png) · [MP4](Loops/Maple-Tag-ChatGPT-Loop.mp4) | [Still](WebP/Maple-Tag-ChatGPT.webp) · [Loop](Motion/Maple-Tag-ChatGPT-Loop.avif) | [PNG](Desktop/Maple-Tag-ChatGPT-Desktop.png) · [MP4](Wallpapers/Maple-Tag-ChatGPT-Desktop.mp4) |
 | [Chess](https://publish.obsidian.md/maplepreneur/blog/tags/chess) | [PNG](PNG/Maple-Tag-Chess.png) · [MP4](Loops/Maple-Tag-Chess-Loop.mp4) | [Still](WebP/Maple-Tag-Chess.webp) · [Loop](Motion/Maple-Tag-Chess-Loop.avif) | [PNG](Desktop/Maple-Tag-Chess-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Chess-Desktop.mp4) |
 | [Cooking](https://publish.obsidian.md/maplepreneur/blog/tags/cooking) | [PNG](PNG/Maple-Tag-Cooking.png) · [MP4](Loops/Maple-Tag-Cooking-Loop.mp4) | [Still](WebP/Maple-Tag-Cooking.webp) · [Loop](Motion/Maple-Tag-Cooking-Loop.avif) | [PNG](Desktop/Maple-Tag-Cooking-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Cooking-Desktop.mp4) |
@@ -46,11 +47,15 @@ Use the 1920 × 640 PNG or silent MP4 as a wide header. For a website, pair the 
 
 Keep the title on the left and one pixel icon on the right. Use charcoal for the background, off-white for the first line and gold for the accent. The [JetBrains example](Posts/) includes a four-second silent loop and a matching 1200 × 630 social image. Keep the Markdown heading for accessibility even when the artwork shows the title.
 
+The [Blood article](https://publish.obsidian.md/maplepreneur/blog/what-can-blood-replace-today) pairs a ruby droplet with the question on the [cover](Posts/Blood/Maple-Post-Blood.png). [Loop](Posts/Blood/Maple-Post-Blood-Loop.avif) · [Social card](Posts/Blood/Maple-Post-Blood-Social.png)
+
 ## Rebuild
+
+Run `node Source/render.mjs blood` for the evening desk above Toronto. The two green checks match the starter test and the publishing test in the article. Run `node render.mjs` in `Posts/Blood/Source` to reproduce the article art.
 
 Run `node Source/render.mjs opencode` for the OpenCode terminal. The eight-second illustration uses the [OpenCode wordmark](https://opencode.ai/brand) and shows a sample [Build agent](https://opencode.ai/docs/agents/) session. The commands and results are drawn as pixels. Rendering the scene never executes them.
 
-In a working copy, use Node.js 22 or later, ImageMagick 7, rsvg-convert and FFmpeg with libaom and libx264. The source drawings reference the included Maplepreneur SVGs. Run `node Source/render.mjs gem` to render Ruby or `node Source/render.mjs` to render all 29. Each row of `Source/tags.json` contains the title, icon name, scene key, description and alt text. Preserve row order because it determines each scene’s decoration seed. Run `node Source/index.mjs` to refresh the contact sheet.
+In a working copy, use Node.js 22 or later, ImageMagick 7, rsvg-convert and FFmpeg with libaom and libx264. The source drawings reference the included Maplepreneur SVGs. Run `node Source/render.mjs gem` to render Ruby or `node Source/render.mjs` to render all 30. Each row of `Source/tags.json` contains the title, icon name, scene key, description and alt text. Preserve row order because it determines each scene’s decoration seed. Run `node Source/index.mjs` to refresh the contact sheet.
 
 For article headers, edit `Posts/Source/post.json` and run `node render.mjs` inside `Posts/Source` with the matching Maple PNG and four-second motion GIF. The article and contact sheet use Dank Mono when installed. Obtain your own font licence. This collection includes no font files.
 

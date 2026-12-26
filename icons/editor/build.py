@@ -30,7 +30,7 @@ def build():
         key: {"iconPath": f"./icons/Maple-{key}.svg"} for key in sorted(icons)
     }
     manifest = {
-        "name": NAME, "displayName": TITLE, "version": "1.0.0",
+        "name": NAME, "displayName": TITLE, "version": "1.0.1",
         "publisher": "maplepreneur", "license": "SEE LICENSE IN LICENSE.txt",
         "repository": {"type": "git", "url": "https://github.com/maplepreneur/maplepreneur.git"},
         "description": "Pixel artwork for source files, project settings and folders.",

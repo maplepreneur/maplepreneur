@@ -1,12 +1,14 @@
 # Maplepreneur motion exports
 
-Rebuild the [1,250 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
+Rebuild the [1,256 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
 
 The 60 Git and coding loops include [Git operations](performers/git_ops.py), [reviews and Actions](performers/git_actions.py) and [the coding workbench](performers/git_work.py). Run `uv run tools/icon-motion/motion.py GitCherryPick GitJobPassed CodeDebug --formats site` to render three examples.
 
 [Coding files and one sec](performers/code_files.py) add 217 four-second loops. In `OneSec`, a person holds up one finger to ask for a moment. Try `uv run tools/icon-motion/motion.py FileRuby FileTSX OneSec --formats site --output "$HOME/Maplepreneur-Website"`. Keep sidebar file icons still.
 
 The three [support and planning icons](../../icons/gallery/desktop-apps.md#support-and-planning) use the standard loop. Rebuild them with `uv run tools/icon-motion/motion.py Jira Zendesk Atlassian --formats site --output "$HOME/Maplepreneur-Support"`.
+
+The [Blood and Anomaly set](../../icons/gallery/code-and-ai.md#blood-and-anomaly) uses the standard loop. Export all six with `uv run tools/icon-motion/motion.py Blood BloodFile BloodCLI BloodTest Anomaly AnomalyLab --formats site --output ./blood-loops`.
 
 ## Export a loop
 

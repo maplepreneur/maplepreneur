@@ -1,3 +1,4 @@
+import { blood } from './blood.mjs'
 import { family } from './family.mjs'
 import { graph } from './graph.mjs'
 import { pastimes } from './pastimes.mjs'
@@ -26,6 +27,7 @@ for (const [i, [title, , kind, , alt]] of tags.entries()) {
   function draw(t) {
     const g = grid(228 + i * 611, sprites)
     if (['hearthstone', 'cooking', 'chess', 'poker', 'starcraft'].includes(kind)) pastimes(g, kind, t)
+    else if (kind === 'blood') blood(g, t)
     else if (kind === 'bots') office(g, t)
     else if (kind === 'opencode') openCode(g, t)
     else if (crafted.includes(kind)) workshop(g, kind, t)

@@ -3252,6 +3252,66 @@
     "size": 32
   },
   {
+    "name": "Blood",
+    "label": "Blood",
+    "group": "Blood and Anomaly",
+    "slug": "blood",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BloodFile",
+    "label": "Blood · Source file",
+    "group": "Blood and Anomaly",
+    "slug": "blood-file",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BloodCLI",
+    "label": "Blood · Command line",
+    "group": "Blood and Anomaly",
+    "slug": "blood-cli",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "BloodTest",
+    "label": "Blood · Test",
+    "group": "Blood and Anomaly",
+    "slug": "blood-test",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Anomaly",
+    "label": "Anomaly",
+    "group": "Blood and Anomaly",
+    "slug": "anomaly",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "AnomalyLab",
+    "label": "Anomaly · Lab",
+    "group": "Blood and Anomaly",
+    "slug": "anomaly-lab",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "Omarchy",
     "label": "Omarchy",
     "group": "Desktops and tools",
