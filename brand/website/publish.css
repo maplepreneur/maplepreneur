@@ -166,7 +166,7 @@ body:is(.theme-dark, .theme-light) {
   max-height: min(65vh, 500px);
 }
 
-/* Blog links to the post index. The adjacent arrow opens only featured tags. */
+/* Blog links to the post index. The adjacent arrow opens the tag directory and featured tags. */
 .nav-view .tree-item:has(> [data-path="Public/Blog"]) {
   display: none !important;
 }
@@ -189,6 +189,35 @@ body:is(.theme-dark, .theme-light) {
   width: 1px;
   height: 1px;
   overflow: hidden;
+}
+
+/* Sort the directory above the alphabetical list without changing tag names. */
+.nav-view [data-path="Public/Blog Tags"] + .tree-item-children {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-view [data-path="Public/Blog Tags"] + .tree-item-children > .tree-item:has(a[href$="/blog/tags"]) {
+  order: -1;
+  padding-bottom: 5px;
+  margin-bottom: 5px;
+  border-bottom: 1px solid var(--mp-rule);
+}
+
+.nav-view-outer .nav-view .tree-item-children .tree-item-children a[href$="/blog/tags"] {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 700;
+  color: var(--mp-cyan);
+}
+
+.nav-view a[href$="/blog/tags"]::before {
+  content: "";
+  width: 24px;
+  height: 24px;
+  background: url("Public/Assets/Icons/Maple-UiTags.png") center / contain no-repeat;
+  image-rendering: pixelated;
 }
 
 /* Publish's desktop file tree doubles as the site menu.
@@ -329,7 +358,7 @@ body:is(.theme-dark, .theme-light) {
 
 /* Featured tag navigation, shared icons, filters and post motion. Second Brain Kit refreshes this section. */
 /* blog-tag-nav:start */
-.nav-view [data-path="Public/Blog Tags"] + .tree-item-children > .tree-item:not(:has(a:is([href$="/blog/tags/ai"], [href$="/blog/tags/grok-bot"], [href$="/blog/tags/personal-life"]))) {
+.nav-view [data-path="Public/Blog Tags"] + .tree-item-children > .tree-item:not(:has(a:is([href$="/blog/tags"], [href$="/blog/tags/ai"], [href$="/blog/tags/grok-bot"], [href$="/blog/tags/personal-life"], [href$="/blog/tags/vampiric"]))) {
   display: none !important;
 }
 
@@ -791,7 +820,7 @@ body:is(.theme-dark, .theme-light) {
   border-bottom: 1px solid var(--mp-rule);
 }
 
-.post-list li > .internal-link {
+.post-list li > :is(.internal-link, .mp-post-direct) {
   color: var(--mp-ink);
   font-size: 1.25em;
   font-weight: 700;
@@ -809,7 +838,8 @@ body:is(.theme-dark, .theme-light) {
   color: transparent;
 }
 
-.post-list li > .mp-featured + .internal-link {
+.post-list li > .mp-featured + .internal-link,
+.post-list li > .mp-featured + .is-unresolved + .mp-post-direct {
   padding-inline-start: 34px;
 }
 
@@ -821,13 +851,13 @@ body:is(.theme-dark, .theme-light) {
   }
 }
 
-.post-list .el-ul:not(:has([data-href="Public/Blog"])) li > .internal-link {
+.post-list .el-ul:not(:has([data-href="Public/Blog"])) li > :is(.internal-link, .mp-post-direct) {
   display: block;
   line-height: 1.35;
   margin: .15em 0;
 }
 
-.post-list li > .internal-link::after {
+.post-list li > :is(.internal-link, .mp-post-direct)::after {
   content: "→";
   position: absolute;
   inset: 0;
@@ -836,6 +866,13 @@ body:is(.theme-dark, .theme-light) {
   justify-content: flex-end;
   font-size: 1.3em;
   color: var(--mp-cyan);
+}
+
+/* Publish's stale index marks a new article as missing. Keep a single target,
+   even when the preview service cannot yet resolve the vault path. */
+.post-list li > .mp-post-direct:not(.is-unresolved + .mp-post-direct),
+.post-list li > .is-unresolved:has(+ .mp-post-direct) {
+  display: none !important;
 }
 
 .post-list .el-p p:has(> em:only-child) {
@@ -1144,6 +1181,16 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
   position: relative;
   margin: -57px 0 18px;
 }
+.post-list.mp-tag-index {
+  --art: url("Public/Assets/Icons/Maple-UiTags.png");
+  --accent: var(--mp-cyan);
+}
+.post-list.mp-tag-index .mp-tag-search {
+  margin: 18px 0;
+}
+.post-list.mp-tag-index .mp-tag-search summary {
+  margin-inline: 0 auto;
+}
 .post-list .mp-tag-search summary {
   min-height: 40px;
 }
@@ -1436,7 +1483,7 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
   width: fit-content;
 }
 
-.post-list li > .internal-link + br {
+.post-list li > :is(.internal-link, .mp-post-direct) + br {
   display: none;
 }
 
@@ -1511,7 +1558,7 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
     padding-right: 0;
   }
 
-  .maple-tag li > .internal-link::after {
+  .maple-tag li > :is(.internal-link, .mp-post-direct)::after {
     content: none;
   }
 }
@@ -1710,7 +1757,7 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
   .maple-home .el-p:has(.image-embed[src$="maplepreneur-dusk.webp"]),
   .maple-home h1::after,
   .maple-home .el-hr + .el-p p::after,
-  .post-list li > .internal-link::after {
+  .post-list li > :is(.internal-link, .mp-post-direct)::after {
     display: none;
   }
 
