@@ -1,5 +1,6 @@
 // A tavern, a chess study, a card table, an orbital mining outpost and a kitchen.
 // New drawings on the same integer grid. No game artwork or game assets are used.
+import { inn } from './inn.mjs'
 import { mix, W, H } from './grid.mjs'
 
 const ink = '#1B1524',
@@ -147,111 +148,6 @@ export function pastimes(g, kind, t) {
     bevel(x - 13, y + 21, 27, 6, bark, orange, ink)
     glow(x, y + 10, 33, 39, gold, 0.29 + 0.055 * wave(4 * t + x))
   }
-  function tavern() {
-    // Tile hearth and the glowing upper tips of the fire are visible between cards.
-    rect(0, 0, W, H, bark)
-    for (let x = 0; x < W; x += 14) {
-      rect(x, 0, 13, 117, choose([teak, '#6c3242', '#763440']))
-      rect(x + 1, 0, 1, 117, '#994344')
-    }
-    for (let x = 0; x < 216; x += 57) {
-      bevel(x, 0, 56, 115, plum, orange, bark)
-      for (let y = 30; y < 101; y += 34) {
-        for (let j = 0; j < 4; j++) {
-          const u = x + j * 12 + 6,
-            h = rnd(9, 19)
-          frame(u + 2, y - h - 6, 6, 10, clay)
-          bevel(u, y - h, 10, h, choose([grape, darkGreen, clay, night]), ivory, ink)
-          rect(u + 2, y - h + 4, 5, 4, gold)
-        }
-        bevel(x, y, 56, 6, teak, orange, bark)
-      }
-    }
-    for (let y = -5; y < 118; y += 11) {
-      for (let x = 215 + (y % 2 === 0 ? 0 : 10); x < 421; x += 21)
-        bevel(x, y, 21, 11, choose([grape, teak, bark]), clay, plum)
-    }
-    // The fire.
-    disk(270, 81, 47, ink)
-    rect(224, 81, 94, 36, ink)
-    for (let i = 0; i < 16; i++) {
-      const block = (j, r) => [270 + integer(r * wave(j / 32 + 0.75)), 81 - integer(r * wave(j / 32))]
-      poly([block(i, 51), block(i + 0.94, 51), block(i + 0.94, 41), block(i, 41)], i % 3 ? teak : clay)
-      line(...block(i, 41), ...block(i + 0.94, 41), orange)
-    }
-    for (let i = 0; i < 8; i++) flame(241 + i * 8, 109, 9, 42 + integer(9 * wave(i * 0.27)), i * 0.24)
-    glow(270, 78, 83, 55, orange, 0.24 + 0.05 * wave(t * 7))
-    bevel(213, 12, 224, 13, teak, orange, bark)
-    for (const x of [201, 452]) brassLamp(x, 32)
-    timber(109, clay, teak, bark)
-    for (let i = 0; i < 4; i++) bevel(259, 131 - i * 3, 44, 5, grape, orange, ink)
-    bevel(259, 117, 44, 9, blue, lilac, indigo)
-    rect(272, 120, 19, 2, gold)
-    icon('BeerMug', 416, 87, 64)
-    icon('Lantern', 205, 96, 32)
-    // Three independent talismans on embossed cards. The hero card floats highest.
-    function card(x, y, color, face) {
-      const w = face === 1 ? 26 : 22,
-        h = face === 1 ? 37 : 32
-      oval(x, 139, w - 1, 3, bark)
-      bevel(x - w, y - h, w * 2 + 1, h * 2 + 1, teak, gold, bark)
-      frame(x - w + 3, y - h + 3, w * 2 - 5, h * 2 - 5, ink, orange)
-      frame(x - w + 5, y - h + 5, w * 2 - 9, h * 2 - 9, mix(color, ink, 0.63), color)
-      for (const dx of [-1, 1])
-        for (const dy of [-1, 1]) {
-          const u = x + dx * (w - 5),
-            v = y + dy * (h - 5)
-          disk(u, v, 3, bark)
-          disk(u, v, 2, gold)
-          pixel(u - 1, v - 1, white)
-        }
-      for (let j = 0; j < 12; j++) {
-        const a = j / 12
-        pixel(x + integer((w - 7) * wave(a)), y + integer((h - 7) * wave(a + 0.25)), ivory)
-      }
-      if (face === 0) {
-        disk(x, y, 13, ink)
-        disk(x - 1, y - 1, 12, lilac)
-        disk(x + 4, y - 5, 10, indigo)
-        sparkle(x + 6, y - 6, 3, gold)
-      } else if (face === 1) {
-        disk(x, y, 18, ink)
-        disk(x, y, 17, cyan)
-        disk(x, y, 15, darkGreen)
-        for (let j = 0; j < 8; j++) {
-          const a = j / 8,
-            r = j % 2 ? 10 : 20
-          poly(
-            [
-              [x + integer(r * wave(a)), y + integer(r * wave(0.25 + a))],
-              [x + integer(5 * wave(a - 0.07)), y + integer(5 * wave(0.18 + a))],
-              [x + integer(5 * wave(a + 0.07)), y + integer(5 * wave(0.32 + a))],
-            ],
-            j % 2 ? cyan : ivory,
-          )
-        }
-        disk(x, y, 6, ink)
-        disk(x, y, 4, gold)
-        sparkle(x, y, 3, ivory)
-      } else {
-        disk(x, y + 4, 12, cherry)
-        flame(x, y + 10, 10, 26, 0.45)
-      }
-      sparkle(x - 12, y - h + 4, 2 + integer(2 * ease(3 * t + x * 0.01)), ivory)
-    }
-    card(311, 86 + integer(3 * wave(t * 2 + 0.34)), lilac, 0)
-    card(407, 84 + integer(3 * wave(t * 2 + 0.59)), coral, 2)
-    card(359, 73 + integer(4 * wave(t * 2)), cyan, 1)
-    for (let j = 0; j < 23; j++) {
-      const p = turn(2 * t + j * 0.617)
-      const x = integer(359 + 72 * wave(j * 0.194) + 5 * wave(p)),
-        y = integer(126 - 99 * p)
-      const c = mix(get(x, y), gold, Math.min(1, 6 * p, 6 - 6 * p))
-      if (j % 5 === 0 && p > 0.14 && p < 0.86) sparkle(x, y, integer(2 * ease(p)), c)
-      else pixel(x, y, c)
-    }
-  }
-
   function chessStudy() {
     // Brass dial clock against damask wallpaper.
     rect(0, 0, W, H, indigo)
@@ -837,13 +733,14 @@ export function pastimes(g, kind, t) {
       chessStudy()
       break
     case 'hearthstone':
-      tavern()
+      inn(g, t, { bevel, glow, brassLamp, flame, timber, oval, sparkle })
       break
   }
   // Preserve space for a live, responsive headline.
   const tones = new Map()
+  const fadeEnd = kind === 'hearthstone' ? 221 : 285
   for (let x = 0; x < W; x++) {
-    const n = integer(20 * Math.max(0, Math.min(1, (285 - x) / 143)))
+    const n = integer(20 * Math.max(0, Math.min(1, (fadeEnd - x) / 143)))
     if (!n) break
     for (let y = 0; y < H; y++) {
       const c = get(x, y),

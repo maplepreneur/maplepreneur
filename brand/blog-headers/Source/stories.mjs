@@ -26,11 +26,9 @@ export function story(g, k, t) {
     gem: ['#1f1124', '#732849', pink],
     web: ['#161731', '#4957ac', lake],
     arcade: ['#140e2a', '#683970', pink],
-    home: ['#271628', '#aa514a', peach],
     chat: ['#101726', '#206064', green],
     claude: ['#27172b', '#704146', peach],
     editor: ['#19132b', '#57376d', pink],
-    crystal: ['#180e27', '#67459b', lilac],
     watch: ['#101523', '#334965', lake],
     voxel: ['#11152a', '#304c76', lake],
   }
@@ -314,9 +312,8 @@ export function story(g, k, t) {
     I('Keyboard', 314, 99, 64)
     if (coder) I('Mug', 244, 100, 32)
     else if (!dev) I('Coffee', 267, 99, 32)
-  } else if (k === 'coffee' || k === 'claude' || k === 'home') {
-    // Bookshelves, a reading light, family photographs and a cat at the desk.
-    const personal = k === 'home'
+  } else if (k === 'coffee' || k === 'claude') {
+    // Bookshelves, a reading light, a companion at the desk.
     for (const x of [30, 118, 206, 399]) {
       r(x, 0, 88, 122, wood)
       for (let y = 0; y <= 82; y += 41) {
@@ -333,31 +330,19 @@ export function story(g, k, t) {
         r(x, y + 36, 88, 2, '#c37854')
       }
     }
-    if (!personal) {
-      r(296, 14, 97, 89, ink)
-      r(299, 17, 91, 83, tone(0.3))
-      stars(299, 387, 48)
-      for (let j = 0; j < 3; j++) r(300 + j * 30, 16, 3, 85, wood)
-      r(296, 52, 97, 4, wood)
-      r(288, 102, 113, 5, wood)
-      d(370, 34, 12, chalk)
-      d(375, 31, 10, tone(0.3))
-    }
+    r(296, 14, 97, 89, ink)
+    r(299, 17, 91, 83, tone(0.3))
+    stars(299, 387, 48)
+    for (let j = 0; j < 3; j++) r(300 + j * 30, 16, 3, 85, wood)
+    r(296, 52, 97, 4, wood)
+    r(288, 102, 113, 5, wood)
+    d(370, 34, 12, chalk)
+    d(375, 31, 10, tone(0.3))
     desk(120)
-    if (personal) {
-      trim(293, 8, 102, 80, wood)
-      r(299, 15, 90, 66, '#ffd89c')
-      I('Married', 311, 14, 64)
-      I('Camera', 216, 73, 64)
-      I('TeddyBear', 376, 62, 64)
-      I('Dog', 298, 72 + bob(0.1, 1), 64)
-      I('Heart', 356, 48 + bob(0.1), 32)
-    } else {
-      I(k === 'coffee' ? 'KimiCoffee' : 'ClaudeCodeRead', 297, 38 + bob(0.5, 1), 96)
-      I('Books', 233, 70, 64)
-      I(k === 'coffee' ? 'FireflyJar' : 'Lantern', 390, 65, 64)
-      for (let j = 0; j < 5; j++) glint(297 + j * 29, 30 + (j % 2) * 17, j * 0.24, gold)
-    }
+    I(k === 'coffee' ? 'KimiCoffee' : 'ClaudeCodeRead', 297, 38 + bob(0.5, 1), 96)
+    I('Books', 233, 70, 64)
+    I(k === 'coffee' ? 'FireflyJar' : 'Lantern', 390, 65, 64)
+    for (let j = 0; j < 5; j++) glint(297 + j * 29, 30 + (j % 2) * 17, j * 0.24, gold)
   } else if (k === 'arcade') {
     stars(140, 478, 163)
     for (let x = 90; x < 510; x += 110) {
@@ -387,13 +372,12 @@ export function story(g, k, t) {
     I('MapleHandheld', 299, 33 + bob(), 96)
     I('Gamepad', 389, 69, 64)
     for (let i = 0; i < 8; i++) glint(234 + i * 30, 18 + (i % 3) * 16, i * 0.25, gold)
-  } else if (k === 'gem' || k === 'crystal') {
-    const ruby = k === 'gem'
-    // Stone seams, a timbered mine and a jewel cart or a backlinked vault of violet quartz.
+  } else if (k === 'gem') {
+    // Stone seams, a timbered mine and a jewel cart.
     function jewel(x, y, s, q) {
-      const hi = ruby ? '#ff89a0' : '#dbcbff',
-        lo = ruby ? '#9c2146' : '#4e3683',
-        red = ruby ? '#fa2652' : '#9260e9'
+      const hi = '#ff89a0',
+        lo = '#9c2146',
+        red = '#fa2652'
       const X = (f) => x + Math.round(s * f),
         Y = (f) => y + Math.round(s * f)
       const f = (arr, c) =>
@@ -477,120 +461,82 @@ export function story(g, k, t) {
       l(x - w, y + 1, x - w / 2, y - h, mix(shade, a, 0.22))
       l(x - w / 2, y - h, x + w, y - h + 3, mix(shade, a, 0.22))
     }
-    if (ruby) {
-      for (let j = 0; j < 3; j++) {
-        const x = 311 - j * 29,
-          y = 50 - j * 17,
-          w = 72 + j * 58
-        for (const u of [x, x + w - 14]) {
-          trim(u, y, 14, 133 - y, wood)
-          l(u + 3, y + 3, u + 3, 126, peach)
-          r(u, 88, 14, 5, steel)
-        }
-        trim(x - 5, y, w + 9, 14, wood)
-        r(x - 2, y + 4, w - 7, 2, '#b6584c')
-        for (const u of [x + 6, x + w - 8]) d(u, y + 7, 2, steel)
+    for (let j = 0; j < 3; j++) {
+      const x = 311 - j * 29,
+        y = 50 - j * 17,
+        w = 72 + j * 58
+      for (const u of [x, x + w - 14]) {
+        trim(u, y, 14, 133 - y, wood)
+        l(u + 3, y + 3, u + 3, 126, peach)
+        r(u, 88, 14, 5, steel)
       }
-      for (let x = 0; x < W; x += 25)
-        p(
-          [
-            [x, 127],
-            [x + 11, 127],
-            [x + 2, 153],
-            [x - 18, 153],
-          ],
-          wood,
-        )
-      r(0, 126, W, 4, ink)
-      r(0, 127, W, 1, steel)
-      r(0, 143, W, 5, ink)
-      r(0, 143, W, 2, steel)
-      for (const x of [311, 375]) {
-        d(x, 123, 13, ink)
-        d(x, 123, 10, steel)
-        d(x, 123, 6, coal)
-        d(x, 123, 3, peach)
-      }
-      for (let j = 0; j < 6; j++) jewel(300 + j * 17, 81 - (j % 2) * 11, 16, j * 0.42)
-      jewel(344, 61, 34, 0.19)
-      p(
-        [
-          [283, 81],
-          [405, 81],
-          [389, 120],
-          [298, 120],
-        ],
-        ink,
-      )
-      p(
-        [
-          [287, 84],
-          [401, 84],
-          [387, 115],
-          [300, 115],
-        ],
-        steel,
-      )
-      p(
-        [
-          [311, 84],
-          [376, 84],
-          [372, 115],
-          [317, 115],
-        ],
-        coal,
-      )
-      trim(279, 78, 128, 10, navy)
-      for (const x of [298, 310, 383, 394]) d(x, 83, 2, peach)
-      jewel(345, 99, 12, 0.1)
-      for (const [x, y, q] of [
-        [228, 38, 0.2],
-        [195, 87, 0.3],
-        [453, 62, 0.7],
-        [423, 103, 0.6],
-        [427, 43, 0.12],
-        [252, 105, 0.54],
-        [466, 120, 0.44],
-      ])
-        jewel(x, y, n(8, 19), q)
-      I('Lantern', 208, 51 + bob(), 32)
-    } else {
-      for (let j = 0; j < 5; j++) {
-        const x = 227 + j * 58,
-          y = 136 - Math.abs(j - 2) * 8
-        const h = n(23, 66)
-        p(
-          [
-            [x - 19, y],
-            [x - 15, y - h],
-            [x + 4, y - h - 17],
-            [x + 17, y - h],
-            [x + 23, y],
-          ],
-          '#5a367c',
-        )
-        p(
-          [
-            [x - 19, y],
-            [x - 15, y - h],
-            [x + 4, y - h - 17],
-            [x + 2, y],
-          ],
-          lilac,
-        )
-        l(x - 15, y - h, x + 4, y - h - 17, chalk)
-        glint(x + 4, y - h - 17, j * 0.21)
-      }
-      for (let i = 0; i < 8; i++) {
-        const x = 351 + Math.cos(i * 0.7854) * 90,
-          y = 66 + Math.sin(i * 0.7854) * 49
-        l(351, 66, x, y, lilac)
-        bulb(x, y, lake, 0.1 * i)
-      }
-      I('Obsidian', 303, 13 + bob(), 96)
-      I('Notebook', 313, 92, 64)
-      I('Books', 386, 91, 64)
+      trim(x - 5, y, w + 9, 14, wood)
+      r(x - 2, y + 4, w - 7, 2, '#b6584c')
+      for (const u of [x + 6, x + w - 8]) d(u, y + 7, 2, steel)
     }
+    for (let x = 0; x < W; x += 25)
+      p(
+        [
+          [x, 127],
+          [x + 11, 127],
+          [x + 2, 153],
+          [x - 18, 153],
+        ],
+        wood,
+      )
+    r(0, 126, W, 4, ink)
+    r(0, 127, W, 1, steel)
+    r(0, 143, W, 5, ink)
+    r(0, 143, W, 2, steel)
+    for (const x of [311, 375]) {
+      d(x, 123, 13, ink)
+      d(x, 123, 10, steel)
+      d(x, 123, 6, coal)
+      d(x, 123, 3, peach)
+    }
+    for (let j = 0; j < 6; j++) jewel(300 + j * 17, 81 - (j % 2) * 11, 16, j * 0.42)
+    jewel(344, 61, 34, 0.19)
+    p(
+      [
+        [283, 81],
+        [405, 81],
+        [389, 120],
+        [298, 120],
+      ],
+      ink,
+    )
+    p(
+      [
+        [287, 84],
+        [401, 84],
+        [387, 115],
+        [300, 115],
+      ],
+      steel,
+    )
+    p(
+      [
+        [311, 84],
+        [376, 84],
+        [372, 115],
+        [317, 115],
+      ],
+      coal,
+    )
+    trim(279, 78, 128, 10, navy)
+    for (const x of [298, 310, 383, 394]) d(x, 83, 2, peach)
+    jewel(345, 99, 12, 0.1)
+    for (const [x, y, q] of [
+      [228, 38, 0.2],
+      [195, 87, 0.3],
+      [453, 62, 0.7],
+      [423, 103, 0.6],
+      [427, 43, 0.12],
+      [252, 105, 0.54],
+      [466, 120, 0.44],
+    ])
+      jewel(x, y, n(8, 19), q)
+    I('Lantern', 208, 51 + bob(), 32)
   } else if (k === 'voxel') {
     // Stepped isometric skyline, a voxel maple and a crane.
     stars(110, 468, 141)

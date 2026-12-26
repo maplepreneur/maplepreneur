@@ -346,7 +346,7 @@ body:is(.theme-dark, .theme-light) {
 }
 
 :is(.maple-hearthstone, a[href$="/blog/tags/hearthstone"]) {
-  --tag-art: url("Public/Assets/Icons/Maple-Hearthstone.png");
+  --tag-art: url("Public/Assets/Icons/Maple-HearthstoneSpiral.png");
 }
 
 :is(.maple-hobbies, a[href$="/blog/tags/hobbies"]) {
@@ -1179,19 +1179,19 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
   .maple-tag .image-embed[src$="Maple-Tag-Shopify.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Shopify-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-Entrepreneurship.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Entrepreneurship-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-Hobbies.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Hobbies-Loop.avif"); }
-  .maple-tag .image-embed[src$="Maple-Tag-PersonalLife.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-PersonalLife-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-PersonalLife.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-PersonalLife-Loop.avif?v=e2b7926f"); }
   .maple-tag .image-embed[src$="Maple-Tag-ChatGPT.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-ChatGPT-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-Anthropic.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Anthropic-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-JetBrains.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-JetBrains-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-DigitalOcean.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-DigitalOcean-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-Hatchbox.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Hatchbox-Loop.avif"); }
-  .maple-tag .image-embed[src$="Maple-Tag-Obsidian.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Obsidian-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Obsidian.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Obsidian-Loop.avif?v=ab0fdaf7"); }
   .maple-tag .image-embed[src$="Maple-Tag-Tracecat.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Tracecat-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-Membase.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Membase-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-AllisonHealth.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-AllisonHealth-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-VoxelNorth.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-VoxelNorth-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-Cooking.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Cooking-Loop.avif"); }
-  .maple-tag .image-embed[src$="Maple-Tag-Hearthstone.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Hearthstone-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Hearthstone.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Hearthstone-Loop.avif?v=ca6347df"); }
   .maple-tag .image-embed[src$="Maple-Tag-Chess.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Chess-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-Poker.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Poker-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-StarCraft.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-StarCraft-Loop.avif"); }
@@ -1386,17 +1386,17 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
   display: none;
 }
 
-/* The terminal fills the right half of the 3:1 scene. Keep both columns legible. */
+/* Keep the title clear of the action on the right side of these wide scenes. */
 @media screen and (min-width: 751px) {
-  .maple-opencode .el-p:has(.image-embed) {
+  :is(.maple-opencode, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-p:has(.image-embed) {
     min-height: clamp(240px, 30vw, 360px);
   }
 
-  .maple-opencode .el-p:has(.image-embed)::after {
+  :is(.maple-opencode, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-p:has(.image-embed)::after {
     background: linear-gradient(90deg, #19151eed, #19151ebd 32%, #19151e8a 43%, transparent 49%);
   }
 
-  .maple-opencode .el-h1 + .el-p p {
+  :is(.maple-opencode, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-h1 + .el-p p {
     max-width: min(42ch, 45%);
     text-wrap: balance;
   }
@@ -1425,7 +1425,11 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
     padding-top: calc(clamp(174px, 54vw, 240px) - 28px);
   }
 
-  .maple-opencode .el-h1 {
+  :is(.maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-p:has(.image-embed)::after {
+    background: linear-gradient(0deg, #1e1926, transparent 10%);
+  }
+
+  :is(.maple-opencode, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-h1 {
     margin-top: 14px;
   }
 

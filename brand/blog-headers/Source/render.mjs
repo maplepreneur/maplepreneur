@@ -1,3 +1,5 @@
+import { family } from './family.mjs'
+import { graph } from './graph.mjs'
 import { pastimes } from './pastimes.mjs'
 import { office } from './office.mjs'
 import { openCode } from './opencode.mjs'
@@ -27,6 +29,8 @@ for (const [i, [title, , kind, , alt]] of tags.entries()) {
     else if (kind === 'bots') office(g, t)
     else if (kind === 'opencode') openCode(g, t)
     else if (crafted.includes(kind)) workshop(g, kind, t)
+    else if (kind === 'home') family(g, t)
+    else if (kind === 'crystal') graph(g, t)
     else story(g, kind, t)
     return g
   }

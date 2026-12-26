@@ -2,7 +2,7 @@
 
 [Blog headers](../blog-headers/) · [Motion and stills](../blog-headers/README.md)
 
-[Illustrated PDF · 123 pages](Maplepreneur-Brand-Guide.pdf) · [Palette JSON](Colours.json) · [Icon library](../../icons/README.md) · [Live guide](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide)
+[Illustrated PDF · 124 pages](Maplepreneur-Brand-Guide.pdf) · [Palette JSON](Colours.json) · [Icon library](../../icons/README.md) · [Live guide](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide)
 
 ![A gold sun sinks behind violet mountains. A red canoe floats by the dock of a cabin lit from within.](../lakeside/maplepreneur-dusk.webp)
 
@@ -74,7 +74,7 @@ Write in the first person. Use Canadian spelling, ordinary verbs and details a r
 
 ## Icons
 
-[1,700 designs in 20 categories](../../icons/README.md) · [Transparent PNGs](../../icons/PNG/) · [Editable SVGs](../../icons/SVG/) · [1,238 animated designs](../../icons/Motion/)
+[1,701 designs in 20 categories](../../icons/README.md) · [Transparent PNGs](../../icons/PNG/) · [Editable SVGs](../../icons/SVG/) · [1,239 animated designs](../../icons/Motion/)
 
 | <img src="../../icons/PNG/Maple-Books.png" width="64" alt="Books"> | <img src="../../icons/PNG/Maple-Notebook.png" width="64" alt="Notebook"> | <img src="../../icons/PNG/Maple-Toolbox.png" width="64" alt="Toolbox"> | <img src="../../icons/PNG/Maple-Cabin.png" width="64" alt="Cabin"> |
 | --- | --- | --- | --- |
@@ -91,6 +91,8 @@ The [role portraits](https://maplepreneur.github.io/maplepreneur/?group=grok-bot
 
 [Grok Bot at the lake](https://maplepreneur.github.io/maplepreneur/?group=grok-bot-at-the-lake) on page 123 takes the crew out of the office. Use [Canoe crew](../../icons/PNG/Maple-GrokBotCanoe.png) for a team effort, [Bug fishing](../../icons/PNG/Maple-GrokBotBugFishing.png) for a tricky fix and [Marshmallow roast](../../icons/PNG/Maple-GrokBotMarshmallow.png) for a break. Save the [Maple Cup](../../icons/Motion/Maple-GrokBotMapleCup-Motion.gif) for a milestone. It marks icon **#1,700**.
 
+[Hearthstone marks](../../icons/Sheets/Maplepreneur-Icon-Sheet-87.png) on page 124 shows the emblem, the [eight-point spiral](https://maplepreneur.github.io/maplepreneur/?q=mp-hearthstone-spiral) and the monogram side by side.
+
 ### Superwhisper
 
 Use the [Superwhisper mark](../../icons/PNG/Maple-Superwhisper.png) to introduce the app. Show the shortcut beside a key binding or the transcript beside the finished text. For a recording demo, let [the waveform](../../icons/Motion/Maple-SuperwhisperWave-Motion.gif) move and keep the other steps still. [Browse all six icons](https://maplepreneur.github.io/maplepreneur/?group=superwhisper).
@@ -101,9 +103,9 @@ These 292 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px 
 
 [Browse the controls](../../icons/gallery/interface-controls.md) · [Web setup](../../icons/web/) · [Full kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Controls only](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip)
 
-[Try the live picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) or use the offline kit. The picker covers all 1,700 icons. Search for `fa-brands fa-github` or `Maple-Evie.png` and copy the HTML, CSS classes, SVG or Obsidian embed. The controls keep their original names. For example, `mp-heart` is the small heart and `mp-art-heart` is the larger illustration.
+[Try the live picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) or use the offline kit. The picker covers all 1,701 icons. Search for `fa-brands fa-github` or `Maple-Evie.png` and copy the HTML, CSS classes, SVG or Obsidian embed. The controls keep their original names. For example, `mp-heart` is the small heart and `mp-art-heart` is the larger illustration.
 
-For one of the 1,238 loops, add `maple-motion.css` after `maple.css`, save the matching GIF in the kit’s `Motion` folder and add `mp-animate` to the icon. The stylesheet keeps the still for readers who prefer reduced motion.
+For one of the 1,239 loops, add `maple-motion.css` after `maple.css`, save the matching GIF in the kit’s `Motion` folder and add `mp-animate` to the icon. The stylesheet keeps the still for readers who prefer reduced motion.
 
 For a search button, load `maple.css` once and put `<span class="mp mp-search" aria-hidden="true"></span>` beside the visible word “Search”. For an icon-only control, give the button an accessible name.
 

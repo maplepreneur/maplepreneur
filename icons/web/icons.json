@@ -5510,6 +5510,16 @@
     "size": 32
   },
   {
+    "name": "HearthstoneSpiral",
+    "label": "Hearthstone spiral",
+    "group": "Games and leagues",
+    "slug": "hearthstone-spiral",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "HearthstoneH",
     "label": "Hearthstone monogram",
     "group": "Games and leagues",

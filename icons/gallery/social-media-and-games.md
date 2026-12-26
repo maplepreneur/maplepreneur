@@ -2,7 +2,7 @@
 
 # Social media and games
 
-**56 icons** · **54 loops**
+**57 icons** · **55 loops**
 
 [Apps and communities](#apps-and-communities) · [Streaming and desktop apps](#streaming-and-desktop-apps) · [Social and technology](#social-and-technology) · [Games and leagues](#games-and-leagues) · [Cards and boards](#cards-and-boards) · [Chess pieces](#chess-pieces) · [Brands and gaming](#brands-and-gaming) · [Character portraits](#character-portraits)
 
@@ -41,6 +41,8 @@
 
 ## Games and leagues
 
+[Compare the three Hearthstone marks](../Sheets/Maplepreneur-Icon-Sheet-87.png) · [Preview the spiral](https://maplepreneur.github.io/maplepreneur/?q=mp-hearthstone-spiral)
+
 | Preview | Design | Stills | Motion |
 | :---: | :--- | :--- | :--- |
 | [<img src="../PNG/Maple-Xbox.png" alt="Xbox" width="64" height="64">](../PNG/Maple-Xbox.png) | Xbox | [PNG](../PNG/Maple-Xbox.png) · [SVG](../SVG/Maple-Xbox.svg) | [GIF](../Motion/Maple-Xbox-Motion.gif) |
@@ -49,6 +51,7 @@
 | [<img src="../PNG/Maple-SC2.png" alt="StarCraft II" width="64" height="64">](../PNG/Maple-SC2.png) | StarCraft II | [PNG](../PNG/Maple-SC2.png) · [SVG](../SVG/Maple-SC2.svg) | [GIF](../Motion/Maple-SC2-Motion.gif) |
 | [<img src="../PNG/Maple-League.png" alt="League of Legends" width="64" height="64">](../PNG/Maple-League.png) | League of Legends | [PNG](../PNG/Maple-League.png) · [SVG](../SVG/Maple-League.svg) | [GIF](../Motion/Maple-League-Motion.gif) |
 | [<img src="../PNG/Maple-Hearthstone.png" alt="Hearthstone" width="64" height="64">](../PNG/Maple-Hearthstone.png) | Hearthstone | [PNG](../PNG/Maple-Hearthstone.png) · [SVG](../SVG/Maple-Hearthstone.svg) | [GIF](../Motion/Maple-Hearthstone-Motion.gif) |
+| [<img src="../PNG/Maple-HearthstoneSpiral.png" alt="Hearthstone spiral" width="64" height="64">](../PNG/Maple-HearthstoneSpiral.png) | Hearthstone spiral | [PNG](../PNG/Maple-HearthstoneSpiral.png) · [SVG](../SVG/Maple-HearthstoneSpiral.svg) | [GIF](../Motion/Maple-HearthstoneSpiral-Motion.gif) |
 | [<img src="../PNG/Maple-HearthstoneH.png" alt="Hearthstone monogram" width="64" height="64">](../PNG/Maple-HearthstoneH.png) | Hearthstone monogram | [PNG](../PNG/Maple-HearthstoneH.png) · [SVG](../SVG/Maple-HearthstoneH.svg) | [GIF](../Motion/Maple-HearthstoneH-Motion.gif) |
 | [<img src="../PNG/Maple-MTG.png" alt="Magic: The Gathering" width="64" height="64">](../PNG/Maple-MTG.png) | Magic: The Gathering | [PNG](../PNG/Maple-MTG.png) · [SVG](../SVG/Maple-MTG.svg) | [GIF](../Motion/Maple-MTG-Motion.gif) |
 | [<img src="../PNG/Maple-PokeBall.png" alt="Poké Ball" width="64" height="64">](../PNG/Maple-PokeBall.png) | Poké Ball | [PNG](../PNG/Maple-PokeBall.png) · [SVG](../SVG/Maple-PokeBall.svg) | [GIF](../Motion/Maple-PokeBall-Motion.gif) |

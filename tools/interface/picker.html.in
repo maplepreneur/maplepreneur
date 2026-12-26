@@ -501,6 +501,7 @@ const synonyms = {
   GrokBotCanoe:'cottage red canoe paddling teamwork team collaboration paddle pals outdoors Canada',
   GrokBotBugFishing:'catch debugging hook code rod fix troubleshooting fish',
   GrokBotMarshmallow:"campfire smores s'mores toasted camping fire break cabin snack",
+  HearthstoneSpiral:'gold star blue spiral tavern hearthstone card back',
   GrokBotMapleCup:'1700 1,700 milestone champion victory trophy gold maple leaf chief of staff confetti celebration win achievement',
   GrokBotDuo:'two bots pair copilots team',
   GrokBotTrio:'group team agents trio',

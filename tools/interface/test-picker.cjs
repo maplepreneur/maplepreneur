@@ -52,6 +52,7 @@ async function check(browser) {
     'paddle pals':'grok-bot-canoe', 'Grok debugging':'grok-bot-bug-fishing',
     'Grok s’mores':'grok-bot-marshmallow', '1700':'grok-bot-maple-cup',
     '1,700':'grok-bot-maple-cup', 'fa-grok-bot-maple-cup':'grok-bot-maple-cup',
+    'Hearthstone spiral':'hearthstone-spiral', 'tavern star':'hearthstone-spiral',
     'Grok flower':'grok-bot-bloom', 'Grok delegation':'grok-bot-handoff',
     'Grok Build':'grok-build', 'folded cube':'grok-build', 'Zen Grok Build':'zen-grok-build',
     'Grok token budget':'grok-bot-budget', 'Grok A/B test':'grok-bot-experiment',
