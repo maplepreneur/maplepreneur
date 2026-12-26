@@ -8,13 +8,13 @@
 
 # Maplepreneur icons
 
-**1,701 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
+**1,712 pixel illustrations** in 20 categories, from a canoe on a Canadian lake to the signal meter on an Omarchy desktop. Every design has a transparent PNG and an editable SVG. Open a category for the individual files.
 
 [Live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library) · [Watch the motion sampler](Motion/Maplepreneur-Icons-in-Motion.mp4) · [Preview sheets](#preview-sheets) · [File formats](#file-formats)
 
-[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 1,701-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 292 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
+[**Open the live icon picker**](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [**Download the 1,712-icon web kit**](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Just the 292 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS, SVG and optional motion](web/)
 
-Open the included `index.html` to search by filename, label or class. The offline picker includes all 20 categories and links to the 1,239 available GIFs.
+Open the included `index.html` to search by filename, label or class. The offline picker includes all 20 categories and links to the 1,250 available GIFs.
 
 [Grok workflows](https://maplepreneur.github.io/maplepreneur/?set=grok-workflows) · [Avatars](https://maplepreneur.github.io/maplepreneur/?group=grok-bot-avatars) · [Roles](https://maplepreneur.github.io/maplepreneur/?group=grok-bot-roles) · [Teams](https://maplepreneur.github.io/maplepreneur/?group=grok-bot-teams) · [At work](https://maplepreneur.github.io/maplepreneur/?group=grok-bot-at-work) · [Optimization](https://maplepreneur.github.io/maplepreneur/?group=grok-bot-optimization)
 
@@ -42,7 +42,7 @@ Open the included `index.html` to search by filename, label or class. The offlin
 | <img src="PNG/Maple-Ruby.png" alt="" width="32" height="32"> <img src="PNG/Maple-Codex.png" alt="" width="32" height="32"> <img src="PNG/Maple-Linux.png" alt="" width="32" height="32"> | **[Code and AI](gallery/code-and-ai.md)** | 370 | 342 |
 | <img src="PNG/Maple-Server.png" alt="" width="32" height="32"> <img src="PNG/Maple-PostgreSQL.png" alt="" width="32" height="32"> <img src="PNG/Maple-Bug.png" alt="" width="32" height="32"> | **[Infrastructure and security](gallery/infrastructure-and-security.md)** | 38 | 38 |
 | <img src="PNG/Maple-Membase.png" alt="" width="32" height="32"> <img src="PNG/Maple-StockChart.png" alt="" width="32" height="32"> <img src="PNG/Maple-Bitcoin.png" alt="" width="32" height="32"> | **[Business and money](gallery/business-and-money.md)** | 47 | 47 |
-| <img src="PNG/Maple-Discord.png" alt="" width="32" height="32"> <img src="PNG/Maple-YouTube.png" alt="" width="32" height="32"> <img src="PNG/Maple-ChessKnight.png" alt="" width="32" height="32"> | **[Social media and games](gallery/social-media-and-games.md)** | 57 | 55 |
+| <img src="PNG/Maple-Discord.png" alt="" width="32" height="32"> <img src="PNG/Maple-YouTube.png" alt="" width="32" height="32"> <img src="PNG/Maple-ChessKnight.png" alt="" width="32" height="32"> | **[Social media and games](gallery/social-media-and-games.md)** | 68 | 66 |
 | <img src="PNG/Maple-JaysCap.png" alt="" width="32" height="32"> <img src="PNG/Maple-Hockey.png" alt="" width="32" height="32"> <img src="PNG/Maple-Spurs.png" alt="" width="32" height="32"> | **[Sports and fitness](gallery/sports-and-fitness.md)** | 47 | 44 |
 | <img src="PNG/Maple-Married.png" alt="" width="32" height="32"> <img src="PNG/Maple-TeddyBear.png" alt="" width="32" height="32"> <img src="PNG/Maple-Evie.png" alt="" width="32" height="32"> | **[Family and celebrations](gallery/family-and-celebrations.md)** | 38 | 38 |
 | <img src="PNG/Maple-TimsCup.png" alt="" width="32" height="32"> <img src="PNG/Maple-Taco.png" alt="" width="32" height="32"> <img src="PNG/Maple-MapleSyrup.png" alt="" width="32" height="32"> | **[Food and drink](gallery/food-and-drink.md)** | 157 | 157 |
@@ -63,7 +63,7 @@ Open the included `index.html` to search by filename, label or class. The offlin
 
 - [PNG](PNG/) gives you a transparent 256 × 256 px still. Try 32 or 64 px in a note and 16 or 32 px for the desktop controls.
 - [SVG](SVG/) keeps the original pixel grid and solid colours editable. Use whole multiples of the grid size when exporting.
-- [Motion](Motion/) has 1,239 four-second GIFs at 256 px. Twelve also come in 1024 px for larger layouts. The gallery uses still previews so you can choose which loops to play.
+- [Motion](Motion/) has 1,250 four-second GIFs at 256 px. Twelve also come in 1024 px for larger layouts. The gallery uses still previews so you can choose which loops to play.
 
 [Rebuild an animation](../tools/icon-motion/README.md) as a website GIF, social GIF, WebM overlay or ProRes 4444 video.
 
@@ -109,7 +109,7 @@ The original sheets group designs by the sets in which they first appeared. The 
 
 [AI labs A to N](Sheets/Maplepreneur-Icon-Sheet-76.png) · [AI labs O to Z](Sheets/Maplepreneur-Icon-Sheet-77.png) · [Go reasoning models](Sheets/Maplepreneur-Icon-Sheet-78.png) · [Go chat models](Sheets/Maplepreneur-Icon-Sheet-79.png) · [Go specialist models](Sheets/Maplepreneur-Icon-Sheet-80.png) · [Zen model families](Sheets/Maplepreneur-Icon-Sheet-81.png) · [Zen model variants](Sheets/Maplepreneur-Icon-Sheet-82.png)
 
-[Grok Bot avatars, teams, work and optimization](Sheets/Maplepreneur-Icon-Sheet-83.png) · [Superwhisper](Sheets/Maplepreneur-Icon-Sheet-84.png) · [Grok Bot roles](Sheets/Maplepreneur-Icon-Sheet-85.png) · [Grok Bot at the lake](Sheets/Maplepreneur-Icon-Sheet-86.png) · [Hearthstone marks](Sheets/Maplepreneur-Icon-Sheet-87.png)
+[Grok Bot avatars, teams, work and optimization](Sheets/Maplepreneur-Icon-Sheet-83.png) · [Superwhisper](Sheets/Maplepreneur-Icon-Sheet-84.png) · [Grok Bot roles](Sheets/Maplepreneur-Icon-Sheet-85.png) · [Grok Bot at the lake](Sheets/Maplepreneur-Icon-Sheet-86.png) · [Hearthstone marks](Sheets/Maplepreneur-Icon-Sheet-87.png) · [Hearthstone classes](Sheets/Maplepreneur-Icon-Sheet-88.png)
 
 ## Artwork and permissions
 

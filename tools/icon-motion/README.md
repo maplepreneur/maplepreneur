@@ -1,6 +1,6 @@
 # Maplepreneur motion exports
 
-Rebuild the [1,239 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
+Rebuild the [1,250 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
 
 The 60 Git and coding loops include [Git operations](performers/git_ops.py), [reviews and Actions](performers/git_actions.py) and [the coding workbench](performers/git_work.py). Run `uv run tools/icon-motion/motion.py GitCherryPick GitJobPassed CodeDebug --formats site` to render three examples.
 

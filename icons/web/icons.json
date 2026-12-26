@@ -5520,6 +5520,116 @@
     "size": 32
   },
   {
+    "name": "HSDeathKnight",
+    "label": "Hearthstone · Death Knight",
+    "group": "Games and leagues",
+    "slug": "hs-death-knight",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HSDemonHunter",
+    "label": "Hearthstone · Demon Hunter",
+    "group": "Games and leagues",
+    "slug": "hs-demon-hunter",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HSDruid",
+    "label": "Hearthstone · Druid",
+    "group": "Games and leagues",
+    "slug": "hs-druid",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HSHunter",
+    "label": "Hearthstone · Hunter",
+    "group": "Games and leagues",
+    "slug": "hs-hunter",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HSMage",
+    "label": "Hearthstone · Mage",
+    "group": "Games and leagues",
+    "slug": "hs-mage",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HSPaladin",
+    "label": "Hearthstone · Paladin",
+    "group": "Games and leagues",
+    "slug": "hs-paladin",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HSPriest",
+    "label": "Hearthstone · Priest",
+    "group": "Games and leagues",
+    "slug": "hs-priest",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HSRogue",
+    "label": "Hearthstone · Rogue",
+    "group": "Games and leagues",
+    "slug": "hs-rogue",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HSShaman",
+    "label": "Hearthstone · Shaman",
+    "group": "Games and leagues",
+    "slug": "hs-shaman",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HSWarlock",
+    "label": "Hearthstone · Warlock",
+    "group": "Games and leagues",
+    "slug": "hs-warlock",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "HSWarrior",
+    "label": "Hearthstone · Warrior",
+    "group": "Games and leagues",
+    "slug": "hs-warrior",
+    "aliases": [],
+    "category": "Social media and games",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "HearthstoneH",
     "label": "Hearthstone monogram",
     "group": "Games and leagues",
