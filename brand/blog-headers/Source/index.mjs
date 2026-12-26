@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import { execFileSync as run } from 'node:child_process'
 const entries = JSON.parse(fs.readFileSync('Source/tags.json')).sort(([a], [b]) => a.localeCompare(b, 'en-CA'))
 const sheet = [
-  '<svg width="1600" height="2456" viewBox="0 0 1600 2456" xmlns="http://www.w3.org/2000/svg"><title>Maplepreneur blog headers</title><rect width="1600" height="2456" fill="#221F22"/>',
+  '<svg width="1600" height="2684" viewBox="0 0 1600 2684" xmlns="http://www.w3.org/2000/svg"><title>Maplepreneur blog headers</title><rect width="1600" height="2684" fill="#221F22"/>',
 ]
 const rect = (x, y, w, h, c) =>
   sheet.push('<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + c + '"/>')
@@ -57,9 +57,9 @@ for (const [i, [name, icon]] of entries.entries()) {
   place('Source/SVG/Maple-' + icon + '.svg', x, y + 171)
   text(x + 44, y + 196, 25, name)
 }
-rect(48, 2399, 1504, 2, '#454146')
-text(48, 2436, 19, '© 2026 Maplepreneur™', '#C1C0C0', 'normal')
+rect(48, 2627, 1504, 2, '#454146')
+text(48, 2664, 19, '© 2026 Maplepreneur™', '#C1C0C0', 'normal')
 for (const [i, c] of ['#FF6188', '#FC9867', '#FFD866', '#A9DC76', '#78DCE8', '#AB9DF2'].entries())
-  rect(1432 + 21 * i, 2421, 15, 15, c)
+  rect(1432 + 21 * i, 2649, 15, 15, c)
 sheet.push('</svg>')
 run('rsvg-convert', ['-o', 'Header-Index.png'], { input: sheet.join('\n') })

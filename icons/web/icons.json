@@ -3312,6 +3312,36 @@
     "size": 32
   },
   {
+    "name": "Vampiric",
+    "label": "Vampiric",
+    "group": "Vampiric",
+    "slug": "vampiric",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "VampiricRoute",
+    "label": "Vampiric · Route",
+    "group": "Vampiric",
+    "slug": "vampiric-route",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "VampiricScaffold",
+    "label": "Vampiric · Scaffold",
+    "group": "Vampiric",
+    "slug": "vampiric-scaffold",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "Omarchy",
     "label": "Omarchy",
     "group": "Desktops and tools",

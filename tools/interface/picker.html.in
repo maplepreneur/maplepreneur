@@ -473,6 +473,9 @@ const normalize = str => str.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').to
 const gitTopics = new Set(['Git essentials','Git history and remotes','Code collaboration','GitHub Actions','Coding workbench']);
 const grokTopics = new Set(['Grok Bot avatars','Grok Bot roles','Grok Bot teams','Grok Bot at work','Grok Bot optimization']);
 const synonyms = {
+  Vampiric:'web framework blood bat fangs',
+  VampiricRoute:'http routing request paths',
+  VampiricScaffold:'generator code generation scaffold',
   Blood:'bloodlang blood lang systems programming language compiler',
   BloodFile:'main.blood source code extension',
   BloodCLI:'terminal command line shell',

@@ -2,9 +2,9 @@
 
 [Browse the blog](https://publish.obsidian.md/maplepreneur/blog) · [Header index](Header-Index.png) · [Article header](Posts/Maple-Post-JetBrains.png) · [Social card](Posts/Maple-Post-JetBrains-Social.png)
 
-Dot takes a coffee break between keystrokes. Two robots check code on a conveyor. Rubies glint in a mine cart. Each of the 30 tag scenes tells a small story in an eight-second loop. The left side stays quiet for live titles. The mobile crop follows the action on the right.
+Dot takes a coffee break between keystrokes. Two robots check code on a conveyor. Rubies glint in a mine cart. Each of the 31 tag scenes tells a small story in an eight-second loop. The left side stays quiet for live titles. The mobile crop follows the action on the right.
 
-![All 30 tag scenes with their matching icons](Header-Index.png)
+![All 31 tag scenes with their matching icons](Header-Index.png)
 
 ## Choose an export
 
@@ -40,6 +40,7 @@ Use the 1920 × 640 PNG or silent MP4 as a wide header. For a website, pair the 
 | [StarCraft](https://publish.obsidian.md/maplepreneur/blog/tags/starcraft) | [PNG](PNG/Maple-Tag-StarCraft.png) · [MP4](Loops/Maple-Tag-StarCraft-Loop.mp4) | [Still](WebP/Maple-Tag-StarCraft.webp) · [Loop](Motion/Maple-Tag-StarCraft-Loop.avif) | [PNG](Desktop/Maple-Tag-StarCraft-Desktop.png) · [MP4](Wallpapers/Maple-Tag-StarCraft-Desktop.mp4) |
 | [T3 Code](https://publish.obsidian.md/maplepreneur/blog/tags/t3-code) | [PNG](PNG/Maple-Tag-T3Code.png) · [MP4](Loops/Maple-Tag-T3Code-Loop.mp4) | [Still](WebP/Maple-Tag-T3Code.webp) · [Loop](Motion/Maple-Tag-T3Code-Loop.avif) | [PNG](Desktop/Maple-Tag-T3Code-Desktop.png) · [MP4](Wallpapers/Maple-Tag-T3Code-Desktop.mp4) |
 | [Tracecat](https://publish.obsidian.md/maplepreneur/blog/tags/tracecat) | [PNG](PNG/Maple-Tag-Tracecat.png) · [MP4](Loops/Maple-Tag-Tracecat-Loop.mp4) | [Still](WebP/Maple-Tag-Tracecat.webp) · [Loop](Motion/Maple-Tag-Tracecat-Loop.avif) | [PNG](Desktop/Maple-Tag-Tracecat-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Tracecat-Desktop.mp4) |
+| [Vampiric](https://publish.obsidian.md/maplepreneur/blog/tags/vampiric) | [PNG](PNG/Maple-Tag-Vampiric.png) · [MP4](Loops/Maple-Tag-Vampiric-Loop.mp4) | [Still](WebP/Maple-Tag-Vampiric.webp) · [Loop](Motion/Maple-Tag-Vampiric-Loop.avif) | [PNG](Desktop/Maple-Tag-Vampiric-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Vampiric-Desktop.mp4) |
 | [Voxel North](https://publish.obsidian.md/maplepreneur/blog/tags/voxel-north) | [PNG](PNG/Maple-Tag-VoxelNorth.png) · [MP4](Loops/Maple-Tag-VoxelNorth-Loop.mp4) | [Still](WebP/Maple-Tag-VoxelNorth.webp) · [Loop](Motion/Maple-Tag-VoxelNorth-Loop.avif) | [PNG](Desktop/Maple-Tag-VoxelNorth-Desktop.png) · [MP4](Wallpapers/Maple-Tag-VoxelNorth-Desktop.mp4) |
 | [Webflow](https://publish.obsidian.md/maplepreneur/blog/tags/webflow) | [PNG](PNG/Maple-Tag-Webflow.png) · [MP4](Loops/Maple-Tag-Webflow-Loop.mp4) | [Still](WebP/Maple-Tag-Webflow.webp) · [Loop](Motion/Maple-Tag-Webflow-Loop.avif) | [PNG](Desktop/Maple-Tag-Webflow-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Webflow-Desktop.mp4) |
 
@@ -51,11 +52,13 @@ The [Blood article](https://publish.obsidian.md/maplepreneur/blog/what-can-blood
 
 ## Rebuild
 
+Run `node Source/render.mjs vampiric` for the clock tower. Pink signals travel from two browser windows to the same bat emblem, a reminder that the list and detail pages share one visibility rule.
+
 Run `node Source/render.mjs blood` for the evening desk above Toronto. The two green checks match the starter test and the publishing test in the article. Run `node render.mjs` in `Posts/Blood/Source` to reproduce the article art.
 
 Run `node Source/render.mjs opencode` for the OpenCode terminal. The eight-second illustration uses the [OpenCode wordmark](https://opencode.ai/brand) and shows a sample [Build agent](https://opencode.ai/docs/agents/) session. The commands and results are drawn as pixels. Rendering the scene never executes them.
 
-In a working copy, use Node.js 22 or later, ImageMagick 7, rsvg-convert and FFmpeg with libaom and libx264. The source drawings reference the included Maplepreneur SVGs. Run `node Source/render.mjs gem` to render Ruby or `node Source/render.mjs` to render all 30. Each row of `Source/tags.json` contains the title, icon name, scene key, description and alt text. Preserve row order because it determines each scene’s decoration seed. Run `node Source/index.mjs` to refresh the contact sheet.
+In a working copy, use Node.js 22 or later, ImageMagick 7, rsvg-convert and FFmpeg with libaom and libx264. The source drawings reference the included Maplepreneur SVGs. Run `node Source/render.mjs gem` to render Ruby or `node Source/render.mjs` to render all 31. Each row of `Source/tags.json` contains the title, icon name, scene key, description and alt text. Preserve row order because it determines each scene’s decoration seed. Run `node Source/index.mjs` to refresh the contact sheet.
 
 For article headers, edit `Posts/Source/post.json` and run `node render.mjs` inside `Posts/Source` with the matching Maple PNG and four-second motion GIF. The article and contact sheet use Dank Mono when installed. Obtain your own font licence. This collection includes no font files.
 

@@ -1,6 +1,6 @@
 # Maplepreneur motion exports
 
-Rebuild the [1,256 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
+Rebuild the [1,259 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
 
 The 60 Git and coding loops include [Git operations](performers/git_ops.py), [reviews and Actions](performers/git_actions.py) and [the coding workbench](performers/git_work.py). Run `uv run tools/icon-motion/motion.py GitCherryPick GitJobPassed CodeDebug --formats site` to render three examples.
 
@@ -9,6 +9,8 @@ The 60 Git and coding loops include [Git operations](performers/git_ops.py), [re
 The three [support and planning icons](../../icons/gallery/desktop-apps.md#support-and-planning) use the standard loop. Rebuild them with `uv run tools/icon-motion/motion.py Jira Zendesk Atlassian --formats site --output "$HOME/Maplepreneur-Support"`.
 
 The [Blood and Anomaly set](../../icons/gallery/code-and-ai.md#blood-and-anomaly) uses the standard loop. Export all six with `uv run tools/icon-motion/motion.py Blood BloodFile BloodCLI BloodTest Anomaly AnomalyLab --formats site --output ./blood-loops`.
+
+Rebuild the three [Vampiric illustrations](../../icons/gallery/code-and-ai.md#vampiric) with the standard loop using `uv run tools/icon-motion/motion.py Vampiric VampiricRoute VampiricScaffold --formats site --output ./vampiric-loops`.
 
 ## Export a loop
 

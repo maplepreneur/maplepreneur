@@ -58,6 +58,7 @@ async function check(browser) {
     'Grok token budget':'grok-bot-budget', 'Grok A/B test':'grok-bot-experiment',
     'fa-grok-bot-review':'grok-bot-review', 'Maple-GrokBotOrchestrator-Motion.gif':'grok-bot-orchestrator',
     'mp-jira':'jira', 'fa-brands fa-zendesk':'zendesk', 'Maple-Atlassian.png':'atlassian',
+    'Vampiric':'vampiric', 'Vampiric routing':'vampiric-route', 'Vampiric generator':'vampiric-scaffold',
     'Blood':'blood', '.blood':'blood-file', 'src/main.blood':'blood-file', 'bloodlang':'blood',
     'blood terminal':'blood-cli', 'blood verification':'blood-test',
     'anomalyco':'anomaly', 'Anomaly workbench':'anomaly-lab',
@@ -127,6 +128,10 @@ async function check(browser) {
   await page.goto(url+'?group=blood-and-anomaly');
   assert.deepEqual(await page.locator('.grid button:visible').evaluateAll(bs=>bs.map(b=>b.title)),
     ['mp-blood','mp-blood-file','mp-blood-cli','mp-blood-test','mp-anomaly','mp-anomaly-lab']);
+
+  await page.goto(url+'?group=vampiric');
+  assert.deepEqual(await page.locator('.grid button:visible').evaluateAll(bs=>bs.map(b=>b.title)),
+    ['mp-vampiric','mp-vampiric-route','mp-vampiric-scaffold']);
 
   await page.goto(url+'?set=grok-workflows');
   const grokTopics = ['Grok Bot avatars','Grok Bot roles','Grok Bot teams','Grok Bot at work','Grok Bot optimization'];
