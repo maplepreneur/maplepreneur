@@ -698,9 +698,9 @@ export function workshop(g, kind, t) {
       [344, 48],
       [349, 91],
       [353, 74],
+      [354, 74],
+      [358, 67],
       [362, 74],
-      [367, 65],
-      [372, 74],
       [395, 74],
     ]
     for (let i = 1; i < points.length; i++) {
@@ -716,7 +716,7 @@ export function workshop(g, kind, t) {
         if (q < 0.018) spark(k, b, 3, cream)
       }
     }
-    // Stethoscope, tablet and a pulsing heart-shaped light.
+    // Stethoscope and tubing.
     const path = [
       [262, 61],
       [258, 58],
@@ -765,9 +765,11 @@ export function workshop(g, kind, t) {
     disk(296, 104, 7, frost)
     disk(296, 104, 5, slate)
     disk(296, 104, 3, cream)
-    icon('Heart', 360, 42 - Math.round(2 * ease(4 * t)), 32)
-    const brightness = Math.max(0, wave(4 * t - 0.12)) ** 5
-    haze(376, 57, 27, 26, coral, 0.32 * brightness)
+    // The AH tile lifts as the scan crosses beneath it. Keep the light behind the lettering.
+    const pulse = ease(beat - 0.28)
+    const top = 42 - Math.round(2 * pulse)
+    haze(377, top + 16, 29, 26, cyan, 0.46 * pulse ** 3)
+    icon('AllisonHealth', 361, top, 32)
     for (const x of [335, 341, 347]) rect(x, 103, 4, 2, mint)
     bevel(375, 112, 28, 17, cream, white, slate)
     rect(385, 114, 7, 13, coral)

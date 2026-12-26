@@ -65,10 +65,14 @@ export function grid(seed, sprites) {
       const scale = Number(data.match(/viewBox="0 0 (\d+)/)[1])
       const factor = size / scale
       if (!Number.isInteger(factor)) throw new Error('Use an integer scale for ' + name)
-      if (name === 'Leaf') {
-        // The original mark uses turns and compound paths rather than horizontal runs.
+      if (name === 'Leaf' || name === 'AllisonHealth') {
+        // These brand marks use curves and compound paths. Sample each one once at grid size.
         if (!marks.has(name)) {
-          const png = run('rsvg-convert', ['-w', '32', '-h', '32', svg])
+          // Strengthen only the monogram's hairlines when rasterising at 32 cells.
+          const source = name === 'AllisonHealth'
+            ? data.replace('stroke="none" fill="#006e68"', 'stroke="#006e68" stroke-width="3.5" stroke-linejoin="round" fill="#006e68"')
+            : data
+          const png = run('rsvg-convert', ['-w', '32', '-h', '32'], { input: source })
           marks.set(name, run('magick', ['png:-', '-depth', '8', 'rgba:-'], { input: png }))
         }
         const rgba = marks.get(name)
