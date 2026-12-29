@@ -1167,6 +1167,56 @@
     "size": 32
   },
   {
+    "name": "GrokBotCoach",
+    "label": "Grok Bot · Hockey coach",
+    "group": "Hockey coach",
+    "slug": "grok-bot-coach",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotCoachDrill",
+    "label": "Grok Bot · Hockey drill board",
+    "group": "Hockey coach",
+    "slug": "grok-bot-coach-drill",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotCoachStudy",
+    "label": "Grok Bot · Coaching course",
+    "group": "Hockey coach",
+    "slug": "grok-bot-coach-study",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotCoachTalk",
+    "label": "Grok Bot · Bench talk",
+    "group": "Hockey coach",
+    "slug": "grok-bot-coach-talk",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "GrokBotCoachGoal",
+    "label": "Grok Bot · Goal celebration",
+    "group": "Hockey coach",
+    "slug": "grok-bot-coach-goal",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "GrokBotCanoe",
     "label": "Grok Bot · Canoe crew",
     "group": "Grok Bot at the lake",
