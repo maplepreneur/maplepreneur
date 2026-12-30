@@ -3372,6 +3372,16 @@
     "size": 32
   },
   {
+    "name": "VampiricTech",
+    "label": "Vampiric Tech",
+    "group": "Vampiric",
+    "slug": "vampiric-tech",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "VampiricCloud",
     "label": "Vampiric Cloud",
     "group": "Vampiric",

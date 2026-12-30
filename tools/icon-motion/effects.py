@@ -186,7 +186,28 @@ def field_motion(n, art, a, t):
         a[22:28, 2:17] = np.roll(art[22:28, 2:17], round(math.sin(math.pi * t)), axis=1)
 
 
+def tech_glint(art, t):
+    """Sweep across the cyan star, flare, then leave a small trailing sparkle."""
+    result = art.copy()
+    star = (art[:, :, 1] > 200) & (X >= 12) & (X <= 19) & (Y <= 10)
+    distance = abs(X + (Y - 6) * 0.5 - (9 + 14 * (t - 0.6)))
+    result[star & (distance < 2)] = [190, 246, 255, 255]
+    result[star & (distance < 1)] = [255, 255, 255, 255]
+    pulse = max(0, 1 - abs(t - 1.08) / 0.32)
+    if pulse:
+        radius = round(6 * pulse)
+        result[6, 15-radius:17+radius] = [204, 252, 255, 255]
+        result[6-round(5*pulse):7+round(4*pulse), 15:17] = [255, 255, 255, 255]
+    if 1.24 <= t < 1.76:
+        radius = round(1.5 - 5 * abs(t - 1.48))
+        result[3, 21-radius:22+radius] = [116, 217, 246, 255]
+        result[3-radius:4+radius, 21] = [255, 255, 255, 255]
+    return result
+
+
 def frame(n, art, t):
+    if n == "VampiricTech":
+        return tech_glint(art, t)
     if n in performers.NAMES:
         return performers.frame(n, t)
     t = t % seconds
@@ -423,6 +444,8 @@ def frame(n, art, t):
 
 
 def offset(n, t, s):
+    if n == "VampiricTech":
+        return 0
     if n in performers.NAMES:
         return 0
     return round(s * 0.029 * math.sin(math.pi * t)) + (-s // 32 if n == "Mug" else 0)

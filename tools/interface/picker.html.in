@@ -474,10 +474,11 @@ const gitTopics = new Set(['Git essentials','Git history and remotes','Code coll
 const grokTopics = new Set(['Grok Bot avatars','Grok Bot roles','Grok Bot teams','Grok Bot at work','Grok Bot optimization']);
 // Match product domains before treating .com as a binary file extension.
 const projectSites = new Map([
-  ['vampiric.dev','Vampiric'], ['vampiric.cloud','VampiricCloud'], ['hemocortex.com','Hemocortex'],
+  ['vampiric.dev','Vampiric'], ['vampiric.tech','VampiricTech'], ['vampiric.cloud','VampiricCloud'], ['hemocortex.com','Hemocortex'],
 ]);
 const synonyms = {
   Vampiric:'web framework blood bat wings winged v fangs drop logo',
+  VampiricTech:'vampirichq developer tools star wings drop logo',
   VampiricCloud:'hosting deployment nightfall bat wings drop logo',
   Hemocortex:'blood drop relational database sql backend logo',
   VampiricRoute:'http routing request paths',
