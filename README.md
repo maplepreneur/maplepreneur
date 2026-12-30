@@ -24,13 +24,14 @@ I’m building Membase for the people who run chambers of commerce, associations
 
 ### <img src="icons/Motion/Maple-VampiricTech-Motion.gif" width="36" align="absmiddle" alt=""> Vampiric Tech
 
-Vampiric Tech is the developer tools division of Voxel North. I’m building a web framework, a hosting service and a relational database for apps written in Blood.
+Vampiric Tech is the developer tools division of Voxel North. I’m building a web framework, a command-line toolkit, a hosting service and a relational database for apps written in Blood.
 
 [Explore VampiricHQ on GitHub](https://github.com/VampiricHQ) · [Browse the project icons](https://maplepreneur.github.io/maplepreneur/?group=vampiric)
 
 | | Project | What it does |
 |:---:|:---|:---|
-| <img src="icons/PNG/Maple-Vampiric.png" width="40" alt=""> | [**Vampiric Web**](https://github.com/VampiricHQ/vampiric-web) | An open-source web framework for building Blood apps with coding agents. |
+| <img src="icons/PNG/Maple-Vampiric.png" width="40" alt=""> | [**Vampiric Web**](https://github.com/VampiricHQ/web) | An open-source web framework for building Blood apps with coding agents. |
+| <img src="icons/PNG/Maple-VampiricCLI.png" width="40" alt=""> | [**Vamp CLI**](https://github.com/VampiricHQ/cli) | A standalone toolkit for Blood and Vampiric. Create, test and package Web apps today. Blood version management is planned. |
 | <img src="icons/PNG/Maple-VampiricCloud.png" width="40" alt=""> | [**Vampiric Cloud**](https://vampiric.cloud/) | Managed AWS hosting for Blood apps, with automatic setup for Vampiric Web. **Coming soon.** |
 | <img src="icons/PNG/Maple-Hemocortex.png" width="40" alt=""> | [**Hemocortex**](https://github.com/VampiricHQ/hemocortex) | An experimental relational database written in Blood. Run it inside your app or as a standalone server. |
 
@@ -56,9 +57,9 @@ The sunset above follows me from my notes to my Linux desktop. Smoke drifts from
   &nbsp;<img src="icons/PNG/Maple-Coffee.png" alt="Coffee" width="48">
 </p>
 
-[**Install the theme**](https://github.com/maplepreneur/maplepreneur/tree/main/omarchy) · [See the lake in motion](https://github.com/maplepreneur/maplepreneur/blob/main/brand/lakeside/animation/Lakeside-Preview.gif) · [Browse 1,729 icons](https://github.com/maplepreneur/maplepreneur/tree/main/icons) · [Read the brand guide](https://github.com/maplepreneur/maplepreneur/tree/main/brand/guide)
+[**Install the theme**](https://github.com/maplepreneur/maplepreneur/tree/main/omarchy) · [See the lake in motion](https://github.com/maplepreneur/maplepreneur/blob/main/brand/lakeside/animation/Lakeside-Preview.gif) · [Browse 1,730 icons](https://github.com/maplepreneur/maplepreneur/tree/main/icons) · [Read the brand guide](https://github.com/maplepreneur/maplepreneur/tree/main/brand/guide)
 
-I drew 1,729 pixel icons for my notes and apps. [Vampiric, Cloud and Hemocortex](https://maplepreneur.github.io/maplepreneur/?group=vampiric) · [Browse coding files](https://maplepreneur.github.io/maplepreneur/?set=code-files) · [Sublime Text and VS Code icon themes](icons/editor/) · [Try the icon picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) to find a drawing, copy its Obsidian embed or grab the SVG. My favourite is [Kimi on a coffee break](https://maplepreneur.github.io/maplepreneur/?q=mp-kimi-coffee).
+I drew 1,730 pixel icons for my notes and apps. [Vampiric Tech, Web, CLI, Cloud and Hemocortex](https://maplepreneur.github.io/maplepreneur/?group=vampiric) · [Browse coding files](https://maplepreneur.github.io/maplepreneur/?set=code-files) · [Sublime Text and VS Code icon themes](icons/editor/) · [Try the icon picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) to find a drawing, copy its Obsidian embed or grab the SVG. My favourite is [Kimi on a coffee break](https://maplepreneur.github.io/maplepreneur/?q=mp-kimi-coffee).
 
 [Download the offline kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [292 controls only](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [CSS and SVG examples](https://github.com/maplepreneur/maplepreneur/tree/main/icons/web)
 

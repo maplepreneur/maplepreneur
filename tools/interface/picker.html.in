@@ -479,6 +479,7 @@ const projectSites = new Map([
 const synonyms = {
   Vampiric:'web framework blood bat wings winged v fangs drop logo',
   VampiricTech:'vampirichq developer tools star wings drop logo',
+  VampiricCLI:'vamp cli terminal command line shell blood toolkit toolchain fangs star drop logo',
   VampiricCloud:'hosting deployment nightfall bat wings drop logo',
   Hemocortex:'blood drop relational database sql backend logo',
   VampiricRoute:'http routing request paths',

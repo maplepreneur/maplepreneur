@@ -3382,6 +3382,16 @@
     "size": 32
   },
   {
+    "name": "VampiricCLI",
+    "label": "Vampiric CLI",
+    "group": "Vampiric",
+    "slug": "vampiric-cli",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "VampiricCloud",
     "label": "Vampiric Cloud",
     "group": "Vampiric",

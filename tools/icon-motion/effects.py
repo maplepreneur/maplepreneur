@@ -205,7 +205,27 @@ def tech_glint(art, t):
     return result
 
 
+def cli_glint(art, t):
+    """Spark at the title bar, then blink the two slanted eyes together."""
+    a = art.copy()
+    t %= seconds
+    if 0.60 <= t < 1.56:
+        pulse = 1 - abs(t - 1.08) / 0.48
+        radius = round(5 * pulse)
+        a[5, 15-radius:17+radius] = [190, 246, 255, 255]
+        a[5-round(4*pulse):6+round(3*pulse), 15:17] = [255, 255, 255, 255]
+    if 2.52 <= t < 2.76:
+        a[11:15, 7:25] = art[12, 15]
+        a[13, 7:13] = a[13, 19:25] = art[12, 8]
+        if t < 2.60 or t >= 2.68:
+            a[12, 7:13] = a[12, 19:25] = art[12, 8]
+            a[14, 11:13] = a[14, 19:21] = art[14, 11]
+    return a
+
+
 def frame(n, art, t):
+    if n == "VampiricCLI":
+        return cli_glint(art, t)
     if n == "VampiricTech":
         return tech_glint(art, t)
     if n in performers.NAMES:
@@ -444,7 +464,7 @@ def frame(n, art, t):
 
 
 def offset(n, t, s):
-    if n == "VampiricTech":
+    if n in ("VampiricTech", "VampiricCLI"):
         return 0
     if n in performers.NAMES:
         return 0
