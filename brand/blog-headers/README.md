@@ -2,9 +2,9 @@
 
 [Browse the blog](https://publish.obsidian.md/maplepreneur/blog) · [Header index](Header-Index.png) · [Article header](Posts/Maple-Post-JetBrains.png) · [Social card](Posts/Maple-Post-JetBrains-Social.png)
 
-Dot takes a coffee break between keystrokes. Two robots check code on a conveyor. Rubies glint in a mine cart. Each of the 31 tag scenes tells a small story in an eight-second loop. The left side stays quiet for live titles. The mobile crop follows the action on the right.
+Dot takes a coffee break between keystrokes. Two robots check code on a conveyor. Rubies glint in a mine cart. Each of the 35 tag scenes tells a small story in an eight-second loop. The left side stays quiet for live titles. The mobile crop follows the action on the right.
 
-![All 31 tag scenes with their matching icons](Header-Index.png)
+![All 35 tag scenes with their matching icons](Header-Index.png)
 
 ## Choose an export
 
@@ -25,6 +25,7 @@ Use the 1920 × 640 PNG or silent MP4 as a wide header. For a website, pair the 
 | [Grok Bot](https://publish.obsidian.md/maplepreneur/blog/tags/grok-bot) | [PNG](PNG/Maple-Tag-GrokBot.png) · [MP4](Loops/Maple-Tag-GrokBot-Loop.mp4) | [Still](WebP/Maple-Tag-GrokBot.webp) · [Loop](Motion/Maple-Tag-GrokBot-Loop.avif) | [PNG](Desktop/Maple-Tag-GrokBot-Desktop.png) · [MP4](Wallpapers/Maple-Tag-GrokBot-Desktop.mp4) |
 | [Hatchbox](https://publish.obsidian.md/maplepreneur/blog/tags/hatchbox) | [PNG](PNG/Maple-Tag-Hatchbox.png) · [MP4](Loops/Maple-Tag-Hatchbox-Loop.mp4) | [Still](WebP/Maple-Tag-Hatchbox.webp) · [Loop](Motion/Maple-Tag-Hatchbox-Loop.avif) | [PNG](Desktop/Maple-Tag-Hatchbox-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Hatchbox-Desktop.mp4) |
 | [Hearthstone](https://publish.obsidian.md/maplepreneur/blog/tags/hearthstone) | [PNG](PNG/Maple-Tag-Hearthstone.png) · [MP4](Loops/Maple-Tag-Hearthstone-Loop.mp4) | [Still](WebP/Maple-Tag-Hearthstone.webp) · [Loop](Motion/Maple-Tag-Hearthstone-Loop.avif) | [PNG](Desktop/Maple-Tag-Hearthstone-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Hearthstone-Desktop.mp4) |
+| [Hemocortex](https://publish.obsidian.md/maplepreneur/blog/tags/hemocortex) | [PNG](PNG/Maple-Tag-Hemocortex.png) · [MP4](Loops/Maple-Tag-Hemocortex-Loop.mp4) | [Still](WebP/Maple-Tag-Hemocortex.webp) · [Loop](Motion/Maple-Tag-Hemocortex-Loop.avif) | [PNG](Desktop/Maple-Tag-Hemocortex-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Hemocortex-Desktop.mp4) |
 | [Hobbies](https://publish.obsidian.md/maplepreneur/blog/tags/hobbies) | [PNG](PNG/Maple-Tag-Hobbies.png) · [MP4](Loops/Maple-Tag-Hobbies-Loop.mp4) | [Still](WebP/Maple-Tag-Hobbies.webp) · [Loop](Motion/Maple-Tag-Hobbies-Loop.avif) | [PNG](Desktop/Maple-Tag-Hobbies-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Hobbies-Desktop.mp4) |
 | [JetBrains](https://publish.obsidian.md/maplepreneur/blog/tags/jetbrains) | [PNG](PNG/Maple-Tag-JetBrains.png) · [MP4](Loops/Maple-Tag-JetBrains-Loop.mp4) | [Still](WebP/Maple-Tag-JetBrains.webp) · [Loop](Motion/Maple-Tag-JetBrains-Loop.avif) | [PNG](Desktop/Maple-Tag-JetBrains-Desktop.png) · [MP4](Wallpapers/Maple-Tag-JetBrains-Desktop.mp4) |
 | [Kimi](https://publish.obsidian.md/maplepreneur/blog/tags/kimi) | [PNG](PNG/Maple-Tag-Kimi.png) · [MP4](Loops/Maple-Tag-Kimi-Loop.mp4) | [Still](WebP/Maple-Tag-Kimi.webp) · [Loop](Motion/Maple-Tag-Kimi-Loop.avif) | [PNG](Desktop/Maple-Tag-Kimi-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Kimi-Desktop.mp4) |
@@ -41,6 +42,9 @@ Use the 1920 × 640 PNG or silent MP4 as a wide header. For a website, pair the 
 | [T3 Code](https://publish.obsidian.md/maplepreneur/blog/tags/t3-code) | [PNG](PNG/Maple-Tag-T3Code.png) · [MP4](Loops/Maple-Tag-T3Code-Loop.mp4) | [Still](WebP/Maple-Tag-T3Code.webp) · [Loop](Motion/Maple-Tag-T3Code-Loop.avif) | [PNG](Desktop/Maple-Tag-T3Code-Desktop.png) · [MP4](Wallpapers/Maple-Tag-T3Code-Desktop.mp4) |
 | [Tracecat](https://publish.obsidian.md/maplepreneur/blog/tags/tracecat) | [PNG](PNG/Maple-Tag-Tracecat.png) · [MP4](Loops/Maple-Tag-Tracecat-Loop.mp4) | [Still](WebP/Maple-Tag-Tracecat.webp) · [Loop](Motion/Maple-Tag-Tracecat-Loop.avif) | [PNG](Desktop/Maple-Tag-Tracecat-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Tracecat-Desktop.mp4) |
 | [Vampiric](https://publish.obsidian.md/maplepreneur/blog/tags/vampiric) | [PNG](PNG/Maple-Tag-Vampiric.png) · [MP4](Loops/Maple-Tag-Vampiric-Loop.mp4) | [Still](WebP/Maple-Tag-Vampiric.webp) · [Loop](Motion/Maple-Tag-Vampiric-Loop.avif) | [PNG](Desktop/Maple-Tag-Vampiric-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Vampiric-Desktop.mp4) |
+| [Vampiric CLI](https://publish.obsidian.md/maplepreneur/blog/tags/vampiric-cli) | [PNG](PNG/Maple-Tag-VampiricCLI.png) · [MP4](Loops/Maple-Tag-VampiricCLI-Loop.mp4) | [Still](WebP/Maple-Tag-VampiricCLI.webp) · [Loop](Motion/Maple-Tag-VampiricCLI-Loop.avif) | [PNG](Desktop/Maple-Tag-VampiricCLI-Desktop.png) · [MP4](Wallpapers/Maple-Tag-VampiricCLI-Desktop.mp4) |
+| [Vampiric Cloud](https://publish.obsidian.md/maplepreneur/blog/tags/vampiric-cloud) | [PNG](PNG/Maple-Tag-VampiricCloud.png) · [MP4](Loops/Maple-Tag-VampiricCloud-Loop.mp4) | [Still](WebP/Maple-Tag-VampiricCloud.webp) · [Loop](Motion/Maple-Tag-VampiricCloud-Loop.avif) | [PNG](Desktop/Maple-Tag-VampiricCloud-Desktop.png) · [MP4](Wallpapers/Maple-Tag-VampiricCloud-Desktop.mp4) |
+| [Vampiric Web](https://publish.obsidian.md/maplepreneur/blog/tags/vampiric-web) | [PNG](PNG/Maple-Tag-VampiricWeb.png) · [MP4](Loops/Maple-Tag-VampiricWeb-Loop.mp4) | [Still](WebP/Maple-Tag-VampiricWeb.webp) · [Loop](Motion/Maple-Tag-VampiricWeb-Loop.avif) | [PNG](Desktop/Maple-Tag-VampiricWeb-Desktop.png) · [MP4](Wallpapers/Maple-Tag-VampiricWeb-Desktop.mp4) |
 | [Voxel North](https://publish.obsidian.md/maplepreneur/blog/tags/voxel-north) | [PNG](PNG/Maple-Tag-VoxelNorth.png) · [MP4](Loops/Maple-Tag-VoxelNorth-Loop.mp4) | [Still](WebP/Maple-Tag-VoxelNorth.webp) · [Loop](Motion/Maple-Tag-VoxelNorth-Loop.avif) | [PNG](Desktop/Maple-Tag-VoxelNorth-Desktop.png) · [MP4](Wallpapers/Maple-Tag-VoxelNorth-Desktop.mp4) |
 | [Webflow](https://publish.obsidian.md/maplepreneur/blog/tags/webflow) | [PNG](PNG/Maple-Tag-Webflow.png) · [MP4](Loops/Maple-Tag-Webflow-Loop.mp4) | [Still](WebP/Maple-Tag-Webflow.webp) · [Loop](Motion/Maple-Tag-Webflow-Loop.avif) | [PNG](Desktop/Maple-Tag-Webflow-Desktop.png) · [MP4](Wallpapers/Maple-Tag-Webflow-Desktop.mp4) |
 
@@ -52,13 +56,15 @@ The [Blood article](https://publish.obsidian.md/maplepreneur/blog/what-can-blood
 
 ## Rebuild
 
-Run `node Source/render.mjs vampiric` for the clock tower. Pink signals travel from two browser windows to the same bat emblem, a reminder that the list and detail pages share one visibility rule.
+Run `node Source/render.mjs vampiric` for the Vampiric Tech observatory. Use `vampiric-cli` for the terminal, `vampiric-cloud` for the floating castle and `hemocortex` for the moonlit archive.
+
+Run `node Source/render.mjs vampiric-web` for the original clock tower. Pink signals travel from two browser windows to the same bat emblem, a reminder that the list and detail pages share one visibility rule.
 
 Run `node Source/render.mjs blood` for the evening desk above Toronto. The two green checks match the starter test and the publishing test in the article. Run `node render.mjs` in `Posts/Blood/Source` to reproduce the article art.
 
 Run `node Source/render.mjs opencode` for the OpenCode terminal. The eight-second illustration uses the [OpenCode wordmark](https://opencode.ai/brand) and shows a sample [Build agent](https://opencode.ai/docs/agents/) session. The commands and results are drawn as pixels. Rendering the scene never executes them.
 
-In a working copy, use Node.js 22 or later, ImageMagick 7, rsvg-convert and FFmpeg with libaom and libx264. The source drawings reference the included Maplepreneur SVGs. Run `node Source/render.mjs gem` to render Ruby or `node Source/render.mjs` to render all 31. Each row of `Source/tags.json` contains the title, icon name, scene key, description and alt text. Preserve row order because it determines each scene’s decoration seed. Run `node Source/index.mjs` to refresh the contact sheet.
+In a working copy, use Node.js 22 or later, ImageMagick 7, rsvg-convert and FFmpeg with libaom and libx264. The source drawings reference the included Maplepreneur SVGs. Run `node Source/render.mjs gem` to render Ruby or `node Source/render.mjs` to render all 35. Each row of `Source/tags.json` contains the title, icon name, scene key, description and alt text. Preserve row order because it determines each scene’s decoration seed. Run `node Source/index.mjs` to refresh the contact sheet.
 
 For article headers, edit `Posts/Source/post.json` and run `node render.mjs` inside `Posts/Source` with the matching Maple PNG and four-second motion GIF. The article and contact sheet use Dank Mono when installed. Obtain your own font licence. This collection includes no font files.
 

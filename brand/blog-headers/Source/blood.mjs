@@ -2,13 +2,14 @@
 import { twilight } from './twilight.mjs'
 import { mix } from './grid.mjs'
 
-export function blood(g, t) {
+export function blood(g, t, display, night) {
   const { rect: r, pixel: p, line: l, disk: d, poly, icon, rnd } = g
   const ink = '#191429', plum = '#382643', shell = '#cc8290', cream = '#fff3cb'
   const gold = '#ffd866', pink = '#ff6188', green = '#a9dc76', blue = '#78dce8'
   const wave = (phase, n = 1) => Math.sin(Math.PI * 2 * (phase + n * t))
   const phase = (t + .68) % 1
   twilight(g, t)
+  if (night) night(g)
   // The window, a sliver of reflected light and a walnut sill.
   for (const x of [57, 241, 452]) {
     r(x, 0, 8, 129, ink)
@@ -47,11 +48,14 @@ export function blood(g, t) {
   for (let y = 0; y < 76; y += 2) r(281,26+y,117,1,mix('#211a33','#302043',1-y/76))
   for (let x=285;x<310;x+=4) r(x,109,2,4,plum)
   r(381,109,13,4,plum); r(383,110,4,2,green)
-  // Two checks sweep through in order, like a build status panel.
-  icon('Blood', 285, 47 + Math.round(wave(0,2)), 32)
-  const letters = {
-    b:[127,72,68,68,56], l:[0,65,127,64,0], o:[56,68,68,68,56], d:[56,68,68,72,127],
-    t:[4,63,68,64,32], e:[56,84,84,84,24], s:[72,84,84,84,32], ' ':[0,0,0,0,0]
+  if (display) display(g, t)
+  else bloodTest()
+  function bloodTest() {
+    // Two checks sweep through in order, like a build status panel.
+    icon('Blood', 285, 47 + Math.round(wave(0,2)), 32)
+    const letters = {
+      b:[127,72,68,68,56], l:[0,65,127,64,0], o:[56,68,68,68,56], d:[56,68,68,72,127],
+      t:[4,63,68,64,32], e:[56,84,84,84,24], s:[72,84,84,84,32], ' ':[0,0,0,0,0]
   }
   const label = (text,x,y,c) => [...text].forEach((ch,i) => letters[ch].forEach((col,j) => {
     for(let k=0;k<7;k++) if(col & (1<<k)) p(x+i*6+j,y+k,c)
@@ -65,6 +69,7 @@ export function blood(g, t) {
     if (done===1) for (const v of [0,1]) {
       l(318,y+v,321,y+3+v,green); l(321,y+3+v,326,y-2+v,green)
     }
+  }
   }
   // Keyboard with a coral return key and space bar.
   poly([[293,134],[378,134],[391,153],[282,153]],ink)

@@ -414,6 +414,10 @@ body:is(.theme-dark, .theme-light) {
   --tag-art: url("Public/Assets/Icons/Maple-HearthstoneSpiral.png");
 }
 
+:is(.maple-hemocortex, a[href$="/blog/tags/hemocortex"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-Hemocortex.png");
+}
+
 :is(.maple-hobbies, a[href$="/blog/tags/hobbies"]) {
   --tag-art: url("Public/Assets/Icons/Maple-Gamepad.png");
 }
@@ -475,6 +479,18 @@ body:is(.theme-dark, .theme-light) {
 }
 
 :is(.maple-vampiric, a[href$="/blog/tags/vampiric"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-VampiricTech.png");
+}
+
+:is(.maple-vampiric-cli, a[href$="/blog/tags/vampiric-cli"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-VampiricCLI.png");
+}
+
+:is(.maple-vampiric-cloud, a[href$="/blog/tags/vampiric-cloud"]) {
+  --tag-art: url("Public/Assets/Icons/Maple-VampiricCloud.png");
+}
+
+:is(.maple-vampiric-web, a[href$="/blog/tags/vampiric-web"]) {
   --tag-art: url("Public/Assets/Icons/Maple-Vampiric.png");
 }
 
@@ -499,6 +515,7 @@ body:is(.theme-dark, .theme-light) {
 .maple-tag:has(option[value="grok-bot"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/grok-bot"])),
 .maple-tag:has(option[value="hatchbox"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/hatchbox"])),
 .maple-tag:has(option[value="hearthstone"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/hearthstone"])),
+.maple-tag:has(option[value="hemocortex"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/hemocortex"])),
 .maple-tag:has(option[value="hobbies"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/hobbies"])),
 .maple-tag:has(option[value="jetbrains"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/jetbrains"])),
 .maple-tag:has(option[value="kimi"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/kimi"])),
@@ -515,6 +532,9 @@ body:is(.theme-dark, .theme-light) {
 .maple-tag:has(option[value="t3-code"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/t3-code"])),
 .maple-tag:has(option[value="tracecat"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/tracecat"])),
 .maple-tag:has(option[value="vampiric"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/vampiric"])),
+.maple-tag:has(option[value="vampiric-cli"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/vampiric-cli"])),
+.maple-tag:has(option[value="vampiric-cloud"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/vampiric-cloud"])),
+.maple-tag:has(option[value="vampiric-web"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/vampiric-web"])),
 .maple-tag:has(option[value="voxel-north"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/voxel-north"])),
 .maple-tag:has(option[value="webflow"]:checked) li:not(:has(.mp-tags a[href$="/blog/tags/webflow"])) {
   display: none !important;
@@ -1268,6 +1288,10 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
   .maple-tag .image-embed[src$="Maple-Tag-AI.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-AI-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-Blood.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Blood-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-Vampiric.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Vampiric-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-VampiricWeb.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-VampiricWeb-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-VampiricCLI.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-VampiricCLI-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-VampiricCloud.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-VampiricCloud-Loop.avif"); }
+  .maple-tag .image-embed[src$="Maple-Tag-Hemocortex.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-Hemocortex-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-SoftwareFactory.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-SoftwareFactory-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-3DPrinting.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-3DPrinting-Loop.avif"); }
   .maple-tag .image-embed[src$="Maple-Tag-GrokBot.webp"]::after { background-image: url("Public/Assets/Brand/Blog/Maple-Tag-GrokBot-Loop.avif"); }
@@ -1489,15 +1513,15 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
 
 /* Keep the title clear of the action on the right side of these wide scenes. */
 @media screen and (min-width: 751px) {
-  :is(.maple-opencode, .maple-blood, .maple-vampiric, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-p:has(.image-embed) {
+  :is(.maple-opencode, .maple-blood, .maple-vampiric, .maple-vampiric-web, .maple-vampiric-cli, .maple-vampiric-cloud, .maple-hemocortex, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-p:has(.image-embed) {
     min-height: clamp(240px, 30vw, 360px);
   }
 
-  :is(.maple-opencode, .maple-blood, .maple-vampiric, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-p:has(.image-embed)::after {
+  :is(.maple-opencode, .maple-blood, .maple-vampiric, .maple-vampiric-web, .maple-vampiric-cli, .maple-vampiric-cloud, .maple-hemocortex, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-p:has(.image-embed)::after {
     background: linear-gradient(90deg, #19151eed, #19151ebd 32%, #19151e8a 43%, transparent 49%);
   }
 
-  :is(.maple-opencode, .maple-blood, .maple-vampiric, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-h1 + .el-p p {
+  :is(.maple-opencode, .maple-blood, .maple-vampiric, .maple-vampiric-web, .maple-vampiric-cli, .maple-vampiric-cloud, .maple-hemocortex, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-h1 + .el-p p {
     max-width: min(42ch, 45%);
     text-wrap: balance;
   }
@@ -1530,7 +1554,7 @@ body:has(.publish-renderer > :is(.maple-home, .maple-tag)) .popover.hover-popove
     background: linear-gradient(0deg, #1e1926, transparent 10%);
   }
 
-  :is(.maple-opencode, .maple-blood, .maple-vampiric, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-h1 {
+  :is(.maple-opencode, .maple-blood, .maple-vampiric, .maple-vampiric-web, .maple-vampiric-cli, .maple-vampiric-cloud, .maple-hemocortex, .maple-hearthstone, .maple-personal-life, .maple-obsidian) .el-h1 {
     margin-top: 14px;
   }
 

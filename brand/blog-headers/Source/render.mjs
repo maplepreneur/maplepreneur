@@ -1,3 +1,5 @@
+import { observatory, skyCastle, cli } from './ecosystem.mjs'
+import { hemocortex } from './hemocortex.mjs'
 import { vampiric } from './vampiric.mjs'
 import { blood } from './blood.mjs'
 import { family } from './family.mjs'
@@ -26,9 +28,15 @@ for (const [i, [title, , kind, , alt]] of tags.entries()) {
   const name = 'Maple-Tag-' + title.replaceAll(' ', '').replace('RubyonRails', 'RubyOnRails')
   console.log(name)
   function draw(t) {
-    const g = grid(228 + i * 611, sprites)
+    // The original Vampiric clock tower moved to Web. Keep its exact skyline.
+    const seedIndex = kind === "vampiric-web" ? 30 : i
+    const g = grid(228 + seedIndex * 611, sprites)
     if (['hearthstone', 'cooking', 'chess', 'poker', 'starcraft'].includes(kind)) pastimes(g, kind, t)
-    else if (kind === 'vampiric') vampiric(g, t)
+    else if (kind === 'vampiric-web') vampiric(g, t)
+    else if (kind === 'vampiric') observatory(g, t)
+    else if (kind === 'vampiric-cloud') skyCastle(g, t)
+    else if (kind === 'vampiric-cli') cli(g, t)
+    else if (kind === 'hemocortex') hemocortex(g, t)
     else if (kind === 'blood') blood(g, t)
     else if (kind === 'bots') office(g, t)
     else if (kind === 'opencode') openCode(g, t)
