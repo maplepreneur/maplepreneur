@@ -2,7 +2,7 @@
 
 [Try it on Obsidian Publish](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [Open full-screen](https://maplepreneur.github.io/maplepreneur/)
 
-[Download all 1,726 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Download just the 292 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [Browse the live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library)
+[Download all 1,728 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Download just the 292 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [Browse the live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library)
 
 Unzip the kit and open [index.html](index.html) offline. Try `Maple-Evie.png`, `fa-brands fa-github` or `mp-house`. Filter by category or grid size, check a light or dark background, then copy the code or save an SVG. The full kit covers every illustration, file icon, desktop state and control across 20 categories. The smaller kit has the same control names and a lighter stylesheet.
 
@@ -14,7 +14,7 @@ Unzip the kit and open [index.html](index.html) offline. Try `Maple-Evie.png`, `
 
 ## Vampiric
 
-[Browse the three icons](https://maplepreneur.github.io/maplepreneur/?group=vampiric). Search for `Vampiric` or use `mp mp-vampiric` for the bat emblem. Use `mp mp-vampiric-route` for routing and `mp mp-vampiric-scaffold` for code generation.
+[Browse all five icons](https://maplepreneur.github.io/maplepreneur/?group=vampiric). Use the winged V (`mp mp-vampiric`) for the framework, the cloud (`mp mp-vampiric-cloud`) for Vampiric Cloud and the database drop (`mp mp-hemocortex`) for Hemocortex. Search by project name or domain. For a walkthrough, use `mp mp-vampiric-route` for routing and `mp mp-vampiric-scaffold` for code generation.
 
 ## Superwhisper
 
@@ -153,9 +153,9 @@ The matching PNGs are transparent 256 px files. In a vault containing the artwor
 
 ## Optional motion and the full collection
 
-The full [index](icons.json) maps 1,726 drawings to 2,126 names including aliases. Each record includes the original filename stem, label, category, group, native size and motion availability. Try `mp mp-evie`, `mp fa-github`, `mp mp-bitcoin` or `mp mp-bar-wifi-4`. A shared name keeps the existing control. For example, `mp-heart` is the button icon and `mp-art-heart` is the illustration. `mp-x` closes a window and `mp-x-twitter` represents X.
+The full [index](icons.json) maps 1,728 drawings to 2,128 names including aliases. Each record includes the original filename stem, label, category, group, native size and motion availability. Try `mp mp-evie`, `mp fa-github`, `mp mp-bitcoin` or `mp mp-bar-wifi-4`. A shared name keeps the existing control. For example, `mp-heart` is the button icon and `mp-art-heart` is the illustration. `mp-x` closes a window and `mp-x-twitter` represents X.
 
-**1,264 illustrations have loops.** Add [maple-motion.css](maple-motion.css) after the still stylesheet. The public ZIP keeps GIFs separate. Select **With motion** and use **Get GIF** in the picker to download just the files you need. Put them in a folder named `Motion` next to the extracted CSS. In the repository, the stylesheet already points to the sibling `../Motion/` directory. The repository and the complete offline edition can play the selected preview directly.
+**1,266 illustrations have loops.** Add [maple-motion.css](maple-motion.css) after the still stylesheet. The public ZIP keeps GIFs separate. Select **With motion** and use **Get GIF** in the picker to download just the files you need. Put them in a folder named `Motion` next to the extracted CSS. In the repository, the stylesheet already points to the sibling `../Motion/` directory. The repository and the complete offline edition can play the selected preview directly.
 
 ```html
 <link rel="stylesheet" href="/assets/maple.css">

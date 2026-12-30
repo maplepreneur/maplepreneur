@@ -3372,6 +3372,26 @@
     "size": 32
   },
   {
+    "name": "VampiricCloud",
+    "label": "Vampiric Cloud",
+    "group": "Vampiric",
+    "slug": "vampiric-cloud",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "Hemocortex",
+    "label": "Hemocortex",
+    "group": "Vampiric",
+    "slug": "hemocortex",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "VampiricRoute",
     "label": "Vampiric · Route",
     "group": "Vampiric",

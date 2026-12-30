@@ -472,8 +472,14 @@ const emojiIndex = new Map(icons.filter(item => item.emoji).map(item => [emojiKe
 const normalize = str => str.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const gitTopics = new Set(['Git essentials','Git history and remotes','Code collaboration','GitHub Actions','Coding workbench']);
 const grokTopics = new Set(['Grok Bot avatars','Grok Bot roles','Grok Bot teams','Grok Bot at work','Grok Bot optimization']);
+// Match product domains before treating .com as a binary file extension.
+const projectSites = new Map([
+  ['vampiric.dev','Vampiric'], ['vampiric.cloud','VampiricCloud'], ['hemocortex.com','Hemocortex'],
+]);
 const synonyms = {
-  Vampiric:'web framework blood bat fangs',
+  Vampiric:'web framework blood bat wings winged v fangs drop logo',
+  VampiricCloud:'hosting deployment nightfall bat wings drop logo',
+  Hemocortex:'blood drop relational database sql backend logo',
   VampiricRoute:'http routing request paths',
   VampiricScaffold:'generator code generation scaffold',
   Blood:'bloodlang blood lang systems programming language compiler',
@@ -826,6 +832,7 @@ function queryFor(input) {
   const stem = text.match(/\bMaple-([a-z0-9]+)(?:-(?:Motion|Loop))?\.(?:png|svg|gif|webm|mov)\b/i)?.[1];
   const path = !stem && !className && text.length<4096 && fileMatch(text);
   const bare = text.toLowerCase();
+  const project = projectSites.get(bare);
   const alternative = suffixes.get(bare) || languages.get(bare);
   const phrase = normalize(text.replace(/\b(?:fa-(?:solid|regular|brands|light|thin|duotone)|mp-animate|fa[srbltd]?|mp)(?:\s|$)/gi,' ').replace(/\b(?:fa|mp)-/gi,''));
   const words = phrase.split(' ');
@@ -835,6 +842,7 @@ function queryFor(input) {
     if (!input) return 0;
     if (emoji) return row.item.name===emoji ? 0 : Infinity;
     if (stem) return row.item.name.toLowerCase()===stem.toLowerCase() ? 0 : Infinity;
+    if (project && row.item.name===project) return -3;
     if (path && row.item.name===path) return -2;
     if (path && /[.\\/]/.test(text)) return Infinity;
     if (alternative===row.item.name && topic.value==='set:Code files') return -1;
