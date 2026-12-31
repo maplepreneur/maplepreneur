@@ -60,6 +60,8 @@ async function check(browser) {
     'mp-jira':'jira', 'fa-brands fa-zendesk':'zendesk', 'Maple-Atlassian.png':'atlassian',
     'Vampiric':'vampiric', 'Vampiric routing':'vampiric-route', 'Vampiric generator':'vampiric-scaffold',
     'vampiric.tech':'vampiric-tech', 'Vampiric Tech':'vampiric-tech', 'Vampiric Web':'vampiric',
+    'original-vampiric':'original-vampiric', 'Original Vampiric Web':'original-vampiric',
+    'old Vampiric Web':'original-vampiric', 'Maple-OriginalVampiric-Motion.gif':'original-vampiric',
     'vampiric.dev':'vampiric', 'vampiric.cloud':'vampiric-cloud', 'hemocortex.com':'hemocortex',
     'Vamp CLI':'vampiric-cli', 'Vampiric CLI':'vampiric-cli', 'Vampiric terminal':'vampiric-cli',
     'Maple-VampiricCLI-Motion.gif':'vampiric-cli', 'mp-vampiric-cli':'vampiric-cli',
@@ -138,7 +140,7 @@ async function check(browser) {
 
   await page.goto(url+'?group=vampiric');
   assert.deepEqual(await page.locator('.grid button:visible').evaluateAll(bs=>bs.map(b=>b.title)),
-    ['mp-vampiric','mp-vampiric-tech','mp-vampiric-cli','mp-vampiric-cloud','mp-hemocortex','mp-vampiric-route','mp-vampiric-scaffold']);
+    ['mp-vampiric','mp-original-vampiric','mp-vampiric-tech','mp-vampiric-cli','mp-vampiric-cloud','mp-hemocortex','mp-vampiric-route','mp-vampiric-scaffold']);
   const vampiric = icons.filter(i=>i.group==='Vampiric');
   assert(vampiric.every(i=>i.category==='Code and AI' && i.motion && i.size===32));
 

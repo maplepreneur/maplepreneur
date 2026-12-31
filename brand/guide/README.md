@@ -74,7 +74,7 @@ Write in the first person. Use Canadian spelling, ordinary verbs and details a r
 
 ## Icons
 
-[1,730 designs in 20 categories](../../icons/README.md) · [Transparent PNGs](../../icons/PNG/) · [Editable SVGs](../../icons/SVG/) · [1,268 animated designs](../../icons/Motion/)
+[1,731 designs in 20 categories](../../icons/README.md) · [Transparent PNGs](../../icons/PNG/) · [Editable SVGs](../../icons/SVG/) · [1,269 animated designs](../../icons/Motion/)
 
 | <img src="../../icons/PNG/Maple-Books.png" width="64" alt="Books"> | <img src="../../icons/PNG/Maple-Notebook.png" width="64" alt="Notebook"> | <img src="../../icons/PNG/Maple-Toolbox.png" width="64" alt="Toolbox"> | <img src="../../icons/PNG/Maple-Cabin.png" width="64" alt="Cabin"> |
 | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ The [six icons on page 126](https://maplepreneur.github.io/maplepreneur/?group=b
 
 The round badge with a blue star and two pink sparks identifies [Vampiric Tech](../../icons/PNG/Maple-VampiricTech.png). [Watch the star glint](../../icons/Motion/Maple-VampiricTech-Motion.gif).
 
-[Page 127](https://maplepreneur.github.io/maplepreneur/?group=vampiric) shows all seven icons. Use the [star and wings](../../icons/PNG/Maple-Vampiric.png) for the Web framework and the [fanged terminal](../../icons/PNG/Maple-VampiricCLI.png) for Vamp CLI. [Watch the CLI blink](../../icons/Motion/Maple-VampiricCLI-Motion.gif). Look for the bat silhouette cut into [Vampiric Cloud](../../icons/PNG/Maple-VampiricCloud.png) for hosting and three database tiers inside the [Hemocortex drop](../../icons/PNG/Maple-Hemocortex.png) for storage. Use [Route](../../icons/PNG/Maple-VampiricRoute.png) beside a request and [Scaffold](../../icons/PNG/Maple-VampiricScaffold.png) beside generated files.
+[Page 127](https://maplepreneur.github.io/maplepreneur/?group=vampiric) shows all eight icons. Choose [Original Vampiric Web](https://maplepreneur.github.io/maplepreneur/?q=original-vampiric) for the first winged V without a star. Use the [star and wings](../../icons/PNG/Maple-Vampiric.png) for the Web framework and the [fanged terminal](../../icons/PNG/Maple-VampiricCLI.png) for Vamp CLI. [Watch the CLI blink](../../icons/Motion/Maple-VampiricCLI-Motion.gif). Look for the bat silhouette cut into [Vampiric Cloud](../../icons/PNG/Maple-VampiricCloud.png) for hosting and three database tiers inside the [Hemocortex drop](../../icons/PNG/Maple-Hemocortex.png) for storage. Use [Route](../../icons/PNG/Maple-VampiricRoute.png) beside a request and [Scaffold](../../icons/PNG/Maple-VampiricScaffold.png) beside generated files.
 
 ### Grok Bot articles
 
@@ -113,9 +113,9 @@ These 292 static controls start on a 16 × 16 grid. They fit a toolbar at 16 px 
 
 [Browse the controls](../../icons/gallery/interface-controls.md) · [Web setup](../../icons/web/) · [Full kit](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Controls only](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip)
 
-[Try the live picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) or use the offline kit. The picker covers all 1,730 icons. Search for `fa-brands fa-github` or `Maple-Evie.png` and copy the HTML, CSS classes, SVG or Obsidian embed. The controls keep their original names. For example, `mp-heart` is the small heart and `mp-art-heart` is the larger illustration.
+[Try the live picker](https://publish.obsidian.md/maplepreneur/notes/icon-picker) or use the offline kit. The picker covers all 1,731 icons. Search for `fa-brands fa-github` or `Maple-Evie.png` and copy the HTML, CSS classes, SVG or Obsidian embed. The controls keep their original names. For example, `mp-heart` is the small heart and `mp-art-heart` is the larger illustration.
 
-For one of the 1,268 loops, add `maple-motion.css` after `maple.css`, save the matching GIF in the kit’s `Motion` folder and add `mp-animate` to the icon. The stylesheet keeps the still for readers who prefer reduced motion.
+For one of the 1,269 loops, add `maple-motion.css` after `maple.css`, save the matching GIF in the kit’s `Motion` folder and add `mp-animate` to the icon. The stylesheet keeps the still for readers who prefer reduced motion.
 
 For a search button, load `maple.css` once and put `<span class="mp mp-search" aria-hidden="true"></span>` beside the visible word “Search”. For an icon-only control, give the button an accessible name.
 
