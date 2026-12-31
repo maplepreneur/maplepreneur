@@ -3502,6 +3502,16 @@
     "size": 32
   },
   {
+    "name": "OriginalHemocortexTidepool",
+    "label": "Original Hemocortex Tidepool",
+    "group": "Vampiric",
+    "slug": "original-hemocortex-tidepool",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "OriginalVampiricFangs",
     "label": "Original Vampiric Fangs",
     "group": "Vampiric",

@@ -1,117 +1,113 @@
 // Moonlit archive. The left window stays open for a title, the vault fits the desktop crop.
 import { mix } from './grid.mjs'
 
-// Match the four-second Tidepool loop in tools/icon-motion/effects.py.
-// Half stars, mirrored with a half-turn. Dark rim, cyan face and cream core.
-const stars = [
-  ["............", ".....dd.....", "....dccd....", "....dccd....", "...ddccdd...", "..ddccccdd.."],
-  ["............", "............", ".....dd.....", "....dccd....", "...ddccdd...", "..dccccccd.."],
-  ["............", "............", "......dd....", "..dddccd....", "..dccccd....", "...dcccdd..."],
-  ["............", "............", "..dd....dd..", "..dccddccd..", "...dccccd...", "...dccccd..."],
-  ["............", "............", "....dd......", "....dccddd..", "....dccccd..", "...ddcccd..."],
-  ["............", ".....dd.....", "....dccd....", "....dccd....", "...ddccdd...", ".ddccwwccdd."],
-  ["............", ".....dd.....", "....dccd....", "....dccd....", "..ddcwwcdd..", ".dccwwwwccd."],
-  [".....dd.....", "....dccd....", "....dccd....", "...ddccdd...", ".ddccwwccdd.", "ddccwwwwccdd"],
+// Scan in 32 cells. The header plays two cycles of the icon's four-second animation.
+// Timing, palette, star poses and drop widths match tools/icon-motion/skim.py.
+const poses = [
+  [0, 19, 15, -20, 13, 0, 0],
+  [22, 20, 15, -22, 14, 0, 0],
+  [40, 21, 14, -24, 14, 1, 0],
+  [56, 20, 14, -22, 13, 1, 0],
+  [66, 19, 14, -20, 12, 0, 0],
+  [76, 18, 14, -18, 12, 2, 0],
+  [84, 17, 14, -17, 11, 2, 1],
+  [92, 16, 14, -16, 11, 1, 1],
+  [100, 15, 14, -15, 10, 1, 1],
+  [108, 14, 13, -14, 10, 2, 1],
+  [116, 14, 13, -12, 9, 0, 1],
+  [124, 13, 13, -11, 9, 0, 2],
+  [132, 12, 13, -10, 8, 1, 2],
+  [144, 11, 12, -9, 8, 2, 2],
+  [156, 10, 12, -7, 7, 2, 2],
+  [164, 9, 11, -5, 7, 1, 3],
+  [176, 9, 10, -3, 6, 1, 3],
+  [188, 8, 10, -2, 6, 0, 3],
+  [200, 8, 10, 0, 6, 3, 3],
+  [216, 9, 10, 0, 6, 0, 3],
+  [224, 9, 10, -1, 7, 1, 3],
+  [232, 10, 11, -2, 7, 2, 3],
+  [240, 11, 11, -3, 8, 2, 3],
+  [248, 12, 12, -4, 8, 1, 2],
+  [256, 13, 12, -5, 9, 0, 2],
+  [264, 14, 12, -6, 9, 0, 2],
+  [272, 15, 13, -8, 10, 1, 2],
+  [280, 16, 13, -11, 11, 2, 1],
+  [288, 17, 14, -15, 12, 2, 1],
+  [296, 18, 14, -20, 13, 1, 1],
+  [304, 19, 15, -23, 14, 0, 0],
+  [316, 20, 15, -26, 14, 3, 0],
+  [328, 20, 15, -25, 14, 0, 0],
+  [340, 19, 15, -22, 13, 1, 0],
+  [352, 19, 15, -19, 13, 1, 0],
+  [364, 19, 15, -18, 13, 0, 0],
+  [376, 19, 15, -20, 13, 0, 0],
 ]
-// Time (centiseconds), three lateral shifts, three lifts, star pose, drip row, sparks.
-const beats = [
-  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-  [12, 0, 0, 0, 0, 0, 0, 1, 0, 0],
-  [24, 0, 0, 0, 1, 0, 0, 2, 0, 0],
-  [32, -1, 0, 0, 2, 0, 0, 3, 0, 0],
-  [40, -2, 1, 0, 3, 1, 0, 4, 0, 0],
-  [52, -2, 2, -1, 4, 2, 0, 2, 0, 0],
-  [64, -1, 2, -1, 4, 2, 0, 3, 0, 0],
-  [72, 0, 1, 0, 4, 2, 0, 4, 0, 0],
-  [84, 1, 0, 0, 4, 1, 0, 5, 0, 0],
-  [96, 2, -1, 1, 4, 1, 0, 6, 0, 0],
-  [108, 2, -2, 1, 4, 1, 0, 7, 0, 1],
-  [120, 1, -2, 0, 4, 0, 0, 6, 0, 2],
-  [132, 0, -1, 0, 4, 0, 0, 5, 0, 0],
-  [144, 0, 0, 0, 4, 0, 0, 1, 12, 0],
-  [152, 0, 0, 0, 4, 0, 0, 2, 13, 0],
-  [164, 0, 0, 0, 4, 0, 0, 3, 14, 0],
-  [176, 0, 0, 0, 4, 0, 0, 4, 15, 0],
-  [184, 0, 0, 0, 4, 0, 0, 5, 16, 0],
-  [192, 0, 0, 0, 4, 0, 0, 1, 17, 0],
-  [200, 0, 0, 0, 4, 0, 0, 1, 18, 0],
-  [208, 0, 0, 0, 4, 1, 0, 5, 0, 3],
-  [216, 0, 0, 0, 4, 2, 0, 6, 0, 4],
-  [228, 0, 0, 0, 4, 3, 1, 7, 0, 5],
-  [236, 0, 0, 0, 3, 2, 2, 6, 0, 6],
-  [248, 0, 0, 0, 2, 1, 1, 5, 0, 7],
-  [256, 0, 0, 0, 1, 0, 0, 1, 0, 8],
-  [264, 0, 0, 0, 0, 0, 0, 0, 0, 9],
-  [272, 0, 0, 0, 1, 0, 0, 1, 0, 10],
-  [280, 1, 0, 0, 2, 0, 0, 2, 0, 0],
-  [288, 1, -1, 0, 3, 1, 0, 3, 0, 0],
-  [296, 1, -1, 1, 4, 2, 0, 4, 0, 0],
-  [308, 0, -1, 1, 4, 2, 1, 5, 0, 0],
-  [316, -1, 0, 0, 3, 2, 1, 6, 0, 0],
-  [328, -1, 1, 0, 3, 1, 0, 7, 0, 1],
-  [336, 0, 1, 0, 2, 0, 0, 6, 0, 2],
-  [348, 0, 0, 0, 1, 0, 0, 5, 0, 0],
-  [356, 0, 0, 0, 0, 0, 0, 1, 0, 0],
-  [364, 0, 0, 0, 1, 0, 0, 5, 0, 0],
-  [376, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-]
+const stars = [[".....dd.....", ".....dd.....", "....dccd....", "....dccd....", "..ddccccdd..", "ddcccwwcccdd"], ["............", ".....dd.....", ".....dd.....", "....dccd....", "...dccccd...", ".ddccwwccdd."], ["............", "............", "...dd.......", "...dcd..dd..", "...ddccdd...", "..ddccwwd..."], [".....dd.....", "....dccd....", "....dccd....", "...ddccdd...", "..ddcwwcdd..", "ddccwwwwccdd"]]
+const widths = [1, 1, 2, 2, 3, 4, 4, 5, 6, 7, 7, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 8, 8, 7, 6, 5, 4, 2]
+const palette = {"k": "#1B1524", "d": "#372B55", "p": "#FF79C6", "q": "#FFB8E2", "m": "#C34C9D", "v": "#9063D4", "l": "#BD93F9", "i": "#DCC2FF", "c": "#8BE9FD", "w": "#FFF7D9"}
 
-function tidepool(g, x, y, t) {
-  const tick = Math.round((t * 8 % 4) * 1e8) / 1e6
-  const [, a, b, c, up, mid, low, star, drop, flash] = beats.findLast(([start]) => start <= tick)
-  // Read the same transparent SVG as the still. Keep the moving sky behind each tier.
-  const matrix = f => Array.from({length:32}, (_,j) => Array.from({length:32}, (_,i) => f(i,j)))
-  const sky = matrix((i,j) => g.get(x+i,y+j))
-  g.rect(x,y,32,32,'')
-  g.icon('Hemocortex',x,y,32)
-  const art = matrix((i,j) => g.get(x+i,y+j))
-  sky.forEach((row,j) => row.forEach((color,i) => g.pixel(x+i,y+j,color)))
-  const icon = matrix(() => null)
-  const ink = art[1][15], cyan = art[7][15], white = art[2][15], pink = art[28][15]
-  const colors = {d:art[6][15], c:cyan, w:white}
-  art.forEach((row,j) => row.forEach((color,i) => {
-    if (color === '') return
-    if (j>24 || (j===24 && (i<10 || i>=22))) icon[j-low][i+c] = color
-    else if (j>17 || (j===17 && (i<12 || i>=20))) icon[j-mid][i+b] = color
-    else if (![5,8,11,14].slice(0,up).includes(j)) {
-      const dy = j - Math.min(up, Math.max(0, Math.floor((j-2)/3)))
-      icon[dy][i+a] = star && (color===colors.d || color===cyan) ? art[5][15] : color
+export function scan(g, x, y, t) {
+  const tick = Math.round(t * 800) % 400
+  const [, cy, radius, tilt, sy, pose, layers] = poses.findLast(([start]) => start <= tick)
+  const pixel = (i,j,key) => g.rect(x+i*2,y+j*2,2,2,palette[key])
+  function lay(points) {
+    for (const [i,j] of points) {
+      pixel(i-1,j,'k')
+      pixel(i+1,j,'k')
+      pixel(i,j-1,'k')
+      pixel(i,j+1,'k')
     }
-  }))
-  if (star) {
-    const half = stars[star]
-    const shape = [...half, ...half.slice().reverse().map(row => [...row].reverse().join(''))]
-    shape.forEach((row,j) => [...row].forEach((cell,i) => {
-      if (cell!=='.') icon[5-Math.ceil(up/2)+j][10+a+i] = colors[cell]
-    }))
+    for (const [i,j,key] of points) pixel(i,j,key)
   }
-  if (drop) {
-    for (const [dy,w,color] of [[-2,1,ink],[-1,2,ink],[0,3,ink],[1,3,ink],[2,2,ink],[-1,1,pink],[0,2,pink],[1,2,pink]])
-      if (drop+dy<19) icon[drop+dy].fill(color,16-w,16+w)
-    if (drop<18) icon[drop][15] = white
-  }
-  if (flash) {
-    for (const u of [5,26]) {
-      if (flash<=2) {
-        const v = 7-flash
-        icon[v-1][u] = icon[v+1][u] = cyan
-        icon[v][u-1] = icon[v][u+1] = cyan
-        icon[v][u] = white
-      } else {
-        const i = flash-3, a = u===5 ? 11-i : 20+i, b = [16,14,12,11,11,12,14,16][i]
-        for (const j of [b,b+1]) icon[j].fill(i<5 ? pink : cyan,a,a+2)
-        icon[b][a] = white
+
+  const rear = [], front = [], body = []
+  const angle = tilt * Math.PI / 180, c = Math.cos(angle), s = Math.sin(angle)
+  for (let i=1; i<31; i++) {
+    for (let j=1; j<31; j++) {
+      const dx=i-15.5, dy=j-cy, u=dx*c+dy*s, v=dy*c-dx*s
+      if ((u/radius)**2 + (v/5.4)**2 > 1 || (u/(radius-3.1))**2 + (v/2.4)**2 < 1) continue
+      if (v<0) rear.push([i,j,'v'])
+      else {
+        const highlight = (u/(radius-1.9))**2 + (v/3.7)**2 < 1
+        front.push([i,j,highlight ? (tick>=72 && tick<300 ? 'c':'i'):'l'])
       }
     }
-    if (flash>=3) icon.forEach((row,j) => row.forEach((color,i) => {
-      if (j>=18-mid && color && parseInt(color.slice(1,3),16)>60 &&
-          Math.abs(Math.abs(2*i-31)-(flash-3)*4)<4)
-        row[i] = j<25-low ? cyan : white
-    }))
   }
-  icon.forEach((row,j) => row.forEach((color,i) => {
-    if (color) g.rect(x+i*2,y+j*2,2,2,color)
+  lay(rear)
+  widths.forEach((w,row) => {
+    const j = row+2
+    for (let i=16-w; i<16+w; ++i) {
+      let key = i >= 20-Math.floor(Math.max(0,j-16)**2/16) ? 'm':'p'
+      if ((i===16-w && j<=17) || (i===17-w && j>=9 && j<=13)) key='q'
+      for (let level=0;level<layers;level++) {
+        const z=j-(24-5*level-Math.floor((i-16)**2/30))
+        if (z===-2 || z===1) key='d'
+        else if (z===-1 || z===0) {
+          key=level===1 ? 'v':'l'
+          if ((i===12 || i===14) && z===-1) key='c'
+        }
+      }
+      body.push([i,j,key])
+    }
+  })
+  lay(body)
+  lay(front)
+  const half=stars[pose]
+  const full=[...half,...half.slice().reverse().map(line=>[...line].reverse().join(''))]
+  full.forEach((line,j)=>[...line].forEach((key,i)=>{
+    if (key!=='.') pixel(10+i,sy-5+j,key)
   }))
+  if (tick>=168 && tick<236) {
+    for (const [i,j,peak] of [[5,5,212],[26,4,192]]) {
+      pixel(i,j,'w')
+      if (Math.abs(tick-peak)<=12) {
+        pixel(i-1,j,'c')
+        pixel(i+1,j,'c')
+        pixel(i,j-1,'c')
+        pixel(i,j+1,'c')
+      }
+    }
+  }
 }
 
 export function hemocortex(g, t) {
@@ -265,5 +261,5 @@ export function hemocortex(g, t) {
   for(const [x,y,phase] of [[299,47,0],[357,83,.3],[351,39,.7],[306,96,.9]]) {
     spark(x,y,1+Math.round(1+wave(phase,2)),phase>.4?ice:gold)
   }
-  tidepool(g,X-32,36+Math.round(2*wave(0,2)),t)
+  scan(g,X-32,36+Math.round(2*wave(0,2)),t)
 }
