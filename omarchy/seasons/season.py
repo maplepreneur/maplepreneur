@@ -20,6 +20,8 @@ CURRENT = HOME / ".local/state/omarchy/current"
 LIVE = CURRENT / "theme/backgrounds"
 STATE = CURRENT.parent / "maplepreneur-season"
 COMMAND = HOME / ".local/bin/maplepreneur-season"
+GROK_HELPER = HOME / ".local/share/maplepreneur-season/grok_bot.py"
+GROK_PACK = BASE.parent / "grok-bot"
 LEDGER = STATE / "installed.json"
 VISIBLE = STATE / "visible"
 SOURCE = Path(__file__).resolve()
@@ -136,12 +138,16 @@ def reload_plugins():
 
 
 def install(assets, dry_run):
+    import grok_bot
     import picker
     prior = read_json(LEDGER)
     key = prior.get("renderer") or renderer()
     old = prior.get("files", {})
     checksum(BASE / ORIGINAL)
-    plan = {COMMAND: SOURCE}
+    plan = {COMMAND: SOURCE, GROK_HELPER: SOURCE.with_name("grok_bot.py")}
+    pack = SOURCE.with_name("grok-bot")
+    for relative in grok_bot.verified_files(pack):
+        plan[GROK_PACK / relative] = pack / relative
     for rel, target in inventory():
         plan[BASE / target] = assets / rel
         if active():
@@ -189,6 +195,8 @@ def uninstall():
         return
     sums = installed["files"]
     files = [COMMAND]
+    files.extend(Path(key) for key in sums if Path(key) == GROK_HELPER
+                 or Path(key).is_relative_to(GROK_PACK))
     for _, target in inventory():
         files.append(BASE / target)
         if active():
@@ -211,6 +219,11 @@ def uninstall():
     reload_plugins()
     for path in files:
         path.unlink(missing_ok=True)
+    # Preserve unrelated files and directories in a customized pack.
+    dirs = {parent for path in files for parent in path.parents if parent.is_relative_to(GROK_PACK)}
+    for folder in sorted(dirs, key=lambda p: -len(p.parts)) + [GROK_HELPER.parent]:
+        if folder.is_dir() and not any(folder.iterdir()):
+            folder.rmdir()
     for folder in [BASE, LIVE] if active() else [BASE]:
         for child in ("portraits/loops", "portraits", "leaves"):
             path = folder / child
@@ -222,18 +235,24 @@ def uninstall():
 
 
 def main():
+    if len(sys.argv) > 1 and sys.argv[1].lower() == "grok-bot":
+        helper = GROK_HELPER if SOURCE == COMMAND else SOURCE.with_name("grok_bot.py")
+        os.execv(sys.executable, [sys.executable, helper, *sys.argv[2:]])
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", nargs="?", default="status", type=str.lower,
-                        choices=("install", "status", "original", *SEASONS, *ALIASES, "uninstall"))
+                        choices=("install", "status", "grok-bot", "original", *SEASONS, *ALIASES, "uninstall"))
     parser.add_argument("--assets", type=Path, default=SOURCE.parents[2] / "brand/seasons")
     parser.add_argument("--check", action="store_true", help="Verify install inputs without writing.")
     args = parser.parse_args()
     action = ALIASES.get(args.action, args.action)
+    if action == "grok-bot":
+        parser.error("Use grok-bot as the first argument. See maplepreneur-season grok-bot --help.")
     if args.check and action != "install":
         parser.error("--check is only available with install")
     if action == "status":
         print("Selected:", selected())
         print("Available: original", *SEASONS)
+        print("Grok Bot artwork: maplepreneur-season grok-bot")
         return
     if args.check:
         install(args.assets, True)
@@ -251,7 +270,7 @@ def main():
         fcntl.flock(handle, fcntl.LOCK_EX)
         if action == "install":
             install(args.assets, False)
-        else:
+        elif action == "uninstall":
             uninstall()
 
 

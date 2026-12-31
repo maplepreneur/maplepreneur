@@ -75,6 +75,35 @@ class Seasons(unittest.TestCase):
         self.assertEqual(success, result.returncode == 0, result.stderr + result.stdout)
         return result.stdout
 
+    def test_grok_bot_recovery(self):
+        self.invoke(*self.install)
+        self.enter("other")
+        bot = (self.command, "grok-bot")
+        pack = self.theme / "grok-bot"
+        log = self.log.read_bytes()
+        self.assertIn("Verified", self.invoke(*bot, "verify"))
+        self.assertIn("Verified", self.invoke(self.command, "Grok-Bot", "verify"))
+        self.invoke(self.command, "--assets", self.assets, "grok-bot", success=False)
+        self.assertIn("coach", self.invoke(*bot, "list"))
+        self.assertIn("maplepreneur-season grok-bot restore", self.invoke(*bot, "prompt"))
+        self.assertEqual(self.invoke(*bot, "path", "coach").strip(), str(pack / "coach.png"))
+        self.invoke(*bot, "path", "../coach", success=False)
+        dest = self.home / "Recovered artwork"
+        extra = pack / "Standalone"
+        write(extra / "portrait.gif", "abc")
+        write(extra / "SHA256SUMS", "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad  portrait.gif\n")
+        self.invoke(*bot, "restore", dest)
+        self.assertEqual((dest / "coach.gif").read_bytes(), (pack / "coach.gif").read_bytes())
+        self.assertEqual((dest / "Standalone/portrait.gif").read_text(), "abc")
+        self.invoke(*bot, "restore", dest, success=False)
+        (pack / "coach.gif").write_bytes(b"edited")
+        self.invoke(*bot, "verify", success=False)
+        self.invoke(*bot, "restore", success=False)
+        self.assertFalse((self.home / "Downloads").exists())
+        self.invoke(*bot, "restore", "--from", dest)
+        self.assertTrue(next((self.home / "Downloads").glob("*/coach.gif")).is_file())
+        self.assertEqual(self.log.read_bytes(), log)
+
     def test_roundtrip(self):
         self.invoke(*self.install, "--check")
         self.assertFalse(self.command.exists())

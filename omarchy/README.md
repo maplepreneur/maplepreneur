@@ -55,6 +55,8 @@ maplepreneur-season christmas
 
 Choose `winter`, `spring`, `summer` or `autumn` for another look. `fall` also works. Use `maplepreneur-season original` to restore the lakeside artwork. All five seasons also appear in Omarchy’s wallpaper picker, `omarchy theme bg-switcher`. Omarchy remembers your choice when you leave Maplepreneur and return. Run `maplepreneur-season uninstall` before updating or removing the base theme.
 
+For [Grok Bot portraits](seasons/#grok-bot-portraits), run `maplepreneur-season grok-bot restore`. It checks the artwork and saves a fresh copy in Downloads. From a checkout, `python3 omarchy/seasons/season.py grok-bot restore` works without installing the desktop.
+
 ## Optional cursors
 
 [Maplepreneur Noir, Voxel North and Maplepreneur Dusk](cursors/) share the same click points and size settings. Run `python3 omarchy/cursors/install.py noir` from the repository root to install all three and select Noir. Use `maple-cursor voxel` for the notched arrow, `maple-cursor dusk` for the original coral pointer or `maple-cursor restore` to return to your previous cursor.
