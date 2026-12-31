@@ -3372,6 +3372,26 @@
     "size": 32
   },
   {
+    "name": "VampiricSite",
+    "label": "Vampiric Site",
+    "group": "Vampiric",
+    "slug": "vampiric-site",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "VampiricCloudSite",
+    "label": "Vampiric Cloud Site",
+    "group": "Vampiric",
+    "slug": "vampiric-cloud-site",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "OriginalVampiric",
     "label": "Original Vampiric Web",
     "group": "Vampiric",

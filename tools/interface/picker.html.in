@@ -474,7 +474,7 @@ const gitTopics = new Set(['Git essentials','Git history and remotes','Code coll
 const grokTopics = new Set(['Grok Bot avatars','Grok Bot roles','Grok Bot teams','Grok Bot at work','Grok Bot optimization']);
 // Match product domains before treating .com as a binary file extension.
 const projectSites = new Map([
-  ['vampiric.dev','Vampiric'], ['vampiric.tech','VampiricTech'], ['vampiric.cloud','VampiricCloud'], ['hemocortex.com','Hemocortex'],
+  ['vampiric.dev','VampiricSite'], ['vampiric.tech','VampiricTech'], ['vampiric.cloud','VampiricCloudSite'], ['hemocortex.com','Hemocortex'],
 ]);
 const synonyms = {
   Vampiric:'web framework blood bat wings winged v star fangs drop logo',
@@ -484,6 +484,8 @@ const synonyms = {
   OriginalVampiricCloudSky:'archived cyan sky violet wings old cloud',
   OriginalHemocortex:'archived first pink coral drop database disks old sql',
   OriginalVampiricFangs:'archived white teeth original winged v fangs',
+  VampiricSite:'vampiric.dev website developer brackets cyan star drop logo',
+  VampiricCloudSite:'vampiric.cloud website lilac cloud pink cursor logo',
   VampiricTech:'vampirichq developer tools round badge crest star wings drop logo',
   VampiricCLI:'vamp cli terminal command line shell blood toolkit toolchain fangs star drop logo',
   VampiricCloud:'hosting deployment nightfall bat cutout wings raindrop drop lilac purple cyan star logo',

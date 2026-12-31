@@ -1,8 +1,121 @@
 // Moonlit archive. The left window stays open for a title, the vault fits the desktop crop.
 import { mix } from './grid.mjs'
 
+// Match the four-second Tidepool loop in tools/icon-motion/effects.py.
+// Half stars, mirrored with a half-turn. Dark rim, cyan face and cream core.
+const stars = [
+  ["............", ".....dd.....", "....dccd....", "....dccd....", "...ddccdd...", "..ddccccdd.."],
+  ["............", "............", ".....dd.....", "....dccd....", "...ddccdd...", "..dccccccd.."],
+  ["............", "............", "......dd....", "..dddccd....", "..dccccd....", "...dcccdd..."],
+  ["............", "............", "..dd....dd..", "..dccddccd..", "...dccccd...", "...dccccd..."],
+  ["............", "............", "....dd......", "....dccddd..", "....dccccd..", "...ddcccd..."],
+  ["............", ".....dd.....", "....dccd....", "....dccd....", "...ddccdd...", ".ddccwwccdd."],
+  ["............", ".....dd.....", "....dccd....", "....dccd....", "..ddcwwcdd..", ".dccwwwwccd."],
+  [".....dd.....", "....dccd....", "....dccd....", "...ddccdd...", ".ddccwwccdd.", "ddccwwwwccdd"],
+]
+// Time (centiseconds), three lateral shifts, three lifts, star pose, drip row, sparks.
+const beats = [
+  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  [12, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+  [24, 0, 0, 0, 1, 0, 0, 2, 0, 0],
+  [32, -1, 0, 0, 2, 0, 0, 3, 0, 0],
+  [40, -2, 1, 0, 3, 1, 0, 4, 0, 0],
+  [52, -2, 2, -1, 4, 2, 0, 2, 0, 0],
+  [64, -1, 2, -1, 4, 2, 0, 3, 0, 0],
+  [72, 0, 1, 0, 4, 2, 0, 4, 0, 0],
+  [84, 1, 0, 0, 4, 1, 0, 5, 0, 0],
+  [96, 2, -1, 1, 4, 1, 0, 6, 0, 0],
+  [108, 2, -2, 1, 4, 1, 0, 7, 0, 1],
+  [120, 1, -2, 0, 4, 0, 0, 6, 0, 2],
+  [132, 0, -1, 0, 4, 0, 0, 5, 0, 0],
+  [144, 0, 0, 0, 4, 0, 0, 1, 12, 0],
+  [152, 0, 0, 0, 4, 0, 0, 2, 13, 0],
+  [164, 0, 0, 0, 4, 0, 0, 3, 14, 0],
+  [176, 0, 0, 0, 4, 0, 0, 4, 15, 0],
+  [184, 0, 0, 0, 4, 0, 0, 5, 16, 0],
+  [192, 0, 0, 0, 4, 0, 0, 1, 17, 0],
+  [200, 0, 0, 0, 4, 0, 0, 1, 18, 0],
+  [208, 0, 0, 0, 4, 1, 0, 5, 0, 3],
+  [216, 0, 0, 0, 4, 2, 0, 6, 0, 4],
+  [228, 0, 0, 0, 4, 3, 1, 7, 0, 5],
+  [236, 0, 0, 0, 3, 2, 2, 6, 0, 6],
+  [248, 0, 0, 0, 2, 1, 1, 5, 0, 7],
+  [256, 0, 0, 0, 1, 0, 0, 1, 0, 8],
+  [264, 0, 0, 0, 0, 0, 0, 0, 0, 9],
+  [272, 0, 0, 0, 1, 0, 0, 1, 0, 10],
+  [280, 1, 0, 0, 2, 0, 0, 2, 0, 0],
+  [288, 1, -1, 0, 3, 1, 0, 3, 0, 0],
+  [296, 1, -1, 1, 4, 2, 0, 4, 0, 0],
+  [308, 0, -1, 1, 4, 2, 1, 5, 0, 0],
+  [316, -1, 0, 0, 3, 2, 1, 6, 0, 0],
+  [328, -1, 1, 0, 3, 1, 0, 7, 0, 1],
+  [336, 0, 1, 0, 2, 0, 0, 6, 0, 2],
+  [348, 0, 0, 0, 1, 0, 0, 5, 0, 0],
+  [356, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+  [364, 0, 0, 0, 1, 0, 0, 5, 0, 0],
+  [376, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+]
+
+function tidepool(g, x, y, t) {
+  const tick = Math.round((t * 8 % 4) * 1e8) / 1e6
+  const [, a, b, c, up, mid, low, star, drop, flash] = beats.findLast(([start]) => start <= tick)
+  // Read the same transparent SVG as the still. Keep the moving sky behind each tier.
+  const matrix = f => Array.from({length:32}, (_,j) => Array.from({length:32}, (_,i) => f(i,j)))
+  const sky = matrix((i,j) => g.get(x+i,y+j))
+  g.rect(x,y,32,32,'')
+  g.icon('Hemocortex',x,y,32)
+  const art = matrix((i,j) => g.get(x+i,y+j))
+  sky.forEach((row,j) => row.forEach((color,i) => g.pixel(x+i,y+j,color)))
+  const icon = matrix(() => null)
+  const ink = art[1][15], cyan = art[7][15], white = art[2][15], pink = art[28][15]
+  const colors = {d:art[6][15], c:cyan, w:white}
+  art.forEach((row,j) => row.forEach((color,i) => {
+    if (color === '') return
+    if (j>24 || (j===24 && (i<10 || i>=22))) icon[j-low][i+c] = color
+    else if (j>17 || (j===17 && (i<12 || i>=20))) icon[j-mid][i+b] = color
+    else if (![5,8,11,14].slice(0,up).includes(j)) {
+      const dy = j - Math.min(up, Math.max(0, Math.floor((j-2)/3)))
+      icon[dy][i+a] = star && (color===colors.d || color===cyan) ? art[5][15] : color
+    }
+  }))
+  if (star) {
+    const half = stars[star]
+    const shape = [...half, ...half.slice().reverse().map(row => [...row].reverse().join(''))]
+    shape.forEach((row,j) => [...row].forEach((cell,i) => {
+      if (cell!=='.') icon[5-Math.ceil(up/2)+j][10+a+i] = colors[cell]
+    }))
+  }
+  if (drop) {
+    for (const [dy,w,color] of [[-2,1,ink],[-1,2,ink],[0,3,ink],[1,3,ink],[2,2,ink],[-1,1,pink],[0,2,pink],[1,2,pink]])
+      if (drop+dy<19) icon[drop+dy].fill(color,16-w,16+w)
+    if (drop<18) icon[drop][15] = white
+  }
+  if (flash) {
+    for (const u of [5,26]) {
+      if (flash<=2) {
+        const v = 7-flash
+        icon[v-1][u] = icon[v+1][u] = cyan
+        icon[v][u-1] = icon[v][u+1] = cyan
+        icon[v][u] = white
+      } else {
+        const i = flash-3, a = u===5 ? 11-i : 20+i, b = [16,14,12,11,11,12,14,16][i]
+        for (const j of [b,b+1]) icon[j].fill(i<5 ? pink : cyan,a,a+2)
+        icon[b][a] = white
+      }
+    }
+    if (flash>=3) icon.forEach((row,j) => row.forEach((color,i) => {
+      if (j>=18-mid && color && parseInt(color.slice(1,3),16)>60 &&
+          Math.abs(Math.abs(2*i-31)-(flash-3)*4)<4)
+        row[i] = j<25-low ? cyan : white
+    }))
+  }
+  icon.forEach((row,j) => row.forEach((color,i) => {
+    if (color) g.rect(x+i*2,y+j*2,2,2,color)
+  }))
+}
+
 export function hemocortex(g, t) {
-  const { rect:r, disk:d, pixel:p, line:l, poly, rnd, icon } = g
+  const { rect:r, disk:d, pixel:p, line:l, poly, rnd } = g
   const ink = '#141125', stone = '#38294e', lilac = '#ab9df2', rose = '#ff6188',
     ice = '#78dce8', gold = '#ffc888', cream = '#fff7d9', brass = '#99526b'
   const X = 328, tau = 2 * Math.PI
@@ -152,5 +265,5 @@ export function hemocortex(g, t) {
   for(const [x,y,phase] of [[299,47,0],[357,83,.3],[351,39,.7],[306,96,.9]]) {
     spark(x,y,1+Math.round(1+wave(phase,2)),phase>.4?ice:gold)
   }
-  icon('Hemocortex',X-32,36+Math.round(2*wave(0,2)),64)
+  tidepool(g,X-32,36+Math.round(2*wave(0,2)),t)
 }

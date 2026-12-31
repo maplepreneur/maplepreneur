@@ -388,30 +388,167 @@ def cli_glint(art, t):
     return a
 
 
-def tidepool_glint(art, t):
-    """Light the star, then pass its reflection down the database tiers."""
-    result = art.copy()
-    phase = (t % seconds) / seconds
-    if 0.05 < phase < 0.31:
-        # Shorten each point on the way into the glint.
-        if 0.08 <= phase < 0.16 or 0.21 <= phase < 0.28:
-            result[7:9, 15:17] = result[13:15, 15:17] = art[6, 15]
-            result[11, (12, 19)] = art[6, 15]
-        if 0.12 <= phase < 0.25:
-            result[10:13, 15:17] = [255, 247, 217, 255]
-            result[11, 14:18] = [255, 247, 217, 255]
-    for start, top, bottom in [(0.26, 18, 23), (0.34, 25, 30)]:
-        if start <= phase < start + 0.23:
-            x = int(32 * (phase - start) / 0.23)
-            stripe = result[top:bottom, x:x + 3]
-            # Preserve both the ink and the clear gaps between tiers.
-            stripe[stripe[:, :, 0] > 60] = art[18, 5] if top == 18 else art[25, 6]
+# Half stars, mirrored with a half-turn. Dark rim, cyan face and cream core.
+TIDEPOOL_STARS = (
+    ("............", ".....dd.....", "....dccd....", "....dccd....", "...ddccdd...", "..ddccccdd.."),
+    ("............", "............", ".....dd.....", "....dccd....", "...ddccdd...", "..dccccccd.."),
+    ("............", "............", "......dd....", "..dddccd....", "..dccccd....", "...dcccdd..."),
+    ("............", "............", "..dd....dd..", "..dccddccd..", "...dccccd...", "...dccccd..."),
+    ("............", "............", "....dd......", "....dccddd..", "....dccccd..", "...ddcccd..."),
+    ("............", ".....dd.....", "....dccd....", "....dccd....", "...ddccdd...", ".ddccwwccdd."),
+    ("............", ".....dd.....", "....dccd....", "....dccd....", "..ddcwwcdd..", ".dccwwwwccd."),
+    (".....dd.....", "....dccd....", "....dccd....", "...ddccdd...", ".ddccwwccdd.", "ddccwwwwccdd"),
+)
+
+# Time (centiseconds), three lateral shifts, three lifts, star pose, drip row, sparks.
+TIDEPOOL_BEATS = (
+    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
+    (12, 0, 0, 0, 0, 0, 0, 1, 0, 0),
+    (24, 0, 0, 0, 1, 0, 0, 2, 0, 0),
+    (32, -1, 0, 0, 2, 0, 0, 3, 0, 0),
+    (40, -2, 1, 0, 3, 1, 0, 4, 0, 0),
+    (52, -2, 2, -1, 4, 2, 0, 2, 0, 0),
+    (64, -1, 2, -1, 4, 2, 0, 3, 0, 0),
+    (72, 0, 1, 0, 4, 2, 0, 4, 0, 0),
+    (84, 1, 0, 0, 4, 1, 0, 5, 0, 0),
+    (96, 2, -1, 1, 4, 1, 0, 6, 0, 0),
+    (108, 2, -2, 1, 4, 1, 0, 7, 0, 1),
+    (120, 1, -2, 0, 4, 0, 0, 6, 0, 2),
+    (132, 0, -1, 0, 4, 0, 0, 5, 0, 0),
+    (144, 0, 0, 0, 4, 0, 0, 1, 12, 0),
+    (152, 0, 0, 0, 4, 0, 0, 2, 13, 0),
+    (164, 0, 0, 0, 4, 0, 0, 3, 14, 0),
+    (176, 0, 0, 0, 4, 0, 0, 4, 15, 0),
+    (184, 0, 0, 0, 4, 0, 0, 5, 16, 0),
+    (192, 0, 0, 0, 4, 0, 0, 1, 17, 0),
+    (200, 0, 0, 0, 4, 0, 0, 1, 18, 0),
+    (208, 0, 0, 0, 4, 1, 0, 5, 0, 3),
+    (216, 0, 0, 0, 4, 2, 0, 6, 0, 4),
+    (228, 0, 0, 0, 4, 3, 1, 7, 0, 5),
+    (236, 0, 0, 0, 3, 2, 2, 6, 0, 6),
+    (248, 0, 0, 0, 2, 1, 1, 5, 0, 7),
+    (256, 0, 0, 0, 1, 0, 0, 1, 0, 8),
+    (264, 0, 0, 0, 0, 0, 0, 0, 0, 9),
+    (272, 0, 0, 0, 1, 0, 0, 1, 0, 10),
+    (280, 1, 0, 0, 2, 0, 0, 2, 0, 0),
+    (288, 1, -1, 0, 3, 1, 0, 3, 0, 0),
+    (296, 1, -1, 1, 4, 2, 0, 4, 0, 0),
+    (308, 0, -1, 1, 4, 2, 1, 5, 0, 0),
+    (316, -1, 0, 0, 3, 2, 1, 6, 0, 0),
+    (328, -1, 1, 0, 3, 1, 0, 7, 0, 1),
+    (336, 0, 1, 0, 2, 0, 0, 6, 0, 2),
+    (348, 0, 0, 0, 1, 0, 0, 5, 0, 0),
+    (356, 0, 0, 0, 0, 0, 0, 1, 0, 0),
+    (364, 0, 0, 0, 1, 0, 0, 5, 0, 0),
+    (376, 0, 0, 0, 0, 0, 0, 0, 0, 0),
+)
+
+
+def tidepool_pulse(art, t):
+    """Wind up the star, drop a bead into the stack and rebound one tier at a time."""
+    tick = round(t % seconds * 100, 6)
+    _, a, b, c, up, mid, low, star, drop, flash = next(
+        beat for beat in reversed(TIDEPOOL_BEATS) if beat[0] <= tick
+    )
+    result = np.zeros_like(art)
+    ink, cyan, white, pink = art[1, 15], art[7, 15], art[2, 15], art[28, 15]
+    colors = {"d": art[6, 15], "c": cyan, "w": white}
+    # Follow the curved seams, keeping the outer tips on the tier below.
+    for y, x in zip(*np.nonzero(art[:, :, 3])):
+        waist = y > 17 or (y == 17 and not 12 <= x < 20)
+        base = y > 24 or (y == 24 and not 10 <= x < 22)
+        if base:
+            result[y - low, x + c] = art[y, x]
+        elif waist:
+            result[y - mid, x + b] = art[y, x]
+        else:
+            # Shorten the crown as it springs up so the tip never clips.
+            if y in (5, 8, 11, 14)[:up]:
+                continue
+            dy = y - min(up, (y - 2) // 3 if y > 2 else 0)
+            color = art[y, x]
+            if star and color[0] in (55, 139):
+                color = art[5, 15]
+            result[dy, x + a] = color
+    if star:
+        half = TIDEPOOL_STARS[star]
+        for j, row in enumerate(half + half[::-1]):
+            for i, cell in enumerate(row if j < 6 else row[::-1]):
+                if cell != ".":
+                    result[5 - (up + 1) // 2 + j, 10 + a + i] = colors[cell]
+    if drop:
+        # The bead grows at the tip of the star, then breaks the waterline.
+        for dy, w, color in [(-2, 1, ink), (-1, 2, ink), (0, 3, ink), (1, 3, ink),
+                             (2, 2, ink), (-1, 1, pink), (0, 2, pink), (1, 2, pink)]:
+            if drop + dy < 19:
+                result[drop + dy, 16 - w : 16 + w] = color
+        if drop < 18:
+            result[drop, 15] = white
+    if flash:
+        # Paired glints and an impact ripple travel from the waist to the base.
+        for x in (5, 26):
+            if flash <= 2:
+                y = 7 - flash
+                result[y - 1 : y + 2, x] = cyan
+                result[y, x - 1 : x + 2] = cyan
+                result[y, x] = white
+            else:
+                i = flash - 3
+                u = 11 - i if x == 5 else 20 + i
+                v = (16, 14, 12, 11, 11, 12, 14, 16)[i]
+                result[v : v + 2, u : u + 2] = pink if i < 5 else cyan
+                result[v, u] = white
+        if flash >= 3:
+            d = np.abs(2 * X - 31)
+            ripple = (np.abs(d - (flash - 3) * 4) < 4) & (result[:, :, 0] > 60)
+            result[ripple & (Y >= 18 - mid) & (Y < 25 - low)] = cyan
+            result[ripple & (Y >= 25 - low)] = white
     return result
 
 
+def site_pulse(art, t):
+    """Open the brackets, then lower the star and drop in two pixel steps."""
+    tick = t % seconds / seconds
+    spread = int(0.14 <= tick < 0.24)
+    shine = int(0.08 <= tick < 0.28) + int(0.16 <= tick < 0.28)
+    drip = int(0.295 <= tick < 0.56) + int(0.37 <= tick < 0.465)
+    a = np.zeros_like(art)
+    a[:, 1 - spread : 13 - spread] = art[:, 1:13]
+    a[:, 19 + spread : 31 + spread] = art[:, 19:31]
+    # The tip of each bracket shares a column with the outer rim of the star.
+    a[7:10, 12-spread] = a[7:10, 19+spread] = art[1, 15]
+    a[21:24, 12-spread] = a[21:24, 19+spread] = art[1, 15]
+    if not spread:
+        a[7:10, (12,19)] = 0
+        a[22:24, (12,19)] = 0
+    for top, bottom, dy in ((1,16,shine),(17,28,drip)):
+        layer = art[top:bottom, 12:20].copy()
+        if top == 17:
+            layer[3:5, (0,7)] = 0
+        block = a[top+dy:bottom+dy, 12:20]
+        mask = layer[:, :, 3] > 0
+        block[mask] = layer[mask]
+    return a
+
+
+def cloud_site_flight(art, t):
+    """Keep the coral cursor fixed over the flapping bat, including the cutout."""
+    # Reconstruct the hidden wing from the symmetric left side before moving it.
+    source = art.copy()
+    source[16:23, 18:] = art[16:23, :14][:, ::-1]
+    a = cloud_flight(source, t)
+    foreground = (Y >= 23) | ((Y >= 16) & (X >= 18) & (2 * (Y - 15) >= X - 18))
+    a[foreground] = art[foreground]
+    return a
+
+
 def frame(n, art, t):
+    if n == "VampiricSite":
+        return site_pulse(art, t)
+    if n == "VampiricCloudSite":
+        return cloud_site_flight(art, t)
     if n == "Hemocortex":
-        return tidepool_glint(art, t)
+        return tidepool_pulse(art, t)
     if n == "OriginalVampiricCloudSky":
         return sky_glint(art, t)
     if n == "VampiricCloud":
@@ -660,7 +797,7 @@ def frame(n, art, t):
 def offset(n, t, s):
     if n in ("OriginalVampiricTech", "OriginalVampiricCloudSky"):
         return 0
-    if n in ("Vampiric", "VampiricTech", "VampiricCLI", "VampiricCloud", "Hemocortex"):
+    if n in ("Vampiric", "VampiricTech", "VampiricCLI", "VampiricCloud", "Hemocortex", "VampiricSite", "VampiricCloudSite"):
         return 0
     if n in performers.NAMES:
         return 0
