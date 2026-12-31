@@ -66,7 +66,7 @@ async function check(browser) {
     'Vamp CLI':'vampiric-cli', 'Vampiric CLI':'vampiric-cli', 'Vampiric terminal':'vampiric-cli',
     'Maple-VampiricCLI-Motion.gif':'vampiric-cli', 'mp-vampiric-cli':'vampiric-cli',
     'Vampiric Cloud':'vampiric-cloud', 'Vampiric hosting':'vampiric-cloud', 'Hemocortex':'hemocortex',
-    'Vampiric SQL':'hemocortex', 'Maple-VampiricCloud-Motion.gif':'vampiric-cloud',
+    'cyan cloud dark star':'vampiric-cloud', 'Vampiric SQL':'hemocortex', 'Maple-VampiricCloud-Motion.gif':'vampiric-cloud',
     '![[Maple-Hemocortex.png|64]]':'hemocortex', 'sample.com':'file-binary',
     'Blood':'blood', '.blood':'blood-file', 'src/main.blood':'blood-file', 'bloodlang':'blood',
     'blood terminal':'blood-cli', 'blood verification':'blood-test',

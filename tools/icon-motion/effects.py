@@ -223,6 +223,27 @@ def badge_glint(art, t):
     return result
 
 
+def cloud_glint(art, t):
+    """Let the dark star catch light, then carry the reflection down to the drop."""
+    result = art.copy()
+    t %= seconds
+    pulse = max(0, 1 - abs(t - 1.12) / 0.48)
+    if pulse:
+        radius = round(3 * pulse)
+        result[8, 15-radius:17+radius] = [139, 233, 253, 255]
+        result[8-radius:9+radius, 15:17] = [255, 247, 217, 255]
+    if 1.44 <= t < 2.24:
+        x = 6 + int(10 * (t - 1.44) / 0.80)
+        y = 13 + (x - 6) // 3
+        result[y, (x, 31 - x)] = [255, 247, 217, 255]
+    if 2.36 < t < 3.20:
+        result[24:32] = art[23:31]
+        result[23] = art[22]
+        if 2.64 < t < 2.92:
+            result[26:28, 14:16] = [255, 247, 217, 255]
+    return result
+
+
 def cli_glint(art, t):
     """Spark at the title bar, then blink the two slanted eyes together."""
     a = art.copy()
@@ -242,6 +263,8 @@ def cli_glint(art, t):
 
 
 def frame(n, art, t):
+    if n == "VampiricCloud":
+        return cloud_glint(art, t)
     if n == "VampiricCLI":
         return cli_glint(art, t)
     if n == "Vampiric":
@@ -484,7 +507,7 @@ def frame(n, art, t):
 
 
 def offset(n, t, s):
-    if n in ("Vampiric", "VampiricTech", "VampiricCLI"):
+    if n in ("Vampiric", "VampiricTech", "VampiricCLI", "VampiricCloud"):
         return 0
     if n in performers.NAMES:
         return 0
