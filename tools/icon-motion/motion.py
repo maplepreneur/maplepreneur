@@ -107,7 +107,7 @@ def video(n, frames, paths):
     extra = 32 if n == "Mug" else 0
     vf = f"scale=1024:1024:flags=neighbor,format=rgba,pad=1024:1152:0:64:color=black@0,crop=1024:1024:0:64+round(29.696*sin(PI*t))-{extra}"
     # The cloud and database already lift inside their own 32-pixel frames.
-    if n in performers.NAMES or n in ("VampiricCloud", "Hemocortex", "OriginalHemocortexTidepool", "VampiricSite", "VampiricCloudSite"):
+    if n in performers.NAMES or n in ("VampiricCloud", "Hemocortex", "OriginalHemocortexSkim", "OriginalHemocortexTidepool", "VampiricSite", "VampiricCloudSite"):
         vf = "scale=1024:1024:flags=neighbor,format=rgba"
     cmd = [
         "ffmpeg",

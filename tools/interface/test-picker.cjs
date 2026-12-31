@@ -65,6 +65,7 @@ async function check(browser) {
     'original-vampiric-cloud-sky':'original-vampiric-cloud-sky', 'Original Vampiric Cloud Sky':'original-vampiric-cloud-sky',
     'original-hemocortex':'original-hemocortex', 'Original Hemocortex':'original-hemocortex',
     'original-hemocortex-tidepool':'original-hemocortex-tidepool',
+    'original-hemocortex-skim':'original-hemocortex-skim',
     'original-vampiric-fangs':'original-vampiric-fangs', 'Original Vampiric Fangs':'original-vampiric-fangs',
     'original-vampiric':'original-vampiric', 'Original Vampiric Web':'original-vampiric',
     'old Vampiric Web':'original-vampiric', 'Maple-OriginalVampiric-Motion.gif':'original-vampiric',
@@ -73,7 +74,7 @@ async function check(browser) {
     'Vamp CLI':'vampiric-cli', 'Vampiric CLI':'vampiric-cli', 'Vampiric terminal':'vampiric-cli',
     'Maple-VampiricCLI-Motion.gif':'vampiric-cli', 'mp-vampiric-cli':'vampiric-cli',
     'Vampiric Cloud':'vampiric-cloud', 'Vampiric hosting':'vampiric-cloud', 'Hemocortex':'hemocortex',
-    'lilac cloud cutout':'vampiric-cloud', 'Cloud cyan star bat':'vampiric-cloud', 'Tidepool':'original-hemocortex-tidepool', 'Skim Scan':'hemocortex', 'cyan star database':'hemocortex', 'Vampiric SQL':'hemocortex', 'Maple-VampiricCloud-Motion.gif':'vampiric-cloud',
+    'lilac cloud cutout':'vampiric-cloud', 'Cloud cyan star bat':'vampiric-cloud', 'Tidepool':'original-hemocortex-tidepool', 'Skim Scan':'original-hemocortex-skim', 'Keep Beacon':'hemocortex', 'castle database':'hemocortex', 'cyan star database':'hemocortex', 'Vampiric SQL':'hemocortex', 'Maple-VampiricCloud-Motion.gif':'vampiric-cloud',
     '![[Maple-Hemocortex.png|64]]':'hemocortex', 'sample.com':'file-binary',
     'Blood':'blood', '.blood':'blood-file', 'src/main.blood':'blood-file', 'bloodlang':'blood',
     'blood terminal':'blood-cli', 'blood verification':'blood-test',
@@ -147,7 +148,7 @@ async function check(browser) {
 
   await page.goto(url+'?group=vampiric');
   assert.deepEqual(await page.locator('.grid button:visible').evaluateAll(bs=>bs.map(b=>b.title)),
-    ['mp-vampiric','mp-vampiric-site','mp-vampiric-cloud-site','mp-original-vampiric','mp-vampiric-tech','mp-vampiric-cli','mp-vampiric-cloud','mp-hemocortex','mp-vampiric-route','mp-vampiric-scaffold','mp-original-vampiric-tech','mp-original-vampiric-cloud','mp-original-vampiric-cloud-sky','mp-original-hemocortex','mp-original-hemocortex-tidepool','mp-original-vampiric-fangs']);
+    ['mp-vampiric','mp-vampiric-site','mp-vampiric-cloud-site','mp-original-vampiric','mp-vampiric-tech','mp-vampiric-cli','mp-vampiric-cloud','mp-hemocortex','mp-vampiric-route','mp-vampiric-scaffold','mp-original-vampiric-tech','mp-original-vampiric-cloud','mp-original-vampiric-cloud-sky','mp-original-hemocortex','mp-original-hemocortex-tidepool','mp-original-hemocortex-skim','mp-original-vampiric-fangs']);
   const vampiric = icons.filter(i=>i.group==='Vampiric');
   assert(vampiric.every(i=>i.category==='Code and AI' && i.motion && i.size===32));
 

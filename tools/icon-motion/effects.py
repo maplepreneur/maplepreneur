@@ -548,6 +548,10 @@ def frame(n, art, t):
     if n == "VampiricCloudSite":
         return cloud_site_flight(art, t)
     if n == "Hemocortex":
+        from keep import keep
+
+        return keep(t)
+    if n == "OriginalHemocortexSkim":
         from skim import skim
 
         return skim(t)
@@ -801,7 +805,7 @@ def frame(n, art, t):
 def offset(n, t, s):
     if n in ("OriginalVampiricTech", "OriginalVampiricCloudSky"):
         return 0
-    if n in ("Vampiric", "VampiricTech", "VampiricCLI", "VampiricCloud", "Hemocortex", "OriginalHemocortexTidepool", "VampiricSite", "VampiricCloudSite"):
+    if n in ("Vampiric", "VampiricTech", "VampiricCLI", "VampiricCloud", "Hemocortex", "OriginalHemocortexSkim", "OriginalHemocortexTidepool", "VampiricSite", "VampiricCloudSite"):
         return 0
     if n in performers.NAMES:
         return 0

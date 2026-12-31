@@ -2,7 +2,7 @@
 
 [Try it on Obsidian Publish](https://publish.obsidian.md/maplepreneur/notes/icon-picker) · [Open full-screen](https://maplepreneur.github.io/maplepreneur/)
 
-[Download all 1,739 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Download just the 292 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [Browse the live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library)
+[Download all 1,740 icons](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-UI.zip) · [Download just the 292 controls](https://github.com/maplepreneur/maplepreneur/raw/refs/heads/main/icons/web/Maplepreneur-Controls.zip) · [Browse the live gallery](https://publish.obsidian.md/maplepreneur/notes/maplepreneur-brand-guide#Icon+library)
 
 Unzip the kit and open [index.html](index.html) offline. Try `Maple-Evie.png`, `fa-brands fa-github` or `mp-house`. Filter by category or grid size, check a light or dark background, then copy the code or save an SVG. The full kit covers every illustration, file icon, desktop state and control across 20 categories. The smaller kit has the same control names and a lighter stylesheet.
 
@@ -14,11 +14,11 @@ Unzip the kit and open [index.html](index.html) offline. Try `Maple-Evie.png`, `
 
 ## Vampiric
 
-[Browse all 16 icons](https://maplepreneur.github.io/maplepreneur/?group=vampiric). For the first winged V without a star, choose [Original Vampiric Web](https://maplepreneur.github.io/maplepreneur/?q=original-vampiric) (`mp mp-original-vampiric`). The round badge identifies Vampiric Tech (`mp mp-vampiric-tech`). Use the star and wings (`mp mp-vampiric`) for the framework, the fanged terminal (`mp mp-vampiric-cli`) for Vamp CLI, the lilac cloud with a cyan star and bat cutout (`mp mp-vampiric-cloud`) for Vampiric Cloud and the Skim drop with a cyan star and tilted ring (`mp mp-hemocortex`) for Hemocortex. Search by project name or domain. For a walkthrough, use `mp mp-vampiric-route` for routing and `mp mp-vampiric-scaffold` for code generation.
+[Browse all 17 icons](https://maplepreneur.github.io/maplepreneur/?group=vampiric). For the first winged V without a star, choose [Original Vampiric Web](https://maplepreneur.github.io/maplepreneur/?q=original-vampiric) (`mp mp-original-vampiric`). The round badge identifies Vampiric Tech (`mp mp-vampiric-tech`). Use the star and wings (`mp mp-vampiric`) for the framework, the fanged terminal (`mp mp-vampiric-cli`) for Vamp CLI, the lilac cloud with a cyan star and bat cutout (`mp mp-vampiric-cloud`) for Vampiric Cloud and the pink castle with a cyan star and lilac towers (`mp mp-hemocortex`) for Hemocortex. Search by project name or domain. For a walkthrough, use `mp mp-vampiric-route` for routing and `mp mp-vampiric-scaffold` for code generation.
 
 Use the brackets around a star and drop for [vampiric.dev](https://maplepreneur.github.io/maplepreneur/?q=mp-vampiric-site) and the cloud with a pink cursor for [vampiric.cloud](https://maplepreneur.github.io/maplepreneur/?q=mp-vampiric-cloud-site). The winged V still marks the framework and the cloud with a hanging drop marks the platform.
 
-For earlier artwork, choose [Original Vampiric Tech](https://maplepreneur.github.io/maplepreneur/?q=original-vampiric-tech) · [Original Vampiric Cloud](https://maplepreneur.github.io/maplepreneur/?q=original-vampiric-cloud) · [Original Vampiric Cloud Sky](https://maplepreneur.github.io/maplepreneur/?q=original-vampiric-cloud-sky) · [Original Hemocortex](https://maplepreneur.github.io/maplepreneur/?q=original-hemocortex) · [Tidepool](https://maplepreneur.github.io/maplepreneur/?q=original-hemocortex-tidepool) · [Original Vampiric Fangs](https://maplepreneur.github.io/maplepreneur/?q=original-vampiric-fangs). The first Tech icon and today’s Web icon share the same wings and star.
+For earlier artwork, choose [Original Vampiric Tech](https://maplepreneur.github.io/maplepreneur/?q=original-vampiric-tech) · [Original Vampiric Cloud](https://maplepreneur.github.io/maplepreneur/?q=original-vampiric-cloud) · [Original Vampiric Cloud Sky](https://maplepreneur.github.io/maplepreneur/?q=original-vampiric-cloud-sky) · [Original Hemocortex](https://maplepreneur.github.io/maplepreneur/?q=original-hemocortex) · [Tidepool](https://maplepreneur.github.io/maplepreneur/?q=original-hemocortex-tidepool) · [Skim](https://maplepreneur.github.io/maplepreneur/?q=original-hemocortex-skim) · [Original Vampiric Fangs](https://maplepreneur.github.io/maplepreneur/?q=original-vampiric-fangs). The first Tech icon and today’s Web icon share the same wings and star.
 
 ## Superwhisper
 
@@ -157,9 +157,9 @@ The matching PNGs are transparent 256 px files. In a vault containing the artwor
 
 ## Optional motion and the full collection
 
-The full [index](icons.json) maps 1,739 drawings to 2,139 names including aliases. Each record includes the original filename stem, label, category, group, native size and motion availability. Try `mp mp-evie`, `mp fa-github`, `mp mp-bitcoin` or `mp mp-bar-wifi-4`. A shared name keeps the existing control. For example, `mp-heart` is the button icon and `mp-art-heart` is the illustration. `mp-x` closes a window and `mp-x-twitter` represents X.
+The full [index](icons.json) maps 1,740 drawings to 2,140 names including aliases. Each record includes the original filename stem, label, category, group, native size and motion availability. Try `mp mp-evie`, `mp fa-github`, `mp mp-bitcoin` or `mp mp-bar-wifi-4`. A shared name keeps the existing control. For example, `mp-heart` is the button icon and `mp-art-heart` is the illustration. `mp-x` closes a window and `mp-x-twitter` represents X.
 
-**1,277 illustrations have loops.** Add [maple-motion.css](maple-motion.css) after the still stylesheet. The public ZIP keeps GIFs separate. Select **With motion** and use **Get GIF** in the picker to download just the files you need. Put them in a folder named `Motion` next to the extracted CSS. In the repository, the stylesheet already points to the sibling `../Motion/` directory. The repository and the complete offline edition can play the selected preview directly.
+**1,278 illustrations have loops.** Add [maple-motion.css](maple-motion.css) after the still stylesheet. The public ZIP keeps GIFs separate. Select **With motion** and use **Get GIF** in the picker to download just the files you need. Put them in a folder named `Motion` next to the extracted CSS. In the repository, the stylesheet already points to the sibling `../Motion/` directory. The repository and the complete offline edition can play the selected preview directly.
 
 ```html
 <link rel="stylesheet" href="/assets/maple.css">

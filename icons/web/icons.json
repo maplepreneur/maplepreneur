@@ -3512,6 +3512,16 @@
     "size": 32
   },
   {
+    "name": "OriginalHemocortexSkim",
+    "label": "Original Hemocortex Skim",
+    "group": "Vampiric",
+    "slug": "original-hemocortex-skim",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "OriginalVampiricFangs",
     "label": "Original Vampiric Fangs",
     "group": "Vampiric",
