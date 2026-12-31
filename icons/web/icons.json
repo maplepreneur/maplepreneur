@@ -3442,6 +3442,56 @@
     "size": 32
   },
   {
+    "name": "OriginalVampiricTech",
+    "label": "Original Vampiric Tech",
+    "group": "Vampiric",
+    "slug": "original-vampiric-tech",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "OriginalVampiricCloud",
+    "label": "Original Vampiric Cloud",
+    "group": "Vampiric",
+    "slug": "original-vampiric-cloud",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "OriginalVampiricCloudSky",
+    "label": "Original Vampiric Cloud Sky",
+    "group": "Vampiric",
+    "slug": "original-vampiric-cloud-sky",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "OriginalHemocortex",
+    "label": "Original Hemocortex",
+    "group": "Vampiric",
+    "slug": "original-hemocortex",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "OriginalVampiricFangs",
+    "label": "Original Vampiric Fangs",
+    "group": "Vampiric",
+    "slug": "original-vampiric-fangs",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "Omarchy",
     "label": "Omarchy",
     "group": "Desktops and tools",

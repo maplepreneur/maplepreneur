@@ -5,10 +5,76 @@ const ink = '#17132c', plum = '#38274f', lilac = '#ab9df2', rose = '#ff6188',
   ice = '#78dce8', gold = '#ffb86a', cream = '#fff7d9', slate = '#66517f'
 const tau = 2 * Math.PI
 
+// Match the four-second icon loop twice on the eight-second desk scene.
+// Keep the monitor scanlines behind the falling pendant.
+function terminal({icon,rect:r,get},t) {
+  const x=307, y=27, s=(t*8)%4
+  const box=(u,v,w,h,c)=>r(x+u*2,y+v*2,w*2,h*2,c)
+  const background=Array.from({length:18},(_,j)=>get(x,y+46+j))
+  icon('VampiricCLI',x,y,64)
+  const cell=(u,v)=>get(x+2*u,y+2*v)
+  const dark=cell(15,12), coral=cell(7,11)
+  if(s>=.32 && s<.92) {
+    const pulse=1-Math.abs(s-.62)/.30
+    const w=Math.floor(6*pulse), h=Math.floor(5*pulse)
+    box(15-w,5,2*w+2,1,'#bef6ff')
+    box(15,5-h,2,2*h+1,cream)
+    if(pulse>.6)for(const u of [12,19])for(const v of [3,7])box(u,v,1,1,cream)
+  }
+  if(s>=.74 && s<1.52) {
+    for(const u of [8,22])box(u,12,2,1,coral)
+    for(const u of [8,23])box(u,12,1,1,cream)
+  }
+  if(s>=.98 && s<1.38) {
+    box(19,11,6,4,dark)
+    box(19,13,6,1,rose)
+    if(s>=1.06 && s<1.30) {
+      for(const u of [19,24])box(u,12,1,1,coral)
+    } else {
+      box(19,12,6,1,rose)
+      box(19,14,2,1,cell(11,14))
+    }
+  }
+  if(s>=1.64 && s<2.16) {
+    const row=s<1.88?15:s<2.04?17:16
+    const teeth=Array.from({length:30},(_,i)=>cell(11+i%10,16+Math.floor(i/10)))
+    box(11,15,10,5,dark)
+    teeth.forEach((c,i)=>box(11+i%10,row+Math.floor(i/10),1,1,c))
+    if(s<1.88) {
+      box(13,17,6,2,cell(16,29))
+      box(14,18,4,1,rose)
+      box(13,19,6,1,cream)
+    } else if(s<2.04) {
+      for(const u of [8,23])box(u,15,1,1,cream)
+      for(const u of [9,22])box(u,17,1,1,cream)
+    }
+  }
+  if(s>=2.04 && s<2.96) {
+    const drop=Array.from({length:9},(_,j)=>Array.from({length:16},(_,i)=>cell(8+i,23+j)))
+    background.forEach((c,j)=>r(x+16,y+46+j,32,1,c))
+    const squash=s>=2.48 && s<2.72
+    const shift=s<2.24?0:s<2.72?1:-1
+    for(let j=squash?4:1;j<8;j++) {
+      for(let i=0;i<16;i++) {
+        const c=drop[j][i]
+        if(c!==background[j*2])box(8+i,23+j+shift,1,1,c)
+      }
+    }
+    if(squash) {
+      box(11,28,10,2,drop[4][7])
+      box(12,28,4,1,coral)
+      for(const u of [9,22])box(u,27,1,1,rose)
+      for(const u of [10,21])box(u,26,1,1,rose)
+    } else if(s<2.32 || s>=2.72) {
+      for(let i=7;i<=8;i++)box(8+i,23,1,Math.max(1,shift+1),drop[0][i])
+    }
+  }
+}
+
 // A late shift at the Blood desk. Keep the house keys and the coffee cup in view.
 export function cli(g,t) {
-  blood(g,t,({icon, rect:r, pixel:p, line:l})=>{
-    icon('VampiricCLI',307,27,64)
+  blood(g,t,({rect:r, pixel:p, line:l})=>{
+    terminal(g,t)
     const alpha = {v:[7,8,16,8,7],a:[8,21,21,21,30],m:[31,1,6,1,30],p:[127,9,9,9,6],
       n:[31,1,1,1,30],e:[14,21,21,21,6],w:[15,16,12,16,15],' ':[0,0,0,0,0]}
     const phase=(t+.52)%1

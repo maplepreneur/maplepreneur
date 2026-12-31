@@ -257,20 +257,56 @@ def cloud_glint(art, t):
 
 
 def cli_glint(art, t):
-    """Spark at the title bar, then blink the two slanted eyes together."""
+    """Wake up, wink, bite, then let the ruby pendant fall and bounce."""
     a = art.copy()
     t %= seconds
-    if 0.60 <= t < 1.56:
-        pulse = 1 - abs(t - 1.08) / 0.48
-        radius = round(5 * pulse)
-        a[5, 15-radius:17+radius] = [190, 246, 255, 255]
-        a[5-round(4*pulse):6+round(3*pulse), 15:17] = [255, 255, 255, 255]
-    if 2.52 <= t < 2.76:
-        a[11:15, 7:25] = art[12, 15]
-        a[13, 7:13] = a[13, 19:25] = art[12, 8]
-        if t < 2.60 or t >= 2.68:
-            a[12, 7:13] = a[12, 19:25] = art[12, 8]
-            a[14, 11:13] = a[14, 19:21] = art[14, 11]
+    screen, rose, coral, cream = art[12, 15], art[12, 8], art[11, 7], art[5, 4]
+    if 0.32 <= t < 0.92:
+        pulse = 1 - abs(t - 0.62) / 0.30
+        x, y = int(6 * pulse), int(5 * pulse)
+        a[5, 15-x:17+x] = [190, 246, 255, 255]
+        a[5-y:6+y, 15:17] = cream
+        if pulse > 0.6:
+            a[3, (12, 19)] = a[7, (12, 19)] = cream
+    if 0.74 <= t < 1.52:
+        a[12, 8:10] = a[12, 22:24] = coral
+        a[12, 8] = a[12, 23] = cream
+    if 0.98 <= t < 1.38:
+        # Close only the right eye, into an upturned crescent.
+        a[11:15, 19:25] = screen
+        a[13, 19:25] = rose
+        if 1.06 <= t < 1.30:
+            a[12, (19, 24)] = coral
+        else:
+            a[12, 19:25] = rose
+            a[14, 19:21] = art[14, 11]
+    if 1.64 <= t < 2.16:
+        # Lift the fangs, snap down, then settle back on the original row.
+        y = 15 if t < 1.88 else 17 if t < 2.04 else 16
+        a[15:20, 11:21] = screen
+        a[y:y+3, 11:21] = art[16:19, 11:21]
+        if t < 1.88:
+            a[17:19, 13:19] = art[29, 16]
+            a[18, 14:18] = rose
+            a[19, 13:19] = cream
+        elif t < 2.04:
+            a[15, (8, 23)] = a[17, (9, 22)] = cream
+    if 2.04 <= t < 2.96:
+        # A one-pixel thread stretches, then breaks above the falling drop.
+        a[23:] = 0
+        if t < 2.48:
+            offset = 1 if t < 2.24 else 2
+            a[23+offset:32, 12:20] = art[24:33-offset, 12:20]
+            if t < 2.32:
+                a[23:24+offset, 15:17] = art[23, 15:17]
+        elif t < 2.72:
+            a[28:32, 11:21] = art[27:31, 11:21]
+            a[28:30, 11:21] = art[27, 15]
+            a[28, 12:16] = coral
+            a[27, (9, 22)] = a[26, (10, 21)] = rose
+        else:
+            a[23:30] = art[24:31]
+            a[23, 15:17] = art[23, 15:17]
     return a
 
 
