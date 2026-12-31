@@ -224,23 +224,35 @@ def badge_glint(art, t):
 
 
 def cloud_glint(art, t):
-    """Let the dark star catch light, then carry the reflection down to the drop."""
+    """Turn the north star, lift the cloud and let its pink drop fall."""
     result = art.copy()
-    t %= seconds
-    pulse = max(0, 1 - abs(t - 1.12) / 0.48)
-    if pulse:
-        radius = round(3 * pulse)
-        result[8, 15-radius:17+radius] = [139, 233, 253, 255]
-        result[8-radius:9+radius, 15:17] = [255, 247, 217, 255]
-    if 1.44 <= t < 2.24:
-        x = 6 + int(10 * (t - 1.44) / 0.80)
-        y = 13 + (x - 6) // 3
-        result[y, (x, 31 - x)] = [255, 247, 217, 255]
-    if 2.36 < t < 3.20:
+    phase = (t % seconds) / seconds
+    if 0.03 <= phase < 0.32:
+        # A quarter turn compresses the star. The diagonal poses on either
+        # side keep the four points readable on a 32-pixel grid.
+        diagonal = (0.055 <= phase < 0.12) or (0.21 <= phase < 0.285)
+        small = 0.12 <= phase < 0.21
+        rows = ((".#....#.", "..#..#..", "...##...", "..#..#..", ".#....#.") if diagonal else
+                ("...##...", "..####..", "...##...") if small else
+                ("...##...", "...##...", ".######.", "...##...", "...##..."))
+        result[5:12, 11:21][np.all(art[5:12, 11:21] == art[5, 15], axis=2)] = art[4, 15]
+        result[8, 15:17] = art[4, 15]
+        top = 8 - len(rows) // 2
+        for y, row in enumerate(rows, top):
+            for x, pixel in enumerate(row, 12):
+                if pixel == "#":
+                    result[y, x] = [139, 233, 253, 255]
+        result[8, 15:17] = [220, 247, 255, 255]
+    if 0.12 <= phase < 0.40:
+        result[:22] = result[1:23].copy()
+        result[22] = 0
+        result[22, 15:17] = art[22, 15:17]
+    if 0.28 <= phase < 0.46:
         result[24:32] = art[23:31]
-        result[23] = art[22]
-        if 2.64 < t < 2.92:
-            result[26:28, 14:16] = [255, 247, 217, 255]
+        result[23] = 0
+        result[23, 15:17] = art[22, 15:17]
+        if phase < 0.40:
+            result[22] = 0
     return result
 
 
