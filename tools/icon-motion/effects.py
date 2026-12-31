@@ -274,7 +274,30 @@ def cli_glint(art, t):
     return a
 
 
+def tidepool_glint(art, t):
+    """Light the star, then pass its reflection down the database tiers."""
+    result = art.copy()
+    phase = (t % seconds) / seconds
+    if 0.05 < phase < 0.31:
+        # Shorten each point on the way into the glint.
+        if 0.08 <= phase < 0.16 or 0.21 <= phase < 0.28:
+            result[7:9, 15:17] = result[13:15, 15:17] = art[6, 15]
+            result[11, (12, 19)] = art[6, 15]
+        if 0.12 <= phase < 0.25:
+            result[10:13, 15:17] = [255, 247, 217, 255]
+            result[11, 14:18] = [255, 247, 217, 255]
+    for start, top, bottom in [(0.26, 18, 23), (0.34, 25, 30)]:
+        if start <= phase < start + 0.23:
+            x = int(32 * (phase - start) / 0.23)
+            stripe = result[top:bottom, x:x + 3]
+            # Preserve both the ink and the clear gaps between tiers.
+            stripe[stripe[:, :, 0] > 60] = art[18, 5] if top == 18 else art[25, 6]
+    return result
+
+
 def frame(n, art, t):
+    if n == "Hemocortex":
+        return tidepool_glint(art, t)
     if n == "VampiricCloud":
         return cloud_glint(art, t)
     if n == "VampiricCLI":
@@ -519,7 +542,7 @@ def frame(n, art, t):
 
 
 def offset(n, t, s):
-    if n in ("Vampiric", "VampiricTech", "VampiricCLI", "VampiricCloud"):
+    if n in ("Vampiric", "VampiricTech", "VampiricCLI", "VampiricCloud", "Hemocortex"):
         return 0
     if n in performers.NAMES:
         return 0
