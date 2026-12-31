@@ -173,8 +173,78 @@ export function observatory(g,t) {
   }
 }
 
+// The same six wing poses and glide as the four-second icon loop.
+// Each row covers twelve cells from the left rim to the central fold.
+const cloudWings = [
+  [
+    'eeikkoooossd', 'ook..koooosd', 'ok....koooos', 'ok.....koooo',
+    'vok.....kooo', 'vook.....koo', 'ovookk....ko', 'vvveeek....k',
+    'vvvvooek....', 'uvvvooek....', 'buvvvvvek.kk', 'kkbuvvvvekee',
+  ],
+  [
+    'eeioooooossd', 'oooooooooosd', 'okkkkkooooos', 'k.....kkoooo',
+    'k.......kkoo', 'vk........ko', 'ovk........k', 'vvvkkkk.....',
+    'vvvvooek....', 'uvvvooeok.kk', 'buvvvvveekee', 'kkbuvvvveeee',
+  ],
+  [
+    'eeioooooossd', 'oooooooooosd', 'ooooooooooos', 'okkkkkkkoooo',
+    'k.......kkoo', 'k.........ko', 'ok.........k', 'vvkk........',
+    'vvvvkkkk....', 'uvvvooeok.kk', 'buvvvvveekee', 'kkbuvvvveeee',
+  ],
+  [
+    'eeioooooossd', 'oooooooooosd', 'ooooooooooos', 'oooooooooooo',
+    'voookkkkkkoo', 'vokk......ko', 'ok.........k', 'vk..........',
+    'vk...kk.....', 'uvk.koekk.kk', 'buvkvvveekee', 'kkbuvvvveeee',
+  ],
+  [
+    'eeioooooossd', 'oooooooooosd', 'ooooooooooos', 'oooooooooooo',
+    'voooookkkkoo', 'voookk....ko', 'ovok.......k', 'vvk.........',
+    'vvk.........', 'uvk..kkk....', 'buvk.kvek.kk', 'kkbukvvvekee',
+  ],
+  [
+    'eeioooooossd', 'oooooooooosd', 'ooooooooooos', 'ooookkkkoooo',
+    'vook....kkoo', 'vok.......ko', 'ovk........k', 'vvvk........',
+    'vvvvk.......', 'uvvvokkk....', 'buvvvvvek.kk', 'kkbuvvvvekee',
+  ],
+  [
+    'eeioooooossd', 'oooooooooosd', 'okkkkkooooos', 'k.....kkkooo',
+    'k........koo', 'vk........ko', 'ovkkk......k', 'vvveekk.....',
+    'vvvvooek....', 'uvvvooeok.kk', 'buvvvvveekee', 'kkbuvvvveeee',
+  ],
+]
+
+function cloudInFlight(g,x,y,t) {
+  const time=(t*8)%4
+  let pose=0
+  if(time>=.16 && time<2.32) {
+    const beat=[1,1,0,2,3,4,5,5,6,6,2,0]
+    pose=beat[Math.floor((time-.16)/.06)%beat.length]
+  } else if(time>=2.32 && time<3.68) {
+    pose=time<2.44 || time>=3.56 ? 2 : 7
+  }
+  // Sample the actual moving clouds and stars behind the cutout.
+  const sky=pose && Array.from({length:24},(_,j)=>
+    Array.from({length:48},(_,i)=>g.get(x+8+i,y+20+j)))
+  g.icon('VampiricCloud',x,y,64)
+  if(!pose)return
+  const at=(u,v)=>g.get(x+u*2,y+v*2)
+  const colors={
+    e:at(15,2), k:at(15,1), v:at(4,14), o:at(14,14), s:at(14,11),
+    d:at(15,11), b:at(6,21), u:at(7,21), i:at(6,10),
+  }
+  cloudWings[pose-1].forEach((row,j)=>{
+    const cells=row+[...row].reverse().join('')
+    for(let i=0;i<cells.length;i++) {
+      for(let dy=0;dy<2;dy++)for(let dx=0;dx<2;dx++) {
+        const u=i*2+dx, v=j*2+dy
+        g.pixel(x+8+u,y+20+v,colors[cells[i]] ?? sky[v][u])
+      }
+    }
+  })
+}
+
 export function skyCastle(g,t){
-  const { rect:r,disk:d,line:l,poly,icon,rnd }=g
+  const { rect:r,disk:d,line:l,poly,rnd }=g
   sky(g,t,true)
   function cloud(cx,y,size,c,top) {
     const lobes=[]
@@ -210,7 +280,7 @@ export function skyCastle(g,t){
     const u=(t*3+(s===1?.5:0))%1, x=X+s*(65-Math.max(0,Math.round(45*u)-9)), y=52-Math.min(9,Math.round(45*u))
     d(x,y,3,rose);d(x,y,1,cream)
   }
-  icon('VampiricCloud',X-32,11+Math.round(2*Math.sin(tau*t*2)),64)
+  cloudInFlight(g,X-32,11+Math.round(2*Math.sin(tau*t*2)),t)
   for(const [x,y] of [[X,82],[X-9,91],[X+9,91]]){
     const h=y+Math.round(4*Math.cos(tau*(t*2+x/35)))
     d(x,h,2,rose);d(x,h,1,cream)

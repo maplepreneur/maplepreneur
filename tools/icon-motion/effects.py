@@ -223,10 +223,67 @@ def badge_glint(art, t):
     return result
 
 
-def cloud_glint(art, t):
-    """Turn the north star, lift the cloud and let its pink drop fall."""
+# Six in-flight wing poses and an extended glide, drawn from the left rim
+# to the centre line. Mirror each half across the spine. Dots reveal the sky.
+CLOUD_WINGS = (
+    (
+        "eeikkoooossd", "ook..koooosd", "ok....koooos", "ok.....koooo",
+        "vok.....kooo", "vook.....koo", "ovookk....ko", "vvveeek....k",
+        "vvvvooek....", "uvvvooek....", "buvvvvvek.kk", "kkbuvvvvekee",
+    ),
+    (
+        "eeioooooossd", "oooooooooosd", "okkkkkooooos", "k.....kkoooo",
+        "k.......kkoo", "vk........ko", "ovk........k", "vvvkkkk.....",
+        "vvvvooek....", "uvvvooeok.kk", "buvvvvveekee", "kkbuvvvveeee",
+    ),
+    (
+        "eeioooooossd", "oooooooooosd", "ooooooooooos", "okkkkkkkoooo",
+        "k.......kkoo", "k.........ko", "ok.........k", "vvkk........",
+        "vvvvkkkk....", "uvvvooeok.kk", "buvvvvveekee", "kkbuvvvveeee",
+    ),
+    (
+        "eeioooooossd", "oooooooooosd", "ooooooooooos", "oooooooooooo",
+        "voookkkkkkoo", "vokk......ko", "ok.........k", "vk..........",
+        "vk...kk.....", "uvk.koekk.kk", "buvkvvveekee", "kkbuvvvveeee",
+    ),
+    (
+        "eeioooooossd", "oooooooooosd", "ooooooooooos", "oooooooooooo",
+        "voooookkkkoo", "voookk....ko", "ovok.......k", "vvk.........",
+        "vvk.........", "uvk..kkk....", "buvk.kvek.kk", "kkbukvvvekee",
+    ),
+    (
+        "eeioooooossd", "oooooooooosd", "ooooooooooos", "ooookkkkoooo",
+        "vook....kkoo", "vok.......ko", "ovk........k", "vvvk........",
+        "vvvvk.......", "uvvvokkk....", "buvvvvvek.kk", "kkbuvvvvekee",
+    ),
+    (
+        "eeioooooossd", "oooooooooosd", "okkkkkooooos", "k.....kkkooo",
+        "k........koo", "vk........ko", "ovkkk......k", "vvveekk.....",
+        "vvvvooek....", "uvvvooeok.kk", "buvvvvveekee", "kkbuvvvveeee",
+    ),
+)
+
+
+def cloud_flight(art, t):
+    """Three wingbeats lift the bat into a glide. End on the original silhouette."""
+    t %= seconds
+    if 0.16 <= t < 2.32:
+        pose = (1, 1, 0, 2, 3, 4, 5, 5, 6, 6, 2, 0)[int((t - 0.16) / 0.06) % 12]
+    elif 2.32 <= t < 3.68:
+        pose = 2 if t < 2.44 or t >= 3.56 else 7
+    else:
+        pose = 0
     result = art.copy()
-    phase = (t % seconds) / seconds
+    if pose:
+        palette = {
+            "e": art[2, 15], "k": art[1, 15], "v": art[14, 4], "o": art[14, 14],
+            "s": art[11, 14], "d": art[11, 15], "b": art[21, 6], "u": art[21, 7],
+            "i": art[10, 6], ".": (0, 0, 0, 0),
+        }
+        half = [[palette[cell] for cell in row] for row in CLOUD_WINGS[pose - 1]]
+        result[10:22, 4:16] = half
+        result[10:22, 16:28] = result[10:22, 4:16][:, ::-1]
+    phase = t / seconds
     if 0.03 <= phase < 0.32:
         # A quarter turn compresses the star. The diagonal poses on either
         # side keep the four points readable on a 32-pixel grid.
@@ -243,7 +300,7 @@ def cloud_glint(art, t):
                 if pixel == "#":
                     result[y, x] = [139, 233, 253, 255]
         result[8, 15:17] = [220, 247, 255, 255]
-    if 0.12 <= phase < 0.40:
+    if 0.12 <= phase < 0.85:
         result[:22] = result[1:23].copy()
         result[22] = 0
         result[22, 15:17] = art[22, 15:17]
@@ -358,7 +415,7 @@ def frame(n, art, t):
     if n == "OriginalVampiricCloudSky":
         return sky_glint(art, t)
     if n == "VampiricCloud":
-        return cloud_glint(art, t)
+        return cloud_flight(art, t)
     if n == "VampiricCLI":
         return cli_glint(art, t)
     if n in ("Vampiric", "OriginalVampiricTech"):
