@@ -100,7 +100,7 @@ export function observatory(g,t) {
   icon('VampiricTech',x-32,38,64)
   const peak=Math.max(0,Math.sin(tau*(2*t+.16)))
   const a=Math.round(6*peak)
-  r(x-a-2,50,2*a+4,2,ice);r(x-1,46-a,2,10+a*2,cream)
+  r(x-a-2,56,2*a+4,2,ice);r(x-1,53-a,2,8+a*2,cream)
   for(const [u,v,phase] of [[391,22,.1],[211,42,.42],[417,65,.8]]){
     const h=2+Math.round(1.8*Math.cos(tau*(phase+2*t)))
     r(u-h,v,h*2+1,1,ice);r(u,v-h-1,1,h*2+3,cream)

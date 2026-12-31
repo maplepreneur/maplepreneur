@@ -14,7 +14,7 @@ Unzip the kit and open [index.html](index.html) offline. Try `Maple-Evie.png`, `
 
 ## Vampiric
 
-[Browse all seven icons](https://maplepreneur.github.io/maplepreneur/?group=vampiric). The star above the V identifies Vampiric Tech (`mp mp-vampiric-tech`). Use the winged V (`mp mp-vampiric`) for the framework, the fanged terminal (`mp mp-vampiric-cli`) for Vamp CLI, the cloud (`mp mp-vampiric-cloud`) for Vampiric Cloud and the database drop (`mp mp-hemocortex`) for Hemocortex. Search by project name or domain. For a walkthrough, use `mp mp-vampiric-route` for routing and `mp mp-vampiric-scaffold` for code generation.
+[Browse all seven icons](https://maplepreneur.github.io/maplepreneur/?group=vampiric). The round badge identifies Vampiric Tech (`mp mp-vampiric-tech`). Use the star and wings (`mp mp-vampiric`) for the framework, the fanged terminal (`mp mp-vampiric-cli`) for Vamp CLI, the cloud (`mp mp-vampiric-cloud`) for Vampiric Cloud and the database drop (`mp mp-hemocortex`) for Hemocortex. Search by project name or domain. For a walkthrough, use `mp mp-vampiric-route` for routing and `mp mp-vampiric-scaffold` for code generation.
 
 ## Superwhisper
 

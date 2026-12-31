@@ -186,7 +186,7 @@ def field_motion(n, art, a, t):
         a[22:28, 2:17] = np.roll(art[22:28, 2:17], round(math.sin(math.pi * t)), axis=1)
 
 
-def tech_glint(art, t):
+def web_glint(art, t):
     """Sweep across the cyan star, flare, then leave a small trailing sparkle."""
     result = art.copy()
     star = (art[:, :, 1] > 200) & (X >= 12) & (X <= 19) & (Y <= 10)
@@ -202,6 +202,24 @@ def tech_glint(art, t):
         radius = round(1.5 - 5 * abs(t - 1.48))
         result[3, 21-radius:22+radius] = [116, 217, 246, 255]
         result[3-radius:4+radius, 21] = [255, 255, 255, 255]
+    return result
+
+
+def badge_glint(art, t):
+    """Light the two studs in sequence and flash the star inside the crest."""
+    result = art.copy()
+    t %= seconds
+    for x, moment in ((4, 0.72), (26, 1.68)):
+        if abs(t - moment) < 0.2:
+            result[15:17, x:x+2] = [255, 247, 217, 255]
+    flare = max(0, 1 - abs(t - 1.20) / 0.40)
+    if flare:
+        radius = round(4 * flare)
+        result[9, 15-radius:17+radius] = [190, 246, 255, 255]
+        result[9-radius:10+radius, 15:17] = [255, 255, 255, 255]
+    if 2.72 <= t < 3.08:
+        result[21, (7, 24)] = [255, 247, 217, 255]
+        result[22, 15:17] = [255, 179, 178, 255]
     return result
 
 
@@ -226,8 +244,10 @@ def cli_glint(art, t):
 def frame(n, art, t):
     if n == "VampiricCLI":
         return cli_glint(art, t)
+    if n == "Vampiric":
+        return web_glint(art, t)
     if n == "VampiricTech":
-        return tech_glint(art, t)
+        return badge_glint(art, t)
     if n in performers.NAMES:
         return performers.frame(n, t)
     t = t % seconds
@@ -464,7 +484,7 @@ def frame(n, art, t):
 
 
 def offset(n, t, s):
-    if n in ("VampiricTech", "VampiricCLI"):
+    if n in ("Vampiric", "VampiricTech", "VampiricCLI"):
         return 0
     if n in performers.NAMES:
         return 0

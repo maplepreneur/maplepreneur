@@ -438,7 +438,7 @@
 
 | Preview | Design | Stills | Motion |
 | :---: | :--- | :--- | :--- |
-| [<img src="../PNG/Maple-Vampiric.png" alt="Vampiric" width="64" height="64">](../PNG/Maple-Vampiric.png) | Vampiric | [PNG](../PNG/Maple-Vampiric.png) · [SVG](../SVG/Maple-Vampiric.svg) | [GIF](../Motion/Maple-Vampiric-Motion.gif) |
+| [<img src="../PNG/Maple-Vampiric.png" alt="Vampiric Web" width="64" height="64">](../PNG/Maple-Vampiric.png) | Vampiric Web | [PNG](../PNG/Maple-Vampiric.png) · [SVG](../SVG/Maple-Vampiric.svg) | [GIF](../Motion/Maple-Vampiric-Motion.gif) |
 | [<img src="../PNG/Maple-VampiricTech.png" alt="Vampiric Tech" width="64" height="64">](../PNG/Maple-VampiricTech.png) | Vampiric Tech | [PNG](../PNG/Maple-VampiricTech.png) · [SVG](../SVG/Maple-VampiricTech.svg) | [GIF](../Motion/Maple-VampiricTech-Motion.gif) |
 | [<img src="../PNG/Maple-VampiricCLI.png" alt="Vampiric CLI" width="64" height="64">](../PNG/Maple-VampiricCLI.png) | Vampiric CLI | [PNG](../PNG/Maple-VampiricCLI.png) · [SVG](../SVG/Maple-VampiricCLI.svg) | [GIF](../Motion/Maple-VampiricCLI-Motion.gif) |
 | [<img src="../PNG/Maple-VampiricCloud.png" alt="Vampiric Cloud" width="64" height="64">](../PNG/Maple-VampiricCloud.png) | Vampiric Cloud | [PNG](../PNG/Maple-VampiricCloud.png) · [SVG](../SVG/Maple-VampiricCloud.svg) | [GIF](../Motion/Maple-VampiricCloud-Motion.gif) |

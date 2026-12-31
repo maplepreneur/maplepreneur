@@ -89,9 +89,9 @@ The [six icons on page 126](https://maplepreneur.github.io/maplepreneur/?group=b
 
 ### Vampiric
 
-The blue star above the angular V identifies [Vampiric Tech](../../icons/PNG/Maple-VampiricTech.png). [Watch the star glint](../../icons/Motion/Maple-VampiricTech-Motion.gif).
+The round badge with a blue star and two pink sparks identifies [Vampiric Tech](../../icons/PNG/Maple-VampiricTech.png). [Watch the star glint](../../icons/Motion/Maple-VampiricTech-Motion.gif).
 
-[Page 127](https://maplepreneur.github.io/maplepreneur/?group=vampiric) shows all seven icons. Use the [winged V](../../icons/PNG/Maple-Vampiric.png) for the Web framework and the [fanged terminal](../../icons/PNG/Maple-VampiricCLI.png) for Vamp CLI. [Watch the CLI blink](../../icons/Motion/Maple-VampiricCLI-Motion.gif). Look for the same V cut into [Vampiric Cloud](../../icons/PNG/Maple-VampiricCloud.png) for hosting and three database tiers inside the [Hemocortex drop](../../icons/PNG/Maple-Hemocortex.png) for storage. Use [Route](../../icons/PNG/Maple-VampiricRoute.png) beside a request and [Scaffold](../../icons/PNG/Maple-VampiricScaffold.png) beside generated files.
+[Page 127](https://maplepreneur.github.io/maplepreneur/?group=vampiric) shows all seven icons. Use the [star and wings](../../icons/PNG/Maple-Vampiric.png) for the Web framework and the [fanged terminal](../../icons/PNG/Maple-VampiricCLI.png) for Vamp CLI. [Watch the CLI blink](../../icons/Motion/Maple-VampiricCLI-Motion.gif). Look for the bat silhouette cut into [Vampiric Cloud](../../icons/PNG/Maple-VampiricCloud.png) for hosting and three database tiers inside the [Hemocortex drop](../../icons/PNG/Maple-Hemocortex.png) for storage. Use [Route](../../icons/PNG/Maple-VampiricRoute.png) beside a request and [Scaffold](../../icons/PNG/Maple-VampiricScaffold.png) beside generated files.
 
 ### Grok Bot articles
 

@@ -10,7 +10,7 @@ The three [support and planning icons](../../icons/gallery/desktop-apps.md#suppo
 
 The [Blood and Anomaly set](../../icons/gallery/code-and-ai.md#blood-and-anomaly) uses the standard loop. Export all six with `uv run tools/icon-motion/motion.py Blood BloodFile BloodCLI BloodTest Anomaly AnomalyLab --formats site --output ./blood-loops`.
 
-Rebuild the seven [Vampiric illustrations](../../icons/gallery/code-and-ai.md#vampiric) including the star glint on Vampiric Tech and the blinking Vamp CLI terminal using `uv run tools/icon-motion/motion.py Vampiric VampiricTech VampiricCLI VampiricCloud Hemocortex VampiricRoute VampiricScaffold --formats site --output ./vampiric-loops`.
+Rebuild the seven [Vampiric illustrations](../../icons/gallery/code-and-ai.md#vampiric) including the glint on the Vampiric Web star, the lights on the Vampiric Tech badge and the blinking Vamp CLI terminal using `uv run tools/icon-motion/motion.py Vampiric VampiricTech VampiricCLI VampiricCloud Hemocortex VampiricRoute VampiricScaffold --formats site --output ./vampiric-loops`.
 
 ## Export a loop
 

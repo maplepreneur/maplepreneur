@@ -30,7 +30,7 @@ Vampiric Tech is the developer tools division of Voxel North. I’m building a w
 
 | | Project | What it does |
 |:---:|:---|:---|
-| <img src="icons/PNG/Maple-Vampiric.png" width="40" alt=""> | [**Vampiric Web**](https://github.com/VampiricHQ/web) | An open-source web framework for building Blood apps with coding agents. |
+| <img src="icons/Motion/Maple-Vampiric-Motion.gif" width="40" alt=""> | [**Vampiric Web**](https://github.com/VampiricHQ/web) | An open-source web framework for building Blood apps with coding agents. |
 | <img src="icons/PNG/Maple-VampiricCLI.png" width="40" alt=""> | [**Vamp CLI**](https://github.com/VampiricHQ/cli) | A standalone toolkit for Blood and Vampiric. Create, test and package Web apps today. Blood version management is planned. |
 | <img src="icons/PNG/Maple-VampiricCloud.png" width="40" alt=""> | [**Vampiric Cloud**](https://vampiric.cloud/) | Managed AWS hosting for Blood apps, with automatic setup for Vampiric Web. **Coming soon.** |
 | <img src="icons/PNG/Maple-Hemocortex.png" width="40" alt=""> | [**Hemocortex**](https://github.com/VampiricHQ/hemocortex) | An experimental relational database written in Blood. Run it inside your app or as a standalone server. |

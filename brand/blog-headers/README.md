@@ -56,9 +56,9 @@ The [Blood article](https://publish.obsidian.md/maplepreneur/blog/what-can-blood
 
 ## Rebuild
 
-Run `node Source/render.mjs vampiric` for the Vampiric Tech observatory. Use `vampiric-cli` for the terminal, `vampiric-cloud` for the floating castle and `hemocortex` for the moonlit archive.
+Run `node Source/render.mjs vampiric` for the observatory with the round Vampiric Tech badge. Use `vampiric-cli` for the terminal, `vampiric-cloud` for the floating castle and `hemocortex` for the moonlit archive.
 
-Run `node Source/render.mjs vampiric-web` for the original clock tower. Pink signals travel from two browser windows to the same bat emblem, a reminder that the list and detail pages share one visibility rule.
+Run `node Source/render.mjs vampiric-web` for the original clock tower. Pink signals travel from two browser windows to the star above the wings of Vampiric Web, a reminder that the list and detail pages share one visibility rule.
 
 Run `node Source/render.mjs blood` for the evening desk above Toronto. The two green checks match the starter test and the publishing test in the article. Run `node render.mjs` in `Posts/Blood/Source` to reproduce the article art.
 
