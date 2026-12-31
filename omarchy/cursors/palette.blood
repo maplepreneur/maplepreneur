@@ -1,0 +1,74 @@
+namespace maple_cursor
+
+priv fn argb(variant: str, key: u8) -> u32 fails { std.sys.IoError } {
+    let noir = variant == "noir"
+    let dusk = variant == "dusk"
+    match key {
+        '.' => 0,
+        '#' => if dusk { 0xff1b1524 } else { 0xfffcfcfa },
+        'C' => 0xfffff7d9, 'W' => 0xfffcfcfa, 'S' => 0xff682650, 's' => 0xffdc436d,
+        'r' => 0xffff6188, 'p' => 0xffffaf94, 'h' => 0xffff9c84, 'y' => 0xffffd866,
+        'o' => 0xfffc9867, 'b' => 0xffb86146, 'a' => 0xffc7ffef, 'l' => 0xff78dce8,
+        't' => 0xff34a4b8, 'd' => 0xff246078, 'g' => 0xffa9dc76, 'G' => 0xff438568,
+        'v' => 0xffab9df2, 'V' => 0xff6f5aa1, 'q' => 0xff403545, 'f' => 0xfff3c193,
+        'u' => if dusk { 0xffc1c0c0 } else if noir { 0xff46434f } else { 0xff49464e },
+        'm' => if dusk { 0xff85768d } else if noir { 0xff726d7e } else { 0xff65616a },
+        'j' => if noir { 0xff19181f } else { 0xff131217 },
+        'i' => if noir { 0xff53505f } else { 0xff29272e },
+        'w' => if noir { 0xff393644 } else { 0xff35333a },
+        'k' | 'B' => 0xff000000, 'c' => 0xff807c85, 'H' => 0xffd5ccd7,
+        'P' => 0xff847f90, 'M' => 0xff45404b, 'F' => 0xff32303a, 'D' => 0xff0b0b10,
+        'L' => 0xff51505f, 'X' => 0xff1a1923, 'Z' => 0xff757481,
+        _ => fail std.sys.io(.Invalid, "Unknown cursor colour"),
+    }
+}
+
+priv fn title(variant: str) -> str {
+    match variant { "dusk" => "Maplepreneur Dusk", "voxel" => "Voxel North", _ => "Maplepreneur Noir" }
+}
+
+priv fn stem(variant: str) -> str {
+    if variant == "dusk" { "Maple-Dusk" } else { title(variant).replace(" ", "-") }
+}
+
+priv fn logo(out: str, variant: str) needs { std.sys.Fs, Zlib } fails { std.sys.IoError } {
+    let path = "$out/$variant/${stem(variant)}-Pointer"
+    std.sys.Fs.make_dir_all("$out/$variant")?
+    let g = pointer(variant, 32)
+    let order = Vec.new<u8>()
+    let groups = Vec.filled<str>(256, "")
+    for y in 0..32 {
+        let x = 0u64
+        while x < 32 {
+            let key = g.sample(x, y, 32)
+            let start = x
+            x += 1
+            while x < 32 && g.sample(x, y, 32) == key { x += 1 }
+            if key == '.' { continue }
+            let n = x - start
+            let index = key.to_u64()
+            if groups[index].is_empty() { order.push(key) }
+            groups[index].push("M$start ${y}h${n}v1h-${n}z")
+        }
+    }
+    let svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"512\" height=\"512\" shape-rendering=\"crispEdges\">\n<title>${title(variant)} Pointer</title>\n"
+    for key in order {
+        let hex = std.text.fmt_hex_u64_upper((argb(variant, key)? & 0xffffff).to_u64(), 6)
+        svg.push("<path fill=\"#$hex\" d=\"${groups[key.to_u64()]}\"/>\n")
+    }
+    svg.push("</svg>\n")
+    std.sys.write_text("$path.svg", svg)?
+    let sizes: [u64; 7] = [24, 32, 48, 64, 128, 256, 512]
+    for size in sizes {
+        let grid = pointer(variant, if size % 32 == 0 && size % 24 != 0 { 32 } else { 24 })
+        let rows = std.bytes.Bytes.with_capacity(size * (4 * size + 1))
+        for y in 0..size {
+            rows.push_byte(0)
+            for x in 0..size {
+                let colour = argb(variant, grid.sample(x, y, size))?
+                rows.push_u32_be((colour << 8) | (colour >> 24))
+            }
+        }
+        std.sys.Fs.write_atomic("$path-$size.png", png(size.to_u32(), rows)?)?
+    }
+}

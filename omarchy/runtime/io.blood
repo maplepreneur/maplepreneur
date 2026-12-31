@@ -1,0 +1,96 @@
+namespace maple
+
+priv fn invalid(message: str) -> std.sys.IoError { std.sys.io(.Invalid, message) }
+
+priv fn run(argv: Vec<str>) -> str needs { std.sys.Process } fails { std.sys.IoError } {
+    let command = std.sys.command(argv[0])
+    for i in 1..argv.len() { command.args.push(argv[i].clone()) }
+    let answer = try { std.sys.Process.run(command)? } catch {
+        std.sys.Nonzero { output } => fail invalid("${argv[0]} failed: ${output.stderr.trim()}"),
+        _ => ?
+    }
+    answer.stdout.trim()
+}
+
+priv fn read(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    try { std.sys.Fs.read_text(path)? } catch {
+        std.Malformed { .. } => fail invalid("Expected UTF-8 in $path"),
+        _ => ?
+    }
+}
+
+priv fn decode<T: std.Json>(text: str, path: str) -> T fails { std.sys.IoError } {
+    try { std.json.decode<T>(text)? } catch {
+        std.json.Bad { .. } => fail invalid("Invalid JSON in $path")
+    }
+}
+
+priv fn load<T: std.Json>(path: str) -> T needs { std.sys.Fs } fails { std.sys.IoError } {
+    decode<T>(read(path)?, path)?
+}
+
+priv fn kind(path: str) -> Option<std.sys.FileKind> needs { std.sys.Fs } fails { std.sys.IoError } {
+    try { .Some(std.sys.Fs.lstat(path)?.kind) } catch {
+        std.sys.IoError { kind: .NotFound, .. } => .None,
+        _ => ?
+    }
+}
+
+priv fn save(path: str, text: str, before: Option<str>) needs { std.sys.Fs } fails { std.sys.IoError } {
+    if kind(path)? is .Some(.Symlink) { fail invalid("Refusing to replace a symbolic link at $path") }
+    if before is .Some(original) {
+        if text == original { return }
+        if read(path)? != original { fail invalid("File changed during update: $path") }
+    }
+    std.sys.write_text(path, text)?
+}
+
+priv fn parent(path: str) -> str fails { std.sys.IoError } {
+    std.path.parent(path) ?? fail invalid("Missing parent of $path")
+}
+
+priv fn copy(src: str, dst: str) needs { std.sys.Fs } fails { std.sys.IoError } {
+    std.sys.Fs.make_dir_all(parent(dst)?)?
+    let _ = std.sys.Fs.copy_file_with(src, dst, .{})?
+}
+
+priv fn field(v: std.json.Value, k: str) -> std.json.Value { v.get(k) ?? .Null }
+
+priv fn object(v: std.json.Value) -> Map<str, std.json.Value> {
+    let r = Map.new<str, std.json.Value>()
+    if v is .Object { keys, values } {
+        for i in 0..keys.len() { r.insert(keys.get(i).clone(), values.get(i).clone()) }
+    }
+    r
+}
+
+priv fn as_json<T: std.Json>(input: T) -> std.json.Value fails { std.sys.IoError } {
+    decode<std.json.Value>(std.json.encode(input), "internal document")?
+}
+
+priv fn say(message: str) needs { std.sys.Stdio } fails { std.sys.IoError } {
+    std.sys.Stdio.write_out("$message\n")?
+}
+
+priv fn setting(name: str, fallback: str) -> str needs { std.sys.Env } {
+    let value = std.sys.Env.var(name) ?? ""
+    if value.is_empty() { fallback.clone() } else { value }
+}
+
+priv fn digest(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    std.enc.hex_str(std.crypto.sha256(std.sys.Fs.read(path)?))
+}
+
+priv fn unlink(path: str) needs { std.sys.Fs } fails { std.sys.IoError } {
+    if std.sys.Fs.exists(path)? { std.sys.Fs.remove(path)? }
+}
+
+priv fn optional(argv: Vec<str>) needs { std.sys.Process, std.sys.Env, std.sys.Fs, std.sys.Stdio } {
+    if std.sys.which(argv[0], .AllowScripts).is_none() { return }
+    let _ = run(argv) catch {
+        std.sys.IoError { path, .. } => {
+            std.sys.Stdio.eprintln("Optional command failed: $path")
+            return
+        }
+    }
+}

@@ -1,0 +1,94 @@
+namespace maple_cursor
+
+priv const HOOK: str = "21-maplepreneur-cursor"
+priv const LOGIN: str = "60-maplepreneur-cursor.sh"
+
+// Recognize only unmodified copies from the Dusk-only release and the first
+// multi-pack installer. Native upgrades record their actual binary digest.
+priv const OLD_HOOK: str = "2c99615a77928c9f0617c4784cba479fd6fad1051c59734fe32e52629ad88fe0"
+priv const OLD_LOGIN: str = "22d30da400dcb2bbcd1557b3d057f0d4d974fbc2fae32417198b5995d649f6f9"
+priv const OLD_COMMAND: str = "ed4eacc7fa4903ff3c7bde2312a82536319aab37bbd8339540d5329a7036212f"
+
+priv fn conflict(path: str) -> std.sys.IoError {
+    std.sys.io(.Exists, "Existing or edited file. Kept $path")
+}
+
+priv fn digest(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    if std.sys.Fs.stat(path)?.kind != .File { fail conflict(path) }
+    std.enc.hex_str(std.crypto.sha256(std.sys.Fs.read(path)?))
+}
+
+priv fn upgrade(path: str, source: str, old: str, installed: Option<str> = .None) -> bool
+    needs { std.sys.Fs } fails { std.sys.IoError } {
+    let expected = digest(source)?
+    if !std.sys.Fs.exists(path)? { return false }
+    let actual = digest(path)?
+    if actual == expected { return false }
+    if actual == old { return true }
+    if installed != .Some(actual) { fail conflict(path) }
+    false
+}
+
+priv fn install(home: str, request: str, check: bool)
+    needs { std.sys.Fs, std.sys.Process, std.sys.Env, std.sys.Stdio } fails { std.sys.IoError, std.Malformed } {
+    let icons = "$home/.local/share/icons"
+    let state = "$home/.local/state/omarchy"
+    let prefs = "$state/maplepreneur-cursor"
+    let command = "$home/.local/bin/maple-cursor"
+    let hook = "$home/.config/omarchy/hooks/theme-set.d/$HOOK"
+    let login = "$home/.config/uwsm/env.d/$LOGIN"
+    let source = std.sys.Process.self_path()?
+    let ledger = "$prefs/installed-command.sha256"
+    let installed = if std.sys.Fs.exists(ledger)? {
+        if std.sys.Fs.stat(ledger)?.kind != .File { fail conflict(ledger) }
+        read(ledger)?.trim()
+    } else { "" }
+    let old_command = upgrade(command, source, OLD_COMMAND, .Some(installed))?
+    let old_hook = upgrade(hook, HOOK, OLD_HOOK)?
+    let old_login = upgrade(login, LOGIN, OLD_LOGIN)?
+    let rows = shapes()?
+    for tool in ["omarchy", "gsettings", "systemctl"] {
+        if std.sys.which(tool, .AllowScripts).is_none() { fail std.sys.io(.NotFound, "Missing $tool in this session") }
+    }
+    for dir in [icons.clone(), "$home/.icons", "$home/.local/bin", "$home/.config/uwsm/env.d",
+                "$home/.config/omarchy/hooks/theme-set.d", prefs.clone()] {
+        if std.sys.Fs.exists(dir)? && std.sys.Fs.stat(std.sys.Fs.resolve(dir)?)?.kind != .Dir { fail conflict(dir) }
+    }
+    let packs = Vec.new<Pack>()
+    for variant in VARIANTS {
+        let theme = theme_name(variant)
+        let target = "$icons/$theme"
+        let legacy = "$home/.icons/$theme"
+        let pack = published(variant, rows)?
+        if std.sys.Fs.exists(target)? && !matches_pack(pack, target)? { fail conflict(target) }
+        if std.sys.Fs.exists(legacy)? && !points_to(legacy, target)? { fail conflict(legacy) }
+        packs.push(move pack)
+    }
+    if check { std.sys.Stdio.write_out("Cursor installation checks passed.\n")?; return }
+    for dir in ["$home/.icons", "$home/.local/bin", "$home/.config/uwsm/env.d", prefs.clone()] {
+        std.sys.Fs.make_dir_all(dir)?
+    }
+    if old_command || old_hook || old_login {
+        let seed = std.sys.Fs.temp_seed("maple-cursor-upgrade")
+        let backup = "$state/backups/maple-cursor-upgrade-${seed.0}-${seed.1}"
+        std.sys.Fs.make_dir_all("$state/backups")?
+        std.sys.Fs.create_dir_mode(backup, 0o700)?
+        if old_command { let _ = std.sys.Fs.copy_file(command, "$backup/maple-cursor")? }
+        if old_hook { let _ = std.sys.Fs.copy_file(hook, "$backup/$HOOK")? }
+        if old_login { let _ = std.sys.Fs.copy_file(login, "$backup/$LOGIN")? }
+        std.sys.Stdio.write_out("Backed up the previous cursor integration in $backup\n")?
+    }
+    for i in 0..VARIANTS.len() {
+        let theme = theme_name(VARIANTS[i])
+        let target = "$icons/$theme"
+        let legacy = "$home/.icons/$theme"
+        if !std.sys.Fs.exists(target)? { stage_pack(packs[i], icons, theme)? }
+        if !std.sys.Fs.exists(legacy)? { std.sys.Fs.symlink(target, legacy)? }
+    }
+    if source != command { let _ = std.sys.Fs.copy_file(source, command)? }
+    std.sys.write_text(ledger, "${digest(command)?}\n")?
+    let _ = std.sys.Fs.copy_file(LOGIN, login)?
+    let _ = run("omarchy", ["hook", "install", "theme-set", std.sys.Fs.resolve(HOOK)?])?
+    let mode = if !request.is_empty() { request.clone() } else if std.sys.Fs.exists("$prefs/theme")? { "sync" } else { "dusk" }
+    select(home, mode, true)?
+}

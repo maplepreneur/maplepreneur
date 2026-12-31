@@ -1,0 +1,123 @@
+namespace displayctl
+
+priv const KEYS: [str; 5] = ["output", "mode", "position", "scale", "transform"]
+
+priv fn scale_string(value: f64) -> str {
+    let digits = std.text.fmt_f64_fixed_ties_even(value, 6)
+    let end = digits.len()
+    while end > 0 && digits.byte(end - 1) == '0' { end -= 1 }
+    if end > 0 && digits.byte(end - 1) == '.' { end -= 1 }
+    digits[0..end].clone()
+}
+
+// Split only at top-level commas. Unknown fields can contain quoted commas
+// or nested Lua tables. Refuse incomplete expressions rather than losing them.
+priv fn split_fields(body: str) -> Vec<str> fails { std.sys.IoError } {
+    let fields = Vec.new<str>()
+    let depth = 0u64
+    let quote = 0u8
+    let escape = false
+    let start = 0u64
+    for i in 0..body.len() {
+        let c = body.byte(i)
+        if quote != 0 {
+            if escape { escape = false }
+            else if c == '\\' { escape = true }
+            else if c == quote { quote = 0 }
+        } else if c == '"' || c == '\'' { quote = c }
+        else if c == '(' || c == '{' || c == '[' { depth += 1 }
+        else if c == ')' || c == '}' || c == ']' {
+            if depth == 0 { fail invalid("Unbalanced monitor rule") }
+            depth -= 1
+        } else if c == ',' && depth == 0 {
+            fields.push(body[start..i].trim())
+            start = i + 1
+        }
+    }
+    if quote != 0 || depth != 0 { fail invalid("Unterminated monitor rule") }
+    if !body[start..].trim().is_empty() { fields.push(body[start..].trim()) }
+    fields
+}
+
+priv fn render(m: Monitor, old: str) -> str fails { std.sys.IoError } {
+    let rate = std.text.fmt_f64_fixed_ties_even(m.refreshRate, 2)
+    let values: Vec<str> = ["\"${m.name}\"", "\"${m.width}x${m.height}@$rate\"",
+                           "\"${m.x}x${m.y}\"", scale_string(m.scale), "${m.transform}"]
+    let fields = Vec.new<str>()
+    let used = Set.new<str>()
+    let suffix = ""
+    let prefix = "hl.monitor({"
+    if !old.is_empty() {
+        let end = old.rfind("})") ?? 0
+        if !old.starts_with(prefix) || end < prefix.len() { fail invalid("Cannot edit the rule for ${m.name} in monitors.lua") }
+        let comment = old[end+2..].trim()
+        if comment.starts_with("--") { suffix = "  $comment" }
+        else if !comment.is_empty() { fail invalid("Unexpected text after monitor rule") }
+        for field in split_fields(old[prefix.len()..end])? {
+            let eq = field.find("=") ?? 0
+            let key = field[0..eq].trim()
+            if key.is_empty() || !used.insert(key.clone()) { fail invalid("Ambiguous monitor rule") }
+            let updated = field.clone()
+            for i in 0..KEYS.len() {
+                if key == KEYS[i] { updated = "$key = ${values[i]}" }
+            }
+            fields.push(move updated)
+        }
+        if !used.contains("output") { fail invalid("Missing monitor output") }
+    }
+    for i in 0..KEYS.len() {
+        if !used.contains(KEYS[i]) { fields.push("${KEYS[i]} = ${values[i]}") }
+    }
+    "$prefix ${std.text.join(fields, ", ")} })$suffix"
+}
+
+priv fn update_rules(text: str, targets: Vec<Monitor>, previous: Vec<Monitor>) -> str fails { std.sys.IoError } {
+    let lines = text.split("\n")
+    let scale_changed = false
+    let lowest = 4.0
+    for target in targets {
+        validate_shape(target)?
+        if lookup(previous, target.name) is .Some(m) && (target.scale - m.scale).abs() >= 0.001 { scale_changed = true }
+        if target.scale < lowest { lowest = target.scale }
+        let index = lines.len()
+        let insert = lines.len()
+        for i in 0..lines.len() {
+            let line = lines[i]
+            if line.trim_start().starts_with("--") { continue }
+            if line.starts_with("hl.monitor(") { insert = i + 1 }
+            let compact = line.replace(" ", "").replace("\t", "")
+            if compact.contains("output=\"${target.name}\"") { index = i }
+        }
+        if index < lines.len() {
+            let updated = render(target, lines[index])?
+            lines[index] = move updated
+        } else {
+            let fresh = render(target, "")?
+            lines.insert(insert, move fresh) catch { _ => fail invalid("Cannot insert monitor rule") }
+        }
+    }
+    if scale_changed {
+        let scale = (lowest + 0.5).floor().to_i64()
+        if scale < 1 { scale = 1 }
+        for i in 0..lines.len() {
+            if lines[i].starts_with("local omarchy_gdk_scale = ") { lines[i] = "local omarchy_gdk_scale = $scale" }
+        }
+    }
+    std.text.join(lines, "\n")
+}
+
+// Follow the existing link and atomically replace just its target. Blood's
+// durable text writer keeps the target's permission bits.
+priv fn persist(targets: Vec<Monitor>, previous: Vec<Monitor>)
+    needs { std.sys.Fs, std.sys.Env } fails { std.sys.IoError } {
+    let home = std.sys.Env.var("HOME") ?? fail invalid("Missing HOME")
+    let file = std.sys.Env.var("DISPLAYCTL_MONITORS_LUA") ?? "$home/.config/hypr/monitors.lua"
+    let path = std.sys.Fs.resolve(file)?
+    let text = read(path)?
+    let updated = update_rules(text, targets, previous)?
+    if updated != text { std.sys.write_text(path, updated)? }
+}
+
+fn read(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    std.sys.Fs.read_text(path) catch { std.Malformed { .. } => fail invalid("Expected text in $path"), _ => ? }
+}

@@ -1,0 +1,150 @@
+namespace maple_art
+
+// Blood supplies and reads packed pixels. libpng handles filtering, compression
+// and colour conversion. Match the historical PNG byte stream on Omarchy.
+pub extern service Png {
+    fn read_header(mut img: Image, data: [u8]) -> i32 = "png_image_begin_read_from_memory"
+    fn read_data(mut img: Image, bg: u64, @ptr mut pixels: [u8], stride: i32, map: u64) -> i32 = "png_image_finish_read"
+    fn release(mut img: Image) = "png_image_free"
+    fn open(mut bytes: [u8], mode: std.ffi.CStr) -> u64 = "fmemopen"
+    fn position(stream: u64) -> i64 = "ftell"
+    fn close(stream: u64) -> i32 = "fclose"
+    fn version(ctx: u64) -> u64 = "png_get_libpng_ver"
+    fn writer(version: u64, error: u64, fail_fn: u64, warn_fn: u64) -> u64 = "png_create_write_struct"
+    fn info(ctx: u64) -> u64 = "png_create_info_struct"
+    fn destroy(mut ctx: u64, mut info: u64) = "png_destroy_write_struct"
+    fn output(ctx: u64, stream: u64) = "png_init_io"
+    fn header(ctx: u64, info: u64, w: u32, h: u32, depth: i32, colour: i32,
+              interlace: i32, compression: i32, filter: i32) = "png_set_IHDR"
+    fn level(ctx: u64, level: i32) = "png_set_compression_level"
+    fn memory(ctx: u64, level: i32) = "png_set_compression_mem_level"
+    fn strategy(ctx: u64, strategy: i32) = "png_set_compression_strategy"
+    fn filters(ctx: u64, method: i32, mask: i32) = "png_set_filter"
+    fn buffer(ctx: u64, size: u64) = "png_set_compression_buffer_size"
+    fn begin(ctx: u64, info: u64) = "png_write_info"
+    fn row(ctx: u64, @ptr data: [u8]) = "png_write_row"
+    fn finish(ctx: u64, info: u64) = "png_write_end"
+}
+
+priv fn invalid(message: str) -> std.sys.IoError { std.sys.io(.Invalid, message) }
+
+// Keep the memory stream alive only while the backing vector has a fixed size.
+priv fn write(stream: u64, pixels: [u8], width: u64, height: u64, scale: u64, channels: u64, optimize: bool)
+    needs { Png } fails { std.sys.IoError } {
+    let writer = Png.writer(Png.version(0), 0, 0, 0)
+    if writer == 0 { fail invalid("Could not allocate a PNG writer") }
+    let info = Png.info(writer)
+    defer Png.destroy(mut writer, mut info)
+    if info == 0 { fail invalid("Could not allocate a PNG header") }
+    Png.output(writer, stream)
+    let colour = if channels == 4 { 6i32 } else { 2i32 }
+    Png.header(writer, info, (width * scale).to_u32(), (height * scale).to_u32(), 8, colour, 0, 0, 0)
+    Png.memory(writer, 9)
+    Png.strategy(writer, 1)       // Z_FILTERED
+    if optimize { Png.level(writer, 9) }
+    let filters = if optimize { 0xf8i32 } else { 0xb8i32 }
+    Png.filters(writer, 0, filters)
+    Png.buffer(writer, 65536)
+    Png.begin(writer, info)
+    let row = Vec.filled<u8>(width * scale * channels, 0)
+    for y in 0..height {
+        for x in 0..width {
+            let offset = (y*width + x)*channels
+            for i in 0..scale {
+                let base = (x*scale + i)*channels
+                for k in 0..channels { row[base + k] = pixels[offset + k] }
+            }
+        }
+        if y > 0 {
+            let mask = if prefer_up(pixels, width*channels, y, channels, scale) { filters & 0xef } else { filters }
+            Png.filters(writer, 0, mask)
+        }
+        for _ in 0..scale { Png.row(writer, row) }
+    }
+    Png.finish(writer, 0)
+}
+
+// Accept packed RGB or RGBA. Dimensions describe the original drawing before
+// integer enlargement. Even uncompressible data fits in the bounded stream.
+pub fn encode(pixels: [u8], width: u64, height: u64, scale: u64, optimize: bool = false) -> Vec<u8>
+    needs { Png } fails { std.sys.IoError } {
+    if width == 0 || height == 0 || scale == 0 || scale > 4096 ||
+       width > 4096 / scale || height > 4096 / scale { fail invalid("Bad PNG dimensions") }
+    let channels = pixels.len() / (width * height)
+    if (channels != 3 && channels != 4) || channels * width * height != pixels.len() {
+        fail invalid("Expected packed RGB or RGBA pixels")
+    }
+    let raw = (width * scale * channels + 1) * height * scale
+    let bytes = Vec.filled<u8>(raw + raw / 8 + 65536, 0)
+    let stream = Png.open(mut bytes.view_of_mut(), c"wb")
+    if stream == 0 { fail invalid("Could not open the PNG buffer") }
+    let result = try write(stream, pixels, width, height, scale, channels, optimize)
+    let end = Png.position(stream)
+    let status = Png.close(stream)
+    result?
+    if status != 0 || end <= 0 || end.to_u64() >= bytes.len() { fail invalid("PNG write failed") }
+    bytes.truncate(end.to_u64())
+    // libpng shrinks the advertised window for tiny images. The original
+    // files advertise 32 KiB, which is also valid for a smaller stream.
+    // Only the first IDAT header and its CRC need to change.
+    let idat_end = 41 + std.bytes.load_u32_be(bytes, 33).to_u64()
+    if bytes[41] != 0x78 {
+        bytes[41] = 0x78
+        bytes[42] = if optimize { 0xda } else { 0x9c }
+        let crc = std.hash.crc32(bytes.view_of()[37..idat_end])
+        std.bytes.store_u32_be_slice(mut bytes.view_of_mut(), idat_end, crc)
+    }
+    bytes
+}
+
+// libpng's simplified png_image API. The decoder always requests 8-bit RGBA.
+@repr(C)
+struct Image {
+    opaque: u64 = 0,
+    version: u32 = 1,
+    width: u32 = 0,
+    height: u32 = 0,
+    format: u32 = 0,
+    flags: u32 = 0,
+    colormap_entries: u32 = 0,
+    warning_or_error: u32 = 0,
+    message: [u8; 64] = [0; 64],
+}
+
+priv fn keep(_data: [u8]) {}
+
+fn decode(path: str) -> (u64, u64, Vec<u8>) needs { std.sys.Fs, Png } fails { std.sys.IoError } {
+    let data = std.sys.Fs.read(path)?
+    defer keep(data)  // libpng retains a pointer until the read finishes.
+    let img = Image {}
+    defer Png.release(mut img)
+    if Png.read_header(mut img, data) == 0 { fail invalid("Invalid PNG at $path") }
+    let width = img.width.to_u64()
+    let height = img.height.to_u64()
+    if width == 0 || width > 4096 || height == 0 || height > 4096 {
+        fail invalid("Expected a PNG with both dimensions between 1 and 4096 at $path")
+    }
+    img.format = 3
+    let pixels = Vec.filled<u8>(width*height*4, 0)
+    if Png.read_data(mut img, 0, mut pixels.view_of_mut(), 0, 0) == 0 {
+        fail invalid("Could not decode $path")
+    }
+    (width, height, pixels)
+}
+
+// When Sub and Up have the same cost, the original encoder prefers Up.
+// Removing Sub from a tie leaves libpng free to choose any better filter.
+priv fn cost(a: u8, b: u8) -> i32 {
+    let diff = if a < b { b.to_i32()-a.to_i32() } else { a.to_i32()-b.to_i32() }
+    std.num.min(diff, 256-diff)
+}
+
+priv fn prefer_up(pixels: [u8], stride: u64, y: u64, channels: u64, scale: u64) -> bool {
+    let difference = 0i32
+    for x in 0..stride {
+        let i = y*stride+x
+        let left = if x < channels { 0u8 } else { pixels[i-channels] }
+        difference += cost(pixels[i], left) - scale.to_i32()*cost(pixels[i], pixels[i-stride])
+    }
+    difference == 0
+}

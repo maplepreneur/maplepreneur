@@ -1,0 +1,70 @@
+namespace maple_stills
+
+priv fn run(args: Vec<str>, input: str = "") needs { std.sys.Process } fails { std.sys.IoError } {
+    let cmd = std.sys.argv_command(args)
+    let out = if input.is_empty() { std.sys.Process.run_status(cmd)? } else {
+        let child = std.sys.spawn_stdin(cmd)?
+        child.write_all(input) catch {
+            e => {
+                std.sys.PipeChild.abort(move child)
+                fail e
+            }
+        }
+        std.sys.PipeChild.close(move child)?
+    }
+    if out.status != .Code(0) { fail std.sys.io(.Invalid, "${args[0]} failed. ${out.stderr}") }
+}
+
+priv fn read_svg(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    std.sys.Fs.read_text(path) catch {
+        std.Malformed { .. } => fail std.sys.io(.Invalid, "Expected UTF-8 at $path"),
+        _ => ?,
+    }
+}
+
+priv fn render(s: Style, source: str, dest: str, web: str)
+    needs { std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    let name = s.name
+    let prefix = "$dest/$name/Maple-$name"
+    let (leaf, profile) = mark(s, source)?
+    std.sys.Fs.make_dir_all("$dest/$name")?
+    std.sys.Fs.make_dir_all(web)?
+    std.sys.Fs.write_atomic("$prefix-Leaf.svg", leaf)?
+    run(["rsvg-convert", "-w", "1024", "-h", "1024", "-o", "$prefix-Leaf.png", "$prefix-Leaf.svg"])?
+    run(["rsvg-convert", "-w", "1200", "-h", "1200", "-o", "$prefix-Profile.png"], profile)?
+    for suffix in ["Profile.png", "Leaf.png", "Leaf.svg"] {
+        let _ = std.sys.Fs.copy_file("$prefix-$suffix", "$web/Maple-$name-$suffix")?
+    }
+    // A folder with only the vector source can still rebuild all five marks.
+    if !std.sys.Fs.exists("$name.png")? { return }
+    let desktop = "$prefix-Desktop.png"
+    run(["magick", "$name.png", "-alpha", "off", "-filter", "Mitchell", "-resize", "3840x2160!",
+         "-unsharp", "0x0.7+0.65+0.01", "-strip", "-depth", "8", "PNG24:$desktop"])?
+    run(["magick", desktop.clone(), "-crop", "1215x2160+2130+0", "+repage", "-resize", "2160x3840!", "-strip", "$prefix-Portrait.png"])?
+    run(["magick", desktop.clone(), "-crop", "3840x1280+0+610", "+repage", "-resize", "1500x500!", "-strip", "$prefix-Header.png"])?
+    run(["magick", desktop.clone(), "-resize", "1600x900", "-quality", "91", "$web/Maple-$name-Lake.webp"])?
+}
+
+priv fn all() -> Vec<str> { ["Christmas", "Winter", "Spring", "Summer", "Autumn"] }
+
+pub fn main() -> u8 {
+    provide { std.sys.Host } {
+        try {
+            let names = std.os.args()
+            if names.is_empty() { names = all() }
+            let styles = Vec.new<Style>()
+            for name in names { styles.push(style(name)?) }
+            let source = read_svg("Maple-Leaf.svg")?
+            for s in styles {
+                render(s, source, "kit", "vault")?
+                std.sys.Stdio.write_out("${s.name}\n")?
+            }
+            0
+        } catch {
+            std.sys.IoError { kind, path } => {
+                std.sys.Stdio.eprintln("Maplepreneur stills ($kind) $path")
+                1
+            }
+        }
+    }
+}

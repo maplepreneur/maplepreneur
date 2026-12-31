@@ -1,0 +1,6 @@
+Package {
+    name: "maple"
+    version: "1.0.0"
+    toolchain: "0.0.28"
+    entry: "maple.main"
+}

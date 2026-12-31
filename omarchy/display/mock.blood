@@ -1,0 +1,32 @@
+namespace displayctl.mock
+
+// Built only by the integration test and installed under three command names
+// in its private PATH. Never connect to the running compositor.
+pub fn main() fails { std.sys.IoError } {
+    provide { std.sys.Host } {
+        let home = std.sys.Env.var("MOCK_DISPLAY_HOME") ?? fail displayctl.invalid("No test home")
+        if std.sys.Env.var("HOME") != .Some(home.clone()) { fail displayctl.invalid("Wrong test home") }
+        let argv = std.os.argv0_bytes() ?? fail displayctl.invalid("Missing command name")
+        let name = std.path.file_name(argv.to_str() ?? "") ?? ""
+        let args = std.os.args()
+        let op = args.get(0) ?? ""
+        match (name, op) {
+            ("hyprctl", "monitors") if args.len() == 3 && args[1] == "all" && args[2] == "-j" =>
+                std.sys.Stdio.write_out(displayctl.read("$home/live")?)?,
+            ("hyprctl", "eval") => {
+                if std.sys.Fs.exists("$home/reject")? { std.sys.Stdio.write_out("bad rule\n")?; return }
+                let mode = if args[1].contains("1920x1080@120.00") { "fast" } else { "initial" }
+                std.sys.write_text("$home/eval", args[1])?
+                std.sys.write_text("$home/live", displayctl.read("$home/$mode")?)?
+                std.sys.Stdio.write_out("ok\n")?
+            },
+            ("omarchy-brightness-display", "--monitor") if args[1] == "DP-1" => std.sys.Stdio.write_out("75 100\n")?,
+            ("omarchy-notification-send", _) => {
+                let fd = std.sys.Fs.open("$home/notice", .WriteOnlyNoFollow)?
+                defer std.sys.Fs.close_quiet(move fd)
+                std.sys.Fs.write_all(fd, op)?
+            },
+            _ => fail displayctl.invalid("Unexpected test request"),
+        }
+    }
+}

@@ -1,0 +1,172 @@
+namespace maple
+
+priv fn write_ledger(p: Paths, info: Map<str, std.json.Value>) needs { std.sys.Fs } fails { std.sys.IoError } {
+    save(p.ledger, "${std.json.encode_pretty(info)}\n", .None)?
+}
+
+priv fn font_files() -> Vec<str> {
+    ["fontconfig/fonts.conf", "alacritty/alacritty.toml", "kitty/kitty.conf", "ghostty/config", "foot/foot.ini"]
+}
+
+priv fn font_state(root: str) -> std.json.Value needs { std.sys.Fs } fails { std.sys.IoError } {
+    let state = Map.new<str, std.json.Value>()
+    for name in font_files() {
+        let path = "$root/$name"
+        safe_path(path)?
+        match kind(path)? {
+            .Some(.File) => state.insert(name.clone(), .Str(digest(path)?)),
+            .None => state.insert(name.clone(), .Null),
+            _ => fail invalid("Cannot safely change the font at $path")
+        }
+    }
+    as_json(state)?
+}
+
+priv fn set_font(p: Paths, mut info: Map<str, std.json.Value>)
+    needs { std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    if info.contains("prior_font") { return }
+    let folder = backup_dir(p, "fonts")?
+    let original = font_state("${p.home}/.config")?
+    for (name, hash) in object(original).entries() {
+        if hash.is_str() { copy("${p.home}/.config/$name", "$folder/$name")? }
+    }
+    info.insert("original_fonts", original)
+    info.insert("prior_font", .Str(run(["omarchy", "font", "current"])?))
+    info.insert("font_backup", .Str(folder))
+    let result = try run(["omarchy", "font", "set", "Dank Mono"])
+    info.insert("font_state", font_state("${p.home}/.config")?)
+    write_ledger(p, info)?
+    if result is .Err(err) { fail err }
+}
+
+priv fn restore_defaults(p: Paths, info: Map<str, std.json.Value>)
+    needs { std.sys.Fs, std.sys.Process, std.sys.Stdio } fails { std.sys.IoError } {
+    if active(p)? == "maplepreneur" {
+        let previous = (info.lookup("previous") ?? .Null).as_str() ?? ""
+        if previous.is_empty() || previous == "maplepreneur" {
+            fail invalid("Choose another theme first, then rerun --uninstall.")
+        }
+        let _ = run(["omarchy", "theme", "set", previous])?
+        if active(p)? == "maplepreneur" { fail invalid("Previous theme did not activate. Installed files are intact.") }
+    }
+    let restore = "${p.theme}/bin/restore-default-icons"
+    if kind(restore)? == .Some(.File) { let _ = run([restore])? }
+    let .Some(font) = (info.lookup("prior_font") ?? .Null).as_str() else { return }
+    let backup = (info.lookup("font_backup") ?? .Null).as_str() ?? ""
+    if !backup.starts_with("${p.records}/fonts-") { fail invalid("Invalid font backup directory") }
+    safe_path(backup)?
+    if !same(info.lookup("font_state") ?? .Null, font_state("${p.home}/.config")?) || run(["omarchy", "font", "current"])? != "Dank Mono" {
+        say("Font settings changed since installation. Leaving them alone. Originals in $backup")?
+        return
+    }
+    if kind(backup)? != .Some(.Dir) { fail invalid("Missing font backup at $backup. Font settings left intact.") }
+    let originals = font_state(backup)?
+    if info.lookup("original_fonts") is .Some(expected) {
+        if !same(originals, expected) { fail invalid("Font backup changed at $backup. Font settings left intact.") }
+    }
+    let _ = run(["omarchy", "font", "set", font.clone()])?
+    for name in font_files() {
+        let target = "${p.home}/.config/$name"
+        if std.sys.Fs.exists("$backup/$name")? { copy("$backup/$name", target)? }
+        else { unlink(target)? }
+    }
+}
+
+priv fn requirements(p: Paths, font: bool) -> str
+    needs { std.sys.Fs, std.sys.Process, std.sys.Env, std.sys.Stdio } fails { std.sys.IoError } {
+    if std.os.current_euid() == .Some(0) { fail invalid("Run from your normal Omarchy account without sudo.") }
+    if std.path.normalize(setting("XDG_CONFIG_HOME", "${p.home}/.config")) != "${p.home}/.config" {
+        fail invalid("This theme expects Omarchy's standard ~/.config path.")
+    }
+    for tool in ["omarchy", "gsettings", "dconf", "bash", "env"] {
+        if std.sys.which(tool, .AllowScripts).is_none() { fail invalid("Missing required program $tool") }
+    }
+    if std.sys.which("owe", .AllowScripts).is_none() { say("OWE is unavailable. The static wallpaper will still work.")? }
+    if font {
+        let _ = font_state("${p.home}/.config")?
+        let found = false
+        for line in run(["fc-list", "--format=%{family}\\n"])?.split("\n") {
+            for family in line.split(",") { if family == "Dank Mono" { found = true } }
+        }
+        if !found { fail invalid("Install your licensed Dank Mono desktop files first or omit --font.") }
+    }
+    safe_path(p.shell)?
+    safe_path(p.ledger)?
+    let config = if std.sys.Fs.exists(p.shell)? { p.shell.clone() } else { p.stock.clone() }
+    if !load<std.json.Value>(config)?.is_object() { fail invalid("Set up Omarchy's shell first.") }
+    config
+}
+
+priv fn install(p: Paths, args: Vec<str>)
+    needs { std.sys.Fs, std.sys.Process, std.sys.Env, std.sys.Stdio } fails { std.sys.IoError } {
+    let src = args[1].clone()
+    let mode = ""
+    let layout = false
+    let font = false
+    for i in 2..args.len() {
+        match args[i] {
+            "--layout" => layout = true,
+            "--font" => font = true,
+            "--check" | "--no-activate" | "--uninstall" => {
+                if !mode.is_empty() { fail invalid("Choose only one install mode.") }
+                mode = args[i].clone()
+            },
+            "--help" | "-h" => {
+                say("Usage: ./omarchy/install.sh [--check | --no-activate | --uninstall] [--layout] [--font]")?
+                return
+            },
+            _ => fail invalid("Unknown option ${args[i]}")
+        }
+    }
+    if font && (mode == "--no-activate" || mode == "--uninstall") { fail invalid("--font requires activation") }
+    let config = requirements(p, font)?
+    let exists = std.sys.Fs.exists(p.ledger)?
+    if mode == "--uninstall" && !exists { fail invalid("This installer has no recorded installation here.") }
+    let info = if exists { load<Map<str, std.json.Value>>(p.ledger)? } else { Map.new<str, std.json.Value>() }
+    if !exists { info.insert("previous", .Str(active(p)?)) }
+    let owned = if exists {
+        let known = info.lookup("files") ?? fail invalid("Missing file inventory")
+        decode<Map<str, str>>(std.json.encode(known), p.ledger)?
+    } else { Map.new<str, str>() }
+    let use_layout = owned.contains("${p.theme}/use-layout")
+    let files = plan(p, src, layout || use_layout)?
+    preflight(p, src, files, owned)?
+    if mode == "--uninstall" {
+        restore_defaults(p, info)?
+        for path in owned.keys_view() { unlink(path)?; prune(p, path)? }
+        unlink(p.ledger)?
+        optional(["omarchy-shell", "-q", "shell", "rescanPlugins"])
+        say("Removed Maplepreneur. Original settings are backed up under ${p.records}.")?
+        return
+    }
+    let _ = run(["omarchy", "plugin", "validate", "$src/theme/logo"])?
+    for name in plugins(src, false)? { let _ = run(["omarchy", "plugin", "validate", "$src/plugins/$name"])? }
+    for name in plugins(src, true)? { let _ = run(["omarchy", "plugin", "validate", "$src/theme/bar/modules/$name"])? }
+    say("Checked ${files.len()} files for ${p.theme}")?
+    if mode == "--check" { return }
+    if !exists {
+        std.sys.Fs.make_dir_all(parent(p.records)?)?
+        if kind(p.records)?.is_none() { std.sys.Fs.create_dir_mode(p.records, 0o700)? }
+        let backup = backup_dir(p, "before")?
+        copy(config, "$backup/shell.json")?
+        say("Original configuration saved in $backup")?
+    }
+    if !std.sys.Fs.exists(p.shell)? { copy(p.stock, p.shell)? }
+    publish(p, files, owned, mut info)?
+    if mode == "--no-activate" { say("Installed. To activate, run omarchy theme set maplepreneur")?; return }
+    optional(["omarchy-shell", "-q", "shell", "rescanPlugins"])
+    let switcher = "${p.theme}/bin/switch-icons"
+    if layout && !use_layout && active(p)? == "maplepreneur" { let _ = run([switcher.clone(), "restore"])? }
+    // Omarchy can reset GTK and Qt before it dispatches theme-set hooks.
+    let _ = run([switcher.clone(), "snapshot"])?
+    let _ = run(["omarchy", "theme", "set", "maplepreneur"])?
+    if active(p)? != "maplepreneur" { fail invalid("Theme installed but Omarchy did not activate it.") }
+    let _ = run([switcher, "sync"])?
+    let landscape = "${p.current}/theme/backgrounds/1-lakeside-4k.png"
+    if std.sys.Fs.resolve("${p.current}/background")? != std.sys.Fs.resolve(landscape)? {
+        let _ = run(["omarchy", "theme", "bg", "set", landscape])?
+    }
+    optional(["owe", "refresh"])
+    if font { set_font(p, mut info)? }
+    say("Maplepreneur is active. Use owe render-status to check playback.")?
+}

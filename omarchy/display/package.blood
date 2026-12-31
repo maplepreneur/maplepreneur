@@ -1,0 +1,5 @@
+Package {
+    name: "displayctl"
+    toolchain: "0.0.28"
+    entry: "displayctl.main"
+}

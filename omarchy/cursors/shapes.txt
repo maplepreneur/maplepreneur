@@ -1,0 +1,37 @@
+# Shape, hotspot x and y on a 24 px grid, then alternative names
+left_ptr 2 2 arrow bd_arrow default draft_large draft_small left_arrow top_left_arrow
+right_ptr 21 2 right_arrow top_right_arrow
+center_ptr 12 2 up_arrow
+pointer 9 2 9d800788f1b08800ae810202380a0822 e29285e634086352946a0e7090d73106 hand hand2 link pointing-hand pointing_hand
+grab 12 12 9141b49c8149039304290b508d208c40 hand1 open_hand openhand
+grabbing 12 12 05e88622050804100c20044008402080 208530c400c041818281048008011002 closed_hand closedhand dnd-none dnd_none
+text 12 12 beam ibeam xterm
+vertical-text 12 12 vertical_text
+wait 12 12 0426c94ea35c87780ff01dc239897213 busy clock watch
+progress 2 2 08e8e1c95fe2fc01f976f1e063a24ccd 3ecb610c1bf2410f44200f48c40d3599 half-busy half_busy left_ptr_watch
+not-allowed 12 12 03b6e0fcb3499374a867c041f52298f0 circle crossed_circle forbidden not_allowed pirate
+no-drop 2 2 dnd-no-drop dnd-nodrop dnd_no_drop dnd_nodrop no_drop
+context-menu 2 2 context_menu
+help 2 2 5c6cd98b3f3ebcb1f9c7f1c204630408 d9ce0ab605698f320427677b458ad60b dnd-ask dnd_ask left_ptr_help question_arrow whats_this
+copy 2 2 1081e37283d90000800003c07f3ef6bf 640fb0e74195791501fd1ed57b41487f copy_arrow dnd-copy dnd_copy
+alias 2 2 3085a0e285430894940527032f8b26df 6407b0e94181790501fd1e167b474872 dnd-link dnd_link link_arrow
+n-resize 12 4 n_resize sb_up_arrow top_side top_tee
+nw-resize 4 4 nw_resize size_ul top_left_corner ul_angle
+e-resize 20 12 e_resize right_side right_tee sb_right_arrow
+ne-resize 20 4 ne_resize size_ur top_right_corner ur_angle
+s-resize 12 20 bottom_side bottom_tee s_resize sb_down_arrow
+se-resize 20 20 bottom_right_corner lr_angle se_resize size_lr
+w-resize 4 12 left_side left_tee sb_left_arrow w_resize
+sw-resize 4 20 bottom_left_corner ll_angle size_ll sw_resize
+ns-resize 12 12 00008160000006810000408080010102 double_arrow ns_resize sb_v_double_arrow size_ver
+ew-resize 12 12 028006030e0e7ebffc7f7070c0600040 ew_resize h_double_arrow sb_h_double_arrow size_hor
+nwse-resize 12 12 bd_double_arrow c7088f0f3e6c8088236ef8e1e3e70000 nwse_resize size_fdiag
+nesw-resize 12 12 fcf1c3c7cd4491d801f1e1c78f100000 fd_double_arrow nesw_resize size_bdiag
+move 12 12 4498f0e0c1937ffe01fd06f973665830 9081237383d90e509aa00f00170e968f all-resize all-scroll all_resize all_scroll dnd-move dnd_move fleur scroll size-all size_all sizing
+row-resize 12 12 2870a09082c103050810ffdffffe0204 row_resize split_v vsplit
+col-resize 12 12 14fef782d02440884392942c11205230 col_resize hsplit split_h
+crosshair 12 12 cross cross_reverse crosshair-ring crosshair_ring diamond_cross plus target tcross
+cell 12 12
+zoom-in 9 9 3b4c2071a97144214280090150090000 zoom_in
+zoom-out 9 9 3b4c2071a97144214280090150090001 zoom_out
+X_cursor 12 12 x-cursor x_cursor

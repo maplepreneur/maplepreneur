@@ -1,0 +1,170 @@
+namespace maple_art
+
+priv fn draw(mut gallery: Gallery, name: str, rows: [str]) {
+    let g = Grid.new(.Extras)
+    g.stamp(0, 0, rows)
+    gallery.add(name, g, false)
+}
+
+priv fn alert(base: Grid, ok: bool) -> Grid {
+    let g = base.clone()
+    g.rect("k", 9, 8, 15, 15)
+    g.rect(if ok { "g" } else { "r" }, 10, 9, 14, 14)
+    if ok {
+        g.line("k", 10, 12, 11, 13)
+        g.line("k", 11, 13, 14, 10)
+    } else {
+        g.line("k", 12, 9, 12, 11)
+        g.rect("k", 12, 13)
+    }
+    g
+}
+
+// Round exact half steps to the even channel value.
+priv fn tint(value: u32, percent: u32, shift: u32) -> u32 {
+    let scaled = value*percent + shift*100
+    let whole = scaled/100
+    let fraction = scaled%100
+    if fraction > 50 || (fraction == 50 && whole%2 == 1) { whole+1 } else { whole }
+}
+
+priv fn disabled(base: Grid) -> Grid {
+    let g = base.clone()
+    for i in 0..256 {
+        let p = g.cells[i]
+        let red = p >> 24
+        let green = (p >> 16) & 255
+        let blue = (p >> 8) & 255
+        if p != 0 && blue > 100 && red < 220 {
+            g.cells[i] = tint(red, 38, 47) << 24 | tint(green, 37, 40) << 16 | tint(blue, 46, 53) << 8 | 255
+        }
+    }
+    g
+}
+
+priv fn variant(source: Gallery, name: str) -> Grid {
+    let g = source.lookup(name)
+    g.palette = .Extras
+    g
+}
+
+fn extras(source: Gallery) -> Gallery {
+    let gallery = Gallery.new()
+    draw(mut gallery, "tile", [
+        "................",
+        "..kkkkkkkkkkkk..",
+        ".kiiiiiikkssssk.",
+        ".kiyyyyokkscctk.",
+        ".kyyyyookkccttk.",
+        ".kyyyyookkttttk.",
+        ".kyyyyoikkddddk.",
+        ".kyyyyookkkkkkk.",
+        ".kyyyyookkkkkkk.",
+        ".kyyyyoikkaaaak.",
+        ".kyyyooikkauuuk.",
+        ".kyyooookkuuubk.",
+        ".kooooookkbbbwk.",
+        ".kvvvvvvkkbbbbk.",
+        "..kkkkkkkkkkkk..",
+        "................",
+    ])
+    draw(mut gallery, "floating", [
+        "................",
+        "....kkkkkkkkkk..",
+        "...ksssssssssck.",
+        "...kccccccccctk.",
+        "...kcttttttttdk.",
+        "...kcttttttttdk.",
+        ".kkkkkkkkkkttdk.",
+        "khhhhhhhhhhkddk.",
+        "khrrrrrrrrvkkk..",
+        "krrrrrrrrrvk....",
+        "krrrrrrrrrvk....",
+        "krrrrrrrrvvk....",
+        "kvvvvvvvvvjk....",
+        ".kkkkkkkkkk.....",
+        "................",
+        "................",
+    ])
+    draw(mut gallery, "scrolling", [
+        "................",
+        "......kkkk......",
+        "....kksiiikk....",
+        "...kscccccctk...",
+        "..ksccctttttdk..",
+        "..kccktitktddk..",
+        ".kcskititiktddk.",
+        ".kcktkiiiitktdk.",
+        ".kcktkiiiitktdk.",
+        ".ktckititiktddk.",
+        "..kttktitktddk..",
+        "..kdttttttdddk..",
+        "...kddddddddk...",
+        "....kkddddkk....",
+        "......kkkk......",
+        "................",
+    ])
+    draw(mut gallery, "agent", [
+        "......kkk.......",
+        "......kyk.......",
+        "......kok.......",
+        "..kkkkkxkkkkkk..",
+        ".kwwssscccccctk.",
+        ".ksccccttttttdk.",
+        ".kckkkkkkkkkktk.",
+        "kkckxccxxxxckdkk",
+        "kckkxssxxsskktck",
+        "ktkkxccxxcckkdtk",
+        "kkckkkkkkkkkkdkk",
+        ".ksssscccccctdk.",
+        ".ktccccccccttdk.",
+        "..kddddddddddk..",
+        "...kkkkkkkkkk...",
+        "................",
+    ])
+    draw(mut gallery, "windscribe", [
+        ".....kkkkkk.....",
+        "...kksssscckk...",
+        "..kssccccccttk..",
+        ".ksscccctttttdk.",
+        ".kcctttttttttdk.",
+        "kswwttwwwwttwwdk",
+        "kcwwttwwwwttwwdk",
+        "kctwwtwwwwtwwtdk",
+        "kctwwwwttwwwwtdk",
+        "ktttwwwttwwwtddk",
+        ".ktttwwttwwtddk.",
+        ".kdttttttttdddk.",
+        "..kddddddddddk..",
+        "...kkddddddkk...",
+        ".....kkkkkk.....",
+        "................",
+    ])
+
+    let windscribe = gallery.lookup("windscribe")
+    let agent = gallery.lookup("agent")
+    gallery.add("windscribe-alert", alert(windscribe, false), false)
+    gallery.add("windscribe-on", alert(windscribe, true), false)
+    gallery.add("agent-alert", alert(agent, false), false)
+    gallery.add("windscribe-off", disabled(windscribe), false)
+
+    let weak = variant(source, "wifi1")
+    weak.rect("o", 7, 13, 8, 14)
+    gallery.add("wifi-weak", weak, false)
+    let silent = variant(source, "volume1")
+    silent.rect(".", 9, 0, 15, 15)
+    gallery.add("silent", silent, false)
+    for i in 1i32..5 {
+        let g = variant(source, "headphones")
+        g.rect(if i == 4 { "r" } else { "y" }, 7, 14-2*i, 8, 13)
+        gallery.add("phones$i", g, false)
+    }
+    for level in 0..11 {
+        let g = variant(source, "battery$level")
+        g.rect("k", 9, 0, 15, 6)
+        g.rect("c", 10, 1, 11, 5)
+        g.rect("c", 13, 1, 14, 5)
+        gallery.add("hold$level", g, false)
+    }
+    gallery
+}

@@ -1,0 +1,176 @@
+namespace maple_seasons
+
+priv const HELP: str = "maplepreneur-season [status|original|christmas|winter|spring|summer|autumn|fall]\n  install [--check] [--assets PATH]   Install or update from a checkout\n  uninstall                           Restore the original picker\n  sync-t3                             Reapply the local T3 Code theme\n  grok-bot [list|path|verify|restore|prompt]"
+priv const ORIGINAL: str = "1-lakeside-4k.png"
+priv const HOOK: str = "22-maplepreneur-t3"
+
+priv struct Desktop {
+    home: str, config: str, current: str, theme: str, live: str, state: str, ledger: str,
+    command: str, hook: str, old_helper: str,
+}
+
+priv fn desktop(home: str) -> Desktop {
+    let config = "$home/.config/omarchy"
+    let current = "$home/.local/state/omarchy/current"
+    let state = "$home/.local/state/omarchy/maplepreneur-season"
+    Desktop {
+        home: home.clone(), config: config.clone(), theme: "$config/themes/maplepreneur",
+        current: current.clone(), live: "$current/theme/backgrounds", state: state.clone(),
+        ledger: "$state/installed.json", command: "$home/.local/bin/maplepreneur-season",
+        hook: "$config/hooks/theme-set.d/$HOOK", old_helper: "$home/.local/share/maplepreneur-season/grok_bot.py"
+    }
+}
+
+priv struct Season { name: str, label: str, stem: str }
+
+priv fn seasons() -> Vec<Season> {
+    let result = Vec.new<Season>()
+    for label in ["Christmas", "Winter", "Spring", "Summer", "Autumn"] {
+        let name = std.text.ascii_lower_str(label)
+        let stem = "${result.len() + 3}-maple-$name"
+        result.push(Season { name, label: label.clone(), stem })
+    }
+    result
+}
+
+priv fn active(p: Desktop) -> bool needs { std.sys.Fs } fails { std.sys.IoError } {
+    read("${p.current}/theme.name")?.trim() == "maplepreneur"
+}
+
+priv fn selected(p: Desktop) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    if !active(p)? { return "inactive" }
+    let image = std.sys.Fs.resolve("${p.current}/background")?
+    let live = std.sys.Fs.resolve(p.live)?
+    if image == "$live/$ORIGINAL" { return "original" }
+    if image == "$live/2-cabin-portrait-4k.png" { return "portrait" }
+    for season in seasons() {
+        if image == "$live/${season.stem}.png" { return season.name.clone() }
+    }
+    "custom"
+}
+
+priv fn sync_t3(p: Desktop) needs { std.sys.Env, std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    let current = selected(p)?
+    let bundle = "${p.theme}/t3"
+    let t3 = setting("T3CODE_HOME", "${p.home}/.t3")
+    let data = "$t3/userdata"
+    if current == "inactive" || !is_dir(bundle)? || !is_dir(data)? { return }
+    let cli = std.sys.which("t3", .AllowScripts) ?? std.sys.which("${p.home}/.local/bin/t3", .AllowScripts) ?? ""
+    if cli.is_empty() { return }
+    let variant = if current == "original" || current == "portrait" { "lakeside" } else { current.clone() }
+    let name = "maplepreneur-$variant"
+    if !std.sys.Fs.exists("$bundle/$name.json")? { name = "maplepreneur-winter" }
+    for suffix in ["webp", "json"] {
+        let file = "$name.$suffix"
+        let source = "$bundle/$file"
+        let target = "$data/themes/$file"
+        if std.sys.Fs.exists(target)? {
+            // A local service writes per-thread labels into the live Lakeside theme.
+            if name == "maplepreneur-lakeside" && suffix == "json" { continue }
+            if checksum(target)? == checksum(source)? { continue }
+            write("${p.state}/previous-t3/$file", std.sys.Fs.read(target)?, 0o600)?
+        }
+        let _ = checksum(source)?
+        write(target, std.sys.Fs.read(source)?, 0o600)?
+    }
+    if active(p)? { run(cli, ["theme", "set", name])? }
+}
+
+priv fn choose(p: Desktop, name: str)
+    needs { std.sys.Env, std.sys.Fs, std.sys.Process, std.sys.Stdio, std.sys.Clock } fails { std.sys.IoError } {
+    let path = "${p.live}/$ORIGINAL"
+    let label = "Original"
+    for season in seasons() {
+        if season.name == name {
+            path = "${p.live}/${season.stem}.png"
+            label = season.label.clone()
+        }
+    }
+    if label == "Original" && name != "original" { fail invalid(HELP) }
+    let current = selected(p)?
+    if current == "inactive" { fail invalid("Select Maplepreneur first with omarchy theme set maplepreneur") }
+    if current == "custom" {
+        say("Keeping your custom wallpaper. Select a lake from omarchy theme bg-switcher.")?
+        return
+    }
+    let _ = checksum(path)?
+    if current != name {
+        run("omarchy", ["theme", "bg", "set", path])?
+        for _ in 0..120 {
+            if selected(p)? == name { break }
+            std.time.sleep(std.time.millis(100))
+        }
+        if selected(p)? != name { fail invalid("Omarchy did not confirm the selection. Check the wallpaper picker.") }
+    }
+    sync_t3(p)?
+    say("Maplepreneur · $label")?
+}
+
+priv fn dispatch(argv: Vec<str>)
+    needs { std.sys.Env, std.sys.Fs, std.sys.Process, std.sys.Stdio, std.sys.Clock } fails { std.sys.IoError } {
+    let home = setting("HOME", "")
+    if !home.starts_with("/") || home == "/" { fail invalid("Expected a desktop user home") }
+    let p = desktop(home)
+    let checkout = argv.len() >= 2 && argv[0] == "--source"
+    let src = if checkout { argv[1].clone() } else { p.theme.clone() }
+    let args = argv.slice(if checkout { 2 } else { 0 }, argv.len())
+    if std.text.ascii_lower_str(args.get(0) ?? "") == "grok-bot" {
+        return bot(home, src, args.slice(1, args.len()))?
+    }
+    let action = ""
+    let assets = "${parent(parent(src))}/brand/seasons"
+    let dry_run = false
+    let i = 0u64
+    while i < args.len() {
+        let arg = args[i]
+        i += 1
+        match arg {
+            "--help" | "-h" => return say(HELP)?,
+            "--check" => dry_run = true,
+            "--assets" if i < args.len() => { assets = args[i].clone(); i += 1 },
+            _ if action.is_empty() && !arg.starts_with("-") => action = std.text.ascii_lower_str(arg),
+            _ => fail invalid(HELP),
+        }
+    }
+    if dry_run && action != "install" { fail invalid("--check is only available with install") }
+    match action {
+        "" | "status" => return say("Selected: ${selected(p)?}\nAvailable: original christmas winter spring summer autumn\nGrok Bot artwork: maplepreneur-season grok-bot")?,
+        "sync-t3" => return sync_t3(p)?,
+        "fall" => action = "autumn",
+        "default" | "restore" => action = "original",
+        "install" if !checkout => fail invalid("Run omarchy/seasons/season install from the checkout."),
+        "install" if dry_run => return install(p, src, assets, true)?,
+        _ => (),
+    }
+    if action != "install" && !std.sys.Fs.exists(p.ledger)? {
+        fail invalid("Run omarchy/seasons/season install from the checkout first.")
+    }
+    // Omarchy acquires the same lock when changing the background.
+    if action == "uninstall" {
+        if seasonal(selected(p)?) { choose(p, "original")? }
+    } else if action != "install" { return choose(p, action)? }
+    let runtime = setting("XDG_RUNTIME_DIR", "/tmp")
+    let lock = std.sys.Fs.lock_path("$runtime/omarchy-theme-set.lock")?
+    defer lock.release()
+    if action == "install" { install(p, src, assets, false)? }
+    else { uninstall(p)? }
+}
+
+priv fn seasonal(name: str) -> bool {
+    for season in seasons() { if name == season.name { return true } }
+    false
+}
+
+pub fn main() -> u8 {
+    provide { std.sys.Host } {
+        try {
+            dispatch(std.os.args())?
+            0
+        } catch {
+            std.sys.IoError { kind, path } => {
+                std.sys.Stdio.eprintln("maplepreneur-season ($kind) $path")
+                1
+            }
+        }
+    }
+}

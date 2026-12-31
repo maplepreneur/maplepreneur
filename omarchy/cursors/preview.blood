@@ -1,0 +1,118 @@
+namespace maple_cursor
+
+@repr(transparent) @derive(Copy)
+struct Surface { priv raw: u64 }
+
+@repr(transparent) @derive(Copy)
+struct Context { priv raw: u64 }
+
+extern service Cairo {
+    fn image(format: i32, width: i32, height: i32) -> Surface = "cairo_image_surface_create"
+    fn release(surface: Surface) = "cairo_surface_destroy"
+    fn context(surface: Surface) -> Context = "cairo_create"
+    fn destroy(ctx: Context) = "cairo_destroy"
+    fn font(ctx: Context, name: std.ffi.CStr, slant: i32, weight: i32) = "cairo_select_font_face"
+    fn size(ctx: Context, size: f64) = "cairo_set_font_size"
+    fn position(ctx: Context, x: f64, y: f64) = "cairo_move_to"
+    fn show(ctx: Context, text: std.ffi.CStr) = "cairo_show_text"
+    fn rgb(ctx: Context, red: f64, green: f64, blue: f64) = "cairo_set_source_rgb"
+    fn rectangle(ctx: Context, x: f64, y: f64, w: f64, h: f64) = "cairo_rectangle"
+    fn fill(ctx: Context) = "cairo_fill"
+    fn status(ctx: Context) -> i32 = "cairo_status"
+    fn save(surface: Surface, dest: std.ffi.CStr) -> i32 = "cairo_surface_write_to_png"
+}
+
+fn ink(ctx: Context, argb: u32) needs { Cairo } {
+    Cairo.rgb(ctx, ((argb >> 16) & 255).to_f64() / 255.0,
+                   ((argb >> 8) & 255).to_f64() / 255.0, (argb & 255).to_f64() / 255.0)
+}
+
+priv fn draw(ctx: Context, art: Map<str, Vec<u8>>, variant: str, name: str, x: u64, y: u64, size: u64)
+    needs { Cairo } fails { std.sys.IoError } {
+    let g = sprite(art, variant, name, 0, size)?
+    for j in 0..size {
+        for i in 0..size {
+            let c = g.sample(i, j, size)
+            if c == '.' { continue }
+            ink(ctx, argb(variant, c)?)
+            Cairo.rectangle(ctx, (x + i).to_f64(), (y + j).to_f64(), 1.0, 1.0)
+            Cairo.fill(ctx)
+        }
+    }
+}
+
+priv fn save(surface: Surface, ctx: Context, path: str)
+    needs { Cairo, std.mem.Arena } fails { std.sys.IoError, std.Malformed } {
+    if Cairo.status(ctx) != 0 || Cairo.save(surface, std.ffi.CStr.from_str(path)?) != 0 {
+        fail std.sys.io(.Invalid, "Could not save $path")
+    }
+}
+
+priv fn gallery(out: str, art: Map<str, Vec<u8>>, variant: str, rows: Vec<Vec<str>>)
+    needs { Cairo, std.mem.Arena } fails { std.sys.IoError, std.Malformed } {
+    let surface = Cairo.image(1, 960, 720)
+    defer Cairo.release(surface)
+    let ctx = Cairo.context(surface)
+    defer Cairo.destroy(ctx)
+    for side in 0..2 {
+        ink(ctx, if side == 0 { 0x2d2a2e } else { 0xfcfaf6 })
+        Cairo.rectangle(ctx, 0.0, (side * 360).to_f64(), 960.0, 360.0)
+        Cairo.fill(ctx)
+        for i in 0..rows.len() {
+            draw(ctx, art, variant, rows[i][0], 23 + i % 9 * 102, side * 360 + i / 9 * 86 + 12, 72)?
+        }
+    }
+    save(surface, ctx, "$out/$variant.png")?
+}
+
+priv fn preview(out: str, art: Map<str, Vec<u8>>, rows: Vec<Vec<str>>)
+    needs { Cairo, std.mem.Arena } fails { std.sys.IoError, std.Malformed } {
+    let surface = Cairo.image(1, 940, 504)
+    defer Cairo.release(surface)
+    let ctx = Cairo.context(surface)
+    defer Cairo.destroy(ctx)
+    let examples = ["left_ptr", "pointer", "text", "progress", "ew-resize", "zoom-in", "grab", "wait"]
+    for row in 0..VARIANTS.len() {
+        let variant = VARIANTS[row]
+        gallery(out, art, variant, rows)?
+        let y = row * 168
+        for side in 0..2 {
+            let left = side * 470
+            ink(ctx, if side == 0 { 0x2d2a2e } else { 0xfcfaf6 })
+            Cairo.rectangle(ctx, left.to_f64(), y.to_f64(), 470.0, 168.0)
+            Cairo.fill(ctx)
+            if side == 0 { Cairo.rgb(ctx, 0.99, 0.98, 0.96) } else { Cairo.rgb(ctx, 0.14, 0.12, 0.14) }
+            Cairo.font(ctx, c"Dank Mono", 0, 1)
+            Cairo.size(ctx, 19.0)
+            Cairo.position(ctx, (left + 124).to_f64(), (y + 53).to_f64())
+            Cairo.show(ctx, std.ffi.CStr.from_str(title(variant))?)
+            draw(ctx, art, variant, "left_ptr", left + 24, y + 39, 96)?
+            for i in 0..examples.len() {
+                draw(ctx, art, variant, examples[i], left + 122 + i * 41, y + 90, 32)?
+            }
+        }
+    }
+    save(surface, ctx, "$out/preview.png")?
+}
+
+priv fn render(out: str, all: bool) needs { std.sys.Fs, std.sys.Stdio, Cairo, Zlib, std.mem.Arena }
+    fails { std.sys.IoError, std.Malformed, std.Overflow } {
+    let rows = shapes()?
+    let art = stencils()?
+    for variant in VARIANTS {
+        if std.sys.Fs.exists("$out/$variant.png")? || std.sys.Fs.exists("$out/preview.png")? ||
+           (all && (std.sys.Fs.exists("$out/${theme_name(variant)}")? || std.sys.Fs.exists("$out/$variant")?)) {
+            fail std.sys.io(.Exists, "Choose a fresh output directory")
+        }
+    }
+    std.sys.Fs.make_dir_all(out)?
+    if all {
+        for variant in VARIANTS {
+            let name = theme_name(variant)
+            stage_pack(build_pack(variant, art, rows)?, out, name)?
+            logo(out, variant)?
+            std.sys.Stdio.write_out("Built $name with 36 shapes, 190 names, nine sizes\n")?
+        }
+    }
+    preview(out, art, rows)?
+}

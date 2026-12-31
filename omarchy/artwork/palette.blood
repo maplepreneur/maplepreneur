@@ -1,0 +1,53 @@
+namespace maple_art
+
+// RGBA in display order. The same letters deliberately have different
+// meanings in each family, so a palette edit stays local to that family.
+@derive(Copy)
+enum Palette { Sky, Status, Radio, Extras }
+
+fn Palette.ink(palette: Palette, key: str) -> u32 {
+    if key == "." { return 0 }
+    match palette {
+        .Sky => match key {
+            "k" => 0x1b1524ff, "w" => 0xfff7d9ff, "W" => 0xfcfcfaff, "e" => 0xf7fcffff,
+            "l" => 0xc7ffefff, "c" => 0x78dce8ff, "t" => 0x34a4b8ff, "u" => 0x246078ff,
+            "b" => 0x3d8be5ff, "B" => 0x30529aff, "v" => 0xab9df2ff, "V" => 0x7463b5ff,
+            "m" => 0x413965ff, "d" => 0xa4c8e4ff, "a" => 0xd7e4f7ff, "p" => 0xff6188ff,
+            "P" => 0xdc436dff, "r" => 0x9f3654ff, "s" => 0xffaf94ff, "o" => 0xfc9867ff,
+            "O" => 0xb86146ff, "y" => 0xffd866ff, "Y" => 0xffed9dff, "g" => 0xa9dc76ff,
+            "G" => 0x509559ff, "h" => 0x387359ff,
+            _ => { assert false; 0 },
+        },
+        .Status => match key {
+            "k" => 0x1b1524ff, "v" => 0x413352ff, "z" => 0x635176ff, "a" => 0xab9df2ff,
+            "b" => 0x7763bdff, "B" => 0x514486ff, "i" => 0xe6d8ffff, "s" => 0xbbc4deff,
+            "S" => 0x818aafff, "w" => 0xfcfcfaff, "W" => 0xfff2cfff, "m" => 0xff9c84ff,
+            "p" => 0xff6188ff, "r" => 0xed416cff, "R" => 0xaf2c57ff, "D" => 0x782448ff,
+            "t" => 0xffbc9cff, "o" => 0xfc9867ff, "u" => 0xc85f41ff, "U" => 0x783d36ff,
+            "y" => 0xffd866ff, "Y" => 0xffb440ff, "c" => 0x78dce8ff, "C" => 0x379ebbff,
+            "d" => 0x286681ff, "f" => 0xc9fff8ff, "l" => 0xeeffbdff, "g" => 0xa9dc76ff,
+            "G" => 0x54b386ff, "n" => 0x317666ff,
+            _ => { assert false; 0 },
+        },
+        .Radio => match key {
+            "k" => 0x1b1524ff, "k2" => 0x302636ff, "m" => 0x483d56ff, "n" => 0x635574ff,
+            "l" => 0x877ba2ff, "w" => 0xfcfcfaff, "i" => 0xfff7d9ff, "yw" => 0xfff3b1ff,
+            "y" => 0xffd866ff, "o" => 0xfc9867ff, "d" => 0xbc5d4cff, "r" => 0xff6188ff,
+            "h" => 0xffbcd3ff, "v" => 0xb6315bff, "j" => 0x782747ff, "g" => 0xa9dc76ff,
+            "gl" => 0xe2ff9cff, "gd" => 0x5bb975ff, "gs" => 0x245d58ff, "c" => 0x78dce8ff,
+            "cl" => 0xcdffffff, "cd" => 0x3cabc9ff, "cs" => 0x226285ff, "b" => 0x5786ffff,
+            "bl" => 0x92c2ffff, "bd" => 0x3f55bbff, "bs" => 0x2f3b70ff, "a" => 0xab9df2ff,
+            "al" => 0xe5dfffff, "ad" => 0x8461cbff, "ash" => 0x534889ff, "s" => 0xc8c1deff,
+            "sl" => 0xf0efffff, "sd" => 0x857aa1ff,
+            _ => { assert false; 0 },
+        },
+        .Extras => match key {
+            "k" => 0x1b1524ff, "x" => 0x4d4165ff, "l" => 0x8577aeff, "i" => 0xfffbe1ff,
+            "w" => 0xfcfcfaff, "a" => 0xab9df2ff, "u" => 0x7053a3ff, "b" => 0x514283ff,
+            "c" => 0x78dce8ff, "s" => 0xd7ffffff, "t" => 0x39abc2ff, "d" => 0x296480ff,
+            "r" => 0xff6188ff, "h" => 0xffbdcbff, "v" => 0xbf365eff, "j" => 0x84284cff,
+            "o" => 0xfc9867ff, "y" => 0xffd866ff, "g" => 0xa9dc76ff, "m" => 0x509559ff,
+            _ => { assert false; 0 },
+        },
+    }
+}

@@ -1,0 +1,97 @@
+namespace maple_art
+
+priv struct Board { width: u64, height: u64, cells: Vec<u32> }
+
+priv fn Board.new(w: u64, h: u64, background: u32) -> Board {
+    .{ width: w, height: h, cells: Vec.filled<u32>(w*h, background) }
+}
+
+priv fn Board.paint(mut b: Board, grid: Grid, left: u64, top: u64) {
+    for y in 0..16 {
+        for x in 0..16 {
+            let pixel = grid.cells[y*16+x]
+            if pixel != 0 { b.cells[(top+y)*b.width + left+x] = pixel }
+        }
+    }
+}
+
+priv fn Board.rgb(b: Board) -> Vec<u8> {
+    let bytes = std.bytes.Bytes.with_capacity(b.width*b.height*3)
+    for p in b.cells {
+        bytes.push_byte((p >> 24).to_u8())
+        bytes.push_byte(((p >> 16) & 255).to_u8())
+        bytes.push_byte(((p >> 8) & 255).to_u8())
+    }
+    bytes.into_vec()
+}
+
+priv fn Board.save(b: Board, small: str, large: str, zoom: u64)
+    needs { std.sys.Fs, Png } fails { std.sys.IoError } {
+    let rgb = b.rgb()
+    std.sys.Fs.write_atomic(small, encode(rgb, b.width, b.height, 1)?)?
+    std.sys.Fs.write_atomic(large, encode(rgb, b.width, b.height, zoom)?)?
+}
+
+priv fn two_backgrounds(gallery: Gallery, columns: u64) -> Board {
+    let width = columns*20
+    let height = ((gallery.sprites.len()+columns-1)/columns)*20
+    let board = Board.new(width, 2*height, 0x221f22ff)
+    for i in width*height..2*width*height { board.cells[i] = 0xfcfaf6ff }
+    for i in 0..gallery.sprites.len() {
+        let x = i%columns*20 + 2
+        let y = i/columns*20 + 2
+        board.paint(gallery.sprites[i].grid, x, y)
+        board.paint(gallery.sprites[i].grid, x, y+height)
+    }
+    board
+}
+
+priv fn sky_preview(folder: str, gallery: Gallery)
+    needs { std.sys.Process } fails { std.sys.IoError } {
+    let native = two_backgrounds(gallery, 11)
+    let big = Board.new(native.width*5, native.height*6, 0x221f22ff)
+    for y in 0..native.height {
+        for x in 0..native.width {
+            let pixel = native.cells[y*native.width+x]
+            for j in 0..5 {
+                for i in 0..5 { big.cells[(y*5+j)*big.width+x*5+i] = pixel }
+            }
+            big.cells[(native.height*5+y)*big.width+native.width*2+x] = pixel
+        }
+    }
+    // Only the final RGB scanlines go to FFmpeg for lossless WebP encoding.
+    let cmd = std.sys.command("ffmpeg")
+    cmd.args = ["-v", "error", "-n", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                "-s", "${big.width}x${big.height}", "-i", "pipe:0", "-frames:v", "1",
+                "-c:v", "libwebp", "-lossless", "1", "-quality", "80", "-compression_level", "4",
+                "$folder/sky/preview.webp"]
+    let child = std.sys.spawn_stdin(cmd)?
+    let sent = try child.write_all(big.rgb())
+    let result = std.sys.PipeChild.close(move child)?
+    if result.status != .Code(0) { fail std.sys.io(.Invalid, "WebP encode failed. ${result.stderr.trim()}") }
+    sent?
+}
+
+fn previews(folder: str, sky_icons: Gallery, radio_icons: Gallery, status_icons: Gallery)
+    needs { std.sys.Fs, std.sys.Process, Png } fails { std.sys.IoError } {
+    let review = "$folder/status/review"
+    std.sys.Fs.create_dir(review)?
+    let status_sheet = two_backgrounds(status_icons, 9)
+    status_sheet.save("$review/native.png", "$review/detail.png", 6)?
+
+    let preview = "$folder/radio/preview"
+    std.sys.Fs.create_dir(preview)?
+    for (suffix, background) in [("charcoal", 0x221f22ffu32), ("light", 0xe6dfccff)] {
+        let sheet = Board.new(11*22, 5*22, background)
+        // Put the four power controls between the radio and battery rows.
+        let rows: [(u64, u64); 5] = [(0,11), (11,22), (44,48), (22,33), (33,44)]
+        for y in 0..rows.len() {
+            let (start, end) = rows[y]
+            for i in start..end {
+                sheet.paint(radio_icons.sprites[i].grid, (i-start)*22+3, y*22+3)
+            }
+        }
+        sheet.save("$preview/$suffix-actual.png", "$preview/$suffix.png", 5)?
+    }
+    sky_preview(folder, sky_icons)?
+}

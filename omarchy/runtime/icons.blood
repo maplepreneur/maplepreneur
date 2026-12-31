@@ -1,0 +1,164 @@
+namespace maple
+
+priv fn qt_current(p: Paths) -> Option<str> needs { std.sys.Fs } fails { std.sys.IoError } {
+    let path = "${p.home}/.config/qtengine/config.json"
+    if kind(path)? != .Some(.File) { return .None }
+    let cfg = load<std.json.Value>(path)?
+    field(field(cfg, "theme"), "iconTheme").as_str()
+}
+
+// Touch just the iconTheme string. Check parsed semantics before writing so
+// formatting and unrelated fields survive a round-trip byte for byte.
+priv fn set_qt(p: Paths, previous: str, target: str) needs { std.sys.Fs } fails { std.sys.IoError } {
+    if previous == target { return }
+    if qt_current(p)? != .Some(previous.clone()) { fail invalid("Qt icon choice changed during update") }
+    let path = "${p.home}/.config/qtengine/config.json"
+    let raw = read(path)?
+    let key = "\"iconTheme\""
+    let parts = raw.split(key)
+    if parts.len() != 2 { fail invalid("Unexpected Qt icon setting format") }
+    let at = parts[0].len() + key.len()
+    let old = std.json.encode(previous)
+    let .Ok(index) = try raw.find_from(old, at) else { fail invalid("Missing Qt icon setting") }
+    if raw[at..index].trim() != ":" { fail invalid("Unexpected Qt icon setting format") }
+    let next = "${raw[..index]}${std.json.encode(target)}${raw[index + old.len()..]}"
+    let doc = decode<std.json.Value>(raw, path)?
+    let theme = object(field(doc, "theme"))
+    theme.insert("iconTheme", .Str(target.clone()))
+    let expected = object(doc)
+    expected.insert("theme", as_json(theme)?)
+    if decode<std.json.Value>(next, path)? != as_json(expected)? { fail invalid("Unexpected Qt icon setting format") }
+    save(path, next, .Some(raw))?
+}
+
+priv const SCHEMA: str = "org.gnome.desktop.interface"
+
+priv fn qt(p: Paths, action: str, leaving: bool) needs { std.sys.Fs } fails { std.sys.IoError } {
+    let .Some(current) = qt_current(p)? else { return }
+    let path = "${p.state}/qt-original.json"
+    if action == "restore" {
+        if !std.sys.Fs.exists(path)? { return }
+        if current == "Maplepreneur" || (leaving && current == "Adwaita") {
+            set_qt(p, current, load<str>(path)?)?
+        }
+        unlink(path)?
+    } else {
+        if !std.sys.Fs.exists(path)? {
+            let original = if current == "Maplepreneur" { "Adwaita" } else { current.clone() }
+            save(path, std.json.encode(original), .None)?
+        }
+        if action == "apply" { set_qt(p, current, "Maplepreneur")? }
+    }
+}
+
+priv fn toolbox_name(name: str) -> bool {
+    if name == "jetbrains-rubymine" { return true }
+    let prefix = "jetbrains-rubymine-"
+    if !name.starts_with(prefix) || name.len() == prefix.len() { return false }
+    for b in name[prefix.len()..].chars() { if b != 45 && !(b >= 48 && b <= 57) && !(b >= 65 && b <= 70) && !(b >= 97 && b <= 102) { return false } }
+    true
+}
+
+// Toolbox uses an installation-specific suffix. Link only matching desktop
+// entries, never replace a user's own icon or follow a directory symlink.
+priv fn toolbox(p: Paths, apply: bool) needs { std.sys.Fs, std.sys.Clock } fails { std.sys.IoError } {
+    let root = "${p.home}/.icons"
+    let dir = "$root/maplepreneur-omarchy"
+    let folder = "$dir/apps"
+    for path in [root, dir, folder.clone()] { if kind(path)? == .Some(.Symlink) { return } }
+    let scan = if apply { "${p.data}/applications" } else { folder.clone() }
+    if kind(scan)? != .Some(.Dir) { return }
+    let target = "${p.launcher}/jetbrains-rubymine.svg"
+    if apply && kind(target)? != .Some(.File) { return }
+    let changed = false
+    for item in std.sys.Fs.list(scan)? {
+        if !item.name.starts_with("jetbrains-rubymine") { continue }
+        if apply && item.name.ends_with(".desktop") {
+            let text = read("$scan/${item.name}") ?? ""
+            for line in text.split("\n") {
+                if !line.starts_with("Icon=") { continue }
+                let name = line[5..].trim()
+                let link = "$folder/$name.svg"
+                if toolbox_name(name) && kind(link)?.is_none() {
+                    std.sys.Fs.make_dir_all(folder)?
+                    std.sys.Fs.symlink(target, link)?
+                    changed = true
+                }
+                break
+            }
+        } else if !apply && item.name.ends_with(".svg") && item.kind == .Symlink {
+            let link = "$folder/${item.name}"
+            if std.sys.Fs.read_link(link)? == target { unlink(link)?; changed = true }
+        }
+    }
+    if changed {
+        let fd = std.sys.Fs.open("${p.current}/.icons.lock", .ReadWriteCreateNoFollow)?
+        defer std.sys.Fs.close_quiet(move fd)
+        std.sys.Fs.lock(fd, .Exclusive)?
+        let rev = std.sys.Clock.wall().ns / 1000
+        save("${p.current}/icons.revision", "$rev\t$rev\n", .None)?
+    }
+}
+
+priv fn current_icons() -> str needs { std.sys.Process } fails { std.sys.IoError } {
+    run(["omarchy", "icons", "current", "--id"])?
+}
+
+priv fn gtk() -> str needs { std.sys.Process } fails { std.sys.IoError } {
+    run(["gsettings", "get", SCHEMA, "icon-theme"])?
+}
+
+priv fn restore_icons(p: Paths, leaving: bool) needs { std.sys.Fs, std.sys.Clock, std.sys.Process }
+    fails { std.sys.IoError } {
+    toolbox(p, false)?
+    bar(p, "restore", "")?
+    let path = "${p.state}/prior"
+    if !std.sys.Fs.exists(path)? { return }
+    let saved = read(path)?.trim().split("\n")
+    if saved.len() != 3 || saved[0].is_empty() { fail invalid("Invalid icon backup at $path") }
+    if current_icons()? == "maplepreneur" {
+        let _ = run(["omarchy", "icons", "set", saved[0].clone()])?
+        let icons = "${p.current}/icons.name"
+        if saved[2] == "implicit" && read(icons)?.trim() == "papercraft" { unlink(icons)? }
+    }
+    let value = gtk()?
+    if value == "'Maplepreneur'" || (leaving && value == "'Adwaita'") {
+        if saved[1].is_empty() { let _ = run(["gsettings", "reset", SCHEMA, "icon-theme"])? }
+        else { let _ = run(["gsettings", "set", SCHEMA, "icon-theme", saved[1].clone()])? }
+    }
+    qt(p, "restore", leaving)?
+    unlink(path)?
+}
+
+priv fn icons(p: Paths, mode: str) needs { std.sys.Fs, std.sys.Process, std.sys.Clock }
+    fails { std.sys.IoError } {
+    // Read the active marker under the lock, ignoring delayed hook arguments.
+    if mode == "sync" {
+        let name = active(p)?
+        if name.is_empty() { return }
+        if name != "maplepreneur" { restore_icons(p, true)?; return }
+    } else if mode == "restore" { restore_icons(p, false)?; return }
+    else if mode != "apply" && mode != "snapshot" { fail invalid("Usage: switch-icons [apply|restore|sync|snapshot]") }
+    for target in ["${p.launcher}/folio.svg", "${p.desktop}/index.theme"] {
+        if std.sys.Fs.stat(target)?.len == 0 { fail invalid("Missing icon artwork at $target") }
+    }
+    let path = "${p.state}/prior"
+    if !std.sys.Fs.exists(path)? {
+        let launcher = current_icons()?
+        let value = run(["dconf", "read", "/org/gnome/desktop/interface/icon-theme"])?
+        if launcher == "maplepreneur" { launcher = "papercraft" }
+        if value == "'Maplepreneur'" { value = "'Adwaita'" }
+        let how = if std.sys.Fs.exists("${p.current}/icons.name")? { "explicit" } else { "implicit" }
+        save(path, "$launcher\n$value\n$how\n", .None)?
+    }
+    if mode == "snapshot" { qt(p, mode, false)?; return }
+    try {
+        if current_icons()? != "maplepreneur" { let _ = run(["omarchy", "icons", "set", "maplepreneur"])? }
+        if gtk()? != "'Maplepreneur'" { let _ = run(["gsettings", "set", SCHEMA, "icon-theme", "Maplepreneur"])? }
+        qt(p, "apply", false)?
+        toolbox(p, true)?
+        bar(p, "apply", "")?
+    } catch {
+        err => { restore_icons(p, false)?; fail err }
+    }
+}

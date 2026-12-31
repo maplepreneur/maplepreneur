@@ -1,0 +1,161 @@
+namespace maple_cursor
+
+priv fn host(argv: Vec<str>) -> str needs { std.sys.Process } fails { std.sys.IoError } {
+    let cmd = std.sys.argv_command(argv)
+    cmd.stdout = .Capture
+    cmd.stderr = .Capture
+    let result = std.sys.Process.run_status(cmd)?
+    if result.status != .Code(0) { fail std.sys.io(.Invalid, "${std.text.join(argv, " ")} failed. ${result.stderr}") }
+    result.stdout.trim()
+}
+
+priv fn isolated(home: str, argv: Vec<str>, ok: bool = true) -> str needs { std.sys.Process } fails { std.sys.IoError } {
+    let cmd = std.sys.argv_command(argv)
+    cmd.stdout = .Capture
+    cmd.stderr = .Capture
+    cmd.env = .Some(["HOME=$home", "TEST_HOME=$home", "PATH=$home/tools", "XDG_DATA_HOME=$home/.local/share",
+                     "HYPRLAND_INSTANCE_SIGNATURE=test", "CHECK_FALLBACK=1"])
+    let result = std.sys.Process.run_status(cmd)?
+    if (result.status == .Code(0)) != ok {
+        fail std.sys.io(.Invalid, "${std.text.join(argv, " ")} exited ${result.status}\n${result.stdout}${result.stderr}")
+    }
+    if ok { result.stdout.trim() } else { result.stderr.trim() }
+}
+
+priv fn fixture(home: str) needs { std.sys.Process, std.sys.Fs } fails { std.sys.IoError } {
+    let _ = host(["blood", "build", "--offline", "--release", "-o", "$home/app"])?
+    let _ = host(["blood", "build", "maple_cursor.mock.main", "--offline", "-o", "$home/mock"])?
+    std.sys.Fs.make_dir_all("$home/tools")?
+    for program in ["bash", "cat"] { std.sys.Fs.symlink("/usr/bin/$program", "$home/tools/$program")? }
+    for program in ["omarchy", "systemctl", "hyprctl", "gsettings"] { std.sys.Fs.symlink("$home/mock", "$home/tools/$program")? }
+    let current = "$home/.local/state/omarchy/current"
+    std.sys.Fs.make_dir_all(current)?
+    std.sys.write_text("$current/theme.name", "maplepreneur\n")?
+    std.sys.write_text("$home/gtk", "'default'\n")?
+}
+
+priv fn login_environment(home: str) -> str needs { std.sys.Process } fails { std.sys.IoError } {
+    isolated(home, ["bash", "-euc", r#". "$HOME/.config/uwsm/env.d/60-maplepreneur-cursor.sh"
+printf '%s/%s' "${XCURSOR_THEME:-}" "${HYPRCURSOR_THEME:-}""#])?
+}
+
+priv fn verify_active(home: str, name: str) needs { std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    assert read("$home/live")? == "$name 24"
+    assert read("$home/gtk")?.trim() == "'$name'"
+    assert points_to("$home/.icons/default", "$home/.local/share/icons/$name/fallback")?
+    assert login_environment(home)? == "$name/$name"
+    assert read("$home/.local/state/omarchy/maplepreneur-cursor/environment")? == "XCURSOR_THEME=Adwaita\n"
+}
+
+test "cursor installation, switching, login, restore, reinstallation and conflicts" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple cursor ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let home = temp.path()
+        fixture(home)?
+        let installer = "$home/app"
+        let cli = "$home/.local/bin/maple-cursor"
+        let hook = "$home/.config/omarchy/hooks/theme-set.d/$HOOK"
+        let current = "$home/.local/state/omarchy/current/theme.name"
+        let link = "$home/.icons/default"
+        let _ = isolated(home, [installer.clone(), "install", "--check"])?
+        assert !std.sys.Fs.exists(cli)? && !std.sys.Fs.exists("$home/.icons")?
+        let _ = isolated(home, [installer.clone(), "install"])?
+        verify_active(home, "Maplepreneur-Cursors")?
+        let _ = isolated(home, [installer.clone(), "install", "noir"])?
+        let _ = isolated(home, [installer.clone(), "install"])?
+        verify_active(home, "Maplepreneur-Noir")?
+        assert isolated(home, [cli.clone(), "status"])?.contains("Saved  Maplepreneur-Noir")
+        for mode in ["voxel", "voxel-north", "dusk", "noir"] {
+            let _ = isolated(home, [cli.clone(), mode.clone()])?
+            verify_active(home, theme_name(mode))?
+        }
+        std.sys.write_text(current, "other\n")?
+        let _ = isolated(home, [hook.clone(), "other"])?
+        assert read("$home/gtk")?.trim() == "'default'" && !std.sys.Fs.exists(link)?
+        assert read("$home/changes")?.contains("set-environment XCURSOR_THEME=Adwaita\n")
+        assert read("$home/changes")?.contains("unset-environment HYPRCURSOR_THEME\n")
+        assert login_environment(home)? == "/"
+        std.sys.write_text(current, "maplepreneur\n")?
+        let _ = isolated(home, [hook.clone(), "maplepreneur"])?
+        verify_active(home, "Maplepreneur-Noir")?
+        for _ in 0..2 { let _ = isolated(home, [cli.clone(), "restore"])? }
+        let _ = isolated(home, [hook.clone(), "maplepreneur"])?
+        let _ = isolated(home, [installer.clone(), "install"])?
+        assert read("$home/gtk")?.trim() == "'default'" && !std.sys.Fs.exists(link)?
+        std.sys.Fs.symlink("$home/user-theme", link)?
+        let _ = isolated(home, [cli.clone(), "dusk"])?
+        std.sys.write_text("$home/gtk", "'My own choice'\n")?
+        let _ = isolated(home, [cli.clone(), "restore"])?
+        assert read("$home/gtk")?.trim() == "'My own choice'"
+        assert points_to(link, "$home/user-theme")?
+        for target in ["$home/.local/share/icons/Voxel-North/cursors/left_ptr", hook.clone(), cli.clone()] {
+            let data = std.sys.Fs.read(target)?
+            std.sys.write_text(target, "user changes")?
+            assert isolated(home, [installer.clone(), "install", "noir"], false)?.contains("Existing or edited file")
+            assert read(target)? == "user changes"
+            std.sys.Fs.write_atomic(target, data)?
+        }
+    }
+}
+
+priv fn compare_pack(home: str, variant: str) needs { std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    let name = theme_name(variant)
+    let fresh = "$home/.local/share/icons/$name"
+    let saved = "packs/$name"
+    let argv: Vec<str> = ["$home/check", name.clone()]
+    let cursors = std.sys.Fs.list("$fresh/cursors")?
+    assert cursors.len() == 190
+    for entry in cursors { argv.push(entry.name.clone()) }
+    let _ = isolated(home, argv)?
+    for item in ["manifest.hl", "index.theme", "fallback/index.theme"] {
+        assert std.sys.Fs.read("$fresh/$item")? == std.sys.Fs.read("$saved/$item")?
+    }
+    // Published archives include arbitrary ZIP timestamps. Compare the names
+    // and every uncompressed PNG and metadata byte instead.
+    for item in std.sys.Fs.list("$saved/cursors")? {
+        let shape = item.name
+        assert std.sys.Fs.read("$saved/cursors/$shape")? == std.sys.Fs.read("$fresh/cursors/$shape")?
+        let expanded = "$home/archives/$name/$shape"
+        std.sys.Fs.make_dir_all(expanded)?
+        let _ = host(["unzip", "-qq", "$saved/hyprcursors/$shape.hlc", "-d", "$expanded/old"])?
+        let _ = host(["unzip", "-qq", "$fresh/hyprcursors/$shape.hlc", "-d", "$expanded/new"])?
+        let old = std.sys.Fs.list("$expanded/old")?
+        assert old.len() == std.sys.Fs.list("$expanded/new")?.len()
+        for file in old {
+            assert std.sys.Fs.read("$expanded/old/${file.name}")? == std.sys.Fs.read("$expanded/new/${file.name}")?
+        }
+    }
+    let svg = "${stem(variant)}-Pointer.svg"
+    assert std.sys.Fs.read("$home/.local/share/icons/$variant/$svg")? == std.sys.Fs.read("artwork/$svg")?
+    assert std.sys.Fs.read("$home/.local/share/icons/$variant.png")? == std.sys.Fs.read("$variant.png")?
+}
+
+test "native rebuild matches the shipped artwork and both Linux cursor consumers" {
+    provide { std.sys.Host, Cairo, Zlib, std.mem.Arena } {
+        let temp = std.r#test.TempDir.with_prefix("Maple native ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let home = temp.path()
+        try {
+            let out = "$home/.local/share/icons"
+            render(out, true)?
+            let compiler: Vec<str> = ["gcc", "-Wall", "-Wextra", "-Werror", "verify.c", "-o", "$home/check"]
+            let flags = host(["pkg-config", "--cflags", "--libs", "hyprcursor", "cairo", "xcursor"])?
+            for arg in flags.split(" ") { if !arg.is_empty() { compiler.push(arg.clone()) } }
+            let _ = host(compiler)?
+            std.sys.Fs.make_dir_all("$home/.icons")?
+            for variant in VARIANTS {
+                let name = theme_name(variant)
+                std.sys.Fs.symlink("$out/$name", "$home/.icons/$name")?
+                let legacy = "$home/.icons/default"
+                std.sys.Fs.symlink("$out/$name/fallback", legacy)?
+                compare_pack(home, variant)?
+                std.sys.Fs.remove(legacy)?
+            }
+            // The label font is host-specific. Check the sheet dimensions and
+            // compare the text-free galleries above byte for byte.
+            let png = std.sys.Fs.read("$out/preview.png")?
+            assert std.bytes.load_u32_be(png, 16) == 940 && std.bytes.load_u32_be(png, 20) == 504
+        } catch { std.sys.IoError { kind, path } => { std.sys.Stdio.eprintln("Failed $path ($kind)"); assert false }, _ => ? }
+    }
+}

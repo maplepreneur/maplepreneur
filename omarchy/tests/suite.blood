@@ -1,0 +1,21 @@
+namespace maple_tests
+
+priv fn step(dir: str, args: Vec<str>) needs { std.sys.Process, std.sys.Stdio } fails { std.sys.IoError } {
+    std.sys.Stdio.write_out("\n$dir   ${std.text.join(args, " ")}\n")?
+    let command = std.sys.argv_command(args)
+    command.cwd = dir.clone()
+    command.stdout = .Inherit
+    command.stderr = .Inherit
+    if std.sys.Process.run_status(command)?.status != .Code(0) { fail invalid("Check failed in $dir") }
+}
+
+priv fn suite() needs { std.sys.Fs, std.sys.Process, std.sys.Stdio } fails { std.sys.IoError } {
+    let root = std.sys.Fs.resolve("..")?
+    for package in ["runtime", "display", "tests", "seasons", "artwork", "cursors", "../brand/seasons/Source"] {
+        step("$root/$package", ["blood", "test", "--offline", "--release", "--engine", "native", "--timeout", "180"])?
+    }
+    step(root, ["node", "tests/test-states.cjs", "theme/bar"])?
+    step(root, ["seasons/season", "grok-bot", "verify"])?
+    step(root, ["sha256sum", "--check", "--quiet", "SHA256SUMS"])?
+    std.sys.Stdio.write_out("\nMaplepreneur desktop, recovery and artwork checks passed.\n")?
+}

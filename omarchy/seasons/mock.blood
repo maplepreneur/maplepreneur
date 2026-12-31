@@ -1,0 +1,31 @@
+namespace maple_seasons.mock
+
+// Build this entry point under the service names in an otherwise empty PATH.
+// No desktop bus or host theme command is passed to the native CLI.
+pub fn main() -> u8 {
+    provide { std.sys.Host } {
+        let home = std.sys.Env.var("TEST_HOME") ?? ""
+        if home.is_empty() || std.sys.Env.var("HOME") != .Some(home.clone()) { return 2 }
+        try {
+            let argv = std.os.argv0_bytes() ?? fail std.sys.io(.Invalid, "Missing service")
+            let service = std.path.file_name(argv.to_str() ?? "") ?? fail std.sys.io(.Invalid, "Missing service")
+            let args = std.os.args()
+            let line = "$service ${std.text.join(args, " ")}"
+            let log = std.sys.Fs.read_text("$home/commands") ?? ""
+            std.sys.write_text("$home/commands", "$log$line\n")?
+            if line.starts_with("omarchy theme bg set ") && args.len() == 4 {
+                let link = "$home/.local/state/omarchy/current/background"
+                std.sys.Fs.remove(link)?
+                std.sys.Fs.symlink(args[3], link)?
+            } else if line != "omarchy restart shell" && !line.starts_with("t3 theme set maplepreneur-") {
+                fail std.sys.io(.Invalid, "Unexpected service call $line")
+            }
+            0
+        } catch {
+            std.sys.IoError { kind, path } => {
+                std.sys.Stdio.eprintln("Mock service ($kind) $path")
+                1
+            }
+        }
+    }
+}

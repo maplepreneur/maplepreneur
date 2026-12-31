@@ -1,0 +1,355 @@
+namespace maple_art
+
+// Draw the second half of a symmetrical part in the same local coordinates.
+priv fn Grid.side(mut g: Grid, right: bool, key: str, x: i32, y: i32, end: i32, bottom: i32) {
+    if right { g.rect(key, 15-end, y, 15-x, bottom) }
+    else { g.rect(key, x, y, end, bottom) }
+}
+
+priv fn badge(base: Grid, top: Grid) -> Grid {
+    let grid = base.outlined()
+    grid.overlay(top.outlined())
+    grid
+}
+
+priv fn cross() -> Grid {
+    let g = Grid.new(.Radio)
+    // A cherry red X with an upper-left glint.
+    g.line("v", 9, 9, 14, 14)
+    g.line("v", 14, 9, 9, 14)
+    g.line("r", 9, 8, 14, 13)
+    g.line("r", 14, 8, 9, 13)
+    g.line("r", 10, 9, 13, 12)
+    g.rect("h", 9, 8)
+    g.rect("h", 14, 8)
+    g.rect("h", 13, 9)
+    g
+}
+
+priv fn arc(mut g: Grid, on: bool, spans: [(i32, i32, i32)]) {
+    for (x, y, end) in spans {
+        for right in [false, true] {
+            g.side(right, if on { "cd" } else { "m" }, x, y+1, end, y+1)
+            g.side(right, if on { "c" } else { "l" }, x, y, end, y)
+        }
+    }
+    if on {
+        let (x, y, _) = spans[spans.len()-1]
+        g.rect("cl", x, y, 7, y)
+    }
+}
+
+priv fn wifi(mut gallery: Gallery, strength: i32) {
+    let g = Grid.new(.Radio)
+    // Arc tips sit on 45° diagonals, converging at the small square lamp.
+    arc(mut g, strength >= 4, [(1,5,2), (2,4,4), (4,3,6), (6,2,7)])
+    arc(mut g, strength >= 3, [(3,8,4), (4,7,5), (5,6,7)])
+    arc(mut g, strength >= 2, [(5,11,6), (6,10,7)])
+    arc(mut g, strength >= 1, [(7,13,7)])
+    if strength == 0 {
+        let slash = Grid.new(.Radio)
+        slash.line("v", 3, 3, 13, 13)
+        slash.line("r", 3, 2, 13, 12)
+        slash.line("h", 3, 2, 5, 4)
+        g = badge(g, slash)
+    }
+    gallery.add("wifi$strength", g, strength != 0)
+}
+
+priv fn wired(mut gallery: Gallery, active: bool) {
+    let g = Grid.new(.Radio)
+    // Metallic connector, amber contacts and a seated network cable.
+    g.rect(if active { "cs" } else { "n" }, 1, 2, 14, 12)
+    g.rect(if active { "c" } else { "s" }, 2, 1, 13, 11)
+    g.rect(if active { "cl" } else { "sl" }, 2, 1, 11, 1)
+    g.rect(if active { "cd" } else { "sd" }, 1, 2, 1, 11)
+    g.rect(if active { "cd" } else { "sd" }, 13, 3, 13, 11)
+    g.rect("k", 3, 3, 12, 8)
+    g.rect("k", 5, 8, 10, 10)
+    for x in [4i32, 6, 8, 10] {
+        g.rect("o", x, 3, x, 5)
+        g.rect("y", x, 3)
+    }
+    g.rect("m", 4, 7, 11, 8)
+    g.rect("s", 5, 7, 10, 7)
+    g.rect("sl", 6, 7, 7, 7)
+    g.rect("m", 6, 8, 9, 14)
+    g.rect("l", 6, 9, 8, 14)
+    g.rect("s", 6, 9, 6, 14)
+    g.rect(if active { "gl" } else { "r" }, 2, 10, 3, 11)
+    if !active { g = badge(g, cross()) }
+    gallery.add(if active { "ethernet" } else { "network-off" }, g, active)
+}
+
+priv fn bluetooth(mut gallery: Gallery, state: str) {
+    let g = Grid.new(.Radio)
+    let (hi, lit, shadow) = match state {
+        "-connected" => ("gl", "g", "gd"),
+        "-off" => ("s", "sd", "n"),
+        "-search" => ("cl", "c", "cd"),
+        _ => ("cl", "bl", "b"),
+    }
+    // Tiny paired diamonds beside the rune indicate an active device.
+    g.line(shadow, 4, 5, 11, 12)
+    g.line(shadow, 11, 12, 8, 14)
+    g.line(shadow, 4, 12, 11, 5)
+    g.line(shadow, 11, 5, 8, 2)
+    g.line(lit, 4, 4, 11, 11)
+    g.line(lit, 11, 11, 8, 14)
+    g.line(lit, 4, 11, 11, 4)
+    g.line(lit, 11, 4, 8, 1)
+    g.rect(shadow, 8, 1, 8, 14)
+    g.rect(lit, 7, 1, 7, 14)
+    g.rect(hi, 7, 1, 7, 6)
+    g.rect(hi, 4, 4)
+    g.rect(hi, 4, 11)
+    if state == "-connected" {
+        for right in [false, true] {
+            g.side(right, hi, 2, 7, 2, 8)
+            g.side(right, lit, 3, 7, 3, 8)
+        }
+    }
+    if state == "-search" {
+        for (x, y) in [(1i32, 8i32), (2, 7), (13, 7), (14, 8)] {
+            g.rect(lit, x, y, x, y+1)
+        }
+    }
+    if state == "-off" { g = badge(g, cross()) }
+    gallery.add("bluetooth$state", g, state != "-off")
+}
+
+priv fn volume(mut gallery: Gallery, level: i32) {
+    let g = Grid.new(.Radio)
+    let (lit, mid, shade, hi) = if level == 0 { ("s", "sd", "n", "sl") } else { ("a", "ad", "ash", "al") }
+    // Speaker cabinet and a bevelled lavender cone.
+    g.rect(shade, 1, 6, 4, 10)
+    g.rect(lit, 1, 5, 4, 9)
+    g.rect(hi, 1, 5, 3, 5)
+    g.rect(shade, 4, 5, 5, 10)
+    g.rect(mid, 5, 4, 6, 11)
+    g.rect(lit, 6, 3, 7, 12)
+    g.rect(hi, 7, 2, 7, 9)
+    g.rect(lit, 4, 5, 5, 8)
+    g.rect(hi, 5, 4, 5, 7)
+    g.rect(hi, 6, 3)
+    g.rect(mid, 7, 12)
+    if level > 0 {
+        lit = if level > 3 { "r" } else { "y" }
+        shade = if level > 3 { "v" } else { "o" }
+        g.rect(shade, 9, 6, 9, 9)
+        g.rect(lit, 9, 6, 9, 8)
+        if level >= 2 {
+            g.rect(lit, 10, 4)
+            g.rect(lit, 11, 5, 11, 9)
+            g.rect(shade, 10, 10)
+        }
+        if level >= 3 {
+            g.rect(if level > 3 { "h" } else { "yw" }, 12, 2)
+            g.rect(lit, 13, 3, 13, 4)
+            g.rect(lit, 14, 5, 14, 9)
+            g.rect(shade, 13, 10, 13, 11)
+            g.rect(shade, 12, 12)
+        }
+    } else {
+        g.line("v", 10, 6, 14, 10)
+        g.line("v", 14, 6, 10, 10)
+        g.line("r", 10, 5, 14, 9)
+        g.line("r", 14, 5, 10, 9)
+        g.rect("h", 10, 5)
+        g.rect("h", 14, 5)
+    }
+    gallery.add(if level < 4 { "volume$level" } else { "volume-boost" }, g)
+}
+
+priv fn headphones(mut gallery: Gallery, muted: bool) {
+    let g = Grid.new(.Radio)
+    g.rect("s", 4, 2, 11, 3)
+    g.rect("sl", 5, 1, 10, 1)
+    g.rect("n", 5, 3, 10, 3)
+    for right in [false, true] {
+        g.side(right, "s", 3, 3, 4, 4)
+        g.side(right, "s", 2, 4, 3, 8)
+        g.side(right, if !right { "sl" } else { "sd" }, 2, 4, 2, 7)
+        g.side(right, "ash", 1, 8, 4, 13)
+        g.side(right, "ad", 1, 8, 3, 12)
+        g.side(right, "a", 2, 8, 3, 12)
+        g.side(right, "al", 2, 8, 3, 8)
+        g.side(right, "a", 4, 7, 5, 13)
+        g.side(right, "ad", 5, 8, 5, 13)
+        g.side(right, "ash", 4, 14, 5, 14)
+        g.side(right, "al", 4, 7, 4, 8)
+    }
+    if muted { g = badge(g, cross()) }
+    gallery.add(if muted { "headphones-muted" } else { "headphones" }, g, !muted)
+}
+
+priv fn microphone(mut gallery: Gallery, state: str) {
+    let g = Grid.new(.Radio)
+    let muted = state == "-muted"
+    let (hi, lit, shadow) = if muted { ("sl", "s", "l") } else { ("yw", "y", "o") }
+    // Gold capsule, two grill slots, U-shaped shock mount.
+    g.rect(shadow, 5, 2, 10, 8)
+    g.rect(shadow, 6, 1, 9, 9)
+    g.rect(lit, 5, 2, 9, 7)
+    g.rect(lit, 6, 1, 8, 8)
+    g.rect(hi, 6, 1, 8, 1)
+    g.rect(hi, 5, 2, 5, 6)
+    g.rect("m", 8, 3, 10, 3)
+    g.rect("m", 8, 5, 10, 5)
+    for x in [3i32, 12] {
+        g.rect("s", x, 6, x, 9)
+        g.rect("sl", x, 6)
+    }
+    g.rect("s", 4, 10)
+    g.rect("s", 11, 10)
+    g.rect("s", 5, 11, 10, 11)
+    g.rect("l", 7, 12, 8, 13)
+    g.rect("s", 5, 14, 10, 14)
+    if muted { g = badge(g, cross()) }
+    if state == "-high" || state == "-low" {
+        g.rect("g", 14, 8, 14, 11)
+        if state == "-high" {
+            g.rect("y", 14, 5, 14, 7)
+            g.rect("r", 14, 3, 14, 4)
+        }
+    }
+    gallery.add("mic$state", g, !muted)
+}
+
+priv fn bolt() -> Grid {
+    let g = Grid.new(.Radio)
+    // Raised above the battery nose so all ten intervals stay readable.
+    g.line("yw", 13, 1, 9, 6)
+    g.line("y", 13, 2, 10, 6)
+    g.rect("y", 9, 5, 14, 6)
+    g.line("o", 14, 6, 11, 9)
+    g.line("y", 13, 6, 11, 9)
+    g.rect("yw", 9, 5, 11, 5)
+    g.rect("i", 13, 1)
+    g
+}
+
+priv fn battery(mut gallery: Gallery, level: i32, charging: bool) {
+    let g = Grid.new(.Radio)
+    // Exactly ten horizontal pixels for ten battery intervals.
+    let (hi, lit, shadow) = if level > 3 { ("gl", "g", "gd") }
+        else if level > 1 { ("yw", "y", "o") }
+        else { ("h", "r", "v") }
+    let frame = if level > 1 || charging { "s" } else { "r" }
+    g.rect("m", 1, 4, 12, 11)
+    g.rect(frame, 1, 4, 12, 4)
+    g.rect(frame, 1, 5, 1, 10)
+    g.rect(frame, 12, 5, 12, 10)
+    g.rect(if level > 1 || charging { "l" } else { "v" }, 1, 11, 12, 11)
+    g.rect(frame, 13, 6, 14, 9)
+    g.rect("l", 14, 8, 14, 9)
+    g.rect("sl", 1, 4, 5, 4)
+    g.rect("sl", 1, 5, 1, 6)
+    g.rect("k2", 2, 5, 11, 10)
+    if level > 0 {
+        g.rect(lit, 2, 5, 1+level, 10)
+        g.rect(hi, 2, 5, 1+level, 5)
+        g.rect(shadow, 2, 9, 1+level, 10)
+    }
+    if charging {
+        let shifted = Grid.new(.Radio)
+        for i in 0..224 { shifted.cells[i+32] = g.cells[i] }
+        g = badge(shifted, bolt())
+    }
+    gallery.add(if charging { "charge$level" } else { "battery$level" }, g, !charging)
+}
+
+priv fn power(mut gallery: Gallery) {
+    let g = Grid.new(.Radio)
+    for x in [4i32, 10] {
+        g.rect("sl", x, 1, x+1, 5)
+        g.rect("l", x+1, 2, x+1, 5)
+    }
+    g.rect("o", 2, 5, 13, 8)
+    g.rect("d", 3, 9, 12, 9)
+    g.rect("o", 4, 9, 11, 10)
+    g.rect("y", 2, 5, 13, 6)
+    g.rect("yw", 2, 5, 8, 5)
+    g.rect("y", 3, 7, 5, 8)
+    g.rect("d", 6, 11, 9, 11)
+    g.rect("s", 7, 12, 8, 14)
+    g.rect("l", 8, 12, 8, 14)
+    gallery.add("plug", g)
+
+    g = Grid.new(.Radio)
+    // Light catches the top of the coral ceramic ring.
+    for right in [false, true] {
+        g.side(right, "r", 4, 3, 4, 5)
+        g.side(right, "r", 3, 4, 3, 6)
+        g.side(right, "r", 2, 5, 2, 11)
+        g.side(right, "r", 1, 6, 1, 10)
+        g.side(right, "r", 3, 10, 3, 12)
+        g.side(right, "r", 4, 11, 4, 13)
+        g.side(right, "v", 4, 13, 7, 13)
+        g.side(right, "v", 6, 14, 7, 14)
+        g.side(right, "r", 5, 12, 7, 12)
+        if !right {
+            g.side(right, "h", 4, 3, 4, 4)
+            g.side(right, "h", 3, 4, 3, 5)
+            g.side(right, "h", 2, 6, 2, 7)
+        }
+    }
+    g.rect("r", 7, 1, 8, 8)
+    g.rect("h", 7, 1, 7, 6)
+    gallery.add("power", g)
+
+    g = Grid.new(.Radio)
+    // A single leaf curves out from its stem.
+    g.rect("g", 4, 6, 13, 10)
+    g.rect("g", 5, 5, 13, 11)
+    g.rect("g", 7, 4, 13, 4)
+    g.rect("g", 10, 3, 13, 3)
+    g.rect("g", 12, 2, 14, 6)
+    g.rect("gl", 14, 1)
+    g.rect("gl", 3, 8, 4, 11)
+    g.rect("gl", 5, 5, 7, 5)
+    g.rect("gl", 7, 4, 10, 4)
+    g.rect("gl", 10, 3, 12, 3)
+    g.rect("gd", 5, 11, 11, 12)
+    g.rect("gd", 6, 13, 9, 13)
+    g.rect("gd", 11, 10, 12, 11)
+    g.rect("gd", 13, 7, 13, 9)
+    g.line("gs", 3, 13, 11, 5)
+    g.line("y", 1, 14, 4, 11)
+    gallery.add("saver", g)
+
+    g = Grid.new(.Radio)
+    // A lantern flame with a cream centre.
+    g.rect("v", 2, 9, 13, 11)
+    g.rect("r", 3, 7, 12, 12)
+    g.rect("r", 4, 8, 11, 13)
+    g.rect("r", 5, 6, 9, 9)
+    g.rect("r", 6, 4, 9, 8)
+    g.rect("r", 7, 2, 8, 6)
+    g.rect("r", 7, 1)
+    g.rect("r", 12, 5, 12, 6)
+    g.rect("o", 6, 6, 8, 8)
+    g.rect("o", 7, 4, 7, 7)
+    g.rect("o", 4, 9, 11, 12)
+    g.rect("o", 5, 12, 10, 13)
+    g.rect("y", 5, 10, 9, 13)
+    g.rect("y", 7, 7, 8, 10)
+    g.rect("yw", 6, 12, 9, 14)
+    g.rect("i", 7, 11, 8, 13)
+    gallery.add("performance", g)
+}
+
+fn radio() -> Gallery {
+    let gallery = Gallery.new()
+    for level in 0i32..5 { wifi(mut gallery, level) }
+    for active in [true, false] { wired(mut gallery, active) }
+    for state in ["", "-connected", "-off", "-search"] { bluetooth(mut gallery, state) }
+    for level in 0i32..5 { volume(mut gallery, level) }
+    for muted in [false, true] { headphones(mut gallery, muted) }
+    for state in ["", "-muted", "-low", "-high"] { microphone(mut gallery, state) }
+    for charging in [false, true] {
+        for level in 0i32..11 { battery(mut gallery, level, charging) }
+    }
+    power(mut gallery)
+    gallery
+}

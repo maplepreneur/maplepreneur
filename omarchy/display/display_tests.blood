@@ -1,0 +1,136 @@
+namespace displayctl
+
+priv const BASE: str = r#"{"name":"DP-1","width":1920,"height":1080,"refreshRate":60,"x":0,"y":0,"scale":1,"transform":0,"focused":true,"model":"Test","availableModes":["1920x1080@60.00Hz","1920x1080@120.00Hz"],"unknownField":12}"#
+priv const RULE: str = r#"hl.monitor({ output = "DP-1", mode = "1920x1080@60.00", position = "0x0", scale = 1, transform = 0 })"#
+
+test "merge monitor rules without dropping comments, secondary fields or unrelated Lua" {
+    let monitor = std.json.decode<Monitor>(BASE)?
+    let fast = monitor.clone()
+    fast.scale = 2.0
+    fast.x = -1920
+    fast.transform = 1
+    fast.refreshRate = 120.0
+    let other = monitor.clone()
+    other.name = "HDMI-A-2"
+    other.scale = 1.5
+    let text = "-- $RULE\n$RULE\nhl.monitor({ output=\"DP-1\", mirror = \"spare,port\", extra = { 1, 2 } }) -- retain\nlocal omarchy_gdk_scale = 1\n"
+    let updated = update_rules(text, [fast.clone(), other.clone()], [monitor.clone()])?
+    assert updated.starts_with("-- $RULE\n$RULE\n")
+    assert updated.contains("mirror = \"spare,port\", extra = { 1, 2 }, mode = \"1920x1080@120.00\", position = \"-1920x0\", scale = 2, transform = 1 })  -- retain")
+    assert updated.contains("output = \"HDMI-A-2\"")
+    assert updated.ends_with("scale = 1.5, transform = 0 })\nlocal omarchy_gdk_scale = 2\n")
+    assert update_rules(updated, [fast.clone(), other.clone()], [fast.clone(), other.clone()])? == updated
+    assert (try update_rules("output = \"DP-1\"\n", [fast.clone()], [])) is .Err(_)
+    assert update_rules("local omarchy_gdk_scale = 2\n$RULE\n", [monitor.clone()], [monitor.clone()])? ==
+           "local omarchy_gdk_scale = 2\n$RULE\n"
+}
+
+test "validate modes and names against the compositor before rendering Lua" {
+    let source = std.json.decode<Monitor>(BASE)?
+    let live: Vec<Monitor> = [source.clone()]
+    let target = source.clone()
+    assert !differs(target, live)
+    target.refreshRate = 119.999
+    validate([target.clone()], live)?
+    assert differs(target, live)
+    target.refreshRate = 144.0
+    assert (try validate([target.clone()], live)) is .Err(_)
+    target.refreshRate = 60.0
+    target.scale = 5.0
+    assert (try validate([target.clone()], live)) is .Err(_)
+    target.scale = 1.0
+    target.transform = 8
+    assert (try validate([target.clone()], live)) is .Err(_)
+    target.transform = 0
+    target.name = "DP-1\" })"
+    assert (try validate_shape(target)) is .Err(_)
+    target.name = "DP-2"
+    assert (try validate([target.clone()], live)) is .Err(_)
+    assert (try validate([], live)) is .Err(_)
+    assert (try validate([source.clone(), source.clone()], live)) is .Err(_)
+}
+
+priv fn isolated(home: str, args: Vec<str>, ok: bool = true)
+    -> str needs { std.sys.Process } fails { std.sys.IoError } {
+    let cmd = std.sys.command("$home/displayctl")
+    cmd.args = args.clone()
+    cmd.env = .Some(["HOME=$home", "MOCK_DISPLAY_HOME=$home", "PATH=$home/tools",
+                     "XDG_RUNTIME_DIR=$home", "DISPLAYCTL_MONITORS_LUA=$home/monitors.lua"])
+    cmd.stdout = .Capture
+    cmd.stderr = .Capture
+    cmd.timeout_ns = 5_000_000_000
+    let result = std.sys.Process.run_status(cmd)?
+    if (result.status == .Code(0)) != ok {
+        fail invalid("Unexpected result for ${args[0]}. ${result.stderr} ${result.stdout}")
+    }
+    if ok { result.stdout.trim() } else { result.stderr.trim() }
+}
+
+priv fn fixture(home: str) needs { std.sys.Process, std.sys.Fs } fails { std.sys.IoError } {
+    for program in ["displayctl", "mock"] {
+        let entry = if program == "displayctl" { "displayctl.main" } else { "displayctl.mock.main" }
+        let cmd = std.sys.argv_command(["blood", "build", entry, "--release", "--offline", "-o", "$home/$program"])
+        let result = std.sys.Process.run_status(cmd)?
+        if result.status != .Code(0) { fail invalid(result.stderr) }
+    }
+    std.sys.Fs.make_dir_all("$home/tools")?
+    for tool in ["hyprctl", "omarchy-brightness-display", "omarchy-notification-send"] {
+        std.sys.Fs.symlink("$home/mock", "$home/tools/$tool")?
+    }
+    std.sys.write_text("$home/live", "[$BASE]")?
+    std.sys.write_text("$home/initial", "[$BASE]")?
+    std.sys.write_text("$home/fast", "[${BASE.replace("Rate\":60", "Rate\":120")}]")?
+    std.sys.write_text("$home/settings.lua", "$RULE\n")?
+    std.sys.Fs.symlink("settings.lua", "$home/monitors.lua")?
+}
+
+test "detached trial survives the launcher, rolls back, and ignores replaced tokens" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Display trial ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let home = temp.path()
+        try {
+            fixture(home)?
+            let state = std.json.decode<Panel>(isolated(home, ["state"])?)?
+            assert state.trialDeadline == 0.0 && state.monitors[0].enabled && state.monitors[0].focused
+            assert isolated(home, ["brightness"])? == "{\"DP-1\":75}"
+            let file = "$home/corico-monitor-trial.json"
+            let fast = read("$home/fast")?
+            let request = "{\"trial\":true,\"notice\":\"Restored\",\"monitors\":$fast}"
+            let _ = isolated(home, ["apply", "{\"monitors\":[$BASE]}"])?
+            assert !std.sys.Fs.exists("$home/eval")?
+            let _ = isolated(home, ["apply", request.clone()])?
+            let .Some(first) = load(file)? else { fail invalid("Missing first trial") }
+            assert first.deadline > now() && read("$home/live")? == fast
+            assert read("$home/settings.lua")? == "$RULE\n"
+            let _ = isolated(home, ["apply", request.clone()], false)?
+            let _ = isolated(home, ["revert"])?
+            assert read("$home/live")? == "[$BASE]" && !std.sys.Fs.exists(file)?
+            let _ = isolated(home, ["apply", request.clone()])?
+            let _ = isolated(home, ["rollback", first.token.clone()])?
+            assert read("$home/live")? == fast && std.sys.Fs.exists(file)?
+            let _ = isolated(home, ["keep"])?
+            assert !std.sys.Fs.exists(file)? && read("$home/settings.lua")?.contains("@120.00")
+            assert std.sys.Fs.stat("$home/monitors.lua")?.kind == .Symlink
+            std.sys.write_text("$home/live", "[$BASE]")?
+            std.sys.write_text("$home/settings.lua", "$RULE\n")?
+            std.sys.write_text("$home/reject", "fail")?
+            let _ = isolated(home, ["apply", request.clone()], false)?
+            assert !std.sys.Fs.exists(file)?
+            std.sys.Fs.remove("$home/reject")?
+            assert std.sys.Process.run_status(std.sys.argv_command(["mkfifo", "$home/notice"]))?.status == .Code(0)
+            let _ = isolated(home, ["apply", request.clone()])?
+            assert read("$home/live")? == fast
+            // Wait for the detached process to signal completion over a private FIFO.
+            let reader = std.sys.argv_command(["cat", "$home/notice"])
+            reader.timeout_ns = 20_000_000_000
+            reader.stdout = .Capture
+            assert std.sys.Process.run_status(reader)?.stdout == "Restored"
+            assert !std.sys.Fs.exists(file)? && read("$home/live")? == "[$BASE]"
+            assert read("$home/settings.lua")? == "$RULE\n"
+        } catch {
+            std.sys.IoError { kind, path } => { std.sys.Stdio.eprintln("Failure ($kind) $path"); assert false },
+            _ => ?
+        }
+    }
+}

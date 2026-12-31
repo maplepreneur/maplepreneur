@@ -1,0 +1,64 @@
+namespace maple_art
+
+priv const USAGE: str = "Usage: maple_art --output EMPTY_DIRECTORY [--icons PNG_DIRECTORY]"
+
+priv fn save(folder: str, family: str, gallery: Gallery, optimized: bool)
+    needs { std.sys.Fs, Png } fails { std.sys.IoError } {
+    if !family.is_empty() { std.sys.Fs.create_dir("$folder/$family")? }
+    for sprite in gallery.sprites {
+        let png = encode(sprite.grid.rgba(), 16, 16, 1, optimized)?
+        let filename = "${sprite.name}.png"
+        std.sys.Fs.write_atomic("$folder/art/$filename", png)?
+        if !family.is_empty() { std.sys.Fs.write_atomic("$folder/$family/$filename", png)? }
+    }
+}
+
+fn render(output: str, icons: str) -> (u64, u64)
+    needs { std.sys.Fs, std.sys.Process, Png } fails { std.sys.IoError } {
+    std.sys.Fs.make_dir_all(output)?
+    let folder = std.sys.Fs.resolve(output)?
+    if !std.sys.Fs.list(folder)?.is_empty() {
+        fail std.sys.io(.Invalid, "Choose an empty output directory. $folder already contains files")
+    }
+    std.sys.Fs.create_dir("$folder/art")?
+    let weather = sky()
+    let controls = radio()
+    let indicators = status()
+    let variants = extras(controls)
+    save(folder, "sky", weather, false)?
+    save(folder, "radio", controls, true)?
+    save(folder, "status", indicators, true)?
+    save(folder, "", variants, false)?
+    let sprites = weather.sprites.len() + controls.sprites.len() + indicators.sprites.len() + variants.sprites.len()
+    let thumbnails = apps("$folder/art", icons)?
+    previews(folder, weather, controls, indicators)?
+    (sprites, thumbnails)
+}
+
+priv fn dispatch(args: [str]) needs { std.sys.Fs, std.sys.Stdio, std.sys.Process, Png } fails { std.sys.IoError } {
+    if args.len() == 1 && args[0] == "--help" { std.sys.Stdio.write_out("$USAGE\n")?; return }
+    if (args.len() != 2 && args.len() != 4) || args[0] != "--output" || args[1].is_empty() ||
+        (args.len() == 4 && (args[2] != "--icons" || args[3].is_empty())) {
+        fail std.sys.io(.Invalid, USAGE)
+    }
+    let icons = if args.len() == 4 { args[3].clone() } else { "../../icons/PNG" }
+    if args.len() == 4 && std.sys.Fs.stat(std.sys.Fs.resolve(icons)?)?.kind != .Dir {
+        fail std.sys.io(.NotDir, icons)
+    }
+    let (sprites, thumbnails) = render(args[1], icons)?
+    std.sys.Stdio.write_out("Rendered $sprites sprites, $thumbnails app thumbnails and 7 previews in ${args[1]}\n")?
+}
+
+pub fn main() -> u8 {
+    provide { std.sys.Host, Png } {
+        try {
+            dispatch(std.os.args())?
+            0
+        } catch {
+            std.sys.IoError { kind, path } => {
+                std.sys.Stdio.eprintln("$path (${kind.message()})")
+                1
+            }
+        }
+    }
+}

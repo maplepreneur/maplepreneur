@@ -10,14 +10,17 @@ A Monokai desktop with a maple leaf menu, pixel art in the launcher and top bar,
 
 Run these commands in an **Omarchy desktop terminal as your normal user**. This package targets the Quickshell layout in Omarchy 4.6.1. Older Waybar desktops use a different bar system.
 
+Install [Blood 0.0.28](https://github.com/anomalyco/blood#get-started) and have Git, Clang, Bash, `gsettings` and `dconf` available. If you already use a different Blood version, add the pinned toolchain with `blood toolchain install 0.0.28`. The installer builds the native desktop and display commands offline. Once installed, the theme runs without the compiler.
+
 ```bash
 mkdir -p ~/Work
 git clone --depth 1 https://github.com/maplepreneur/maplepreneur.git ~/Work/maplepreneur
 cd ~/Work/maplepreneur
+./omarchy/install.sh --check
 ./omarchy/install.sh
 ```
 
-The installer uses local files and Omarchy’s theme commands. It needs Python 3.11+, Bash, flock, gsettings and dconf. No font package or credentials are included. To check the machine first, run `./omarchy/install.sh --check`. If you already have this checkout, just run the installer from its root.
+The installer uses local files and Omarchy’s theme commands. No font package or credentials are included. If you already have this checkout, run the last two commands from its root. If you installed the [season selector](seasons/), remove that extension before updating the base theme and reinstall it afterwards.
 
 The two 4K movie files and the icon masters live in [brand/lakeside](../brand/lakeside/) and [icons/SVG](../icons/SVG/). Keep those directories with the installer. For a smaller recovery checkout without the social and video production files, use this **alternative** on a fresh machine.
 
@@ -38,7 +41,7 @@ git sparse-checkout set omarchy icons/SVG brand/lakeside
 
 ### What gets installed
 
-- `~/.config/omarchy/themes/maplepreneur/` contains the palette, Neovim and VS Code theme selections, wallpaper files, pixel sources and switching scripts.
+- `~/.config/omarchy/themes/maplepreneur/` contains the palette, Neovim and VS Code theme selections, wallpaper files, pixel sources and switching commands. Its `bin/` directory includes [maple-desktop](runtime/) for the bar and icon settings and [displayctl](display/) for the monitor panel. Refresh-rate trials revert automatically after 15 seconds unless you keep them.
 - `~/.config/omarchy/plugins/maplepreneur.*` contains the leaf menu, workspace, network, agent, monitor and background plugins. The leaf opens the menu on a left click and a terminal on a right click.
 - The [icon map](icon-map.json) expands to 568 launcher aliases in `~/.config/omarchy/icons/maplepreneur/` and 1,399 desktop aliases in `~/.local/share/icons/Maplepreneur/` or the equivalent XDG data directory. This keeps the SVG artwork in one place in Git. The `hex` and `anomaly.hex` aliases use the [Hex dictation mark](../icons/SVG/Maple-Hex.svg). Grok Build uses the [folded cube](../icons/SVG/Maple-GrokBuild.svg) in the launcher, terminal title bar and agent panel. Grok Bot and the Grok website keep separate icons. The Superwhisper launcher uses the folded triangle. Voxtype keeps the microphone. RubyMine’s local Toolbox name is discovered at runtime.
 - `~/.config/omarchy/hooks/theme-set.d/20-maplepreneur-icons` applies or restores the bar, wallpaper service and icon selections as the theme changes. A pre-existing custom wallpaper service is left in place.
@@ -49,17 +52,18 @@ git sparse-checkout set omarchy icons/SVG brand/lakeside
 [The seasonal selector](seasons/) changes the menu leaf, desktop and portrait wallpaper, and both animation loops together. The original lakeside theme remains the default. Install the selector after the base theme, with [the seasonal artwork](../brand/seasons/) available in the checkout.
 
 ```bash
-python3 omarchy/seasons/season.py install
+omarchy/seasons/season install --check
+omarchy/seasons/season install
 maplepreneur-season christmas
 ```
 
 Choose `winter`, `spring`, `summer` or `autumn` for another look. `fall` also works. Use `maplepreneur-season original` to restore the lakeside artwork. All five seasons also appear in Omarchy’s wallpaper picker, `omarchy theme bg-switcher`. Omarchy remembers your choice when you leave Maplepreneur and return. Run `maplepreneur-season uninstall` before updating or removing the base theme.
 
-For [Grok Bot portraits](seasons/#grok-bot-portraits), run `maplepreneur-season grok-bot restore`. It checks the artwork and saves a fresh copy in Downloads. From a checkout, `python3 omarchy/seasons/season.py grok-bot restore` works without installing the desktop.
+For [Grok Bot portraits](seasons/#grok-bot-portraits), run `maplepreneur-season grok-bot restore`. It checks the artwork and saves a fresh copy in Downloads. From a checkout, `omarchy/seasons/season grok-bot restore` works without installing the desktop. Use `omarchy/seasons/season grok-bot prompt` for instructions to give a recovery agent.
 
 ## Optional cursors
 
-[Maplepreneur Noir, Voxel North and Maplepreneur Dusk](cursors/) share the same click points and size settings. Run `python3 omarchy/cursors/install.py noir` from the repository root to install all three and select Noir. Use `maple-cursor voxel` for the notched arrow, `maple-cursor dusk` for the original coral pointer or `maple-cursor restore` to return to your previous cursor.
+[Maplepreneur Noir, Voxel North and Maplepreneur Dusk](cursors/) share the same click points and size settings. With Cairo and zlib installed, run `omarchy/cursors/install noir` from the repository root to install all three and select Noir. Use `maple-cursor voxel` for the notched arrow, `maple-cursor dusk` for the original coral pointer or `maple-cursor restore` to return to your previous cursor.
 
 ## The bar
 
@@ -105,16 +109,27 @@ Rerunning the installer updates its own unmodified files. If an existing manual 
 
 ## Verification and maintenance
 
-From the repository root, run the installer smoke tests with Python and the status checks with Node. The installer tests use an isolated home and simulated desktop commands. Actual plugin manifests are checked by Omarchy during installation.
+Run the full suite from the root of a full checkout. The Blood tests use temporary homes and simulate desktop commands, including monitor changes and rollback. Node runs the existing Quickshell status logic. The suite also verifies the Grok Bot archive and theme checksums. Omarchy validates the actual plugin manifests during installation.
+
+The full suite needs Node, libpng, FFmpeg with libwebp, ImageMagick, librsvg and the [native cursor test dependencies](cursors/#artwork-and-checks). These artwork tools are optional for a normal desktop install.
 
 ```bash
-python3 omarchy/tests/smoke.py
-python3 omarchy/tests/seasons.py
-node omarchy/tests/test-states.cjs omarchy/theme/bar
-(cd omarchy && sha256sum -c --quiet SHA256SUMS)
+./omarchy/test.sh
 ```
 
-[Artwork sources](artwork/) rebuild the small sprites with Python and Pillow. Run `radio/radio.py`, `sky/sky.py` and `status/status.py`, then `extras.py` from that directory. Compare the generated `art/` with `theme/bar/art/` before replacing any originals. A full checkout is needed for the app thumbnails. When Omarchy changes its plugin API, check the widget sources against the new stock widgets before upgrading the recovery copy.
+To run only the installer tests, use `(cd omarchy/tests && blood test --offline --release --engine native --timeout 180)`. For a quick file check, use `(cd omarchy && sha256sum -c --quiet SHA256SUMS)`.
+
+### Rebuild the artwork
+
+The [bar generator](artwork/) draws the sprites, app thumbnails and preview sheets in a new folder. From the repository root, run
+
+```bash
+out=$(mktemp -d)
+(cd omarchy/artwork && blood run --offline --release -- --output "$out")
+printf 'Generated artwork in %s\n' "$out"
+```
+
+Compare `$out/art/` with `omarchy/theme/bar/art/` before replacing any originals. The [cursor generator](cursors/#artwork-and-checks) and [seasonal wallpaper and leaf generator](../brand/seasons/#rebuild-the-art) have separate rebuild instructions. When Omarchy changes its plugin API, check the widget sources against the new stock widgets before upgrading the recovery copy.
 
 ## Credits
 

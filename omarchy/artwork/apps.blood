@@ -1,0 +1,42 @@
+namespace maple_art
+
+// Some names are optional in other Maplepreneur icon sets.
+const APPS: [str; 63] = [
+    "1Password", "Chrome", "Discord", "Signal", "Slack", "Steam", "Spotify",
+    "Docker", "OBSStudio", "BattleNet", "Obsidian", "Zoom", "WhatsApp", "T3CodeBadge",
+    "WebBrowser", "Firefox", "Thunderbird", "Desktop", "LocalSend", "Hex", "Windscribe",
+    "Gmail", "VitePlus", "GitHub", "JetBrainsToolbox", "Power", "Chat", "Telegram",
+    "Folder", "GoogleDrive", "Notes", "TaskList", "X", "Todoist", "AI",
+    "Webflow", "Notion", "YouTubeMusic", "Kimi", "Gemini", "GooglePhotos", "MapleLeafs",
+    "FileManager", "Cloud", "ChatGPT", "Codex", "Clipboard", "Video", "Camera",
+    "YouTube", "Keyboard", "Mail", "Terminal", "RubyMine", "Chromium", "Grok",
+    "GrokBuild", "GrokBot", "VLC", "Cursor", "VSCode", "XBox", "Xbox",
+]
+
+// Nearest-neighbour sampling at the centre of each output pixel. With
+// the 256 × 256 masters this selects the centre of each 8 × 8 block.
+fn thumbnail(path: str) -> Vec<u8> needs { std.sys.Fs, Png } fails { std.sys.IoError } {
+    let (width, height, source) = decode(path)?
+    let pixels = std.bytes.Bytes.with_capacity(32*32*4)
+    for y in 0..32 {
+        let row = (2*y+1)*height/64
+        for x in 0..32 {
+            let col = (2*x+1)*width/64
+            let offset = (row*width + col)*4
+            pixels.push_u32_be(std.bytes.load_u32_be(source, offset))
+        }
+    }
+    pixels.into_vec()
+}
+
+fn apps(folder: str, icons: str) -> u64 needs { std.sys.Fs, Png } fails { std.sys.IoError } {
+    let count = 0u64
+    for name in APPS {
+        let path = "$icons/Maple-$name.png"
+        if !std.sys.Fs.exists(path)? { continue }
+        let png = encode(thumbnail(path)?, 32, 32, 1)?
+        std.sys.Fs.write_atomic("$folder/app-$name.png", png)?
+        count += 1
+    }
+    count
+}

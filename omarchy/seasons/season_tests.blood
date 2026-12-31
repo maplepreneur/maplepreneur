@@ -1,0 +1,315 @@
+namespace maple_seasons
+
+priv fn enter(p: Desktop, theme: str) needs { std.sys.Fs } fails { std.sys.IoError } {
+    let target = "${p.current}/theme"
+    write("${p.current}/theme.name", "$theme\n")?
+    std.sys.Fs.remove_tree(target)?
+    if theme == "maplepreneur" {
+        for item in std.fs_ops.walk_dir_report(p.theme)?.entries {
+            if item.is_dir { continue }
+            let rel = item.path[p.theme.len()+1..]
+            copy(item.path, "$target/$rel")?
+        }
+    } else { write("$target/backgrounds/$ORIGINAL", "A different background")? }
+}
+
+priv fn fixture(home: str) -> Desktop needs { std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    let p = desktop(home)
+    let tools = "$home/test bin"
+    std.sys.Fs.make_dir_all(tools)?
+    run("blood", ["build", "--offline", "--release", "-o", "$home/season"])?
+    run("blood", ["build", "--offline", "maple_seasons.mock.main", "-o", "$home/mock"])?
+    for name in ["omarchy", "omarchy-shell", "owe"] { std.sys.Fs.symlink("$home/mock", "$tools/$name")? }
+    let targets = ["backgrounds/1-lakeside-4k.png", "backgrounds/2-cabin-portrait-4k.png",
+                   "backgrounds/loops/1-lakeside-4k.mp4", "backgrounds/loops/2-cabin-portrait-4k.mp4", "logo/maple-leaf.svg"]
+    for i in 0..targets.len() { write("${p.theme}/${targets[i]}", "Original $i")? }
+    let suffixes = ["Desktop.png", "Portrait.png", "Loop.mp4", "Portrait-Loop.mp4", "Leaf.svg"]
+    for label in ["Christmas", "Winter", "Spring", "Summer", "Autumn"] {
+        for i in 0..suffixes.len() {
+            write("$home/Seasonal brand pack/$label/Maple-$label-${suffixes[i]}", "$label $i")?
+        }
+    }
+    let plugins = "${p.config}/plugins"
+    for name in ["Background.qml", "MaplePortrait.qml"] {
+        copy("../plugins/maplepreneur.background/$name", "$plugins/maplepreneur.background/$name")?
+    }
+    copy("../theme/logo/BarWidget.qml", "$plugins/maplepreneur.logo/BarWidget.qml")?
+    write("$plugins/maplepreneur.logo/maple-leaf.svg", "Original 4")?
+    enter(p, "maplepreneur")?
+    std.sys.Fs.symlink("${p.live}/$ORIGINAL", "${p.current}/background")?
+    p
+}
+
+priv fn invoke(p: Desktop, program: str, args: Vec<str>, success: bool = true) -> str
+    needs { std.sys.Process } fails { std.sys.IoError } {
+    let home = p.home
+    let cmd = std.sys.command(program)
+    cmd.cwd = home.clone()
+    cmd.env = .Some(["HOME=$home", "TEST_HOME=$home", "XDG_RUNTIME_DIR=$home", "WAYLAND_DISPLAY=mock", "PATH=$home/test bin"])
+    cmd.args = args.clone()
+    cmd.timeout_ns = 20_000_000_000
+    let output = std.sys.Process.run_status(cmd)?
+    if (output.status == .Code(0)) != success {
+        fail invalid("$program ${std.text.join(args, " ")} exited ${output.status}\n${output.stdout}${output.stderr}")
+    }
+    output.stdout.trim()
+}
+
+priv fn cli(p: Desktop, args: Vec<str>, success: bool = true) -> str needs { std.sys.Process } fails { std.sys.IoError } {
+    invoke(p, p.command, args, success)?
+}
+
+priv fn setup_seasons(p: Desktop, success: bool = true, check: bool = false)
+    needs { std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    let args: Vec<str> = ["--source", std.sys.Fs.resolve(".")?, "install", "--assets", "Seasonal brand pack"]
+    if check { args.push("--check") }
+    let _ = invoke(p, "${p.home}/season", args, success)?
+}
+
+test "all five sets, aliases, original picker and native command round-trip" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple desktop ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let p = fixture(temp.path())?
+        setup_seasons(p, true, true)?
+        for item in [p.command.clone(), p.hook.clone(), p.state.clone(), "${p.home}/omarchy-theme-set.lock"] {
+            assert !std.sys.Fs.exists(item)?
+        }
+        setup_seasons(p)?
+        assert std.bytes.load_u32_be(std.sys.Fs.read(p.command)?, 0) == 0x7f454c46
+        setup_seasons(p)?
+        assert read("${p.home}/commands")? == "omarchy restart shell\n"
+        std.sys.Fs.remove_tree("${p.home}/Seasonal brand pack")?
+        for name in ["Christmas", "Winter", "Spring", "Summer", "Fall", "autumn"] {
+            let _ = cli(p, [name.clone()])?
+            let label = if name == "Fall" || name == "autumn" { "Autumn" } else { name.clone() }
+            let selected_name = std.text.ascii_lower_str(label)
+            assert cli(p, [])?.contains("Selected: $selected_name")
+            let path = std.sys.Fs.resolve("${p.current}/background")?
+            assert read(path)? == "$label 0"
+            let stem = path[p.live.len()+1..path.len()-4]
+            let rel = ["loops/$stem.mp4", "portraits/$stem.png", "portraits/loops/$stem.mp4", "leaves/$stem.svg"]
+            let order = [2u64, 1, 3, 4]
+            for i in 0..rel.len() {
+                assert read("${p.theme}/backgrounds/${rel[i]}")? == "$label ${order[i]}"
+                assert read("${p.live}/${rel[i]}")? == "$label ${order[i]}"
+            }
+        }
+        for alias in ["original", "restore", "default"] {
+            let _ = cli(p, [alias.clone()])?
+            assert cli(p, [])?.contains("Selected: original")
+            let _ = cli(p, ["christmas"])?
+        }
+        let _ = cli(p, ["uninstall"])?
+        assert !std.sys.Fs.exists(p.command)? && !std.sys.Fs.exists(p.hook)? && !std.sys.Fs.exists(p.ledger)?
+        assert read("${p.config}/plugins/maplepreneur.logo/BarWidget.qml")? == read("../theme/logo/BarWidget.qml")?
+        for name in ["Background.qml", "MaplePortrait.qml"] {
+            assert read("${p.config}/plugins/maplepreneur.background/$name")? == read("../plugins/maplepreneur.background/$name")?
+        }
+        let count = 0u64
+        for item in std.fs_ops.walk_dir_report(p.theme)?.entries { if !item.is_dir { count += 1 } }
+        assert count == 5
+    }
+}
+
+test "verified Grok Bot recovery includes separate performances and leaves the desktop alone" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple portraits ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let p = fixture(temp.path())?
+        setup_seasons(p)?
+        enter(p, "other")?
+        let log = read("${p.home}/commands")?
+        let pack = "${p.theme}/grok-bot"
+        for name in ["Grok-Bot", "grok-bot"] {
+            assert cli(p, [name.clone(), "verify"])?.contains("Verified 423 files")
+        }
+        let _ = cli(p, ["--assets", "Seasonal brand pack", "grok-bot"], false)?
+        assert cli(p, ["grok-bot", "list"])?.contains("coach")
+        assert cli(p, ["grok-bot", "prompt"])?.contains("maplepreneur-season grok-bot restore")
+        assert cli(p, ["grok-bot", "path", "coach"])? == "$pack/coach.png"
+        let _ = cli(p, ["grok-bot", "path", "../coach"], false)?
+        write("$pack/Standalone/portrait.gif", "abc")?
+        write("$pack/Standalone/SHA256SUMS", "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad  portrait.gif\n")?
+        let dest = "${p.home}/Recovered artwork"
+        let _ = cli(p, ["grok-bot", "restore", "Recovered artwork"])?
+        assert std.sys.Fs.read("$dest/coach.gif")? == std.sys.Fs.read("$pack/coach.gif")?
+        assert read("$dest/Standalone/portrait.gif")? == "abc"
+        let _ = cli(p, ["grok-bot", "restore", dest.clone()], false)?
+        write("$pack/coach.gif", "edited")?
+        let _ = cli(p, ["grok-bot", "verify"], false)?
+        let _ = cli(p, ["grok-bot", "restore"], false)?
+        assert !std.sys.Fs.exists("${p.home}/Downloads")?
+        let _ = cli(p, ["grok-bot", "restore", "--from", "~/Recovered artwork"])?
+        let downloads = "${p.home}/Downloads"
+        let dirs = std.sys.Fs.list(downloads)?
+        assert dirs.len() == 1 && std.sys.Fs.stat("$downloads/${dirs[0].name}/coach.gif")?.kind == .File
+        assert read("${p.home}/commands")? == log
+        copy("$dest/coach.gif", "$pack/coach.gif")?
+        let _ = cli(p, ["uninstall"])?
+        assert read("$pack/Standalone/portrait.gif")? == "abc"
+    }
+}
+
+test "recovery refuses duplicate entries, traversal, linked files and linked manifests" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.new()?
+        defer std.r#test.TempDir.close(move temp)?
+        let path = temp.path()
+        let dir = "$path/pack"
+        let file = "$dir/SHA256SUMS"
+        write("$path/outside", "abc")?
+        let hash = checksum("$path/outside")?
+        write("$dir/test.gif", "abc")?
+        write(file, "$hash  test.gif\n$hash  test.gif\n")?
+        assert (try manifest(dir, true)).is_err()
+        write(file, "$hash  ../outside\n")?
+        assert (try manifest(dir, true)).is_err()
+        std.sys.Fs.symlink("$path/outside", "$dir/linked")?
+        write(file, "$hash  linked\n")?
+        assert (try manifest(dir, true)).is_err()
+        std.sys.Fs.remove(file)?
+        write("$path/other", "$hash  test.gif\n")?
+        std.sys.Fs.symlink("$path/other", file)?
+        assert (try manifest(dir, true)).is_err()
+    }
+}
+
+test "T3 hook restores Winter, backs up changes and preserves live Lakeside thread labels" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple T3 ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let p = fixture(temp.path())?
+        setup_seasons(p)?
+        std.sys.Fs.symlink("${p.home}/mock", "${p.home}/.local/bin/t3")?
+        let log = "${p.home}/commands"
+        let themes = "${p.home}/.t3/userdata/themes"
+        let image = "$themes/maplepreneur-winter.webp"
+        let labels = "$themes/maplepreneur-lakeside.json"
+        write(image, "previous image")?
+        write(labels, "live labels")?
+        for variant in ["winter", "lakeside"] {
+            for ext in ["json", "webp"] { write("${p.theme}/t3/maplepreneur-$variant.$ext", variant)? }
+        }
+        let _ = cli(p, ["winter"])?
+        assert read(image)? == "winter"
+        let backup = "${p.state}/previous-t3/maplepreneur-winter.webp"
+        assert read(backup)? == "previous image"
+        assert (std.sys.Fs.stat(backup)?.mode & 0o777) == 0o600
+        std.sys.Fs.remove(image)?
+        let _ = invoke(p, p.hook, ["maplepreneur"])?
+        assert read(image)? == "winter"
+        assert read(log)?.split("t3 theme set maplepreneur-winter").len() == 3
+        let _ = cli(p, ["summer"])?
+        assert read(log)?.trim().ends_with("t3 theme set maplepreneur-winter")
+        let _ = cli(p, ["original"])?
+        assert read(log)?.contains("t3 theme set maplepreneur-lakeside")
+        assert read(labels)? == "live labels"
+        let prior = read(log)?
+        let _ = invoke(p, p.hook, ["other"])?
+        enter(p, "other")?
+        let _ = cli(p, ["sync-t3"])?
+        assert prior == read(log)?
+        let _ = cli(p, ["uninstall"])?
+        assert !std.sys.Fs.exists(p.hook)?
+    }
+}
+
+test "a theme change and the native picker remain authoritative" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple picker ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let p = fixture(temp.path())?
+        setup_seasons(p)?
+        let _ = cli(p, ["spring"])?
+        enter(p, "another-theme")?
+        let _ = cli(p, ["winter"], false)?
+        assert read("${p.live}/$ORIGINAL")? == "A different background"
+        enter(p, "maplepreneur")?
+        assert cli(p, [])?.contains("Selected: spring")
+        let link = "${p.current}/background"
+        std.sys.Fs.remove(link)?
+        std.sys.Fs.symlink("${p.live}/6-maple-summer.png", link)?
+        assert cli(p, [])?.contains("Selected: summer")
+        let count = 0u64
+        for entry in std.sys.Fs.list(p.live)? { if entry.name.ends_with(".png") { count += 1 } }
+        assert count == 7
+    }
+}
+
+test "external wallpaper, modified files and widget backups survive conflicting operations" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple edits ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let p = fixture(temp.path())?
+        setup_seasons(p)?
+        let link = "${p.current}/background"
+        let custom = "${p.home}/My wallpaper"
+        write(custom, "Custom")?
+        std.sys.Fs.remove(link)?
+        std.sys.Fs.symlink(custom, link)?
+        let _ = cli(p, ["winter"])?
+        assert std.sys.Fs.resolve(link)? == custom
+        assert read("${p.home}/commands")? == "omarchy restart shell\n"
+        for file in ["${p.config}/plugins/maplepreneur.logo/BarWidget.qml", "${p.state}/original/Background.qml", p.hook.clone()] {
+            let previous = read(file)?
+            write(file, "Personal customization")?
+            let _ = cli(p, ["uninstall"], false)?
+            setup_seasons(p, false)?
+            assert read(file)? == "Personal customization"
+            write(file, previous)?
+        }
+    }
+}
+
+test "preflight rejects conflicting or missing files and incompatible plugins without installing" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple preflight ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let p = fixture(temp.path())?
+        let conflict = "${p.theme}/backgrounds/3-maple-christmas.png"
+        write(conflict, "Unmanaged")?
+        setup_seasons(p, false)?
+        assert !std.sys.Fs.exists(p.command)? && read(conflict)? == "Unmanaged"
+        std.sys.Fs.remove(conflict)?
+        let widget = "${p.config}/plugins/maplepreneur.logo/BarWidget.qml"
+        write(widget, "Incompatible")?
+        setup_seasons(p, false)?
+        assert !std.sys.Fs.exists(p.command)? && !std.sys.Fs.exists(p.ledger)?
+        copy("../theme/logo/BarWidget.qml", widget)?
+        std.sys.Fs.remove("${p.home}/Seasonal brand pack/Summer/Maple-Summer-Leaf.svg")?
+        setup_seasons(p, false)?
+        assert !std.sys.Fs.exists(p.command)?
+    }
+}
+
+test "an existing installation upgrades in place and retains the user's chosen renderer" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple upgrade ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let p = fixture(temp.path())?
+        let custom = "${p.config}/plugins/clone.background"
+        std.sys.Fs.rename("${p.config}/plugins/maplepreneur.background", custom)?
+        write("${p.config}/shell.json", r#"{"plugins":["other.background",{"id":"clone.background"}]}"#)?
+        setup_seasons(p)?
+        // The existing picker should be byte-identical after a command upgrade.
+        assert checksum("$custom/Background.qml")? == "4652bff571f26ea4025d01cce854d5e90347acafae8ee1db3c0876db77df1ce5"
+        assert checksum("$custom/MaplePortrait.qml")? == "6af1fa984c973e0e8cf097a1fa6086b8b95bc221e46e08349313267e67305f13"
+        assert checksum("${p.config}/plugins/maplepreneur.logo/BarWidget.qml")? == "a0837885e70bda06b0ef6d36b742cf028e38a0ee036a6902140e3323009c8d58"
+        for edited in [false, true] {
+            let old = ledger(p)?
+            for file in [p.command.clone(), p.old_helper.clone()] {
+                write(file, "old script")?
+                old.files.insert(file.clone(), checksum(file)?)
+            }
+            if edited { write(p.old_helper, "keep this")? }
+            write(p.ledger, std.json.encode(old), 0o600)?
+            setup_seasons(p)?
+            assert !ledger(p)?.files.contains(p.old_helper)
+            if edited { assert read(p.old_helper)? == "keep this" }
+            else { assert !std.sys.Fs.exists(p.old_helper)? }
+            assert cli(p, [])?.contains("Selected: original")
+        }
+        assert read("${p.home}/commands")? == "omarchy restart shell\n"
+    }
+}

@@ -1,0 +1,221 @@
+namespace maple_seasons
+
+// Preserve the original installer's on-disk format and absolute file keys.
+@derive(std.Json)
+priv struct Ledger { renderer: str, files: Map<str, str> }
+
+priv fn ledger(p: Desktop) -> Ledger needs { std.sys.Fs } fails { std.sys.IoError } {
+    if !std.sys.Fs.exists(p.ledger)? { return Ledger { renderer: renderer(p)?, files: Map.new() } }
+    if std.sys.Fs.stat(p.ledger)?.kind != .File { fail invalid("Invalid ledger at ${p.ledger}") }
+    let data = read(p.ledger)?
+    std.json.decode<Ledger>(data) catch { _ => fail invalid("Invalid ledger at ${p.ledger}") }
+}
+
+priv fn player_id(id: str) -> bool {
+    if !id.ends_with(".background") || id.len() <= ".background".len() { return false }
+    for i in 0..id.len() {
+        let c = id.byte(i)
+        if !std.text.is_ascii_alnum(c) && c != 46 && c != 95 && c != 45 { return false }
+    }
+    true
+}
+
+priv fn renderer(p: Desktop) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    // A user's clone can point MaplePortrait at a particular monitor.
+    let path = "${p.config}/shell.json"
+    let ids = Vec.new<str>()
+    if std.sys.Fs.exists(path)? {
+        let raw = read(path)?
+        let shell = std.json.Value.parse(raw) catch { _ => fail invalid("Invalid shell layout at $path") }
+        let items = shell.get("plugins") ?? .Null
+        for i in 0..items.len() {
+            let item = items.at(i) ?? .Null
+            let id = item.as_str() ?? (item.get("id") ?? .Null).as_str() ?? ""
+            ids.push(id)
+        }
+    }
+    ids.push("maplepreneur.background")
+    for id in ids {
+        let portrait = "${p.config}/plugins/$id/MaplePortrait.qml"
+        if player_id(id) && std.sys.Fs.exists(portrait)? && std.sys.Fs.stat(portrait)?.kind == .File { return id.clone() }
+    }
+    fail invalid("Install the Maplepreneur portrait player before adding seasonal artwork.")
+}
+
+priv fn plugins(p: Desktop, id: str) -> Vec<str> fails { std.sys.IoError } {
+    if !player_id(id) { fail invalid("Invalid portrait player identifier") }
+    let root = "${p.config}/plugins"
+    ["$root/$id/Background.qml", "$root/$id/MaplePortrait.qml", "$root/maplepreneur.logo/BarWidget.qml"]
+}
+
+priv fn reload_plugins() needs { std.sys.Env, std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    if !setting("WAYLAND_DISPLAY", "").is_empty() && std.sys.which("omarchy-shell", .AllowScripts).is_some() {
+        run("omarchy", ["restart", "shell"])?
+    }
+}
+
+// Relative destination → relative source. Only the desktop PNG is a picker tile.
+priv fn inventory() -> Map<str, str> {
+    let files = Map.new<str, str>()
+    for season in seasons() {
+        let stem = season.stem
+        let prefix = "${season.label}/Maple-${season.label}"
+        files.insert("$stem.png", "$prefix-Desktop.png")
+        files.insert("loops/$stem.mp4", "$prefix-Loop.mp4")
+        files.insert("portraits/$stem.png", "$prefix-Portrait.png")
+        files.insert("portraits/loops/$stem.mp4", "$prefix-Portrait-Loop.mp4")
+        files.insert("leaves/$stem.svg", "$prefix-Leaf.svg")
+    }
+    files
+}
+
+// A regenerated current theme is a fresh copy, even if the original install
+// happened while another theme was selected.
+priv fn include_live(p: Desktop, mut known: Map<str, str>) {
+    for relative in inventory().keys_view() {
+        if known.lookup("${p.theme}/backgrounds/$relative") is .Some(hash) {
+            known.insert("${p.live}/$relative", hash)
+        }
+    }
+}
+
+priv fn prepare_widgets(p: Desktop, known: Ledger, updating: bool) -> Map<str, str>
+    needs { std.sys.Fs } fails { std.sys.IoError } {
+    let widgets = Map.new<str, str>()
+    for path in plugins(p, known.renderer)? {
+        let name = std.path.file_name(path) ?? fail invalid("Missing widget name")
+        let backup = "${p.state}/original/$name"
+        if updating {
+            checked(path, known.files)?
+            checked(backup, known.files)?
+        } else {
+            let _ = checksum(path)?
+            if std.sys.Fs.exists(backup)? { fail invalid("Preserving an existing backup at $backup") }
+        }
+        let original = read(if updating { backup.clone() } else { path.clone() })?
+        let rendered = match name {
+            "Background.qml" => background(original)?,
+            "MaplePortrait.qml" => portrait(original)?,
+            _ => logo(original)?,
+        }
+        widgets.insert(backup, original)
+        widgets.insert(path.clone(), rendered)
+    }
+    widgets
+}
+
+priv fn install(p: Desktop, src: str, assets: str, dry_run: bool)
+    needs { std.sys.Fs, std.sys.Env, std.sys.Process, std.sys.Stdio } fails { std.sys.IoError } {
+    let updating = std.sys.Fs.exists(p.ledger)?
+    let known = ledger(p)?
+    let base = "${p.theme}/backgrounds"
+    let _ = checksum("$base/$ORIGINAL")?
+    let files = Map.new<str, str>()
+    files.insert(p.command.clone(), std.sys.Process.self_path()?)
+    files.insert(p.hook.clone(), "$src/$HOOK")
+    for name in manifest("$src/grok-bot")? {
+        files.insert("${p.theme}/grok-bot/$name", "$src/grok-bot/$name")
+    }
+    let live = active(p)?
+    if live { include_live(p, mut known.files) }
+    let sets = inventory()
+    for name in sets.keys_view() {
+        let input = sets.get(name) ?? fail invalid("Missing season file $name")
+        files.insert("$base/$name", "$assets/$input")
+        if live { files.insert("${p.live}/$name", "$assets/$input") }
+    }
+    let sums = Map.new<str, str>()
+    for path in files.keys_view() {
+        checked(path, known.files)?
+        let source = files.get(path) ?? fail invalid("Missing source for $path")
+        sums.insert(path.clone(), checksum(source)?)
+    }
+    let widgets = prepare_widgets(p, known, updating)?
+    if dry_run {
+        say("Five complete seasonal sets and compatible Maplepreneur plugins found.")?
+        return
+    }
+    let visible = "${p.state}/visible"
+    if !std.sys.Fs.exists(visible)? { write(visible, "\n")? }
+    let changed = false
+    // Back up all widgets before changing the first one.
+    for saving in [true, false] {
+        for path in widgets.keys_view() {
+            if path.starts_with("${p.state}/original/") != saving { continue }
+            let content = widgets.get(path) ?? fail invalid("Missing widget $path")
+            let hash = std.enc.hex_str(std.crypto.sha256(content))
+            if !std.sys.Fs.exists(path)? || checksum(path)? != hash {
+                write(path, content)?
+                changed = true
+            }
+            sums.insert(path.clone(), hash)
+        }
+    }
+    for path in files.keys_view() {
+        if !std.sys.Fs.exists(path)? || known.files.lookup(path) != sums.lookup(path) {
+            let source = files.get(path) ?? fail invalid("Missing source for $path")
+            if path == p.command || path == p.hook { write(path, std.sys.Fs.read(source)?, 0o755)? }
+            else { copy(source, path)? }
+        }
+    }
+    if known.files.contains(p.old_helper) && std.sys.Fs.exists(p.old_helper)? {
+        if (try checked(p.old_helper, known.files)).is_ok() {
+            std.sys.Fs.remove(p.old_helper)?
+            prune(parent(p.old_helper))?
+        } else { say("Kept edited file ${p.old_helper}")? }
+    }
+    let updated = Ledger { renderer: known.renderer.clone(), files: sums }
+    write(p.ledger, "${std.json.encode_pretty(updated)}\n", 0o600)?
+    if changed { reload_plugins()? }
+    say("Open omarchy theme bg-switcher or run maplepreneur-season christmas.")?
+}
+
+priv fn uninstall(p: Desktop)
+    needs { std.sys.Fs, std.sys.Env, std.sys.Process, std.sys.Stdio } fails { std.sys.IoError } {
+    let known = ledger(p)?
+    let files: Vec<str> = [p.command.clone(), p.hook.clone()]
+    let pack = "${p.theme}/grok-bot"
+    if known.files.contains(p.old_helper) { files.push(p.old_helper.clone()) }
+    for path in known.files.keys_view() {
+        if path.starts_with("$pack/") && safe_relative(path[pack.len()+1..]) {
+            if std.sys.Fs.resolve(path)? != path { fail invalid("Preserving linked artwork at $path") }
+            files.push(path.clone())
+        }
+    }
+    let roots: Vec<str> = ["${p.theme}/backgrounds"]
+    if active(p)? {
+        include_live(p, mut known.files)
+        roots.push(p.live.clone())
+    }
+    let sets = inventory()
+    for root in roots {
+        for name in sets.keys_view() { files.push("$root/$name") }
+    }
+    for path in files { checked(path, known.files)? }
+    let widgets = plugins(p, known.renderer)?
+    let backups = Vec.new<str>()
+    for path in widgets {
+        checked(path, known.files)?
+        let name = std.path.file_name(path) ?? fail invalid("Missing widget name")
+        let backup = "${p.state}/original/$name"
+        checked(backup, known.files)?
+        let _ = checksum(backup)?
+        backups.push(backup)
+    }
+    if seasonal(selected(p)?) { fail invalid("Select the original lake before removing the seasons.") }
+    for i in 0..widgets.len() {
+        copy(backups[i], widgets[i])?
+        std.sys.Fs.remove(backups[i])?
+    }
+    reload_plugins()?
+    for path in files { if std.sys.Fs.exists(path)? { std.sys.Fs.remove(path)? } }
+    // Unmanaged local artwork, including Standalone, remains untouched.
+    for folder in ["$pack/1024", "$pack/Library", pack.clone(), parent(p.old_helper)] { prune(folder)? }
+    for root in roots {
+        for folder in ["portraits/loops", "portraits", "leaves"] { prune("$root/$folder")? }
+    }
+    let visible = "${p.state}/visible"
+    if std.sys.Fs.exists(visible)? { std.sys.Fs.remove(visible)? }
+    std.sys.Fs.remove(p.ledger)?
+    say("Season selector removed.")?
+}

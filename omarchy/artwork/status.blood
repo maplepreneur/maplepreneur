@@ -1,0 +1,404 @@
+namespace maple_art
+
+// A tiny ellipse is easier to tune with one inset per row of the top half.
+// Each inset is mirrored horizontally and vertically about the centre.
+priv fn Grid.oval(mut g: Grid, key: str, x: i32, y: i32, w: i32, h: i32, insets: [i32]) {
+    assert insets.len() == ((h+1)/2).to_u64()
+    for row in 0i32..h {
+        let pad = insets[std.num.min(row, h-1-row).to_u64()]
+        g.rect(key, x+pad, y+row, x+w-1-pad, y+row)
+    }
+}
+
+priv fn Grid.turn_left(g: Grid) -> Grid {
+    let turned = Grid.new(.Status)
+    for y in 0..16 {
+        for x in 0..16 { turned.cells[(15-x)*16+y] = g.cells[y*16+x] }
+    }
+    turned
+}
+
+priv fn shield(mut gallery: Gallery, name: str) {
+    let g = Grid.new(.Status)
+    g.stamp(2, 1, [
+        ".....ww.....",
+        "...wwyyYY...",
+        ".wwyyyyYYYY.",
+        "wyyyyyyYYYYo",
+        "wyyyyyyYYYYo",
+        "wyyyyyyYYYYo",
+        "yyyyyyyYYYYo",
+        "yyyyyyyYYYYo",
+        ".yyyyyyYYYo.",
+        ".yyyyyyYYYo.",
+        "..yyyyyYYo..",
+        "...yyyyYo...",
+        "....yyyY....",
+        ".....Yo.....",
+    ])
+    if name == "sudo" {
+        g.replace("y", "p")
+        g.replace("Y", "r")
+        g.replace("o", "R")
+        g.stamp(6, 5, [
+            ".kk.",
+            "kkkk",
+            "kkkk",
+            ".kk.",
+            ".kk.",
+            ".kk.",
+        ])
+    } else {
+        g.replace("y", "g")
+        g.replace("Y", "G")
+        g.replace("o", "n")
+        g.stamp(4, 5, [
+            "......k.",
+            ".....kk.",
+            "k...kk..",
+            "kk.kk...",
+            ".kkk....",
+            "..k.....",
+        ])
+    }
+    gallery.add(name, g)
+}
+
+priv fn padlock(mut gallery: Gallery, name: str) {
+    let g = Grid.new(.Status)
+    g.stamp(4, 1, [
+        "..wwww..",
+        ".wssssS.",
+        "ws....sS",
+        "ws....sS",
+        "ss....SS",
+        "SS....SS",
+    ])
+    if name == "unlock" { g.rect(".", 10, 4, 11, 6) }
+    g.stamp(3, 6, [
+        ".Wyyyyyyy.",
+        "WyyyyyyyYo",
+        "WyyykkkYYo",
+        "yyyykkkYYo",
+        "yyyyykYYYo",
+        "yyyyykYYYo",
+        "YYYYYYYYYo",
+        ".oooooooo.",
+    ])
+    // Tint only the lock body, leaving the shackle in silver.
+    if name == "unlock" {
+        g.replace("Y", "r", 6)
+        g.replace("y", "p", 6)
+        g.replace("o", "R", 6)
+        g.replace("W", "m", 6)
+    }
+    gallery.add(name, g)
+}
+
+fn status() -> Gallery {
+    let gallery = Gallery.new()
+    let g = Grid.new(.Status)
+    g.stamp(4, 1, [
+        ".W..W.",
+        "w....w",
+        ".W..W.",
+    ])
+    g.stamp(2, 5, [
+        "wwwwwwwwwW",
+        "WUUUUUUUUWyy",
+        "Wwwwwwwwwyo.Y",
+        "WwwwrwwwWyo.Y",
+        "WwprprpwWyo.Y",
+        "WwwprpwWWyYY",
+        "WwwwrwwWWY",
+        ".WWWWWWYY.",
+        "..YYYYYY..",
+    ])
+    gallery.add("coffee", g)
+
+    g = Grid.new(.Status)
+    g.stamp(1, 1, [
+        ".....WWY",
+        "...WWY.",
+        "..WWy.",
+        ".WWyy",
+        "WWyyY",
+        "WyyyY",
+        "WyyyYY",
+        "yyyyyYY",
+        "yyyyyyYYY...W",
+        ".yyyyyyyyyYYy",
+        ".YyyyyyyyyyYY",
+        "..YyyyyyyyYY",
+        "...YYYYYYYY",
+        ".....oooo",
+    ])
+    g.rect("y", 10, 4, 12, 4)
+    g.rect("y", 11, 3, 11, 5)
+    g.rect("W", 11, 4)
+    g.rect("i", 8, 7)
+    g.rect("w", 14, 2)
+    gallery.add("nightlight", g)
+
+    g = Grid.new(.Status)
+    g.stamp(1, 1, [
+        "......YY......",
+        ".....yWWY.....",
+        "....ywwyyy....",
+        "...yWyyyyYY...",
+        "..yWyyyyyYYY..",
+        "..yWyyyyyYYo..",
+        "..yWyyyyyYYo..",
+        "..yyyyyyyYYo..",
+        ".yyyyyyyyYYoo.",
+        ".YYYYYYYYYYYoo",
+        "WWyyyyyyyyyyYY",
+        "ooooooooooooou",
+        ".....kyYYk....",
+        "......oo......",
+    ])
+    gallery.add("bell", g)
+    g.line("k", 2, 2, 13, 13)
+    g.line("k", 1, 2, 12, 13)
+    g.line("k", 2, 1, 13, 12)
+    g.line("k", 3, 1, 14, 12)
+    g.line("r", 2, 2, 13, 13)
+    g.line("p", 2, 1, 14, 13)
+    g.line("D", 1, 2, 12, 13)
+    gallery.add("dnd", g)
+
+    g = Grid.new(.Status)
+    g.oval("w", 1, 1, 14, 14, [5, 3, 2, 1, 1, 0, 0])
+    g.oval("R", 2, 2, 12, 12, [4, 2, 1, 1, 0, 0])
+    g.oval("k", 3, 3, 10, 10, [3, 2, 1, 0, 0])
+    g.oval("r", 4, 4, 8, 8, [2, 1, 0, 0])
+    g.oval("p", 4, 4, 7, 7, [2, 1, 0, 0])
+    g.rect("W", 6, 5, 7, 5)
+    g.rect("W", 5, 6)
+    g.rect("m", 5, 7)
+    g.rect("m", 8, 5)
+    gallery.add("record", g)
+
+    g = Grid.new(.Status)
+    for x in [3i32, 9] {
+        g.rect("Y", x, 3, x+3, 13)
+        g.rect("y", x, 2, x+2, 12)
+        g.rect("W", x, 2, x+2, 2)
+        g.rect("W", x, 3, x, 7)
+        g.rect("o", x+1, 13, x+3, 13)
+    }
+    gallery.add("pause", g)
+
+    g = Grid.new(.Status)
+    g.stamp(1, 2, [
+        "..iissssss..",
+        "..sSSSSSSS..",
+    ])
+    g.oval("S", 2, 1, 12, 11, [4, 2, 1, 0, 0, 0])
+    g.oval("i", 2, 1, 12, 10, [4, 2, 1, 0, 0])
+    g.oval("v", 3, 2, 10, 9, [3, 2, 1, 0, 0])
+    g.oval("c", 4, 3, 8, 7, [2, 1, 0, 0])
+    g.oval("d", 5, 4, 6, 6, [2, 1, 0])
+    g.oval("k", 6, 4, 4, 5, [1, 0, 0])
+    g.rect("w", 5, 4, 6, 5)
+    g.rect("f", 9, 8)
+    g.rect("r", 12, 4, 13, 4)
+    g.rect("p", 12, 3, 13, 3)
+    g.rect("S", 6, 12, 9, 13)
+    g.rect("i", 3, 13, 12, 13)
+    g.rect("S", 3, 14, 12, 14)
+    gallery.add("webcam", g)
+
+    g = Grid.new(.Status)
+    g.rect("s", 1, 3, 14, 11)
+    g.rect("w", 2, 2, 13, 2)
+    g.rect("B", 2, 3, 13, 10)
+    g.rect("v", 2, 8, 13, 10)
+    g.rect("S", 6, 12, 9, 13)
+    g.rect("w", 4, 13, 11, 13)
+    g.rect("S", 4, 14, 11, 14)
+    g.stamp(3, 4, [
+        "..m....f..",
+        ".mpp..ccc.",
+        "mppp..cccc",
+        ".prr..cCC.",
+        "..r....C..",
+    ])
+    gallery.add("remote", g)
+
+    g = Grid.new(.Status)
+    g.line("c", 3, 7, 12, 3)
+    g.line("C", 3, 8, 12, 4)
+    g.line("c", 3, 7, 12, 11)
+    g.line("C", 3, 8, 12, 12)
+    for (x, y) in [(3i32, 7i32), (12, 3), (12, 12)] {
+        g.oval("C", x-2, y-2, 5, 5, [1, 0, 0])
+        g.oval("c", x-2, y-2, 4, 4, [1, 0])
+        g.rect("w", x-1, y-1)
+    }
+    gallery.add("share", g)
+
+    g = Grid.new(.Status)
+    let heights: [i32; 7] = [2, 4, 6, 3, 5, 3, 1]
+    for i in 0..heights.len() {
+        let x = i.to_i32()*2+2
+        let h = heights[i]
+        g.rect("c", x, 8-h, x, 7+h)
+        g.rect("C", x, 7+h)
+        g.rect("w", x, 8-h)
+        if i == 2 { g.rect("y", x, 4, x, 11) }
+    }
+    gallery.add("dictation", g)
+
+    g = Grid.new(.Status)
+    g.rect("w", 6, 1, 9, 1)
+    g.rect("S", 7, 2, 8, 2)
+    g.line("o", 12, 3, 13, 4)
+    g.oval("Y", 2, 3, 12, 12, [4, 2, 1, 1, 0, 0])
+    g.oval("y", 2, 3, 12, 11, [4, 2, 1, 0, 0, 0])
+    g.oval("v", 3, 4, 10, 10, [3, 2, 1, 0, 0])
+    g.line("W", 8, 5, 8, 8)
+    g.line("W", 8, 8, 10, 10)
+    g.rect("p", 7, 8, 8, 9)
+    g.rect("w", 4, 5, 5, 5)
+    gallery.add("timer", g)
+
+    for name in ["lock", "unlock"] { padlock(mut gallery, name) }
+    for name in ["sudo", "vpn"] { shield(mut gallery, name) }
+
+    g = Grid.new(.Status)
+    g.stamp(1, 1, [
+        "...........ff",
+        "..........fwwc",
+        ".........fwwc",
+        "........fwwc",
+        "wwwwwwwwwwc",
+        ".ccccwwwwc",
+        "....fwwwc",
+        "....wwwcc",
+        "...wwwccc",
+        ".cwwwc.cc",
+        "cwwwc..cc",
+        ".cc....cc",
+        "..c....c.",
+    ])
+    gallery.add("airplane", g)
+
+    g = Grid.new(.Status)
+    g.stamp(1, 3, [
+        "...iii..iii...",
+        "..iaaaaaaaab..",
+        ".iaaaaaaaaabb.",
+        ".aakaaaaayaaab",
+        "aakkkaapaaaabb",
+        "aaakaaaaagaaaa",
+        "aaabaaaaaabbab",
+        "aaabbbbbbbbaab",
+        "aab........abb",
+        "bb..........bb",
+    ])
+    gallery.add("game", g)
+
+    g = Grid.new(.Status)
+    g.stamp(1, 3, [
+        ".....iiii.....",
+        "...iwwwwwwi...",
+        "..wwwccccwww..",
+        ".wwwcwwvvcwww.",
+        "wwwcwwkkvccwww",
+        "wwwwcvkkvcwwww",
+        ".wwwccvvccwww.",
+        "..wwwcCCcwww..",
+        "...sswwwwss...",
+        ".....ssss.....",
+    ])
+    gallery.add("eye", g)
+
+    g = Grid.new(.Status)
+    g.stamp(2, 1, [
+        "......iiiiii",
+        "...iiiiiiiia",
+        ".iaaaaaaaaab",
+        ".iaaabbbb..b",
+        ".ia........b",
+        ".ia........b",
+        ".ia........b",
+        ".ia.....iiab",
+        ".ia....iaaab",
+        ".ia....aaabb",
+        "iiab....bbb.",
+        "aaab........",
+        "aabb........",
+        "bb..........",
+    ])
+    gallery.add("music", g)
+
+    g = Grid.new(.Status)
+    g.stamp(2, 1, [
+        "....swws....",
+        ".oyyssssyyo.",
+        "oWssssssssYo",
+        "oWwwwwwwwwYo",
+        "oWwbbbbbbwYo",
+        "oWwwwwwwwwYo",
+        "oWwbbbbbbwYo",
+        "oWwwwwwwwwYo",
+        "oWwbbbbwwwYo",
+        "oWwwwwwwwwYo",
+        "oWwwwwwwwwYo",
+        "oWWWWWWWWWYo",
+        "oYYYYYYYYYYo",
+        ".uuuuuuuuuu.",
+    ])
+    gallery.add("clipboard", g)
+
+    g = Grid.new(.Status)
+    for y in 1i32..13 {
+        let left = 7-y/2
+        g.rect("y", left, y, 15-left, y)
+    }
+    g.rect("o", 1, 13, 14, 13)
+    g.line("W", 7, 1, 1, 12)
+    g.rect("k", 7, 5, 8, 8)
+    g.rect("k", 7, 10, 8, 11)
+    gallery.add("warning", g)
+
+    g = Grid.new(.Status)
+    g.stamp(4, 3, [
+        ".WW.....",
+        "WyYy....",
+        ".yyyY...",
+        "..yyyY..",
+        "...yyyY.",
+        "...yyYo.",
+        "..yyYo..",
+        ".yyYo...",
+        "yyYo....",
+        ".Yo.....",
+    ])
+    gallery.add("right", g)
+    for name in ["up", "left", "down"] {
+        g = g.turn_left()
+        gallery.add(name, g)
+    }
+
+    g = Grid.new(.Status)
+    g.stamp(1, 1, [
+        "......pp......",
+        ".....pmmr.....",
+        "...p.pmrr.p...",
+        "...ppmmprpp...",
+        ".ppppmpprpppp.",
+        "ppmmpppppppprr",
+        ".pppmpppppprr.",
+        "pppppppppprrrr",
+        ".rrpppprrrrrr.",
+        "...rrrrrrrr...",
+        ".....rrrr.....",
+        "......rr......",
+        "......rr......",
+        "......rr......",
+    ])
+    gallery.add("leaf", g)
+    gallery
+}

@@ -1,0 +1,34 @@
+namespace maple_cursor.mock
+
+// A separate native entry point for disposable desktop services. Only the
+// private test PATH contains these executables, and it has no session bus.
+pub fn main() fails { std.sys.IoError } {
+    provide { std.sys.Host } {
+        let home = std.sys.Env.var("TEST_HOME") ?? ""
+        if home.is_empty() || std.sys.Env.var("HOME") != .Some(home.clone()) { fail std.sys.io(.Invalid, "Expected a test home") }
+        let argv = std.os.argv0_bytes() ?? fail std.sys.io(.Invalid, "Missing mock command")
+        let name = std.path.file_name(argv.to_str() ?? "") ?? ""
+        let args = std.os.args()
+        let op = args.get(0) ?? ""
+        let key = args.get(2) ?? ""
+        let value = args.get(3) ?? ""
+        match (name, op) {
+            ("omarchy", "hook") if args[1] == "install" && key == "theme-set" => {
+                let folder = "$home/.config/omarchy/hooks/theme-set.d"
+                std.sys.Fs.make_dir_all(folder)?
+                let _ = std.sys.Fs.copy_file(value, "$folder/21-maplepreneur-cursor")?
+            },
+            ("gsettings", "get") if key == "cursor-size" => std.sys.Stdio.write_out("24\n")?,
+            ("gsettings", "get") if key == "cursor-theme" => std.sys.Stdio.write_out(maple_cursor.read("$home/gtk")?)?,
+            ("gsettings", "set") if key == "cursor-theme" => std.sys.write_text("$home/gtk", "'${maple_cursor.raw(value)}'\n")?,
+            ("hyprctl", "setcursor") => std.sys.write_text("$home/live", "${args[1]} $key")?,
+            ("systemctl", "--user") if args[1] == "show-environment" =>
+                std.sys.Stdio.write_out("XCURSOR_THEME=Adwaita\nUNRELATED=do-not-save\n")?,
+            ("systemctl", "--user") if args[1] == "set-environment" || args[1] == "unset-environment" => {
+                let log = if std.sys.Fs.exists("$home/changes")? { maple_cursor.read("$home/changes")? } else { "" }
+                std.sys.write_text("$home/changes", "$log${std.text.join(args, " ")}\n")?
+            },
+            _ => fail std.sys.io(.Invalid, "Unexpected test command $name"),
+        }
+    }
+}

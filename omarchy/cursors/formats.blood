@@ -1,0 +1,96 @@
+namespace maple_cursor
+
+// Keep deterministic ZIP timestamps and use the original PNG compression level.
+extern service Zlib {
+    fn compress(@ptr mut dst: [u8], mut length: u64, input: [u8], level: i32) -> i32 = "compress2"
+    fn bound(n: u64) -> u64 = "compressBound"
+    fn crc(initial: u64, @ptr data: [u8], length: u32) -> u64 = "crc32"
+}
+
+priv fn compressed(data: [u8], level: i32) -> Vec<u8> needs { Zlib } fails { std.sys.IoError } {
+    let length = Zlib.bound(data.len())
+    let out = Vec.filled<u8>(length, 0)
+    if Zlib.compress(mut out.view_of_mut(), mut length, data, level) != 0 {
+        fail std.sys.io(.Invalid, "cursor compression failed")
+    }
+    out.truncate(length)
+    out
+}
+
+priv fn chunk(mut out: std.bytes.Bytes, name: str, data: [u8]) needs { Zlib } {
+    out.push_u32_be(data.len().to_u32())
+    let start = out.len()
+    out.push_str(name)
+    out.push_bytes(data)
+    let checksum = Zlib.crc(0, out.view_of()[start..], (4 + data.len()).to_u32())
+    out.push_u32_be(checksum.to_u32())
+}
+
+// PNG, eight bits per channel, RGBA. Rows include the unfiltered scanline marker.
+fn png(size: u32, rows: [u8]) -> Vec<u8> needs { Zlib } fails { std.sys.IoError } {
+    let out = std.bytes.Bytes.new()
+    out.push_byte(137)
+    out.push_str("PNG\r\n\x1a\n")
+    let header = std.bytes.Bytes.new()
+    header.push_u32_be(size)
+    header.push_u32_be(size)
+    header.push_bytes([8, 6, 0, 0, 0])
+    chunk(mut out, "IHDR", header)
+    chunk(mut out, "IDAT", compressed(rows, 9)?)
+    chunk(mut out, "IEND", [])
+    out.into_vec()
+}
+
+struct Archive {
+    content: std.bytes.Bytes,
+    directory: std.bytes.Bytes,
+    count: u16 = 0,
+}
+
+fn Archive.new() -> Archive {
+    .{ content: std.bytes.Bytes.new(), directory: std.bytes.Bytes.new() }
+}
+
+// Hyprcursor stores one PNG per frame plus a meta.hl file in a ZIP archive.
+fn Archive.add(mut a: Archive, name: str, data: [u8]) needs { Zlib } fails { std.sys.IoError } {
+    let z = compressed(data, -1)?
+    // ZIP needs raw DEFLATE without the zlib header or Adler-32 trailer.
+    let payload = z.view_of()[2..z.len() - 4]
+    let header = std.bytes.Bytes.new()
+    header.push_u16_le(20) // version
+    header.push_u16_le(0) // flags
+    header.push_u16_le(8) // DEFLATE
+    header.push_u16_le(0) // midnight
+    header.push_u16_le(33) // 1980-01-01
+    header.push_u32_le(Zlib.crc(0, data, data.len().to_u32()).to_u32())
+    header.push_u32_le(payload.len().to_u32())
+    header.push_u32_le(data.len().to_u32())
+    header.push_u16_le(name.len().to_u16())
+    header.push_u16_le(0)
+    a.directory.push_u32_le(0x02014b50)
+    a.directory.push_u16_le(0x0314)
+    a.directory.push_bytes(header)
+    a.directory.push_u16_le(0) // comment, disk, attributes
+    a.directory.push_u16_le(0)
+    a.directory.push_u16_le(0)
+    a.directory.push_u32_le(0x01800000)
+    a.directory.push_u32_le(a.content.len().to_u32())
+    a.directory.push_str(name)
+    a.content.push_u32_le(0x04034b50)
+    a.content.push_bytes(header)
+    a.content.push_str(name)
+    a.content.push_bytes(payload)
+    a.count += 1
+}
+
+fn Archive.finish(mut a: Archive) {
+    let offset = a.content.len()
+    a.content.push_bytes(a.directory)
+    a.content.push_u32_le(0x06054b50)
+    a.content.push_u32_le(0)
+    a.content.push_u16_le(a.count)
+    a.content.push_u16_le(a.count)
+    a.content.push_u32_le(a.directory.len().to_u32())
+    a.content.push_u32_le(offset.to_u32())
+    a.content.push_u16_le(0)
+}

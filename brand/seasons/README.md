@@ -27,6 +27,15 @@ The normal Omarchy picker lists all five backgrounds. Open it with `omarchy them
 
 ## Rebuild the art
 
-Copy [Source](Source/) to an empty working folder. Run `python3 stills.py` there with ImageMagick and librsvg installed. Then run `bash render.sh Christmas Winter Spring Summer Autumn` using a C++20 compiler, libpng and FFmpeg with libx264. Output goes into `kit/` and `vault/`. The renderer keeps a fixed camera and draws smoke, water glints, weather and lights on periodic paths. The five paintings are new AI-assisted versions of the original Canadian lakeside illustration. The 4K exports are upscaled from those paintings. No fonts are bundled.
+Copy [Source](Source/) to an empty working folder and open a terminal there. The stills generator uses Blood 0.0.28, ImageMagick (`magick`) and librsvg (`rsvg-convert`). The animation renderer also needs a C++20 compiler, libpng and FFmpeg with libx264.
+
+```sh
+blood run --offline --release
+bash render.sh Christmas Winter Spring Summer Autumn
+```
+
+For one edition, use `blood run --offline --release -- Winter` followed by `bash render.sh Winter`. Find the full-size exports in `kit/Winter/` and the web preview and marks in `vault/`. To check the five vector marks and render a sample kit in a temporary folder, run `blood test --offline --engine native --timeout 120`.
+
+The renderer keeps a fixed camera and draws smoke, water glints, weather and lights on periodic paths. The five paintings are new AI-assisted versions of the original Canadian lakeside illustration. The 4K exports are upscaled from those paintings. No fonts are bundled.
 
 © 2026 Maplepreneur™. Please [ask before reusing the artwork](https://x.com/Maplepreneur).

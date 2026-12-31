@@ -1,0 +1,279 @@
+namespace maple_tests
+
+priv fn check_agent_art(h: Home) needs { std.sys.Fs } fails { std.sys.IoError } {
+    let plugin = "${h.cfg}/plugins/maplepreneur.agents"
+    let providers = field(field(field(doc("$plugin/manifest.json")?, "barWidget"), "defaults"), "providers")
+    let names = Map.new<str, str>()
+    let marks = Map.new<str, bool>()
+    for control in ["BarAgent", "BarAgentAlert", "UiClose", "UiPlus", "UiTerminal", "UiPalette", "UiExtensions", "UiGrid", "UiInfo"] {
+        marks.insert("Maple-$control.png", true)
+    }
+    for line in read("$plugin/Panel.qml")?.split("\n") {
+        let parts = line.trim().split("\"")
+        if parts.len() != 5 || parts[0] != "case " || parts[2] != ": return " { continue }
+        assert field(providers, parts[1]).is_object()
+        names.insert(parts[1].clone(), parts[3].clone())
+        marks.insert("Maple-${parts[3]}.png", true)
+    }
+    assert names.len() == providers.len()
+    for (key, design) in [("grok", "GrokBuild"), ("grokbot", "GrokBot"), ("kimi", "Kimi"), ("opencode", "OpenCode")] {
+        assert names.lookup(key) == .Some(design.clone())
+    }
+    for file in std.sys.Fs.list("$plugin/marks")? {
+        if !file.name.ends_with(".png") { continue }
+        assert marks.remove(file.name).is_some()
+        assert std.sys.Fs.read("$plugin/marks/${file.name}")? == std.sys.Fs.read("${h.repo}/../icons/PNG/${file.name}")?
+    }
+    assert marks.is_empty()
+}
+
+priv fn check_aliases(h: Home) needs { std.sys.Fs } fails { std.sys.IoError } {
+    let groups = std.json.decode<Map<str, Map<str, Vec<str>>>>(read("${h.repo}/icon-map.json")?) catch {
+        _ => fail invalid("Invalid icon map")
+    }
+    assert groups.len() == 2
+    for (group, masters) in groups.entries() {
+        let base = if group == "desktop" { h.desktop } else { h.launcher }
+        for (master, names) in masters.entries() {
+            let src = std.sys.Fs.read("${h.repo}/../icons/SVG/$master.svg")?
+            for name in names { assert std.sys.Fs.read("$base/$name")? == src }
+        }
+    }
+}
+
+priv fn source(h: Home, key: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    let layout = field(field(doc(h.shell)?, "bar"), "layout")
+    if layout is .Object { values, .. } {
+        for i in 0..values.len() {
+            let section = values.get(i)
+            for j in 0..section.len() {
+                let entry = section.at(j) ?? std.json.Value.Null
+                if field(entry, "id").as_str() != .Some(key.clone()) { continue }
+                let path = field(entry, "source").as_str() ?? fail invalid("No widget source for $key")
+                assert path.starts_with("~/")
+                return "${h.home}${path[1..]}"
+            }
+        }
+    }
+    fail invalid("Missing widget $key")
+}
+
+test "stock install, all agent marks and icon aliases, repeat, switch and remove" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple desktop ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let h = fixture(temp.path())?
+        let before = tree(h)?
+        install(h, ["--check"])?
+        assert tree(h)? == before
+        install(h, [])?
+        let config = doc(h.shell)?
+        let layout = std.json.encode(field(field(config, "bar"), "layout"))
+        assert field(config, "dock") == field(json(STOCK)?, "dock")
+        assert std.json.encode(field(config, "plugins")).contains("maplepreneur.background")
+        assert std.json.encode(field(config, "disabledPlugins")).contains("omarchy.background")
+        assert !layout.contains(WIND)
+        for name in ["logo", "network", "agents", "workspaces", "monitor"] { assert layout.contains("maplepreneur.$name") }
+        check_agent_art(h)?
+        check_aliases(h)?
+        assert (std.sys.Fs.stat(h.hook)?.mode & 0o100) != 0
+        for name in ["maple-desktop", "displayctl"] {
+            assert (std.sys.Fs.stat("${h.theme}/bin/$name")?.mode & 0o100) != 0
+        }
+        assert read("${h.current}/icons.name")?.trim() == "maplepreneur"
+        assert read("${h.current}/gtk")?.trim() == "'Maplepreneur'"
+        assert read(h.qt)? == QT.replace("Breeze", "Maplepreneur")
+        assert read("${h.current}/font")?.trim() == "Original Mono"
+        assert std.sys.Fs.exists(source(h, "omarchy.audio")?)?
+        assert std.sys.Fs.list("${h.theme}/backgrounds/loops")?.len() == 2
+        assert std.sys.Fs.read_link("${h.current}/background")? == "${h.current}/theme/backgrounds/1-lakeside-4k.png"
+        let backups: u64 = 0
+        for entry in std.sys.Fs.list(h.records)? {
+            if entry.name.starts_with("before-") {
+                assert doc("${h.records}/${entry.name}/shell.json")? == json(STOCK)?
+                backups += 1
+            }
+        }
+        assert backups == 1
+        install(h, [])?
+        assert doc(h.shell)? == config
+        execute(h, ["${h.theme}/bin/bar-icons", "ready", "test-session"])?
+        assert read(h.shell)?.contains("test-session")
+        execute(h, ["${h.tools}/omarchy", "theme", "set", "tokyo-night"])?
+        assert doc(h.shell)? == json(STOCK)?
+        for name in ["icons.name", "gtk"] { assert !std.sys.Fs.exists("${h.current}/$name")? }
+        assert read(h.qt)? == QT
+        install(h, ["--uninstall"])?
+        for path in [h.theme.clone(), h.hook.clone(), h.launcher.clone(), h.desktop.clone(),
+                     "${h.cfg}/plugins/maplepreneur.logo", "${h.cfg}/plugins/maplepreneur.agents"] {
+            assert !std.sys.Fs.exists(path)?
+        }
+        assert doc(h.shell)? == json(STOCK)?
+    }
+}
+
+test "stage without activation and preserve edits to a custom bar" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple widgets ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let h = fixture(temp.path())?
+        let custom = STOCK.replace(r#"{"id":"omarchy.power"}"#, r#"{"id":"omarchy.power"},{"id":"personal.widget","value":17}"#)
+        write(h.shell, custom)?
+        write("${h.current}/gtk", "'Papirus'")?
+        install(h, ["--no-activate"])?
+        assert read(h.shell)? == custom && read("${h.current}/theme.name")?.trim() == "tokyo-night"
+        execute(h, ["${h.tools}/omarchy", "theme", "set", "maplepreneur"])?
+        let changed = std.json.encode(doc(h.shell)?)
+        assert changed.contains("maplepreneur.logo") && changed.contains("personal.widget")
+        write(h.shell, changed.replace(":17", ":42").replace(":300", ":600"))?
+        execute(h, ["${h.theme}/bin/restore-default-icons"])?
+        assert doc(h.shell)? == json(custom.replace(":17", ":42").replace(":300", ":600"))?
+        assert read("${h.current}/gtk")?.trim() == "'Papirus'"
+    }
+}
+
+test "opt-in layout and font leave a replacement wallpaper service and Windscribe installed" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple layout ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let h = fixture(temp.path())?
+        let manifest = "${h.cfg}/plugins/$WIND/manifest.json"
+        write(manifest, "{}")?
+        let custom = STOCK.replace("top", "bottom").replace(r#""plugins":["#, r#""disabledPlugins":["omarchy.background"],"plugins":[{"id":"my.background"},"#)
+        write(h.shell, custom)?
+        install(h, ["--layout", "--font"])?
+        let config = doc(h.shell)?
+        assert field(field(config, "bar"), "position") == .Str("top")
+        assert field(config, "plugins") == field(json(custom)?, "plugins")
+        assert read("${h.current}/font")?.trim() == "Dank Mono"
+        assert std.sys.Fs.exists(source(h, WIND)?)?
+        install(h, ["--uninstall"])?
+        assert read("${h.current}/theme.name")?.trim() == "tokyo-night"
+        assert read("${h.current}/font")?.trim() == "Original Mono"
+        assert doc(h.shell)? == json(custom)? && std.sys.Fs.exists(manifest)?
+    }
+}
+
+test "edited copies block both upgrade and removal without writing" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple edits ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let h = fixture(temp.path())?
+        install(h, ["--no-activate"])?
+        write("${h.theme}/colors.toml", "# custom edits\n")?
+        let before = tree(h)?
+        install(h, [], false)?
+        assert tree(h)? == before
+        install(h, ["--uninstall"], false)?
+        assert tree(h)? == before
+    }
+}
+
+test "automatic retint restores GTK and Qt and preserves a moved bar" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple retint ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let h = fixture(temp.path(), true)?
+        write("${h.current}/gtk", "'Papirus'")?
+        write("${h.cfg}/plugins/$WIND/manifest.json", "{}")?
+        let original = STOCK.replace(r#""plugins":["#, r#""disabledPlugins":["io.github.maplepreneur.omarchy-windscribe"],"plugins":["#)
+        write(h.shell, original)?
+        install(h, [])?
+        assert !std.json.encode(field(doc(h.shell)?, "bar")).contains(WIND)
+        write(h.shell, read(h.shell)?.replace("\"top\"", "\"bottom\""))?
+        execute(h, ["${h.tools}/omarchy", "theme", "set", "tokyo-night"])?
+        assert doc(h.shell)? == json(original.replace("top", "bottom"))?
+        assert read("${h.current}/gtk")?.trim() == "'Papirus'"
+        assert field(field(doc(h.qt)?, "theme"), "iconTheme") == .Str("Breeze")
+    }
+}
+
+test "restore an existing font file byte for byte" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple fonts ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let h = fixture(temp.path())?
+        let prior = "<fontconfig><!-- prior overrides --></fontconfig>"
+        write(h.font, prior)?
+        install(h, ["--font"])?
+        assert read(h.font)?.trim() == "Dank Mono"
+        install(h, ["--uninstall"])?
+        assert read(h.font)? == prior
+    }
+}
+
+test "user font edits win on uninstall" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple font edits ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let h = fixture(temp.path())?
+        install(h, ["--font"])?
+        let custom = "<fontconfig><!-- user customization --></fontconfig>"
+        write(h.font, custom)?
+        install(h, ["--uninstall"])?
+        assert read(h.font)? == custom
+    }
+}
+
+test "unmanaged themes, symlinked targets and conflicting flags are refused" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple conflicts ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let h = fixture(temp.path())?
+        write("${h.theme}/colors.toml", "# user theme\n")?
+        let before = tree(h)?
+        install(h, [], false)?
+        assert tree(h)? == before
+        std.sys.Fs.remove_tree(h.theme)?
+        link("${h.home}/external", "${h.cfg}/plugins")?
+        let original = tree(h)?
+        install(h, ["--no-activate"], false)?
+        install(h, ["--no-activate", "--font"], false)?
+        install(h, ["--check", "--uninstall"], false)?
+        assert tree(h)? == original
+    }
+}
+
+test "an empty Qt icon choice and user-provided Toolbox aliases survive a switch" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple icons ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let h = fixture(temp.path())?
+        let qt = QT.replace("Breeze", "")
+        write(h.qt, qt)?
+        let folder = "${h.home}/.icons/maplepreneur-omarchy/apps"
+        let apps = "${h.home}/.local/share/applications"
+        for suffix in ["42", "abc-def", "bad-name"] {
+            write("$apps/jetbrains-rubymine-$suffix.desktop", "[Desktop Entry]\nIcon=jetbrains-rubymine-$suffix\n")?
+        }
+        let mine = "$folder/jetbrains-rubymine-42.svg"
+        let auto = "$folder/jetbrains-rubymine-abc-def.svg"
+        write(mine, "user icon")?
+        install(h, [])?
+        assert read(h.qt)? == QT.replace("Breeze", "Maplepreneur")
+        assert std.sys.Fs.read_link(auto)? == "${h.launcher}/jetbrains-rubymine.svg"
+        assert !std.sys.Fs.exists("$folder/jetbrains-rubymine-bad-name.svg")?
+        install(h, ["--uninstall"])?
+        assert read(h.qt)? == qt && read(mine)? == "user icon" && !std.sys.Fs.exists(auto)?
+    }
+}
+
+test "a missing original font backup never authorizes deleting a user file" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple missing backup ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let h = fixture(temp.path())?
+        write(h.font, "personal settings")?
+        install(h, ["--font"])?
+        let ledger = "${h.records}/files.json"
+        let backup = field(doc(ledger)?, "font_backup").as_str() ?? ""
+        assert backup.starts_with("${h.records}/fonts-")
+        let original = "$backup/fontconfig/fonts.conf"
+        std.sys.Fs.remove(original)?
+        install(h, ["--uninstall"], false)?
+        assert read(h.font)?.trim() == "Dank Mono" && std.sys.Fs.exists(ledger)?
+        write(original, "personal settings")?
+        install(h, ["--uninstall"])?
+        assert read(h.font)? == "personal settings"
+    }
+}

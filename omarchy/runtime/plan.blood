@@ -1,0 +1,155 @@
+namespace maple
+
+priv fn add(mut files: Map<str, str>, source: str, path: str)
+    needs { std.sys.Fs } fails { std.sys.IoError } {
+    if kind(source)? != .Some(.File) { fail invalid("Missing or unsafe source $source") }
+    if files.contains(path) { fail invalid("Duplicate install path $path") }
+    files.insert(path.clone(), source.clone())
+}
+
+priv fn tree(mut files: Map<str, str>, from_dir: str, to_dir: str)
+    needs { std.sys.Fs } fails { std.sys.IoError } {
+    for item in std.sys.Fs.list(from_dir)? {
+        if item.name.starts_with(".") || item.name == "__pycache__" { continue }
+        let src = "$from_dir/${item.name}"
+        let dst = "$to_dir/${item.name}"
+        if item.kind == .Dir { tree(mut files, src, dst)? }
+        else { add(mut files, src, dst)? }
+    }
+}
+
+// Expand case-sensitive aliases on the target filesystem. Keep only one
+// copy of each master in Git and fingerprint it once for the ledger.
+priv fn plan(p: Paths, src: str, layout: bool) -> Map<str, str>
+    needs { std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    let files = Map.new<str, str>()
+    tree(mut files, "$src/theme", p.theme)?
+    tree(mut files, "$src/theme/logo", "${p.cfg}/plugins/maplepreneur.logo")?
+    tree(mut files, "$src/plugins", "${p.cfg}/plugins")?
+    let binary = std.sys.Process.self_path()?
+    add(mut files, binary, "${p.theme}/bin/maple-desktop")?
+    add(mut files, "${parent(binary)?}/displayctl", "${p.theme}/bin/displayctl")?
+    add(mut files, "$src/layout.json", "${p.theme}/layout.json")?
+    if layout { add(mut files, "$src/layout.json", "${p.theme}/use-layout")? }
+    let lake = "$src/../brand/lakeside"
+    for (prefix, orientation, size) in [("1-lakeside", "Desktop", "3840x2160"), ("2-cabin-portrait", "Portrait", "2160x3840")] {
+        add(mut files, "$lake/Lakeside-$orientation-$size.png", "${p.theme}/backgrounds/$prefix-4k.png")?
+        add(mut files, "$lake/animation/Lakeside-Loop-$size.mp4", "${p.theme}/backgrounds/loops/$prefix-4k.mp4")?
+    }
+    add(mut files, "$src/index.theme", "${p.desktop}/index.theme")?
+    let groups = load<Map<str, Map<str, Vec<str>>>>("$src/icon-map.json")?
+    for (group, base) in [("launcher", p.launcher.clone()), ("desktop", p.desktop.clone())] {
+        let masters = groups.lookup(group) ?? fail invalid("Missing $group icons")
+        for (master, aliases) in masters.entries() {
+            if !master.starts_with("Maple-") || master.contains("/") { fail invalid("Invalid master $master") }
+            for name in aliases {
+                if name.starts_with("/") || !name.ends_with(".svg") || std.path.normalize(name) != name || name.starts_with("../") {
+                    fail invalid("Invalid icon alias $name")
+                }
+                add(mut files, "$src/../icons/SVG/$master.svg", "$base/$name")?
+            }
+        }
+    }
+    add(mut files, "$src/20-maplepreneur-icons", p.hook)?
+    files
+}
+
+priv fn plugins(src: str, modules: bool) -> Vec<str> needs { std.sys.Fs } fails { std.sys.IoError } {
+    let names = Vec.new<str>()
+    let base = if modules { "$src/theme/bar/modules" } else { "$src/plugins" }
+    for entry in std.sys.Fs.list(base)? {
+        if entry.kind == .Dir && (modules || entry.name.starts_with("maplepreneur.")) { names.push(entry.name.clone()) }
+    }
+    names
+}
+
+priv fn safe_path(path: str) needs { std.sys.Fs } fails { std.sys.IoError } {
+    if !path.starts_with("/") || std.path.normalize(path) != path { fail invalid("Unsafe path $path") }
+    let current = path.clone()
+    while current != "/" {
+        if kind(current)? == .Some(.Symlink) { fail invalid("Refusing to follow a symbolic link at $current") }
+        current = parent(current)?
+    }
+}
+
+priv fn preflight(p: Paths, src: str, files: Map<str, str>, owned: Map<str, str>)
+    needs { std.sys.Fs } fails { std.sys.IoError } {
+    let roots: Vec<str> = [p.theme.clone(), p.desktop.clone(), p.launcher.clone(), "${p.cfg}/plugins/maplepreneur.logo"]
+    for name in plugins(src, false)? { roots.push("${p.cfg}/plugins/$name") }
+    if !std.sys.Fs.exists(p.ledger)? {
+        for root in roots {
+            if std.sys.Fs.exists(root)? { fail invalid("Existing installation at $root. No changes made.") }
+        }
+    }
+    let paths = files.keys_view().to_vec()
+    for path in owned.keys_view() { if !files.contains(path) { paths.push(path.clone()) } }
+    for path in paths {
+        let allowed = path == p.hook
+        for root in roots { if path.starts_with("$root/") { allowed = true; break } }
+        if !allowed { fail invalid("Refusing path outside the theme: $path") }
+        safe_path(path)?
+        if std.sys.Fs.exists(path)? && (kind(path)? != .Some(.File) || !owned.contains(path) || owned.lookup(path) != .Some(digest(path)?)) {
+            fail invalid("Existing or edited file at $path. No changes made.")
+        }
+    }
+}
+
+priv fn prune(p: Paths, path: str) needs { std.sys.Fs } fails { std.sys.IoError } {
+    let dir = parent(path)?
+    let stops = ["${p.cfg}/themes", "${p.cfg}/plugins", "${p.cfg}/icons", parent(p.desktop)?, parent(p.hook)?]
+    while dir != "/" {
+        for stop in stops { if dir == stop { return } }
+        if kind(dir)? != .Some(.Dir) || !std.sys.Fs.list(dir)?.is_empty() { return }
+        std.sys.Fs.remove(dir)?
+        dir = parent(dir)?
+    }
+}
+
+priv fn backup_dir(p: Paths, prefix: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    let (pid, nonce) = std.sys.Fs.temp_seed(prefix)
+    let dir = "${p.records}/$prefix-$pid-$nonce"
+    std.sys.Fs.create_dir_mode(dir, 0o700)?
+    dir
+}
+
+// Stage rollback copies for upgrades and removed files until the new ledger
+// is durable. This also retires the previous monitor helper on upgrade.
+priv fn publish(p: Paths, files: Map<str, str>, owned: Map<str, str>, mut info: Map<str, std.json.Value>)
+    needs { std.sys.Fs } fails { std.sys.IoError } {
+    let temp = backup_dir(p, "rollback")?
+    let undo = Map.new<str, str>()
+    let cache = Map.new<str, str>()
+    let installed = Map.new<str, str>()
+    let paths = files.keys_view().to_vec()
+    for path in owned.keys_view() { if !files.contains(path) { paths.push(path.clone()) } }
+    try {
+        for path in paths {
+            let src = files.lookup(path) ?? ""
+            if !src.is_empty() {
+                if !cache.contains(src) { cache.insert(src.clone(), digest(src)?) }
+                let sum = cache.lookup(src) ?? ""
+                installed.insert(path.clone(), sum.clone())
+                if owned.lookup(path) == .Some(sum) && std.sys.Fs.exists(path)? { continue }
+            }
+            let old = ""
+            if std.sys.Fs.exists(path)? {
+                old = "$temp/${undo.len()}"
+                copy(path, old)?
+            }
+            undo.insert(path.clone(), old)
+            if src.is_empty() { unlink(path)? } else { copy(src, path)? }
+        }
+        info.insert("files", as_json(installed)?)
+        write_ledger(p, info)?
+    } catch {
+        err => {
+            for (path, old) in undo.entries() {
+                if old.is_empty() { unlink(path)?; prune(p, path)? } else { copy(old, path)? }
+            }
+            std.sys.Fs.remove_tree(temp)?
+            fail err
+        }
+    }
+    std.sys.Fs.remove_tree(temp)?
+    for path in owned.keys_view() { if !files.contains(path) { prune(p, path)? } }
+}

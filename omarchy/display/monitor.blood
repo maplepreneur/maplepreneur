@@ -1,0 +1,134 @@
+namespace displayctl
+
+// Port of the Maplepreneur monitor panel backend. See ../plugins/maplepreneur.monitor/LICENSE.
+
+@derive(std.Json)
+struct Monitor {
+    name: str,
+    width: i64,
+    height: i64,
+    refreshRate: f64,
+    x: i64,
+    y: i64,
+    scale: f64,
+    transform: i64,
+    model: str = "",
+    focused: bool = false,
+    disabled: bool = false,
+    enabled: bool = true,
+    availableModes: Vec<str> = [],
+}
+
+@derive(std.Json)
+struct Request { monitors: Vec<Monitor>, trial: bool = false, notice: str = "" }
+
+@derive(std.Json)
+struct Panel { monitors: Vec<Monitor>, trialDeadline: f64 }
+
+@derive(std.Json)
+struct Trial { token: str, deadline: f64, previous: Vec<Monitor>, targets: Vec<Monitor>, notice: str = "" }
+
+fn invalid(reason: str) -> std.sys.IoError { std.sys.io(.Invalid, reason) }
+
+priv fn lookup(monitors: Vec<Monitor>, name: str) -> Option<Monitor> {
+    for m in monitors { if m.name == name { return .Some(m.clone()) } }
+    .None
+}
+
+priv fn same_mode(target: Monitor, m: Monitor) -> bool {
+    target.width == m.width && target.height == m.height && (target.refreshRate - m.refreshRate).abs() < 0.01
+}
+
+priv fn offered(target: Monitor, m: Monitor) -> bool {
+    let prefix = "${target.width}x${target.height}@"
+    for mode in m.availableModes {
+        if !mode.starts_with(prefix) || !mode.ends_with("Hz") || mode.len() <= prefix.len() + 2 { continue }
+        let rate = std.num.parse_f64(mode[prefix.len()..mode.len()-2]) ?? 0.0
+        if rate > 0.0 && (rate - target.refreshRate).abs() < 0.01 { return true }
+    }
+    false
+}
+
+// A monitor name enters a quoted Lua string. Constrain it on every path,
+// including rollback from a persisted snapshot.
+priv fn validate_shape(m: Monitor) fails { std.sys.IoError } {
+    if m.name.is_empty() { fail invalid("Missing monitor name") }
+    for i in 0..m.name.len() {
+        let c = m.name.byte(i)
+        if !std.text.is_ascii_alnum(c) && c != '.' && c != '-' && c != '_' { fail invalid("Invalid monitor name") }
+    }
+    if m.width < 1 || m.height < 1 || !m.refreshRate.is_finite() || m.refreshRate <= 0.0 { fail invalid("Invalid monitor mode") }
+    if !m.scale.is_finite() || m.scale < 0.25 || m.scale > 4.0 || m.transform < 0 || m.transform > 7 {
+        fail invalid("Invalid scale or transform for ${m.name}")
+    }
+}
+
+priv fn validate(targets: Vec<Monitor>, live: Vec<Monitor>) fails { std.sys.IoError } {
+    if targets.is_empty() { fail invalid("No monitors to apply") }
+    let seen = Set.new<str>()
+    for target in targets {
+        validate_shape(target)?
+        if !seen.insert(target.name.clone()) { fail invalid("Duplicate monitor ${target.name}") }
+        let .Some(m) = lookup(live, target.name) else { fail invalid("Unknown monitor ${target.name}") }
+        if !same_mode(target, m) && !offered(target, m) {
+            fail invalid("${target.name} does not offer ${target.width}x${target.height}@${target.refreshRate}")
+        }
+    }
+}
+
+priv fn differs(target: Monitor, live: Vec<Monitor>) -> bool {
+    let .Some(m) = lookup(live, target.name) else { return true }
+    m.disabled || !same_mode(target, m) || m.x != target.x || m.y != target.y ||
+        (m.scale - target.scale).abs() >= 0.001 || m.transform != target.transform
+}
+
+priv fn hyprctl(args: Vec<str>) -> str needs { std.sys.Process } fails { std.sys.IoError } {
+    let command = std.sys.command("hyprctl")
+    command.args = args.clone()
+    command.timeout_ns = 10_000_000_000
+    let result = std.sys.Process.run_status(command)?
+    if result.status != .Code(0) { fail invalid("hyprctl failed. ${result.stderr.trim()}") }
+    result.stdout.trim()
+}
+
+priv fn live_monitors() -> Vec<Monitor> needs { std.sys.Process } fails { std.sys.IoError } {
+    let json = hyprctl(["monitors", "all", "-j"])?
+    std.json.decode<Vec<Monitor>>(json) ?? fail invalid("Invalid monitor data from hyprctl")
+}
+
+priv fn apply_live(targets: Vec<Monitor>, live: Vec<Monitor>) needs { std.sys.Process } fails { std.sys.IoError } {
+    let rules = Vec.new<str>()
+    for m in targets {
+        validate_shape(m)?
+        if differs(m, live) { rules.push(render(m, "")?) }
+    }
+    if rules.is_empty() { return }
+    let result = hyprctl(["eval", std.text.join(rules, "\n")])?
+    if result != "ok" { fail invalid("hyprctl eval failed. $result") }
+}
+
+priv fn brightness(live: Vec<Monitor>) -> str needs { std.sys.Process } {
+    let values = Map.new<str, Option<i64>>()
+    let commands = Vec.new<std.sys.Command>()
+    let names = Vec.new<str>()
+    for m in live {
+        if m.disabled { continue }
+        names.push(m.name.clone())
+        values.insert(m.name.clone(), .None)
+        let cmd = std.sys.command("omarchy-brightness-display")
+        cmd.args = ["--monitor", m.name.clone()]
+        cmd.timeout_ns = 8_000_000_000
+        commands.push(move cmd)
+    }
+    if !names.is_empty() {
+        let results = std.sys.run_batch(commands, names.len()) ?? []
+        for i in 0..results.len() {
+            let first = results[i].stdout.split_whitespace().get(0) ?? ""
+            if results[i].status == .Code(0) {
+                let value = std.num.parse_i64(first) ?? -1
+                if value >= 0 { values.insert(names[i].clone(), .Some(value)) }
+            }
+        }
+    }
+    std.json.encode(values)
+}

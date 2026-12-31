@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Compile outside of the user's desktop. Only these two executables ship.
+set -euo pipefail
+out=$(realpath -- "${1:?expected an output directory}")
+src=$(dirname "$(realpath -- "$0")")
+(cd "$src" && blood build --offline --release -o "$out/maple-desktop")
+(cd "$src/../display" && blood build --offline --release -o "$out/displayctl")

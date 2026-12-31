@@ -1,0 +1,130 @@
+namespace maple_seasons
+
+priv fn portraits() -> Vec<str> {
+    ["dot", "admin", "clients", "studio", "content", "support", "coach",
+     "hobbies", "chief-of-staff", "drill", "study", "talk", "goal"]
+}
+
+// Manifests may only reference regular files inside their own pack. A separate
+// Standalone manifest belongs to the owner and is never part of installation.
+priv fn safe_relative(path: str) -> bool {
+    for component in path.split("/") {
+        if component.is_empty() || component == ".." || component == "." { return false }
+    }
+    !path.is_empty()
+}
+
+priv fn manifest(pack: str, standalone: bool = false) -> Vec<str> needs { std.sys.Fs } fails { std.sys.IoError } {
+    let root = std.sys.Fs.resolve(pack)?
+    let sums = "$root/SHA256SUMS"
+    if std.sys.Fs.stat(sums)?.kind != .File { fail invalid("Missing or linked manifest in $pack") }
+    let files: Vec<str> = ["SHA256SUMS"]
+    let seen = Set.new<str>()
+    let _ = seen.insert("SHA256SUMS")
+    for line in read(sums)?.lines() {
+        let fields = line.split("  ")
+        if fields.len() != 2 || !safe_relative(fields[1]) || !seen.insert(fields[1].clone()) ||
+           (!standalone && fields[1].starts_with("Standalone/")) {
+            fail invalid("Unexpected or duplicate file in $sums")
+        }
+        let path = "$root/${fields[1]}"
+        if std.sys.Fs.resolve(path)? != path || checksum(path)? != fields[0] { fail invalid("Cannot verify $path") }
+        files.push(fields[1].clone())
+    }
+    if !standalone {
+        for name in portraits() {
+            for ext in ["png", "gif", "svg"] {
+                if !seen.contains("$name.$ext") { fail invalid("Missing $name.$ext in $sums") }
+            }
+        }
+    }
+    files
+}
+
+priv fn export_files(pack: str) -> Vec<str> needs { std.sys.Fs } fails { std.sys.IoError } {
+    let files = manifest(pack)?
+    if is_dir("$pack/Standalone")? {
+        for item in manifest("$pack/Standalone", true)? { files.push("Standalone/$item") }
+    }
+    files
+}
+
+priv fn pack_path(home: str, root: str) -> str needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError } {
+    for candidate in ["$root/grok-bot", "$home/.config/omarchy/themes/maplepreneur/grok-bot"] {
+        if is_dir(candidate)? { return candidate.clone() }
+    }
+    let backup = "$home/Documents/Maplepreneur Branding/Grok Bot/Omarchy"
+    if !is_dir(backup)? { fail invalid("No Maplepreneur pack found. Use restore --from PATH with an extracted backup.") }
+    std.sys.Stdio.eprintln("Using the backup at $backup")
+    backup
+}
+
+priv fn expand(home: str, path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    if path.starts_with("~/") { return "$home/${path[2..]}" }
+    if path == "~" { return home.clone() }
+    std.path.join(std.sys.Fs.resolve(".")?, path)
+}
+
+priv fn bot(home: str, root: str, args: Vec<str>) needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError } {
+    let usage = "maplepreneur-season grok-bot [list | path [NAME [png|gif|svg]] | verify | restore [DEST] [--from PACK] | prompt]"
+    let action = args.get(0) ?? "list"
+    if action == "--help" || action == "-h" {
+        say(usage)?
+        return
+    }
+    if action == "prompt" && args.len() == 1 {
+        say("Run 'maplepreneur-season grok-bot verify' then 'maplepreneur-season grok-bot restore' if verification succeeds. Tell me the new folder and which PNG to upload for each title. Keep accounts and desktop settings unchanged.")?
+        return
+    }
+    let source = ""
+    let destination = ""
+    if action == "restore" {
+        let need_path = false
+        for i in 1..args.len() {
+            let arg = args[i]
+            if need_path {
+                source = arg.clone()
+                need_path = false
+            } else if arg == "--from" && source.is_empty() {
+                need_path = true
+            } else if !arg.starts_with("-") && destination.is_empty() {
+                destination = arg.clone()
+            } else { fail invalid(usage) }
+        }
+        if need_path { fail invalid(usage) }
+    } else if action == "path" {
+        if args.len() > 3 { fail invalid(usage) }
+    } else if (action != "verify" && action != "list") || args.len() > 1 { fail invalid(usage) }
+
+    let pack = if source.is_empty() { pack_path(home, root)? } else { expand(home, source)? }
+    let files = export_files(pack)?
+    if action == "verify" {
+        let count = files.len() - if files.contains("Standalone/SHA256SUMS") { 2 } else { 1 }
+        say("Verified $count files in $pack")?
+        return
+    }
+    if action == "path" {
+        if args.len() == 1 { say(pack)?; return }
+        let name = std.text.ascii_lower_str(args[1])
+        let ext = std.text.ascii_lower_str(args.get(2) ?? "png")
+        if !portraits().contains(name) || (ext != "png" && ext != "gif" && ext != "svg") { fail invalid(usage) }
+        say("$pack/$name.$ext")?
+        return
+    }
+    if action == "restore" {
+        if destination.is_empty() {
+            let (pid, nonce) = std.sys.Fs.temp_seed("Grok-Bot")
+            destination = "$home/Downloads/Maplepreneur-Grok-Bot-$pid-$nonce"
+        } else { destination = expand(home, destination)? }
+        std.sys.Fs.make_dir_all(parent(destination))?
+        if std.sys.Fs.exists(destination)? { fail invalid("Choose a new folder. Keeping $destination unchanged.") }
+        std.sys.Fs.create_dir_mode(destination, 0o700)?
+        for file in files { copy("$pack/$file", "$destination/$file")? }
+        let _ = export_files(destination)?
+        say("Restored and verified $destination")?
+    } else {
+        let names = std.text.join(portraits(), "  ")
+        say("$pack\n$names\nTry 'maplepreneur-season grok-bot path dot' or 'maplepreneur-season grok-bot restore'.")?
+    }
+    say("In Grok Bot choose the profile picture → Upload → 256 px PNG → minimum zoom → Set avatar.\nUse PNG for activity animations, GIF for a continuous loop or SVG for editing.")?
+}

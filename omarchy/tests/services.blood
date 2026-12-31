@@ -1,0 +1,101 @@
+namespace maple_tests
+
+// Native stand-ins for the desktop. Only these commands, env and bash can
+// be reached on the disposable home's PATH, even when running under Omarchy.
+fn invalid(detail: str) -> std.sys.IoError { std.sys.io(.Invalid, detail) }
+
+fn read(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    std.sys.Fs.read_text(path) catch {
+        std.Malformed { .. } => fail invalid("Expected text at $path"),
+        _ => ?
+    }
+}
+
+fn write(path: str, data: str) needs { std.sys.Fs } fails { std.sys.IoError } {
+    std.sys.Fs.make_dir_all(std.path.parent(path) ?? ".")?
+    std.sys.write_text(path, data)?
+}
+
+fn link(target: str, path: str) needs { std.sys.Fs } fails { std.sys.IoError } {
+    if std.sys.Fs.exists(path)? {
+        if std.sys.Fs.stat(path)?.kind != .Symlink { fail invalid("Expected a symlink at $path") }
+        std.sys.Fs.remove(path)?
+    }
+    std.sys.Fs.symlink(target, path)?
+}
+
+priv fn dispatch(home: str, name: str, args: Vec<str>)
+    needs { std.sys.Fs, std.sys.Env, std.sys.Stdio, std.sys.Process } fails { std.sys.IoError } {
+    let current = "$home/.local/state/omarchy/current"
+    let cfg = "$home/.config/omarchy"
+    let gtk = "$current/gtk"
+    let key = "$name ${std.text.join(args, " ")}"
+    if key == "omarchy-shell -q shell rescanPlugins" || key == "owe refresh" { return }
+    if key.starts_with("omarchy plugin validate ") {
+        if !std.sys.Fs.exists("${args[2]}/manifest.json")? { fail invalid(key) }
+    } else if key.starts_with("omarchy theme set ") {
+        let theme = args[2].clone()
+        write("$current/theme.name", "$theme\n")?
+        link("$cfg/themes/$theme", "$current/theme")?
+        if std.sys.Env.var("SIMULATE_RETINT") == .Some("1") {
+            write(gtk, "'Adwaita'")?
+            write("$home/.config/qtengine/config.json", r#"{"theme":{"iconTheme":"Adwaita","custom":true}}"#)?
+        }
+        let hook = "$cfg/hooks/theme-set.d/20-maplepreneur-icons"
+        if std.sys.Fs.exists(hook)? {
+            let output = std.sys.Process.run_status(std.sys.argv_command([hook, theme]))?
+            if output.status != .Code(0) { fail invalid("Theme hook: ${output.stderr}") }
+        }
+    } else if key.starts_with("omarchy theme bg set ") {
+        if !std.sys.Fs.exists(args[3])? { fail invalid(key) }
+        link(args[3], "$current/background")?
+    } else if key == "omarchy icons current --id" {
+        std.sys.Stdio.write_out(read("$current/icons.name") ?? "papercraft")?
+    } else if key.starts_with("omarchy icons set ") {
+        write("$current/icons.name", "${args[2]}\n")?
+    } else if key == "omarchy font current" { std.sys.Stdio.write_out(read("$current/font")?)? }
+    else if key.starts_with("omarchy font set ") {
+        write("$current/font", "${args[2]}\n")?
+        write("$home/.config/fontconfig/fonts.conf", "${args[2]}\n")?
+    } else if key.starts_with("fc-list ") { std.sys.Stdio.write_out("Dank Mono\n")? }
+    else if key.starts_with("dconf read ") { std.sys.Stdio.write_out(read(gtk) ?? "")? }
+    else if key.starts_with("gsettings get ") { std.sys.Stdio.write_out(read(gtk) ?? "'Adwaita'")? }
+    else if key.starts_with("gsettings set ") {
+        let value = if args[3].starts_with("'") { args[3].clone() } else { "'${args[3]}'" }
+        write(gtk, value)?
+    } else if key.starts_with("gsettings reset ") {
+        if std.sys.Fs.exists(gtk)? { std.sys.Fs.remove(gtk)? }
+    } else { fail invalid("Unexpected command $key") }
+}
+
+pub fn main() -> u8 {
+    provide { std.sys.Host } {
+        let home = std.sys.Env.var("TEST_HOME") ?? ""
+        if home.is_empty() {
+            let args = std.os.args()
+            if args.len() != 1 || args[0] != "check" {
+                std.sys.Stdio.eprintln("Usage from omarchy/tests/  blood run --offline --release -- check")
+                return 2
+            }
+            try { suite()? } catch {
+                std.sys.IoError { kind, path } => {
+                    std.sys.Stdio.eprintln("Suite failed ($kind) $path")
+                    return 1
+                }
+            }
+            return 0
+        }
+        if std.sys.Env.var("HOME") != .Some(home.clone()) { return 2 }
+        try {
+            let argv0 = std.os.argv0_bytes() ?? fail invalid("Missing command")
+            let name = std.path.file_name(argv0.to_str() ?? "") ?? fail invalid("Missing service")
+            dispatch(home, name, std.os.args())?
+            0
+        } catch {
+            std.sys.IoError { path, kind } => {
+                std.sys.Stdio.eprintln("Mock service failed ($kind) $path")
+                1
+            }
+        }
+    }
+}

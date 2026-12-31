@@ -1,0 +1,101 @@
+namespace maple_art
+
+test "all 122 symbols are distinct 16-pixel designs with crisp alpha" {
+    let controls = radio()
+    let names = Set.new<str>()
+    let images = Set.new<str>()
+    for gallery in [sky(), controls.clone(), status(), extras(controls)] {
+        for sprite in gallery.sprites {
+            let rgba = sprite.grid.rgba()
+            assert rgba.len() == 16*16*4
+            let count = 0u64
+            for i in 0..256 {
+                let alpha = rgba[i*4+3]
+                assert alpha == 0 || alpha == 255
+                if alpha == 255 { count += 1 }
+            }
+            assert count > 0 && count < 256
+            names.insert(sprite.name.clone())
+            images.insert(std.enc.hex_str(std.crypto.sha256(rgba)))
+        }
+    }
+    assert names.len() == 122
+    assert images.len() == 122
+}
+
+// Hash the original files in bytewise path order, including the preview
+// subdirectories. The four fixtures cover all 283 files of a full render.
+priv fn append_files(mut bytes: std.bytes.Bytes, dir: str) needs { std.sys.Fs } fails { std.sys.IoError } {
+    for entry in std.sys.Fs.list(dir)? {
+        let path = "$dir/${entry.name}"
+        if entry.kind == .Dir { append_files(mut bytes, path)? }
+        else { bytes.push_bytes(std.sys.Fs.read(path)?) }
+    }
+}
+
+priv fn digest(dir: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    let bytes = std.bytes.Bytes.new()
+    append_files(mut bytes, dir)?
+    std.enc.hex_str(std.crypto.sha256(bytes))
+}
+
+test "full render matches all generator outputs and every installed pixel" {
+    provide { std.sys.Host, Png } {
+        let temp = std.r#test.TempDir.new()?
+        defer std.r#test.TempDir.close(move temp)?
+        let folder = temp.path()
+        let (sprites, thumbnails) = render(folder, "../../icons/PNG")?
+        assert sprites == 122 && thumbnails == 58
+        assert digest("$folder/art")? == "dff8ef7ef467a04c10ee83d91d67e802edc4d59a12fb2623ffc87f93939588c4"
+        assert digest("$folder/radio")? == "4b82310c1d885fa962be7802a90b50345ad6762c5cb4522922a6bd09bb287adf"
+        assert digest("$folder/sky")? == "c34ba82e8bb4e43d9c20ed431d91c83407d5f4b80e9397971c57d257562f014b"
+        assert digest("$folder/status")? == "421b670ccc2016833db671af0da0cca1405a297870034a2f500daf78d59913a8"
+        let files = std.sys.Fs.list("$folder/art")?
+        assert files.len() == sprites + thumbnails
+        for file in files {
+            let output = "$folder/art/${file.name}"
+            let shipped = "../theme/bar/art/${file.name}"
+            if file.name.starts_with("app-") {
+                // The release uses a mix of PNG compression levels.
+                let (w, h, data) = decode(output)?
+                assert w == 32 && h == 32
+                assert decode(shipped)? == (w, h, data)
+            } else {
+                assert std.sys.Fs.read(output)? == std.sys.Fs.read(shipped)?
+            }
+        }
+    }
+}
+
+test "a nonempty target is never overwritten" {
+    provide { std.sys.Host, Png } {
+        let temp = std.r#test.TempDir.new()?
+        defer std.r#test.TempDir.close(move temp)?
+        let folder = temp.path()
+        std.sys.write_text("$folder/original", "saved")?
+        assert (try render(folder, folder)).is_err()
+        assert std.sys.Fs.read_text("$folder/original")? == "saved"
+        assert !std.sys.Fs.exists("$folder/art")?
+    }
+}
+
+test "app thumbnails skip absent masters, reject corrupt files and sample non-square sources" {
+    provide { std.sys.Host, Png } {
+        let temp = std.r#test.TempDir.new()?
+        defer std.r#test.TempDir.close(move temp)?
+        let folder = temp.path()
+        assert apps(folder, folder)? == 0
+        let source = "$folder/Maple-Chrome.png"
+        std.sys.write_text(source, "invalid PNG")?
+        assert (try thumbnail(source)).is_err()
+        let red_blue: [u8; 8] = [255, 0, 0, 255, 0, 0, 255, 255]
+        std.sys.Fs.write_atomic(source, encode(red_blue, 2, 1, 1)?)?
+        let pixels = thumbnail(source)?
+        for y in 0..32 {
+            for x in 0..32 {
+                let expected = if x < 16 { 0xff0000ffu32 } else { 0x0000ffffu32 }
+                assert std.bytes.load_u32_be(pixels, (y*32+x)*4) == expected
+            }
+        }
+    }
+}

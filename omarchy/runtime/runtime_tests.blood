@@ -1,0 +1,51 @@
+namespace maple
+
+test "object key order is irrelevant but a widget move counts as an edit" {
+    let layout = decode<std.json.Value>(r#"{"left":["a","b"],"right":[{"id":"x","size":1}]}"#, "original")?
+    let reordered = decode<std.json.Value>(r#"{"right":[{"size":1,"id":"x"}],"left":["a","b"]}"#, "reordered")?
+    let moved = decode<std.json.Value>(r#"{"left":["b","a"],"right":[{"id":"x","size":1}]}"#, "edited")?
+    assert same(layout, reordered)
+    assert !same(layout, moved)
+}
+
+test "a failed publish restores overwritten files and removes newly written ones" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple rollback ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let base = temp.path()
+        let p = paths()?
+        p.records = "$base/records"
+        p.ledger = "${p.records}/files.json"
+        p.cfg = "$base/config"
+        p.theme = "${p.cfg}/themes/maplepreneur"
+        std.sys.Fs.make_dir_all(p.records)?
+        std.sys.Fs.make_dir_all(p.theme)?
+        let old = "${p.theme}/old"
+        let added = "${p.theme}/new"
+        std.sys.write_text(old, "prior")?
+        std.sys.write_text("$base/source", "new content")?
+        std.sys.write_text(p.ledger, "record")?
+        let owned = Map.new<str, str>()
+        owned.insert(old.clone(), digest(old)?)
+        let files = Map.new<str, str>()
+        files.insert(old.clone(), "$base/source")
+        files.insert(added.clone(), "$base/source")
+        files.insert("${p.theme}/last", "$base/missing")
+        let info = Map.new<str, std.json.Value>()
+        assert (try publish(p, files, owned, mut info)).is_err()
+        assert read(old)? == "prior" && !std.sys.Fs.exists(added)?
+        assert read(p.ledger)? == "record" && std.sys.Fs.list(p.records)?.len() == 1
+    }
+}
+
+test "bar and launcher paths reject traversal and linked parent directories" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.with_prefix("Maple ownership ")?
+        defer std.r#test.TempDir.close(move temp)?
+        let root = temp.path()
+        std.sys.Fs.symlink("$root/target", "$root/link")?
+        assert (try safe_path("$root/link/child")).is_err()
+        assert (try safe_path("$root/../other")).is_err()
+        safe_path("$root/target/child")?
+    }
+}

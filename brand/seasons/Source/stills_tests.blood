@@ -1,0 +1,48 @@
+namespace maple_stills
+
+test "the five decorated leaves match the published vectors" {
+    provide { std.sys.Host } {
+        let source = read_svg("Maple-Leaf.svg")?
+        let names = all()
+        let sums = [
+            "638d7c8306d14b8fa45b8c92571880c45432d8a03dd413a7055f9b485842d51b",
+            "de0aebba76be4caa7c73206d5450da847eb641362f7f65f850e2186a5a2e9920",
+            "75f4f87bebfd205a53f119ac1127780d96be362c110cdc574f33acba2b3a13f7",
+            "d3bbe81920142764cfc6d15dc847cffe96c7428d790922cdb00e33bfb537aa44",
+            "092b7b8d195bf1611fd194b7bc40ba0e28cc7d482f9a6689200f301c74941651"
+        ]
+        assert names.len() == sums.len()
+        for i in 0..names.len() {
+            let season = style(names[i])?
+            let (leaf, profile) = mark(season, source)?
+            assert std.enc.hex_str(std.crypto.sha256(leaf)) == sums[i]
+            assert profile.contains(season.backdrop) && profile.contains(season.glint)
+        }
+    }
+}
+
+test "season names cannot name other files and malformed source art fails" {
+    assert (try style("../Autumn")).is_err()
+    assert (try mark(style("Winter")?, "<svg>unfinished")).is_err()
+}
+
+test "one full export creates the desktop, portrait, header, profile and vault copies" {
+    provide { std.sys.Host } {
+        let temp = std.r#test.TempDir.new()?
+        defer std.r#test.TempDir.close(move temp)?
+        let dir = temp.path()
+        render(style("Winter")?, read_svg("Maple-Leaf.svg")?, "$dir/kit", "$dir/vault")?
+        let prefix = "$dir/kit/Winter/Maple-Winter"
+        for (name, width, height) in [("Desktop",3840u32,2160u32),("Portrait",2160,3840),("Header",1500,500),
+                                      ("Leaf",1024,1024),("Profile",1200,1200)] {
+            let image = std.sys.Fs.read("$prefix-$name.png")?
+            assert std.bytes.load_u32_be(image, 0) == 0x89504e47
+            assert std.bytes.load_u32_be(image, 16) == width && std.bytes.load_u32_be(image, 20) == height
+        }
+        for suffix in ["Profile.png", "Leaf.png", "Leaf.svg"] {
+            assert std.sys.Fs.read("$prefix-$suffix")? == std.sys.Fs.read("$dir/vault/Maple-Winter-$suffix")?
+        }
+        let lake = std.sys.Fs.read("$dir/vault/Maple-Winter-Lake.webp")?
+        assert std.bytes.load_u32_be(lake, 8) == 0x57454250
+    }
+}

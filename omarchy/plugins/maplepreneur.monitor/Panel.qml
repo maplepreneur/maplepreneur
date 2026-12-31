@@ -15,7 +15,7 @@ Panel {
 
   Commons.Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
 
-  readonly property string backend: String(Qt.resolvedUrl("displayctl.py")).replace(/^file:\/\//, "")
+  readonly property string backend: Quickshell.env("HOME") + "/.config/omarchy/themes/maplepreneur/bin/displayctl"
 
   property var displays: []
   property string displaysJson: ""
@@ -270,7 +270,7 @@ Panel {
     }
     root.queuedApply = ""
     root.applyError = ""
-    applyProc.command = ["/usr/bin/python3", root.backend, "apply", payload]
+    applyProc.command = [root.backend, "apply", payload]
     applyProc.running = true
   }
 
@@ -322,7 +322,7 @@ Panel {
 
   function resolveTrial(action) {
     root.trialDeadline = 0
-    trialProc.command = ["/usr/bin/python3", root.backend, action]
+    trialProc.command = [root.backend, action]
     trialProc.running = true
   }
 
@@ -470,7 +470,7 @@ Panel {
 
   Process {
     id: stateProc
-    command: ["/usr/bin/python3", root.backend, "state"]
+    command: [root.backend, "state"]
     stdout: StdioCollector {
       waitForEnd: true
       onStreamFinished: root.readState(text)
@@ -479,7 +479,7 @@ Panel {
 
   Process {
     id: brightnessProc
-    command: ["/usr/bin/python3", root.backend, "brightness"]
+    command: [root.backend, "brightness"]
     stdout: StdioCollector {
       waitForEnd: true
       onStreamFinished: {

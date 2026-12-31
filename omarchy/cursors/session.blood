@@ -1,0 +1,133 @@
+namespace maple_cursor
+
+priv const SCHEMA: str = "org.gnome.desktop.interface"
+priv const VARIABLES: [str; 2] = ["XCURSOR_THEME", "HYPRCURSOR_THEME"]
+
+priv fn run(program: str, args: [str]) -> str needs { std.sys.Process } fails { std.sys.IoError } {
+    let cmd = std.sys.command(program)
+    for arg in args { std.sys.arg(mut cmd, arg) }
+    let result = std.sys.Process.run_status(cmd)?
+    if result.status != .Code(0) { fail std.sys.io(.Invalid, "$program failed. ${result.stderr.trim()}") }
+    result.stdout.trim()
+}
+
+fn read(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    std.sys.Fs.read_text(path) catch {
+        std.Malformed { .. } => fail std.sys.io(.Invalid, "Expected UTF-8 in $path"),
+        _ => ?
+    }
+}
+
+priv fn ours(name: str) -> bool {
+    for variant in VARIANTS { if name == theme_name(variant) { return true } }
+    false
+}
+
+priv fn managed_link(path: str, icons: str) -> bool needs { std.sys.Fs } fails { std.sys.IoError } {
+    for variant in VARIANTS {
+        if points_to(path, "$icons/${theme_name(variant)}/fallback")? { return true }
+    }
+    false
+}
+
+fn raw(value: str) -> str {
+    if value.len() >= 2 && ((value.starts_with("'") && value.ends_with("'")) ||
+       (value.starts_with("\"") && value.ends_with("\""))) {
+        return value[1..value.len()-1].clone().replace("\\'", "'").replace("\\\"", "\"").replace("\\\\", "\\")
+    }
+    value.clone()
+}
+
+priv fn live(name: str) needs { std.sys.Env, std.sys.Process } fails { std.sys.IoError } {
+    if std.sys.Env.var_non_empty("HYPRLAND_INSTANCE_SIGNATURE").is_some() {
+        let size = run("gsettings", ["get", SCHEMA, "cursor-size"])?
+        let _ = run("hyprctl", ["setcursor", name.clone(), size])?
+    }
+}
+
+// Preserve the two original snapshot files so an upgrade can restore an
+// already active session. Never save unrelated user service variables.
+priv fn backup(state: str, gtk: str) needs { std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    if std.sys.Fs.exists("$state/gtk")? { return }
+    let env = run("systemctl", ["--user", "show-environment"])?
+    let saved = ""
+    for line in env.lines() {
+        for key in VARIABLES {
+            if line.starts_with("$key=") { saved.push("$line\n") }
+        }
+    }
+    std.sys.write_text("$state/environment", saved)?
+    std.sys.write_text("$state/gtk", "$gtk\n")?
+}
+
+priv fn restore(home: str, state: str, gtk: str)
+    needs { std.sys.Fs, std.sys.Env, std.sys.Process } fails { std.sys.IoError } {
+    if !std.sys.Fs.exists("$state/gtk")? { return }
+    let icons = "$home/.local/share/icons"
+    let legacy = "$home/.icons/default"
+    let saved = read("$state/environment")?.lines()
+    let previous = read("$state/gtk")?.trim()
+    if managed_link(legacy, icons)? { std.sys.Fs.remove(legacy)? }
+    if ours(raw(gtk)) {
+        let _ = run("gsettings", ["set", SCHEMA, "cursor-theme", previous.clone()])?
+    }
+    for key in VARIABLES {
+        let entry = ""
+        for line in saved {
+            if line.starts_with("$key=") && !ours(line[key.len()+1..]) { entry = line.clone() }
+        }
+        if entry.is_empty() {
+            let _ = run("systemctl", ["--user", "unset-environment", key.clone()])?
+        } else {
+            let _ = run("systemctl", ["--user", "set-environment", entry])?
+        }
+    }
+    live(raw(run("gsettings", ["get", SCHEMA, "cursor-theme"])?))?
+    std.sys.Fs.remove("$state/gtk")?
+    std.sys.Fs.remove("$state/environment")?
+}
+
+priv fn select(home: str, mode: str, report: bool = false)
+    needs { std.sys.Fs, std.sys.Process, std.sys.Env, std.sys.Stdio } fails { std.sys.IoError } {
+    let state = "$home/.local/state/omarchy/maplepreneur-cursor"
+    let current = "$home/.local/state/omarchy/current/theme.name"
+    let icons = "$home/.local/share/icons"
+    let legacy = "$home/.icons/default"
+    std.sys.Fs.make_dir_all(state)?
+    let lock = std.sys.Fs.lock_path("$state/lock")?
+    defer lock.release()
+    let choice = if std.sys.Fs.exists("$state/theme")? { read("$state/theme")?.trim() } else { theme_name("dusk") }
+    let gtk = run("gsettings", ["get", SCHEMA, "cursor-theme"])?
+    if mode != "status" {
+        if mode == "restore" { choice = "off" }
+        else if mode != "sync" { choice = theme_name(mode) }
+        if choice != "off" {
+            if !ours(choice) { fail std.sys.io(.Invalid, "Unknown cursor pack") }
+            for path in ["hyprcursors/left_ptr.hlc", "cursors/left_ptr", "fallback/index.theme"] {
+                let file = "$icons/$choice/$path"
+                if !std.sys.Fs.exists(file)? || std.sys.Fs.stat(file)?.kind != .File || std.sys.Fs.stat(file)?.len == 0 {
+                    fail std.sys.io(.NotFound, "Missing cursor pack. Run the cursor installer again.")
+                }
+            }
+        }
+        if mode != "sync" { std.sys.write_text("$state/theme", "$choice\n")? }
+        if choice != "off" && std.sys.Fs.exists(current)? && read(current)?.trim() == "maplepreneur" {
+            backup(state, gtk)?
+            let fallback = "$icons/$choice/fallback"
+            if managed_link(legacy, icons)? && !points_to(legacy, fallback)? { std.sys.Fs.remove(legacy)? }
+            if !std.sys.Fs.exists(legacy)? {
+                std.sys.Fs.make_dir_all("$home/.icons")?
+                std.sys.Fs.symlink(fallback, legacy)?
+            }
+            let _ = run("gsettings", ["set", SCHEMA, "cursor-theme", choice.clone()])?
+            let _ = run("systemctl", ["--user", "set-environment", "XCURSOR_THEME=$choice", "HYPRCURSOR_THEME=$choice"])?
+            live(choice)?
+        } else {
+            restore(home, state, gtk)?
+        }
+    }
+    if report || mode == "status" {
+        let active = if mode == "status" { gtk } else { run("gsettings", ["get", SCHEMA, "cursor-theme"])? }
+        std.sys.Stdio.write_out("Saved  $choice\nActive $active\n")?
+    }
+}

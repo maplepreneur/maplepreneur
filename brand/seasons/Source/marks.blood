@@ -1,0 +1,118 @@
+namespace maple_stills
+
+priv const WHITE: str = "#FFF7D9"
+priv const GOLD: str  = "#FFD866"
+priv const BLUE: str  = "#78DCE8"
+priv const ROSE: str  = "#FF6188"
+
+priv struct Style { name: str, accent: str, shade: str, glint: str, backdrop: str }
+
+priv fn style(name: str) -> Style fails { std.sys.IoError } {
+    let (accent, shade, glint, backdrop) = match name {
+        "Christmas" => (ROSE, "#DA355F", "#FF9C84", "#231B2C"),
+        "Winter" => (BLUE, "#539ECA", "#C8F9FA", "#181D36"),
+        "Spring" => ("#B6A3F7", "#8568C6", "#E2CCFF", "#2B2036"),
+        "Summer" => ("#A9DC76", "#4CAC80", "#E1F896", "#142C2B"),
+        "Autumn" => ("#FC9867", "#EB545E", GOLD, "#311D2A"),
+        _ => fail std.sys.io(.Invalid, "Expected Christmas, Winter, Spring, Summer or Autumn. Got $name")
+    }
+    Style { name: name.clone(), accent, shade, glint, backdrop }
+}
+
+priv struct Mark { paths: Vec<str> }
+
+priv fn Mark.box(mut m: Mark, x: i32, y: i32, w: i32, h: i32, color: str) {
+    m.paths.push("<path fill=\"$color\" d=\"M$x ${y}h${w}v${h}h-${w}z\"/>")
+}
+
+priv fn Mark.star(mut m: Mark, x: i32, y: i32, color: str) {
+    m.box(x-1, y, 3, 1, color)
+    m.box(x, y-1, 1, 3, color)
+}
+
+priv fn decorations(s: Style) -> str {
+    let m = Mark { paths: Vec.new() }
+    match s.name {
+        "Christmas" => {
+            // Garland, individual bulbs and a star at the top of the leaf.
+            for (x,y,w) in [(6i32,16i32,2i32),(8,17,3),(11,18,3),(14,19,4),(18,20,4),(22,19,4),(26,18,3),(29,17,3),(32,16,2)] {
+                m.box(x, y, w, 1, "#43283A")
+            }
+            for (x,y,color) in [(8i32,18i32,GOLD),(13,19,BLUE),(19,21,WHITE),(25,20,"#A9DC76"),(30,18,GOLD)] {
+                m.box(x, y, 2, 2, color)
+                m.box(x, y, 1, 1, WHITE)
+            }
+            for (x,y,w) in [(3i32,0i32,2i32),(3,1,2),(0,2,8),(1,3,6),(2,4,4),(1,5,2),(5,5,2)] {
+                m.box(16+x, 1+y, w, 1, GOLD)
+            }
+            m.box(19, 3, 2, 2, WHITE)
+        },
+        "Winter" => {
+            for (x,y,w) in [(4i32,16i32,4i32),(8,14,3),(13,9,2),(17,8,2),(19,5,2),(21,8,2),(25,9,2),(29,14,3),(32,16,4)] {
+                m.box(x, y, w, 2, WHITE)
+                m.box(x+w-1, y+2, 1, 1, "#BED6F4")
+            }
+            m.star(9, 7, WHITE)
+            m.star(32, 9, WHITE)
+            for (dx,dy) in [(0i32,0i32),(-1,-1),(1,1),(1,-1),(-1,1),(-2,-2),(2,-2),(2,2),(-2,2)] {
+                m.box(20+dx, 21+dy, 1, 1, WHITE)
+            }
+            m.box(20, 17, 1, 9, WHITE)
+            m.box(16, 21, 9, 1, WHITE)
+            m.box(20, 21, 1, 1, BLUE)
+        },
+        "Spring" => {
+            for (x,y) in [(12i32,15i32),(26,22),(29,10)] {
+                m.box(x-2, y-1, 5, 3, "#FFACC6")
+                m.box(x-1, y-2, 3, 5, "#FFACC6")
+                m.star(x, y, WHITE)
+                m.box(x, y, 1, 1, GOLD)
+                m.box(x-1, y-2, 2, 1, WHITE)
+            }
+            m.box(8, 10, 2, 1, ROSE)
+            m.box(25, 6, 1, 2, WHITE)
+        },
+        "Summer" => {
+            for (x,y) in [(30i32,3i32),(30,12),(25,8),(35,8),(26,5),(34,5),(34,11),(26,11)] {
+                m.box(x, y, 1, 1, GOLD)
+            }
+            m.box(29, 5, 3, 7, GOLD)
+            m.box(27, 7, 7, 3, GOLD)
+            m.box(28, 6, 5, 5, GOLD)
+            m.box(29, 6, 2, 1, WHITE)
+            m.box(28, 7, 1, 2, WHITE)
+            m.star(10, 12, WHITE)
+            m.box(14, 9, 1, 1, WHITE)
+        },
+        "Autumn" => {
+            m.box(19, 5, 2, 3, GOLD)
+            m.box(17, 8, 6, 3, GOLD)
+            m.box(21, 11, 2, 3, GOLD)
+            for (x,y) in [(11i32,21i32),(14,23),(23,25),(25,24),(27,22),(29,20),(31,18)] {
+                m.box(x, y, 2, 2, s.shade)
+            }
+            m.box(19, 30, 2, 5, "#CE435E")
+            m.star(29, 10, GOLD)
+            m.box(32, 7, 1, 2, ROSE)
+            m.box(8, 9, 2, 1, GOLD)
+        },
+        _ => (),
+    }
+    std.text.join(m.paths, "\n")
+}
+
+priv fn svg(view: str, content: str) -> str {
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"$view\" shape-rendering=\"crispEdges\">$content</svg>\n"
+}
+
+priv fn mark(s: Style, source: str) -> (str, str) fails { std.sys.IoError } {
+    let start = source.find(">") ?? fail std.sys.io(.Invalid, "Missing opening tag in Maple-Leaf.svg")
+    let end = source.find("</svg>") ?? fail std.sys.io(.Invalid, "Missing closing tag in Maple-Leaf.svg")
+    if start >= end { fail std.sys.io(.Invalid, "Invalid Maple-Leaf.svg") }
+    let leaf = std.text.replace(source[start+1..end].clone(), "#ff6188", s.accent)
+    leaf = std.text.replace(leaf, "#ed416c", s.shade)
+    leaf = std.text.replace(leaf, "#ff9c84", s.glint)
+    let body = "<g transform=\"translate(4 4)\">$leaf</g>${decorations(s)}"
+    let rect = "<rect x=\"-4\" y=\"-4\" width=\"48\" height=\"48\" fill=\"${s.backdrop}\"/>"
+    (svg("0 0 40 40", body), svg("-4 -4 48 48", "$rect$body"))
+}

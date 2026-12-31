@@ -1,0 +1,90 @@
+namespace maple_seasons
+
+// Patch exactly one known anchor at a time, preserving monitor choices and
+// custom code around it. All three edits are prepared before any file changes.
+priv fn edit(text: str, old: str, replacement: str) -> str fails { std.sys.IoError } {
+    let parts = text.split(old)
+    if parts.len() != 2 { fail invalid("Unexpected Maplepreneur plugin version. No QML was changed.") }
+    "${parts[0]}$replacement${parts[1]}"
+}
+
+priv fn with_stems(template: str) -> str {
+    let stems = Vec.new<str>()
+    for season in seasons() { stems.push(std.json.encode(season.stem)) }
+    std.text.replace(template, "STEMS", "[${std.text.join(stems, ", ")}]")
+}
+
+priv fn background(original: str) -> str fails { std.sys.IoError } {
+    let anchor = r#"  property string secondaryBackground: """#
+    let text = edit(original, anchor, std.text.concat(anchor, with_stems(r#"
+  readonly property string lakeStem: {
+    const prefix = currentThemeBackgrounds + "/"
+    if (!displayedBackground.startsWith(prefix) || !displayedBackground.endsWith(".png")) return ""
+    const name = displayedBackground.slice(prefix.length, -4)
+    return STEMS.includes(name) ? name : ""
+  }
+  readonly property string lakePortrait: lakeStem
+      ? currentThemeBackgrounds + "/portraits/" + lakeStem + ".png" : secondaryBackground
+  readonly property string lakeLoop: currentThemeBackgrounds + "/loops/" + (lakeStem || "1-lakeside-4k") + ".mp4"
+  FileView {
+    id: mapleSelection
+    path: root.stateHome + "/omarchy/maplepreneur-season/visible"
+    preload: false
+  }
+  onDisplayedBackgroundChanged: Qt.callLater(function() {
+    if (lakeStem || displayedBackground === currentThemeBackgrounds + "/1-lakeside-4k.png"
+                 || displayedBackground === currentThemeBackgrounds + "/2-cabin-portrait-4k.png")
+      mapleSelection.setText(lakeStem + "\n")
+  })"#)))?
+    text = edit(text, r#"lakesideStill: displayedBackground === currentThemeBackgrounds + "/1-lakeside-4k.png""#,
+        r#"lakesideStill: (lakeStem !== "" || displayedBackground === currentThemeBackgrounds + "/1-lakeside-4k.png")"#)?
+    text = edit(text, r#"info.path === root.currentThemeBackgrounds + "/loops/1-lakeside-4k.mp4""#,
+        r#"info.path === root.lakeLoop"#)?
+    text = edit(text, r#"panelDisplayedBackground: isSecondary && root.secondaryBackground"#,
+        r#"panelDisplayedBackground: isSecondary && root.lakePortrait"#)?
+    text = edit(text, r#"? root.secondaryBackground"#,
+        r#"? root.lakePortrait"#)?
+    text = edit(text, r#"!isSecondary || !root.secondaryBackground"#,
+        r#"!isSecondary || !root.lakePortrait"#)?
+    text = edit(text, r#"secondaryBackground: root.secondaryBackground"#,
+        r#"secondaryBackground: root.lakePortrait"#)?
+    edit(text, r#"          && root.displayedBackground === root.currentThemeBackgrounds + "/1-lakeside-4k.png"
+          && root.secondaryBackground === root.currentThemeBackgrounds + "/2-cabin-portrait-4k.png"
+        source: Qt.resolvedUrl("MaplePortrait.qml")"#,
+        r#"          && (root.lakeStem !== "" || (root.displayedBackground === root.currentThemeBackgrounds + "/1-lakeside-4k.png"
+          && root.secondaryBackground === root.currentThemeBackgrounds + "/2-cabin-portrait-4k.png"))
+        source: Qt.resolvedUrl("MaplePortrait.qml")
+        onLoaded: item.season = Qt.binding(function() { return root.lakeStem })"#)?
+}
+
+priv fn portrait(original: str) -> str fails { std.sys.IoError } {
+    let text = edit(original, r#"  readonly property string still: directory + "2-cabin-portrait-4k.png""#,
+        r#"  property string season: ""
+  readonly property string still: directory + (season ? "portraits/" + season + ".png" : "2-cabin-portrait-4k.png")"#)?
+    text = edit(text, r#"directory + "loops/2-cabin-portrait-4k.mp4""#,
+        r#"directory + (season ? "portraits/loops/" + season + ".mp4" : "loops/2-cabin-portrait-4k.mp4")"#)?
+    edit(text, r#"directory + "loops/1-lakeside-4k.mp4""#,
+        r#"directory + "loops/" + (season || "1-lakeside-4k") + ".mp4""#)?
+}
+
+priv fn logo(original: str) -> str fails { std.sys.IoError } {
+    let text = edit(original, r#"import QtQuick"#,
+        r#"import QtQuick
+import Quickshell
+import Quickshell.Io"#)?
+    text = edit(text, r#"  WidgetButton {"#,
+        r#"  readonly property string mapleHome: Quickshell.env("HOME") + "/.local/state/omarchy/"
+  FileView {
+    id: selection
+    path: root.mapleHome + "maplepreneur-season/visible"
+    watchChanges: true
+    onFileChanged: reload()
+  }
+  readonly property string leafName: selection.text().trim()
+
+  WidgetButton {"#)?
+    edit(text, r#"source: Qt.resolvedUrl("maple-leaf.svg")"#,
+        with_stems(r#"source: STEMS.includes(root.leafName)
+        ? "file://" + root.mapleHome + "current/theme/backgrounds/leaves/" + root.leafName + ".svg"
+        : Qt.resolvedUrl("maple-leaf.svg")"#))?
+}
