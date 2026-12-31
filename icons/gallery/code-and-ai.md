@@ -2,7 +2,7 @@
 
 # Code and AI
 
-**398 icons** · **370 loops**
+**399 icons** · **371 loops**
 
 [AI assistants](#ai-assistants) · [Superwhisper](#superwhisper) · [Grok Bot automation](#grok-bot-automation) · [Grok Bot avatars](#grok-bot-avatars) · [Grok Bot roles](#grok-bot-roles) · [Hockey coach](#hockey-coach) · [Grok Bot at the lake](#grok-bot-at-the-lake) · [Grok Bot teams](#grok-bot-teams) · [Grok Bot at work](#grok-bot-at-work) · [Grok Bot optimization](#grok-bot-optimization) · [Kimi automation](#kimi-automation) · [Kimi mascot](#kimi-mascot) · [Kimi desktop and coding](#kimi-desktop-and-coding) · [Kimi design and documents](#kimi-design-and-documents) · [Dot automation](#dot-automation) · [Kimi in Canada](#kimi-in-canada) · [Grok Bot in Canada](#grok-bot-in-canada) · [Kimi reactions](#kimi-reactions) · [Grok Bot reactions](#grok-bot-reactions) · [Kimi hobbies](#kimi-hobbies) · [Kimi team gear](#kimi-team-gear) · [Grok Bot hobbies](#grok-bot-hobbies) · [Grok Bot team gear](#grok-bot-team-gear) · [Dot reactions](#dot-reactions) · [Dot hobbies](#dot-hobbies) · [Kimi drinks](#kimi-drinks) · [Grok Bot drinks](#grok-bot-drinks) · [Dot drinks](#dot-drinks) · [Herdr](#herdr) · [Programming](#programming) · [Blood and Anomaly](#blood-and-anomaly) · [Vampiric](#vampiric) · [Desktops and tools](#desktops-and-tools) · [Coding tools](#coding-tools) · [Developer tools](#developer-tools) · [Claude Code reactions](#claude-code-reactions) · [Claude Code at work](#claude-code-at-work) · [Git essentials](#git-essentials) · [Git history and remotes](#git-history-and-remotes) · [Code collaboration](#code-collaboration) · [GitHub Actions](#github-actions) · [Coding workbench](#coding-workbench)
 
@@ -439,6 +439,7 @@
 | Preview | Design | Stills | Motion |
 | :---: | :--- | :--- | :--- |
 | [<img src="../PNG/Maple-Vampiric.png" alt="Vampiric Web" width="64" height="64">](../PNG/Maple-Vampiric.png) | Vampiric Web | [PNG](../PNG/Maple-Vampiric.png) · [SVG](../SVG/Maple-Vampiric.svg) | [GIF](../Motion/Maple-Vampiric-Motion.gif) |
+| [<img src="../PNG/Maple-ShipIt.png" alt="Ship it!" width="64" height="64">](../PNG/Maple-ShipIt.png) | Ship it! | [PNG](../PNG/Maple-ShipIt.png) · [SVG](../SVG/Maple-ShipIt.svg) | [GIF](../Motion/Maple-ShipIt-Motion.gif) |
 | [<img src="../PNG/Maple-VampiricSite.png" alt="Vampiric Site" width="64" height="64">](../PNG/Maple-VampiricSite.png) | Vampiric Site | [PNG](../PNG/Maple-VampiricSite.png) · [SVG](../SVG/Maple-VampiricSite.svg) | [GIF](../Motion/Maple-VampiricSite-Motion.gif) |
 | [<img src="../PNG/Maple-VampiricCloudSite.png" alt="Vampiric Cloud Site" width="64" height="64">](../PNG/Maple-VampiricCloudSite.png) | Vampiric Cloud Site | [PNG](../PNG/Maple-VampiricCloudSite.png) · [SVG](../SVG/Maple-VampiricCloudSite.svg) | [GIF](../Motion/Maple-VampiricCloudSite-Motion.gif) |
 | [<img src="../PNG/Maple-OriginalVampiric.png" alt="Original Vampiric Web" width="64" height="64">](../PNG/Maple-OriginalVampiric.png) | Original Vampiric Web | [PNG](../PNG/Maple-OriginalVampiric.png) · [SVG](../SVG/Maple-OriginalVampiric.svg) | [GIF](../Motion/Maple-OriginalVampiric-Motion.gif) |

@@ -3372,6 +3372,16 @@
     "size": 32
   },
   {
+    "name": "ShipIt",
+    "label": "Ship it!",
+    "group": "Vampiric",
+    "slug": "ship-it",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
     "name": "VampiricSite",
     "label": "Vampiric Site",
     "group": "Vampiric",

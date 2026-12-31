@@ -1,7 +1,7 @@
 """Each four-second animation owns the timing of its individual parts."""
 import numpy as np
 from . import arcade, business, evie_faces, evie_cozy, evie_outdoor, dots, drinks, fun, pastimes, reactions, web_controls
-from . import code_files, git_ops, git_actions, git_work
+from . import code_files, git_ops, git_actions, git_work, ship_it
 from . import grok_lab, superwhisper, grok_roles, grok_lake
 
 # Use the artists' catalogues directly so adding a new drawing does not
@@ -19,6 +19,7 @@ for module, items in (
     (git_ops, git_ops.ITEMS),
     (git_actions, git_actions.ITEMS),
     (git_work, git_work.ITEMS),
+    (ship_it, ship_it.ITEMS),
     (dots, dots.ITEMS),
     (drinks, drinks.ITEMS),
     (arcade, arcade.ITEMS),
