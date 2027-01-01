@@ -474,7 +474,7 @@ const gitTopics = new Set(['Git essentials','Git history and remotes','Code coll
 const grokTopics = new Set(['Grok Bot avatars','Grok Bot roles','Grok Bot teams','Grok Bot at work','Grok Bot optimization']);
 // Match product domains before treating .com as a binary file extension.
 const projectSites = new Map([
-  ['vampiric.dev','VampiricSite'], ['vampiric.tech','VampiricTech'], ['vampiric.cloud','VampiricCloudSite'], ['hemocortex.com','Hemocortex'],
+  ['vampiric site','VampiricCloudSiteBuilder'], ['vampiric.dev','VampiricSite'], ['vampiric.tech','VampiricTech'], ['vampiric.cloud','VampiricCloudSite'], ['hemocortex.com','Hemocortex'],
 ]);
 const synonyms = {
   Vampiric:'web framework blood bat wings winged v star fangs drop logo',
@@ -491,7 +491,11 @@ const synonyms = {
   VampiricCloudSite:'vampiric.cloud website lilac cloud pink cursor logo',
   VampiricTech:'vampirichq developer tools round badge crest star wings drop logo',
   VampiricCLI:'vamp cli terminal command line shell blood toolkit toolchain fangs star drop logo',
-  VampiricCloud:'hosting deployment nightfall bat cutout wings raindrop drop lilac purple cyan star logo',
+  VampiricCloudSiteBuilder:'canvas site builder visual page editor gothic window rose cursor',
+  VampiricCloudHosting:'hosting deployment release rocket app flame',
+  VampiricCloudBackend:'backend hemocortex database stack api data',
+  VampiricCloudStorage:'storage chest bucket files private upload archive',
+  VampiricCloud:'deployment nightfall bat cutout wings raindrop drop lilac purple cyan star logo',
   Hemocortex:'castle keep beacon gothic tower lilac pink cyan star blood drop relational database sql backend logo',
   VampiricRoute:'http routing request paths',
   VampiricScaffold:'generator code generation scaffold',

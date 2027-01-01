@@ -1,0 +1,188 @@
+namespace cloud_art
+
+priv fn Tile.star(mut g: Tile, x: i32, y: i32, tick: i32) {
+    let phase = tick % 20
+    if phase >= 6 && phase <= 9 {
+        g.layer(x-1,y-1,[".c.","cCc",".a."])
+    } else if phase >= 14 && phase <= 16 {
+        g.layer(x-3,y-3,["...C...","...C...","..cwc..","cCwwwCc","..cwc..","...c...","...a..."])
+    } else {
+        g.layer(x-2,y-2,["..C..",".cCc.","cCwCc",".aca.","..a.."])
+    }
+}
+
+priv fn Tile.drop(mut g: Tile, x: i32, y: i32, t: i32) {
+    g.layer(x,y,[
+        "...f...",
+        "...P...",
+        "..fPP..",
+        ".FfPPR.",
+        ".wfPPR.",
+        "FfPPPPR",
+        "fPPPPRR",
+        "PPPRRRr",
+        ".RRRrr.",
+        "..rrr..",
+    ])
+    if t % 20 >= 10 && t % 20 < 14 { g.paint(x+1,y+3,[".w","wF","F"]) }
+}
+
+// The pointer picks a panel and its preview fills in cyan.
+fn site(t: i32) -> Tile {
+    let g = Tile.new()
+    let y = if t % 20 >= 5 && t % 20 <= 12 { 3i32 } else { 4i32 }
+    g.layer(2,y,[
+        "..wwwwwhhhhhhhhhppppppp..",
+        ".whpppppppppppppLLLLLLLl.",
+        "whkkLkkLkkLLLLLLLLLLLLLls",
+        "hpkkLkkLkkLLLLlllllllllls",
+        "pLlllllllllllllllllllllss",
+        "Lkkkkkkkkkkkkkkkkkkkkkkkv",
+        "Lknnnnnnnnnnnnnnnnnnnnnkv",
+        "Lknnnnnnnnpppnnnnnnnnnnkv",
+        "LknnnnnnppLLLllnnnnnnnnkv",
+        "LknnnnnphLkkkLLsnnnnnnnkv",
+        "LknnnnphLknnnkLLsnnnnnnkv",
+        "LknnnphLknnnnnkLLsnnnnnkv",
+        "lknnnpLknnnnnnnkLlnnnnnkv",
+        "lknnnpLknnnnnnnkLlnnnnnkv",
+        "lknnnpLknnnnnnnkLlnnnnnkv",
+        "lknnnpLknnnnnnnkLlnnnnnkv",
+        "lknnnpLknnnnnnnkLlnnnnnkv",
+        "lknnnpLknnnnnnnkLlnnnnnkv",
+        "lknnnpLknnnnnnnkLlnnnnnkv",
+        "skkkkkkkkkkkkkkkkkkkkkkkv",
+        ".sllllllllllllllllllllsv.",
+        "..vvvvvvvvvvvvvvvvvvvvv..",
+    ])
+    g.star(14,y+14,t)
+    g.paint(22,y+11,["ll","ss","vv"])
+    g.paint(5,y+15,["ll","ss","vv"])
+    if t >= 12 && t < 28 {
+        g.paint(5,y+11,["CC","cc","aa"])
+        g.paint(22,y+11,["CC","cc","aa"])
+    } else {
+        g.paint(5,y+11,["LL","ll","ss"])
+    }
+    let move_by = [0i32,0,0,0,0,0,1,2,3,4,4,4,4,4,4,4,3,2,1,0][(t/2).to_u64()]
+    g.layer(19-move_by,19-move_by,[
+        "F",
+        "Ff",
+        "ffPP",
+        "fPPPPP",
+        "PPPPPPPR",
+        "PPPPRRRRRR",
+        "PPRRPPr",
+        "PR..RPP",
+        "R....RPP",
+        "......Rr",
+    ])
+    g
+}
+
+fn hosting(t: i32) -> Tile {
+    let g = Tile.new()
+    let lift = [0i32,0,1,2,2,2,2,1,1,0][((t % 20)/2).to_u64()]
+    let y = 4 - lift
+    g.layer(4,y,[
+        "...........w",
+        "..........whp",
+        ".........whppL",
+        "........whpppLl",
+        "........hplllls",
+        ".......hplssslsv",
+        ".......plvnnnvsL",
+        "......hpvnnnnnvsL",
+        "......pLnnnnnnnsl",
+        "......pLnnnnnnnsl",
+        "......plnnnnnnnss",
+        ".....pplvnnnnnvssv",
+        "....pLklLsvvvslsklv",
+        "...hLlkpLLLLLLlskLlv",
+        "..hLllkppLLLlllskLLlv",
+        ".hLlsskLppppLLLLklLllv",
+        "phlssvkssLLLLlsskslllsv",
+        "hlssv..kkvvvvvkk..vslls",
+        "Lsv...sslllllllss...vsl",
+        "sv....vvvvvvvvvvv....vs",
+    ])
+    g.star(15,y+9,t)
+    let size = [0i32,1,2,1,0][(t%5).to_u64()]
+    g.layer(12,y+20,["fFwwwfP","PfwwfPR",".PffPR.",".RPPPr.","..PRr.."])
+    g.layer(14,y+24,["PPR",".R."])
+    if size > 0 && y < 4 { g.layer(15,y+25,["P","r"]) }
+    if size == 2 && y == 2 { g.layer(15,y+26,["P","r"]) }
+    g
+}
+
+fn backend(t: i32) -> Tile {
+    let g = Tile.new()
+    let y = if t % 20 >= 5 && t % 20 <= 13 { 4i32 } else { 5i32 }
+    g.layer(2,y+8,[
+        ".Cc......................Cc",
+        "Ccaa....................Ccaa",
+        ".ca......................ca",
+        ".vv......................vv",
+        ".vv......................vv",
+        ".vv......................vv",
+        ".vvvvv................vvvvv",
+    ])
+    for i in 0i32..3 {
+        g.layer(6,y+12-i*6,[
+            ".....wwhhhhhhpp.....",
+            "..whhppppppppppLLl..",
+            ".hpLLLLLLLLLLLLLLll.",
+            "whplllllllllllllllls",
+            "phpLLLLLLLLLLLLLllls",
+            "pLhhppppppppppppllss",
+            "LlssLLLLLLLLLLllsssv",
+            "llsssssssssssssssvvv",
+            "llsvvvvvvvvvvvvvvvvv",
+            ".ssvvvvvvvvvvvvvvvv.",
+            "..sssvvvvvvvvvvvvv..",
+            ".....ssssssssss.....",
+        ])
+    }
+    for i in 0i32..3 {
+        g.paint(8,y+7+i*6,["aa"])
+        if ((t/3) + i) % 3 == 0 { g.paint(8,y+7+i*6,["Cc"]) }
+    }
+    g.star(23,y+1,t+2)
+    g.drop(12,y+9,t)
+    g
+}
+
+fn storage(t: i32) -> Tile {
+    let g = Tile.new()
+    let y = if t % 20 >= 5 && t % 20 <= 13 { 6i32 } else { 7i32 }
+    g.layer(3,y,[
+        "....wwwwwwhhhhhhhhpppp....",
+        "..wwhpppppppppppppLLLLll..",
+        ".whLpLnhhhhhhhhhhhhksLlls.",
+        "whLhpknppppppppppppkLpLlss",
+        "hpLwLkLLLLLLLLLLLLlkLpLlls",
+        "hLLhLklllllllllllllkLLLlls",
+        "pLLpLkssssssssssssskLLllsv",
+        "LLLplkvvvvvvvvvvvvvklLllsv",
+        "LLLllkvvvvvvvvvvvvvklllssv",
+        "kkkkkkkkkkkkkkkkkkkkkkkkkk",
+        "hpLppkpppppppppppppkppLlls",
+        "pLLpLklllllllllllllkLLllsv",
+        "LlLhLkvvvvvvvvvvvvvklLllsv",
+        "llLplkvvvvvvvvvvvvvklllsvv",
+        "lsLplkvvvvvvvvvvvvvklllsvv",
+        "lsLplknnnnnnnnnnnnnklllsvv",
+        "lsLllknnnnnnnnnnnnnklllsvv",
+        "lsLllknnnnnnnnnnnnnklllsvv",
+        "llssssssssssssssssssssssvv",
+        ".vvvvvvvvvvvvvvvvvvvvvvvv.",
+        "..vvv................vvv..",
+    ])
+    g.drop(12,y+5,t+4)
+    g.paint(6,y+14,["w","s"])
+    g.paint(24,y+14,["p","s"])
+    g.star(23,y-1,t)
+    let x = t - 5
+    if x >= 1 && x <= 19 { g.paint(4+x,y+2,["..w",".h","p"]) }
+    g
+}

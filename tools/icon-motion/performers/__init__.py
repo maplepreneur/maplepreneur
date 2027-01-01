@@ -1,5 +1,6 @@
 """Each four-second animation owns the timing of its individual parts."""
 import numpy as np
+from . import cloud
 from . import arcade, business, evie_faces, evie_cozy, evie_outdoor, dots, drinks, fun, pastimes, reactions, web_controls
 from . import code_files, git_ops, git_actions, git_work, ship_it
 from . import grok_lab, superwhisper, grok_roles, grok_lake
@@ -8,6 +9,7 @@ from . import grok_lab, superwhisper, grok_roles, grok_lake
 # require another list of names in the GIF and video exporters.
 _RENDER = {name: pastimes.draw for name in pastimes.ROWS}
 for module, items in (
+    (cloud, cloud.ITEMS),
     (reactions, reactions.items),
     (fun, fun.ITEMS),
     (web_controls, web_controls.ITEMS),

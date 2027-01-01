@@ -73,10 +73,12 @@ async function check(browser) {
     'Ship it!':'ship-it', 'shipit':'ship-it', 'Nightliner':'ship-it', 'blimp':'ship-it',
     'airship':'ship-it', 'zeppelin':'ship-it', 'deploy Nightliner':'ship-it', 'release blimp':'ship-it',
     'mp-ship-it':'ship-it', '![[Maple-ShipIt-Motion.gif|64]]':'ship-it',
-    'Vampiric Site':'vampiric-site', 'Vampiric Cloud Site':'vampiric-cloud-site',
+    'Vampiric Site':'vampiric-cloud-site-builder', 'mp-vampiric-site':'vampiric-site',
+    'Vampiric Backend':'vampiric-cloud-backend', 'Vampiric Storage':'vampiric-cloud-storage',
+    'Vampiric Cloud Site':'vampiric-cloud-site',
     'Vamp CLI':'vampiric-cli', 'Vampiric CLI':'vampiric-cli', 'Vampiric terminal':'vampiric-cli',
     'Maple-VampiricCLI-Motion.gif':'vampiric-cli', 'mp-vampiric-cli':'vampiric-cli',
-    'Vampiric Cloud':'vampiric-cloud', 'Vampiric hosting':'vampiric-cloud', 'Hemocortex':'hemocortex',
+    'Vampiric Cloud':'vampiric-cloud', 'Vampiric hosting':'vampiric-cloud-hosting', 'Hemocortex':'hemocortex',
     'lilac cloud cutout':'vampiric-cloud', 'Cloud cyan star bat':'vampiric-cloud', 'Tidepool':'original-hemocortex-tidepool', 'Skim Scan':'original-hemocortex-skim', 'Keep Beacon':'hemocortex', 'castle database':'hemocortex', 'cyan star database':'hemocortex', 'Vampiric SQL':'hemocortex', 'Maple-VampiricCloud-Motion.gif':'vampiric-cloud',
     '![[Maple-Hemocortex.png|64]]':'hemocortex', 'sample.com':'file-binary',
     'Blood':'blood', '.blood':'blood-file', 'src/main.blood':'blood-file', 'bloodlang':'blood',
@@ -151,7 +153,7 @@ async function check(browser) {
 
   await page.goto(url+'?group=vampiric');
   assert.deepEqual(await page.locator('.grid button:visible').evaluateAll(bs=>bs.map(b=>b.title)),
-    ['mp-vampiric','mp-ship-it','mp-vampiric-site','mp-vampiric-cloud-site','mp-original-vampiric','mp-vampiric-tech','mp-vampiric-cli','mp-vampiric-cloud','mp-hemocortex','mp-vampiric-route','mp-vampiric-scaffold','mp-original-vampiric-tech','mp-original-vampiric-cloud','mp-original-vampiric-cloud-sky','mp-original-hemocortex','mp-original-hemocortex-tidepool','mp-original-hemocortex-skim','mp-original-vampiric-fangs']);
+    ['mp-vampiric','mp-ship-it','mp-vampiric-site','mp-vampiric-cloud-site','mp-original-vampiric','mp-vampiric-tech','mp-vampiric-cli','mp-vampiric-cloud','mp-vampiric-cloud-site-builder','mp-vampiric-cloud-hosting','mp-vampiric-cloud-backend','mp-vampiric-cloud-storage','mp-hemocortex','mp-vampiric-route','mp-vampiric-scaffold','mp-original-vampiric-tech','mp-original-vampiric-cloud','mp-original-vampiric-cloud-sky','mp-original-hemocortex','mp-original-hemocortex-tidepool','mp-original-hemocortex-skim','mp-original-vampiric-fangs']);
   const vampiric = icons.filter(i=>i.group==='Vampiric');
   assert(vampiric.every(i=>i.category==='Code and AI' && i.motion && i.size===32));
 

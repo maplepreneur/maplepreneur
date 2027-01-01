@@ -1,6 +1,6 @@
 # Maplepreneur motion exports
 
-Rebuild the [1,279 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
+Rebuild the [1,283 published loops](../../icons/README.md) for a website, a social post, OBS or a video editor. Each silent loop lasts four seconds and has a transparent background.
 
 The 60 Git and coding loops include [Git operations](performers/git_ops.py), [reviews and Actions](performers/git_actions.py) and [the coding workbench](performers/git_work.py). Run `uv run tools/icon-motion/motion.py GitCherryPick GitJobPassed CodeDebug --formats site` to render three examples.
 
@@ -10,7 +10,7 @@ The three [support and planning icons](../../icons/gallery/desktop-apps.md#suppo
 
 The [Blood and Anomaly set](../../icons/gallery/code-and-ai.md#blood-and-anomaly) uses the standard loop. Export all six with `uv run tools/icon-motion/motion.py Blood BloodFile BloodCLI BloodTest Anomaly AnomalyLab --formats site --output ./blood-loops`.
 
-Rebuild the ten current [Vampiric illustrations](../../icons/gallery/code-and-ai.md#vampiric) including the glint on the Vampiric Web star, the lights on the Vampiric Tech badge, the three wingbeats and glide inside Vampiric Cloud, the flash of light rising through the Hemocortex castle and the wink, bite and bouncing drop on the Vamp CLI terminal using `uv run tools/icon-motion/motion.py Vampiric VampiricTech VampiricCLI VampiricCloud Hemocortex VampiricSite VampiricCloudSite VampiricRoute VampiricScaffold ShipIt --formats site --output ./vampiric-loops`. To recreate all eight historical loops, run `uv run tools/icon-motion/motion.py OriginalVampiric OriginalVampiricTech OriginalVampiricCloud OriginalVampiricCloudSky OriginalHemocortex OriginalHemocortexTidepool OriginalHemocortexSkim OriginalVampiricFangs --formats site,social --output ./original-loops`.
+Rebuild the ten core [Vampiric illustrations](../../icons/gallery/code-and-ai.md#vampiric) including the glint on the Vampiric Web star, the lights on the Vampiric Tech badge, the three wingbeats and glide inside Vampiric Cloud, the flash of light rising through the Hemocortex castle and the wink, bite and bouncing drop on the Vamp CLI terminal using `uv run tools/icon-motion/motion.py Vampiric VampiricTech VampiricCLI VampiricCloud Hemocortex VampiricSite VampiricCloudSite VampiricRoute VampiricScaffold ShipIt --formats site --output ./vampiric-loops`. To recreate all eight historical loops, run `uv run tools/icon-motion/motion.py OriginalVampiric OriginalVampiricTech OriginalVampiricCloud OriginalVampiricCloudSky OriginalHemocortex OriginalHemocortexTidepool OriginalHemocortexSkim OriginalVampiricFangs --formats site,social --output ./original-loops`.
 
 To render the [Nightliner airship](performers/ship_it.py) on its own, run `uv run tools/icon-motion/motion.py ShipIt --formats site --output ./ship-it`.
 
@@ -95,6 +95,18 @@ uv run tools/icon-motion/motion.py EvieSideEye EvieNap EvieCanoe --formats mov,w
 ```
 
 [Web controls](performers/web_controls.py) includes two menu transitions. The web picker uses the same drawings for CSS animation driven by a native HTML disclosure. Rebuild its frame strips with `python tools/icon-motion/performers/web_controls.py` from the repository root with Pillow installed.
+
+## Vampiric Cloud services
+
+The [Blood artwork package](cloud/) draws a 32 × 32 still and forty poses for each service. With Blood 0.0.28, `rsvg-convert` and Dank Mono for the contact sheet, run the following from the repository root. Choose fresh output directories.
+
+```sh
+(cd tools/icon-motion/cloud && blood check && blood lint && blood test && blood run -- ../cloud-art)
+cmp tools/icon-motion/cloud-art/cloud.png tools/icon-motion/performers/cloud.png
+uv run tools/icon-motion/motion.py VampiricCloudSiteBuilder VampiricCloudHosting VampiricCloudBackend VampiricCloudStorage --formats site --output "$HOME/Maplepreneur-Cloud-Loops"
+```
+
+Each row in [the atlas](performers/cloud.png) includes its own movement. After changing a pose, copy the new atlas to `performers/cloud.png` before running the exporter. The [reference sheet](../../icons/Sheets/Maplepreneur-VampiricCloudServices.png) shows the four opening poses.
 
 ## How the files match
 

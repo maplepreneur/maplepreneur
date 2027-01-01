@@ -3383,7 +3383,7 @@
   },
   {
     "name": "VampiricSite",
-    "label": "Vampiric Site",
+    "label": "Vampiric Web website",
     "group": "Vampiric",
     "slug": "vampiric-site",
     "aliases": [],
@@ -3393,7 +3393,7 @@
   },
   {
     "name": "VampiricCloudSite",
-    "label": "Vampiric Cloud Site",
+    "label": "Vampiric Cloud website",
     "group": "Vampiric",
     "slug": "vampiric-cloud-site",
     "aliases": [],
@@ -3436,6 +3436,46 @@
     "label": "Vampiric Cloud",
     "group": "Vampiric",
     "slug": "vampiric-cloud",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "VampiricCloudSiteBuilder",
+    "label": "Vampiric Site",
+    "group": "Vampiric",
+    "slug": "vampiric-cloud-site-builder",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "VampiricCloudHosting",
+    "label": "Vampiric Hosting",
+    "group": "Vampiric",
+    "slug": "vampiric-cloud-hosting",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "VampiricCloudBackend",
+    "label": "Vampiric Backend",
+    "group": "Vampiric",
+    "slug": "vampiric-cloud-backend",
+    "aliases": [],
+    "category": "Code and AI",
+    "motion": true,
+    "size": 32
+  },
+  {
+    "name": "VampiricCloudStorage",
+    "label": "Vampiric Storage",
+    "group": "Vampiric",
+    "slug": "vampiric-cloud-storage",
     "aliases": [],
     "category": "Code and AI",
     "motion": true,

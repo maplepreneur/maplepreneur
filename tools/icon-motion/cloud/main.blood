@@ -1,0 +1,153 @@
+namespace cloud_art
+
+// Lower right shadows, upper left cream light. Each key is one solid ink.
+priv fn palette() -> Vec<(str, str)> {
+    [
+        ("k", "#1b1524"), ("n", "#30243f"), ("v", "#504070"), ("s", "#7259a5"),
+        ("l", "#9c80da"), ("L", "#bb9af7"), ("p", "#d9c2ff"), ("h", "#f0e5ff"),
+        ("w", "#fff7d9"), ("r", "#9f255f"), ("R", "#d23677"), ("P", "#ff6188"),
+        ("f", "#ff9cc7"), ("F", "#ffdaeb"), ("a", "#3986a5"), ("c", "#78dce8"),
+        ("C", "#bcf6ff"),
+    ]
+}
+
+struct Tile { pixels: Vec<u8> }
+
+fn Tile.new() -> Tile { .{ pixels: Vec.filled<u8>(1024, '.') } }
+
+fn Tile.paint(mut g: Tile, left: i32, top: i32, rows: [str]) {
+    for y in 0..rows.len() {
+        let line = rows[y]
+        for x in 0..line.len() {
+            let ink = line.byte(x)
+            if ink == '.' { continue }
+            let u = left + x.to_i32()
+            let v = top + y.to_i32()
+            assert u > 0 && u < 31 && v > 0 && v < 31
+            g.pixels[(32*v + u).to_u64()] = ink
+        }
+    }
+}
+
+// Outline a layer before stamping it so the cursor and drop can overlap the frame.
+fn Tile.layer(mut g: Tile, x: i32, y: i32, rows: [str]) {
+    let tile = Tile.new()
+    tile.paint(x, y, rows)
+    for i in 0..1024 {
+        if tile.pixels[i] == '.' { continue }
+        for j in [i-32, i-1, i+1, i+32] { g.pixels[j] = 'k' }
+    }
+    for i in 0..1024 {
+        if tile.pixels[i] != '.' { g.pixels[i] = tile.pixels[i] }
+    }
+}
+
+fn Tile.svg(g: Tile) -> str {
+    let face = ""
+    for (key, colour) in palette() {
+        let path = ""
+        for y in 0..32 {
+            let x = 0u64
+            while x < 32 {
+                if g.pixels[32*y+x] != key.byte(0) { x += 1; continue }
+                let start = x
+                while x < 32 && g.pixels[32*y+x] == key.byte(0) { x += 1 }
+                let width = x - start
+                path.push("M$start ${y}h${width}v1h-${width}z")
+            }
+        }
+        if !path.is_empty() { face.push("<path fill=\"$colour\" d=\"$path\"/>") }
+    }
+    face
+}
+
+priv fn raster(source: str, side: str, dest: str)
+    needs { std.sys.Process } fails { std.sys.IoError } {
+    let args: Vec<str> = ["rsvg-convert", "-w", side.clone(), "-o", dest.clone(), source.clone()]
+    let output = std.sys.Process.run_status(std.sys.argv_command(args))?
+    if output.status != .Code(0) { fail std.sys.io(.Invalid, output.stderr) }
+}
+
+fn draw(row: u64, time: i32) -> Tile {
+    match row {
+        0 => site(time),
+        1 => hosting(time),
+        2 => backend(time),
+        _ => storage(time),
+    }
+}
+
+// 40 hand-timed poses per four-second loop. Render the still from frame zero.
+priv fn export(folder: str) needs { std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    let open = "<svg xmlns=\"http://www.w3.org/2000/svg\" shape-rendering=\"crispEdges\""
+    let strip = "$open width=\"1280\" height=\"128\">"
+    let names = ["SiteBuilder","Hosting","Backend","Storage"]
+    let labels = ["Site","Hosting","Backend","Storage"]
+    std.sys.Fs.make_dir_all("$folder/SVG")?
+    for y in 0..4 {
+        let stem = "Maple-VampiricCloud${names[y]}"
+        for i in 0i32..40 {
+            let face = draw(y, i).svg()
+            strip.push("<g transform=\"translate(${32*i} ${32*y})\">$face</g>")
+            if i != 0 { continue }
+            let title = "Maplepreneur Vampiric ${labels[y]}"
+            let text = "$open viewBox=\"0 0 32 32\" width=\"512\" height=\"512\"><title>$title</title>$face</svg>\n"
+            let input = "$folder/SVG/$stem.svg"
+            std.sys.Fs.write_atomic(input, text)?
+            for side in ["32","64","128","160","256","512","1024","2048"] {
+                std.sys.Fs.make_dir_all("$folder/PNG/$side")?
+                raster(input, side, "$folder/PNG/$side/$stem.png")?
+            }
+        }
+    }
+    strip.push("</svg>\n")
+    std.sys.Fs.write_atomic("$folder/poses.svg", strip)?
+    raster("$folder/poses.svg", "1280", "$folder/cloud.png")?
+    std.sys.Fs.write_atomic("$folder/services.svg", guide_page())?
+    raster("$folder/services.svg", "1800", "$folder/Maplepreneur-VampiricCloudServices.png")?
+}
+
+test "all poses keep a clear margin and use known inks" {
+    let known = "."
+    for (key, _) in palette() { known.push(key) }
+    for row in 0..4 {
+        let still = draw(row, 0)
+        let colours = ""
+        for tick in 0i32..40 {
+            let pose = draw(row, tick)
+            for i in 0..1024 {
+                if pose.pixels[i] == '.' { continue }
+                assert i > 31 && i < 992 && i % 32 != 0 && i % 32 != 31
+                let valid = false
+                for n in 0..known.len() {
+                    if pose.pixels[i] == known.byte(n) {
+                        valid = true
+                        if tick == 0 && !colours.contains(known[n..n+1]) { colours.push(known[n..n+1]) }
+                        break
+                    }
+                }
+                assert valid
+            }
+        }
+        assert colours.len() >= 10 && colours.len() <= 18
+        assert still.pixels != draw(row, 8).pixels
+    }
+}
+
+pub fn main() -> u8 {
+    provide { std.sys.Host } {
+        try {
+            let args = std.os.args()
+            if args.len() != 1 || std.sys.Fs.exists(args[0])? {
+                fail std.sys.io(.Invalid, "Provide a fresh export directory")
+            }
+            export(args[0])?
+            0
+        } catch {
+            std.sys.IoError { kind, path } => {
+                std.sys.Stdio.eprintln("$path (${kind.message()})")
+                1
+            }
+        }
+    }
+}
